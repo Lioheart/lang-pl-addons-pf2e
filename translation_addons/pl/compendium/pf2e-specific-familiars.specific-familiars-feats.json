@@ -1,5 +1,9 @@
 {
     "label": "Specyficzne Chowańce - Atuty",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value"
+    },
     "entries": {
         "Specific Familiar Required Abilities": {
             "name": "Szczegółowe wymagane zdolności chowańca",

@@ -1,16 +1,24 @@
 {
     "label": "Przedmioty",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        }
+    },
     "folders": {
-        "Thermal Nimbus": "Termiczna Otulina",
-        "Fresh Produce": "Świeże Produkty",
-        "Protector Tree": "Drzewo Obrońca",
-        "Hardwood Armor": "Pancerz z Twardego Drewna",
-        "Ocean's Balm": "Oceaniczny Balsam",
+        "Armor in Earth": "Zbroja z Ziemi",
         "Dash of Herbs": "Szczypta Ziół",
-        "Metal Carapace": "Metalowy Karapaks",
-        "Torrent in the Blood": "Strumień Krwi",
+        "Fresh Produce": "Świeże Produkty",
+        "Hardwood Armor": "Pancerz z Twardego Drewna",
         "Ignite the Sun": "Zapłon Słońca",
-        "Armor in Earth": "Zbroja z Ziemi"
+        "Metal Carapace": "Metalowy Karapaks",
+        "Ocean's Balm": "Oceaniczny Balsam",
+        "Protector Tree": "Drzewo Obrońca",
+        "Thermal Nimbus": "Termiczna Otulina",
+        "Torrent in the Blood": "Strumień Krwi"
     },
     "entries": {
         "Armor in Earth": {
@@ -61,6 +69,15 @@
                 },
                 "2": {
                     "label": "Światło Słońca"
+                },
+                "3": {
+                    "label": "Światło Słońca"
+                },
+                "4": {
+                    "label": "Światło Słońca"
+                },
+                "5": {
+                    "label": "Światło Słońca"
                 }
             }
         },
@@ -91,12 +108,6 @@
         "Metal Carapace Shield": {
             "name": "Tarcza z Metalowego Karapaksu",
             "description": "<p>Ta tarcza została stworzona przez impuls @UUID[Compendium.pf2e.feats-srd.HbdOZ8YTtu8ykASc]{Metalowy Karapaks}.</p><p>Możesz użyć @UUID[Compendium.pf2e.feats-srd.jM72TjJ965jocBV8]{Blok Tarczą} z tą tarczą, nawet jeśli nie posiadasz tego atutu. Ręka dzierżąca tę tarczę liczy się jako wolna ręka do używania impulsów. Tarcza rozpada się na kawałki rdzy, jeśli zostanie @UUID[Compendium.pf2e.conditionitems.6dNUvdb1dhToNDj3]{Uszkodzona} lub opuści twój uścisk.</p><table class=\"pf2e\"><thead><tr><th>Twardość</th><th>PW</th><th>PU</th></tr></thead><tbody><tr><td>5</td><td>20</td><td>10</td></tr></tbody></table>"
-        }
-    },
-    "mapping": {
-        "rules": {
-            "converter": "translateRules",
-            "path": "system.rules"
         }
     }
 }

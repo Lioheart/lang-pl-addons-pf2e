@@ -1,9 +1,9 @@
 {
-    "label": "Makra",
+    "label": "Walka dystansowa – Makra",
     "folders": {
-        "Utility": "Użytkowe",
         "Ammunition System": "System Amunicji",
         "Feats & Features": "Atuty i Cechy",
+        "Utility": "Użytkowe",
         "Weapon Actions": "Akcje Broni"
     },
     "entries": {

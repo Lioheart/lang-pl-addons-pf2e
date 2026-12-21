@@ -1,0 +1,188 @@
+{
+    "label": "Rolltables",
+    "entries": {
+        "Random Cult Events": {
+            "name": "Random Cult Events",
+            "results": {
+                "1-3": {
+                    "description": "cult-activity"
+                },
+                "4-6": {
+                    "description": "public-outburst"
+                },
+                "7-9": {
+                    "description": "too-close-to-home"
+                },
+                "10-10": {
+                    "description": "urban-outburst"
+                }
+            }
+        },
+        "Random Kingdom Events": {
+            "name": "Random Kingdom Events",
+            "results": {
+                "1-3": {
+                    "description": "archeological-find"
+                },
+                "4-5": {
+                    "description": "assassination-attempt"
+                },
+                "6-7": {
+                    "description": "bandit-activity"
+                },
+                "8-10": {
+                    "description": "boomtown"
+                },
+                "11-14": {
+                    "description": "building-demand"
+                },
+                "15-17": {
+                    "description": "crop-failure"
+                },
+                "18-19": {
+                    "description": "cult-activity"
+                },
+                "20-22": {
+                    "description": "diplomatic-overture"
+                },
+                "23-25": {
+                    "description": "discovery"
+                },
+                "26-27": {
+                    "description": "drug-den"
+                },
+                "28-28": {
+                    "description": "economic-surge"
+                },
+                "29-31": {
+                    "description": "expansion-demand"
+                },
+                "32-34": {
+                    "description": "festive-invitation"
+                },
+                "35-37": {
+                    "description": "feud"
+                },
+                "38-39": {
+                    "description": "food-shortage"
+                },
+                "40-42": {
+                    "description": "food-surplus"
+                },
+                "43-44": {
+                    "description": "good-weather"
+                },
+                "45-46": {
+                    "description": "inquisition"
+                },
+                "47-49": {
+                    "description": "justice-prevails"
+                },
+                "50-51": {
+                    "description": "land-rush"
+                },
+                "52-54": {
+                    "description": "local-disaster"
+                },
+                "55-57": {
+                    "description": "monster-activity"
+                },
+                "58-58": {
+                    "description": "natural-disaster"
+                },
+                "59-61": {
+                    "description": "natures-blessing"
+                },
+                "62-64": {
+                    "description": "new-subjects"
+                },
+                "65-67": {
+                    "description": "noblesse-oblige"
+                },
+                "68-70": {
+                    "description": "outstanding-success"
+                },
+                "71-72": {
+                    "description": "pilgrimage"
+                },
+                "73-74": {
+                    "description": "plague"
+                },
+                "75-78": {
+                    "description": "political-calm"
+                },
+                "79-81": {
+                    "description": "public-scandal"
+                },
+                "82-82": {
+                    "description": "remarkable-treasure"
+                },
+                "83-83": {
+                    "description": "sacrifices"
+                },
+                "84-85": {
+                    "description": "sensational-crime"
+                },
+                "86-90": {
+                    "description": "squatters"
+                },
+                "91-92": {
+                    "description": "undead-uprising"
+                },
+                "93-95": {
+                    "description": "unexpected-find"
+                },
+                "96-97": {
+                    "description": "vandals"
+                },
+                "98-99": {
+                    "description": "visiting-celebrity"
+                },
+                "100-100": {
+                    "description": "wealthy-immigrant"
+                }
+            }
+        },
+        "Weather Events": {
+            "name": "Weather Events",
+            "results": {
+                "1-3": {
+                    "description": "@UUID[Compendium.pf2e-kingmaker-tools.kingmaker-tools-journals.JournalEntry.gCGQW4yrXFz4hwPa.JournalEntryPage.Tkno1g6Ocec0MqLy]{Fog (Hazard 0)}"
+                },
+                "4-7": {
+                    "description": "@UUID[Compendium.pf2e-kingmaker-tools.kingmaker-tools-journals.JournalEntry.gCGQW4yrXFz4hwPa.JournalEntryPage.LsrmpnKQ4Mc86OKs]{Heavy Downpour (Hazard 0)}"
+                },
+                "8-9": {
+                    "description": "@UUID[Compendium.pf2e-kingmaker-tools.kingmaker-tools-journals.JournalEntry.gCGQW4yrXFz4hwPa.JournalEntryPage.mprUXhJvtqcQyQr7]{Cold Snap (Hazard 1)}"
+                },
+                "10-12": {
+                    "description": "@UUID[Compendium.pf2e-kingmaker-tools.kingmaker-tools-journals.JournalEntry.gCGQW4yrXFz4hwPa.JournalEntryPage.wHlKOtYrRwcFubrk]{Windstorm (Hazard 1)}"
+                },
+                "13-13": {
+                    "description": "@UUID[Compendium.pf2e-kingmaker-tools.kingmaker-tools-journals.JournalEntry.gCGQW4yrXFz4hwPa.JournalEntryPage.qA22W7YIBiQ8qfBs]{Hailstorm, Severe (Hazard 2)}"
+                },
+                "14-14": {
+                    "description": "@UUID[Compendium.pf2e-kingmaker-tools.kingmaker-tools-journals.JournalEntry.gCGQW4yrXFz4hwPa.JournalEntryPage.XcRYk9vvahAgtrU9]{Blizzard (Hazard 6)}"
+                },
+                "15-15": {
+                    "description": "@UUID[Compendium.pf2e-kingmaker-tools.kingmaker-tools-journals.JournalEntry.gCGQW4yrXFz4hwPa.JournalEntryPage.dyR8OatlsowoVgnO]{Supernatural Storm (Hazard 6+)}"
+                },
+                "16-16": {
+                    "description": "@UUID[Compendium.pf2e-kingmaker-tools.kingmaker-tools-journals.JournalEntry.gCGQW4yrXFz4hwPa.JournalEntryPage.8XUSo5x19YSSoFtt]{Flash Flood (Hazard 7)}"
+                },
+                "17-17": {
+                    "description": "@UUID[Compendium.pf2e-kingmaker-tools.kingmaker-tools-journals.JournalEntry.gCGQW4yrXFz4hwPa.JournalEntryPage.3NdhHK8iKSzVq8mY]{Wildfire (Hazard 4+)}"
+                },
+                "18-18": {
+                    "description": "@UUID[Compendium.pf2e-kingmaker-tools.kingmaker-tools-journals.JournalEntry.gCGQW4yrXFz4hwPa.JournalEntryPage.Y9ihjoAiXpe8fI6D]{Subsidence (Hazard 5+)}"
+                },
+                "19-19": {
+                    "description": "@UUID[Compendium.pf2e-kingmaker-tools.kingmaker-tools-journals.JournalEntry.gCGQW4yrXFz4hwPa.JournalEntryPage.aUhuXJYIOy0H1GCY]{Thunderstorm (Hazard 7+)}"
+                },
+                "20-20": {
+                    "description": "@UUID[Compendium.pf2e-kingmaker-tools.kingmaker-tools-journals.JournalEntry.gCGQW4yrXFz4hwPa.JournalEntryPage.52zyKfIV6HAjWnC0]{Tornado (Hazard 12+)}"
+                }
+            }
+        }
+    }
+}

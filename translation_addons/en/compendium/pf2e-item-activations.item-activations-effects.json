@@ -1,5 +1,13 @@
 {
-    "label": "Item-Activations-Effects",
+    "label": "Item Activations: Effects",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        }
+    },
     "folders": {
         "Helper Items": "Helper Items"
     },
@@ -18,19 +26,21 @@
         },
         "Activation Effect: Fortification": {
             "name": "Activation Effect: Fortification",
-            "description": "<p>Granted by @UUID[Compendium.pf2e.equipment-srd.8buhFcGwuaJRrp0y]{Fortification}<br />@Localize[pf2e-item-activations.notes.fortification]</p>",
-            "rules": {
-                "0": {
-                    "text": "@Localize[pf2e-item-activations.notes.fortification]"
-                }
-            }
+            "description": "<p>Granted by @UUID[Compendium.pf2e.equipment-srd.8buhFcGwuaJRrp0y]{Fortification}<br />@Localize[pf2e-item-activations.notes.fortification]</p>"
         },
         "Activation Effect: Greater Fortification": {
             "name": "Activation Effect: Greater Fortification",
-            "description": "<p>Granted by @UUID[Compendium.pf2e.equipment-srd.ujWnpVMkbTljMGN9]{Fortification (Greater)}<br />@Localize[pf2e-item-activations.notes.greater-fortification]</p>",
+            "description": "<p>Granted by @UUID[Compendium.pf2e.equipment-srd.ujWnpVMkbTljMGN9]{Fortification (Greater)}<br />@Localize[pf2e-item-activations.notes.greater-fortification]</p>"
+        },
+        "Activation Effect: Serrating": {
+            "name": "Activation Effect: Serrating",
+            "description": "<p>Graanted by @UUID[Compendium.pf2e.equipment-srd.SV7W0lC2d8mfYuhy]{Serrating}</p><p>You brandish the weapon and focus its power, causing the serrated shards to buzz as they spin at a dizzying speed. On your next hit with the weapon this turn that deals slashing damage, the serrating rune adds an additional 1d12 damage instead of the additional 1d4 damage, and then the shards return to their usual speed</p>",
             "rules": {
                 "0": {
-                    "text": "@Localize[pf2e-item-activations.notes.greater-fortification]"
+                    "relabel": "Activated Serrating"
+                },
+                "1": {
+                    "text": "On your next hit with the weapon this turn that deals slashing damage, the serrating rune adds an additional 1d12 damage instead of the additional 1d4 damage, and then the shards return to their usual speed. (Remove this effect)"
                 }
             }
         },
@@ -39,6 +49,7 @@
             "description": "<p>Granted by @UUID[Compendium.pf2e-item-activations.item-activations.Item.mBoDXpeUodhvbhpb]{Activation: Through the Flames}</p>\n<p>The ring's red gemstone flashes with light, granting you resistance 5 against fire and a +1 status bonus on your AC or saving throw against the fire effect targeting you; these benefits end as soon as the fire effect is resolved.</p>",
             "rules": {
                 "3": {
+                    "prompt": "Select +1 Status Bonus",
                     "choices": {
                         "0": {
                             "label": "AC"
@@ -46,8 +57,7 @@
                         "1": {
                             "label": "Saving Throw"
                         }
-                    },
-                    "prompt": "Select +1 Status Bonus"
+                    }
                 }
             }
         },
@@ -58,12 +68,6 @@
         "Effect: Enigma Mirror - Weapon": {
             "name": "Effect: Enigma Mirror - Weapon",
             "description": "<p>Granted by @UUID[Compendium.pf2e.equipment-srd.Jx7cxxTqOENzlGaj]{Enigma Mirror}</p><p>@Localize[pf2e-item-activations.notes.spellhearts.items.enigma-mirror.weapon]</p>"
-        }
-    },
-    "mapping": {
-        "rules": {
-            "converter": "translateRules",
-            "path": "system.rules"
         }
     }
 }

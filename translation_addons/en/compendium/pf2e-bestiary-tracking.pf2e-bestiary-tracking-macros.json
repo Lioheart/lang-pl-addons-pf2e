@@ -1,0 +1,26 @@
+{
+    "label": "Bestiary Tracking Macros",
+    "entries": {
+        "Add Monster": {
+            "name": "Add Monster"
+        },
+        "Deactivate Bestiary Tracking Module": {
+            "name": "Deactivate Bestiary Tracking Module"
+        },
+        "Open Bestiary": {
+            "name": "Open Bestiary"
+        },
+        "Open Bestiary Combat": {
+            "name": "Open Bestiary Combat"
+        },
+        "Reset Bestiary": {
+            "name": "Reset Bestiary"
+        },
+        "Show Monster": {
+            "name": "Show Monster"
+        },
+        "Swap Bestiary": {
+            "name": "Swap Bestiary"
+        }
+    }
+}

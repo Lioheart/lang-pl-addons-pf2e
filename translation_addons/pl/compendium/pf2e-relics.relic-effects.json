@@ -1,17 +1,22 @@
 {
     "label": "Relikty - Efekty",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        }
+    },
     "entries": {
         "Cooldown: Dragon Strike": {
-            "name": "Czas odnowienia: Atak Smoka",
-            "description": ""
+            "name": "Czas odnowienia: Atak Smoka"
         },
         "Cooldown: Healing Wave": {
-            "name": "Czas odnowienia: Fala Uzdrowienia",
-            "description": ""
+            "name": "Czas odnowienia: Fala Uzdrowienia"
         },
         "Cooldown: Word of Faith": {
-            "name": "Czas odnowienia: Słowo Wiary",
-            "description": ""
+            "name": "Czas odnowienia: Słowo Wiary"
         },
         "Effect: Angelic Vessel": {
             "name": "Efekt: Anielskie Naczynie",
@@ -38,6 +43,10 @@
                     "label": "Atak Smoka"
                 }
             }
+        },
+        "Effect: Emotion Surge": {
+            "name": "Efekt: Przypływ Emocji",
+            "description": "<p>Na 1 minutę zyskujesz premię statusu +1 do testów umiejętności określonych przez emocję reliktu.</p>"
         },
         "Effect: Feral Claws": {
             "name": "Efekt: Zdziczały Pazury",
@@ -156,7 +165,18 @@
                     }
                 },
                 "1": {
-                    "label": "Modułowe obrażenia od Ataku Kuźni"
+                    "label": "Modułowe obrażenia od Ataku Kuźni",
+                    "suboptions": {
+                        "0": {
+                            "label": "Obuchowe"
+                        },
+                        "1": {
+                            "label": "Kłute"
+                        },
+                        "2": {
+                            "label": "Cięte"
+                        }
+                    }
                 },
                 "5": {
                     "label": "Obrażenia od ognia od Ataku Kuźni"
@@ -166,12 +186,6 @@
         "Spell Effect: Spirit Blink": {
             "name": "Efekt Zaklęcia: Błysk Ducha",
             "description": "<p>Mrugasz między światem śmiertelników a płaszczyzną eteryczną. Daje ci to efekty @UUID[Compendium.pf2e.spells-srd.Item.zR67Rt3UMHKC5evy]{Migotania}, z wyjątkiem tego, że odporność jest równa poziomowi nasionka duszy zamiast 5.</p>"
-        }
-    },
-    "mapping": {
-        "rules": {
-            "converter": "translateRules",
-            "path": "system.rules"
         }
     }
 }

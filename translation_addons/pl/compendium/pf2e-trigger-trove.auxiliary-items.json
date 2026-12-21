@@ -1,9 +1,22 @@
 {
-    "label": "Elementy Pomocnicze",
+    "label": "Przedmioty pomocnicze",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        }
+    },
     "entries": {
         "Aux Effect: Diamond Dust": {
             "name": "Efekt pomocniczy: Diamentowy Pył",
-            "description": "<p>Efekt pomocniczy dla wyzwalacza <em>Diamentowego Pyłu</em></p><p>Połącz ten efekt z opisem zaklęcia i zastosuj go podczas rzucania zaklęcia.</p>"
+            "description": "<p>Efekt pomocniczy dla wyzwalacza <em>Diamentowego Pyłu</em></p><p>Połącz ten efekt z opisem zaklęcia i zastosuj go podczas rzucania zaklęcia.</p>",
+            "rules": {
+                "0": {
+                    "label": "TRIGGERTROVE.DiamondDust.Item.ToggleLabel"
+                }
+            }
         },
         "Aux Effect: Nettleskin": {
             "name": "Efekt pomocniczy: Pokrzywowa Skóra",
@@ -27,11 +40,22 @@
         },
         "Aux Effect: Trickster's Mirrors": {
             "name": "Efekt pomocniczy: Lustra Oszusta",
-            "description": "<p>Efekt pomocniczy dla <em>Luster Oszusta</em></p><p>Efekt ten śledzi liczbę luster. Liczba ta musi być ręcznie zwiększana, gdy zaklęcie jest podtrzymywane, ale zostanie automatycznie zmniejszona w odpowiednim momencie, jeśli powiązany z nim wyzwalacz jest aktywny.</p><p>Dodatkowo, jeśli odbiorca otrzyma obrażenia obszarowe lub rozpryskowe, wyświetli się przypomnienie, że wszystkie lustra zostaną zniszczone.</p>"
+            "description": "<p>Efekt pomocniczy dla <em>Luster Oszusta</em></p><p>Efekt ten śledzi liczbę luster. Liczba ta musi być ręcznie zwiększana, gdy zaklęcie jest podtrzymywane, ale zostanie automatycznie zmniejszona w odpowiednim momencie, jeśli powiązany z nim wyzwalacz jest aktywny.</p><p>Dodatkowo, jeśli odbiorca otrzyma obrażenia obszarowe lub rozpryskowe, wyświetli się przypomnienie, że wszystkie lustra zostaną zniszczone.</p>",
+            "rules": {
+                "0": {
+                    "text": "TRIGGERTROVE.TrickstersMirrors.Item.Note",
+                    "title": "TRIGGERTROVE.Generic.Note.Label"
+                }
+            }
         },
         "Aux Effect: Vibrant Thorns": {
             "name": "Efekt pomocniczy: Bujne Ciernie",
-            "description": "<p>Efekt pomocniczy dla <em>Bujnych Cierni</em></p><p>Gdy postać posiada ten efekt, a wyzwalacz Bujnych Cierni jest włączony, obrażenia będą rzucane automatycznie, gdy sąsiednie stworzenia uderzą ją atakiem wręcz, a także gdy stworzenia uderzą ją atakami bez broni.</p>"
+            "description": "<p>Efekt pomocniczy dla <em>Bujnych Cierni</em></p><p>Gdy postać posiada ten efekt, a wyzwalacz Bujnych Cierni jest włączony, obrażenia będą rzucane automatycznie, gdy sąsiednie stworzenia uderzą ją atakiem wręcz, a także gdy stworzenia uderzą ją atakami bez broni.</p>",
+            "rules": {
+                "0": {
+                    "label": "TRIGGERTROVE.Generic.Note.Label"
+                }
+            }
         },
         "Aux Effect: Vibrant Thorns (Increase Damage)": {
             "name": "Efekt pomocniczy: Bujne Ciernie (zwiększenie obrażeń)",
@@ -41,8 +65,5 @@
             "name": "Efekt pomocniczy: Ostrzegawcze Paski",
             "description": "<p>Efekt pomocniczy dla wyzwalacza <em>Ostrzegawczych Pasków</em></p><p>Gdy postać posiada ten efekt, a wyzwalacz <em>Ostrzegawczych Pasków</em> jest włączony, obrażenia zostaną automatycznie rzucone, gdy zostanie ona trafiona atakiem wręcz bez broni.</p>"
         }
-    },
-    "mapping": {
-        "badges": "system.badge.labels"
     }
 }

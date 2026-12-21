@@ -1,6 +1,24 @@
 {
     "label": "Effects",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        },
+        "badges": {
+            "path": "system.badge.labels",
+            "converter": "pf2eText"
+        }
+    },
     "entries": {
+        "2yWSBNLWWYXXSfKZ": {
+            "name": "Effect: Additional damage bloodline"
+        },
+        "4Lgd0gFHaPLp93RB": {
+            "name": "Spell Effect: Daze Weakness"
+        },
         "Antagonize": {
             "name": "Antagonize",
             "description": " Its Frightened condition can't decrease to less than 1 at the end of its turn until it either uses a hostile action against you or can no longer observe or sense you for at least 1 round."
@@ -14,12 +32,10 @@
             "description": "<p>Aura for @UUID[Compendium.pf2e.spells-srd.Item.IAjvwqgiDr3qGYxY].</p>"
         },
         "Aura: Desert Wind": {
-            "name": "Aura: Desert Wind",
-            "description": ""
+            "name": "Aura: Desert Wind"
         },
         "Aura: Lantern Intensify Vulnerability": {
-            "name": "Aura: Lantern Intensify Vulnerability",
-            "description": ""
+            "name": "Aura: Lantern Intensify Vulnerability"
         },
         "Aura: Protector's Sphere": {
             "name": "Aura: Protector's Sphere",
@@ -41,6 +57,17 @@
             "name": "Avoid Notice",
             "description": "<p>@UUID[Compendium.pf2e.actionspf2e.Item.IE2nThCmoyhQA0Jn]</p>"
         },
+        "CUMpeosjhqDpj4KK": {
+            "name": "Effect: Additional damage bloodline",
+            "rules": {
+                "0": {
+                    "label": "Positive"
+                },
+                "1": {
+                    "label": "Negative"
+                }
+            }
+        },
         "Cover Tracks": {
             "name": "Cover Tracks",
             "description": "<p>@UUID[Compendium.pf2e.actionspf2e.Item.SB7cMECVtE06kByk]</p>"
@@ -54,32 +81,23 @@
             "description": "<p>@UUID[Compendium.pf2e.actionspf2e.Item.Yb0C1uLzeHrVLl7a]</p>"
         },
         "Effect: +1 status bonus to AC": {
-            "name": "Effect: +1 status bonus to AC",
-            "description": ""
+            "name": "Effect: +1 status bonus to AC"
         },
         "Effect: -1 status bonus to AC": {
-            "name": "Effect: -1 status bonus to AC",
-            "description": ""
+            "name": "Effect: -1 status bonus to AC"
         },
         "Effect: Aberrant Whispers Immunity": {
             "name": "Effect: Aberrant Whispers Immunity",
             "description": "<p>Granted when someone uses @UUID[Compendium.pf2e.spells-srd.qhJfRnkCRrMI4G1O].</p>"
         },
         "Effect: Actor's hunted prey": {
-            "name": "Effect: Actor's hunted prey",
-            "description": ""
+            "name": "Effect: Actor's hunted prey"
         },
         "Effect: Additional bludgeoning damage bloodline": {
-            "name": "Effect: Additional bludgeoning damage bloodline",
-            "description": ""
-        },
-        "Effect: Additional damage bloodline": {
-            "name": "Effect: Additional damage bloodline",
-            "description": ""
+            "name": "Effect: Additional bludgeoning damage bloodline"
         },
         "Effect: Agitate": {
-            "name": "Effect: Agitate",
-            "description": ""
+            "name": "Effect: Agitate"
         },
         "Effect: Albatross Curse (Failure)": {
             "name": "Effect: Albatross Curse (Failure)",
@@ -118,44 +136,33 @@
             "description": "<p>You sow seeds of confusion in your target's mind, causing their actions and thoughts to become clumsy.</p>\n<strong>Success</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 1} and @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 1}."
         },
         "Effect: Bell Intensify Vulnerability": {
-            "name": "Effect: Bell Intensify Vulnerability",
-            "description": ""
+            "name": "Effect: Bell Intensify Vulnerability"
         },
         "Effect: Bell Intensify Vulnerability Activation": {
-            "name": "Effect: Bell Intensify Vulnerability Activation",
-            "description": ""
+            "name": "Effect: Bell Intensify Vulnerability Activation"
         },
         "Effect: Bend Time": {
             "name": "Effect: Bend Time",
             "description": "<p> You are @UUID[Compendium.pf2e.conditionitems.nlCjDvLMf2EkV2dl] this turn. You can use your extra action to Stride.</p>"
         },
         "Effect: Blazing Armory": {
-            "name": "Effect: Blazing Armory",
-            "description": ""
+            "name": "Effect: Blazing Armory"
         },
         "Effect: Blinded for 1 minute": {
             "name": "Effect: Blinded for 1 minute",
             "description": "<p>You are @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2] for 1 minute.</p>"
         },
-        "Effect: Blinded for 1 round": {
-            "name": "Effect: Blinded for 1 round",
-            "description": "<p>You are @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2] for 1 round.</p>"
-        },
         "Effect: Blindpepper Bomb (Critical Failure)": {
-            "name": "Effect: Blindpepper Bomb (Critical Failure)",
-            "description": ""
+            "name": "Effect: Blindpepper Bomb (Critical Failure)"
         },
         "Effect: Cat's Eye Elixir": {
-            "name": "Effect: Cat's Eye Elixir",
-            "description": ""
+            "name": "Effect: Cat's Eye Elixir"
         },
         "Effect: Chalice Intensify Vulnerability": {
-            "name": "Effect: Chalice Intensify Vulnerability",
-            "description": ""
+            "name": "Effect: Chalice Intensify Vulnerability"
         },
         "Effect: Chalice Intensify Vulnerability Activation": {
-            "name": "Effect: Chalice Intensify Vulnerability Activation",
-            "description": ""
+            "name": "Effect: Chalice Intensify Vulnerability Activation"
         },
         "Effect: Channeling Block": {
             "name": "Effect: Channeling Block",
@@ -187,8 +194,7 @@
             "description": "<p>You are @UUID[Compendium.pf2e.conditionitems.i3OJZU2nk64Df3xm] for 1 round.</p>"
         },
         "Effect: Clumsy while Immobilized": {
-            "name": "Effect: Clumsy while Immobilized",
-            "description": ""
+            "name": "Effect: Clumsy while Immobilized"
         },
         "Effect: Concealed": {
             "name": "Effect: Concealed",
@@ -199,24 +205,20 @@
             "description": "<p>You are @UUID[Compendium.pf2e.conditionitems.DmAIPqOBomZ7H95W] for 1 round, but can't use the concealment to @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa].</p>"
         },
         "Effect: Consult The Stars": {
-            "name": "Effect: Consult The Stars",
-            "description": ""
+            "name": "Effect: Consult The Stars"
         },
-        "Effect: Critically Successful Feint on": {
-            "name": "Effect: Critically Successful Feint on",
-            "description": ""
+        "Effect: Critically Successful Feint on ": {
+            "name": "Effect: Critically Successful Feint on "
         },
         "Effect: Dash of Herbs Immunity": {
-            "name": "Effect: Dash of Herbs Immunity",
-            "description": ""
+            "name": "Effect: Dash of Herbs Immunity"
         },
         "Effect: Dazzled for 1 round": {
             "name": "Effect: Dazzled for 1 round",
             "description": "<p>You are @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh] for 1 round.</p>"
         },
         "Effect: Deactivated Regeneration": {
-            "name": "Effect: Deactivated Regeneration",
-            "description": ""
+            "name": "Effect: Deactivated Regeneration"
         },
         "Effect: Deafened for 1 round": {
             "name": "Effect: Deafened for 1 round",
@@ -227,20 +229,17 @@
             "description": "<p>You are @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR] for 10 minutes.</p>"
         },
         "Effect: Deafness Immunity 1 minute": {
-            "name": "Effect: Deafness Immunity 1 minute",
-            "description": ""
+            "name": "Effect: Deafness Immunity 1 minute"
         },
         "Effect: Demoralize Immunity 10 minutes": {
             "name": "Effect: Demoralize Immunity 10 minutes",
             "description": "<p>Granted when someone uses @UUID[Compendium.pf2e.actionspf2e.2u915NdUyQan6uKF] on you, rendering you temporarily immune to Demoralize for the duration.</p>"
         },
         "Effect: Desert Wind": {
-            "name": "Effect: Desert Wind",
-            "description": ""
+            "name": "Effect: Desert Wind"
         },
         "Effect: Desert Wind Damage": {
             "name": "Effect: Desert Wind Damage",
-            "description": "",
             "rules": {
                 "2": {
                     "label": "Desert Wind Single Target"
@@ -248,31 +247,25 @@
             }
         },
         "Effect: Effect: Game Hunter (Failure)": {
-            "name": "Effect: Effect: Game Hunter (Failure)",
-            "description": ""
+            "name": "Effect: Effect: Game Hunter (Failure)"
         },
         "Effect: Enfeebled 2 for 1 round": {
             "name": "Effect: Enfeebled 2 for 1 round",
             "description": "<p>You are @UUID[Compendium.pf2e.conditionitems.MIRkyAjyBeXivMa7] for 1 round.</p>"
         },
-        "Effect: Enfeebled for 1 round": {
-            "name": "Effect: Enfeebled for 1 round",
-            "description": "<p>You are @UUID[Compendium.pf2e.conditionitems.MIRkyAjyBeXivMa7] for 1 round.</p>"
-        },
         "Effect: Familiar of Flowing Script": {
-            "name": "Effect: Familiar of Flowing Script",
-            "description": ""
+            "name": "Effect: Familiar of Flowing Script"
         },
         "Effect: Fascinated for 1 round": {
             "name": "Effect: Fascinated for 1 round",
             "description": "<p>You are @UUID[Compendium.pf2e.conditionitems.AdPVz7rbaVSRxHFg] for 1 round.</p>"
         },
-        "Effect: Feint (Critical Success) from": {
-            "name": "Effect: Feint (Critical Success) from",
+        "Effect: Feint (Critical Success) from ": {
+            "name": "Effect: Feint (Critical Success) from ",
             "description": "<p>Actor is fooled, but only momentarily. The actor is off-guard against the next melee attack against it until the end of your next turn..</p>"
         },
-        "Effect: Feint (Success) from": {
-            "name": "Effect: Feint (Success) from",
+        "Effect: Feint (Success) from ": {
+            "name": "Effect: Feint (Success) from ",
             "description": "<p>Actor is fooled, but only momentarily. The actor is off-guard against the next melee attack.</p>"
         },
         "Effect: Fleeing for 1 minute": {
@@ -280,12 +273,10 @@
             "description": "<p>You are @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D] for 1 round.</p>"
         },
         "Effect: Game Hunter Immunity": {
-            "name": "Effect: Game Hunter Immunity",
-            "description": ""
+            "name": "Effect: Game Hunter Immunity"
         },
         "Effect: Goblin Song Immunity": {
-            "name": "Effect: Goblin Song Immunity",
-            "description": ""
+            "name": "Effect: Goblin Song Immunity"
         },
         "Effect: Grabbed until end of attacker next turn": {
             "name": "Effect: Grabbed until end of attacker next turn",
@@ -304,8 +295,7 @@
             "description": "<p>You are @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe] for 1 round.</p>"
         },
         "Effect: Impose Order (Psychic)": {
-            "name": "Effect: Impose Order (Psychic)",
-            "description": ""
+            "name": "Effect: Impose Order (Psychic)"
         },
         "Effect: Jinx Critical Failure": {
             "name": "Effect: Jinx Critical Failure",
@@ -320,20 +310,17 @@
             "description": "<p>Granted when someone uses @UUID[Compendium.pf2e.actionspf2e.hFRHPBj6wjAayNtW] on you.</p>"
         },
         "Effect: Lantern Intensify Vulnerability (Target)": {
-            "name": "Effect: Lantern Intensify Vulnerability (Target)",
-            "description": ""
+            "name": "Effect: Lantern Intensify Vulnerability (Target)"
         },
         "Effect: Life Link": {
-            "name": "Effect: Life Link",
-            "description": ""
+            "name": "Effect: Life Link"
         },
         "Effect: Master Strike (Success)": {
             "name": "Effect: Master Strike (Success)",
             "description": "<p>You are @UUID[Compendium.pf2e.conditionitems.MIRkyAjyBeXivMa7] for 1 round.</p>"
         },
         "Effect: Master Strike Immunity": {
-            "name": "Effect: Master Strike Immunity",
-            "description": ""
+            "name": "Effect: Master Strike Immunity"
         },
         "Effect: Metal Carapace": {
             "name": "Effect: Metal Carapace",
@@ -344,20 +331,17 @@
             "description": "The first Strike you make during your first turn deals additional damage equal to your @UUID[Compendium.pf2e.actionspf2e.Item.Ah5g9pDwWF9b9VW9] damage."
         },
         "Effect: Mirror Intensify Vulnerability": {
-            "name": "Effect: Mirror Intensify Vulnerability",
-            "description": ""
+            "name": "Effect: Mirror Intensify Vulnerability"
         },
         "Effect: Neutral Alliance": {
-            "name": "Effect: Neutral Alliance",
-            "description": ""
+            "name": "Effect: Neutral Alliance"
         },
         "Effect: Off-Guard 1 round (start)": {
             "name": "Effect: Off-Guard 1 round (start)",
             "description": "<p>You are @UUID[Compendium.pf2e.conditionitems.AJh5ex99aV6VTggg] for 1 round.</p>"
         },
         "Effect: Off-Guard Tumble Behind": {
-            "name": "Effect: Off-Guard Tumble Behind",
-            "description": ""
+            "name": "Effect: Off-Guard Tumble Behind"
         },
         "Effect: Paralyzed for 1 round": {
             "name": "Effect: Paralyzed for 1 round",
@@ -368,28 +352,22 @@
             "description": "<p>You are @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF] for 1 round.</p>"
         },
         "Effect: Phantom Pain (Critical Failure)": {
-            "name": "Effect: Phantom Pain (Critical Failure)",
-            "description": ""
+            "name": "Effect: Phantom Pain (Critical Failure)"
         },
         "Effect: Phantom Pain (Failure)": {
-            "name": "Effect: Phantom Pain (Failure)",
-            "description": ""
+            "name": "Effect: Phantom Pain (Failure)"
         },
         "Effect: Pistol Twirl": {
-            "name": "Effect: Pistol Twirl",
-            "description": ""
+            "name": "Effect: Pistol Twirl"
         },
         "Effect: Possessed": {
-            "name": "Effect: Possessed",
-            "description": ""
+            "name": "Effect: Possessed"
         },
         "Effect: Protector's Sphere": {
-            "name": "Effect: Protector's Sphere",
-            "description": ""
+            "name": "Effect: Protector's Sphere"
         },
         "Effect: Qi Rush": {
-            "name": "Effect: Qi Rush",
-            "description": ""
+            "name": "Effect: Qi Rush"
         },
         "Effect: Raise a Tome": {
             "name": "Effect: Raise a Tome",
@@ -421,16 +399,13 @@
             "description": "<p>Worn shield - @UUID[Compendium.pf2e-automations.equipment.Item.Yr9yCuJiAlFh3QEB]</p>"
         },
         "Effect: Scouting (Scout Dedication)": {
-            "name": "Effect: Scouting (Scout Dedication)",
-            "description": ""
+            "name": "Effect: Scouting (Scout Dedication)"
         },
         "Effect: Selfless Parry": {
-            "name": "Effect: Selfless Parry",
-            "description": ""
+            "name": "Effect: Selfless Parry"
         },
         "Effect: Share Life": {
-            "name": "Effect: Share Life",
-            "description": ""
+            "name": "Effect: Share Life"
         },
         "Effect: Skunk Bomb (Critical Failure)": {
             "name": "Effect: Skunk Bomb (Critical Failure)",
@@ -441,28 +416,22 @@
             "description": "<p>You are @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3] while @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18].</p>"
         },
         "Effect: Sleep (Critical Failure)": {
-            "name": "Effect: Sleep (Critical Failure)",
-            "description": ""
+            "name": "Effect: Sleep (Critical Failure)"
         },
         "Effect: Sleep (Failure)": {
-            "name": "Effect: Sleep (Failure)",
-            "description": ""
+            "name": "Effect: Sleep (Failure)"
         },
         "Effect: Sleep (Success)": {
-            "name": "Effect: Sleep (Success)",
-            "description": ""
+            "name": "Effect: Sleep (Success)"
         },
         "Effect: Sleep Heightened (Critical Failure)": {
-            "name": "Effect: Sleep Heightened (Critical Failure)",
-            "description": ""
+            "name": "Effect: Sleep Heightened (Critical Failure)"
         },
         "Effect: Sleep Heightened (Failure)": {
-            "name": "Effect: Sleep Heightened (Failure)",
-            "description": ""
+            "name": "Effect: Sleep Heightened (Failure)"
         },
         "Effect: Sleeping": {
-            "name": "Effect: Sleeping",
-            "description": ""
+            "name": "Effect: Sleeping"
         },
         "Effect: Slowed 1 for 1 round": {
             "name": "Effect: Slowed 1 for 1 round",
@@ -477,16 +446,13 @@
             "description": "You touch a willing creature, causing its skin to harden and form spiky protrusions. The target gains resistance 4 to all physical damage (except adamantine). Whenever a creature damages the target with an unarmed attack or non-reach melee weapon, the attacking creature takes @Damage[(floor((@item.level -8)/2)*2+2)[piercing]] damage.\n\nThis impulse lasts for 10 minutes, but each time the target takes physical damage, the duration decreases by 1 minute. The target is temporarily immune to this impulse for 1 hour. If you use Spike Skin again, any previous one ends.\n\nLevel (+2) The resistance and damage each increase by 2."
         },
         "Effect: Spike Skin Immunity": {
-            "name": "Effect: Spike Skin Immunity",
-            "description": ""
+            "name": "Effect: Spike Skin Immunity"
         },
         "Effect: Steal Shadow": {
-            "name": "Effect: Steal Shadow",
-            "description": ""
+            "name": "Effect: Steal Shadow"
         },
         "Effect: Stumbling Stance (Off-guard)": {
-            "name": "Effect: Stumbling Stance (Off-guard)",
-            "description": ""
+            "name": "Effect: Stumbling Stance (Off-guard)"
         },
         "Effect: Stupefied 2 for 1 round (start)": {
             "name": "Effect: Stupefied 2 for 1 round (start)",
@@ -495,10 +461,6 @@
         "Effect: Stupefied 4": {
             "name": "Effect: Stupefied 4",
             "description": "<p>You are @UUID[Compendium.pf2e.conditionitems.e1XGnhKNSQIm5IXg] 4</p>"
-        },
-        "Effect: Stupefied for 1 minute": {
-            "name": "Effect: Stupefied for 1 minute",
-            "description": "<p>You are @UUID[Compendium.pf2e.conditionitems.e1XGnhKNSQIm5IXg]{Stupefied 2} for 1 minute.</p>"
         },
         "Effect: Stupefied for 1 round": {
             "name": "Effect: Stupefied for 1 round",
@@ -516,23 +478,20 @@
             "name": "Effect: Subsist (Failure)",
             "description": "<p>You are @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw] until you attain sufficient food and shelter.</p>"
         },
-        "Effect: Successful Feint on": {
-            "name": "Effect: Successful Feint on",
-            "description": ""
+        "Effect: Successful Feint on ": {
+            "name": "Effect: Successful Feint on "
         },
         "Effect: Target Desert Wind": {
-            "name": "Effect: Target Desert Wind",
-            "description": ""
+            "name": "Effect: Target Desert Wind"
         },
         "Effect: Temp HP": {
-            "name": "Effect: Temp HP",
-            "description": ""
+            "name": "Effect: Temp HP"
         },
         "Effect: Travel on Mount": {
             "name": "Effect: Travel on Mount",
-            "description": "",
             "rules": {
                 "0": {
+                    "prompt": "Select a Mount",
                     "choices": {
                         "0": {
                             "label": "Mount 35 ft."
@@ -540,8 +499,7 @@
                         "1": {
                             "label": "Mount 40 ft."
                         }
-                    },
-                    "prompt": "Select a Mount"
+                    }
                 }
             }
         },
@@ -562,48 +520,53 @@
             "description": "When you make a Strike with the weapon against a target that's Concealed, hidden, or undetected, the DC of your flat check to target it is 2 if the target is concealed or 8 if it's hidden or undetected."
         },
         "Effect: Vision of Death": {
-            "name": "Effect: Vision of Death",
-            "description": ""
+            "name": "Effect: Vision of Death"
         },
         "Effect: Wooden Shield": {
             "name": "Effect: Wooden Shield",
             "description": "<p>Worn shield - @UUID[Compendium.pf2e-automations.equipment.Item.gkqzWcFgbib1BFne]</p>"
         },
         "Feat Effect: Intimidating Strike": {
-            "name": "Feat Effect: Intimidating Strike",
-            "description": ""
+            "name": "Feat Effect: Intimidating Strike"
         },
         "Follow The Expert": {
             "name": "Follow The Expert",
             "description": "<p>@UUID[Compendium.pf2e.actionspf2e.Item.tfa4Sh7wcxCEqL29]</p>"
         },
         "Frightful Presence Immunity": {
-            "name": "Frightful Presence Immunity",
-            "description": ""
+            "name": "Frightful Presence Immunity"
         },
         "Hustle": {
             "name": "Hustle",
             "description": "<p>@UUID[Compendium.pf2e.actionspf2e.Item.JuqmIAnkL9hVGai8]</p>"
         },
         "Ill Omen Immunity": {
-            "name": "Ill Omen Immunity",
-            "description": ""
+            "name": "Ill Omen Immunity"
         },
         "Immunity to bane": {
-            "name": "Immunity to bane",
-            "description": ""
+            "name": "Immunity to bane"
         },
         "Investigate": {
             "name": "Investigate",
             "description": "<p>@UUID[Compendium.pf2e.actionspf2e.Item.EwgTZBWsc8qKaViP]</p>"
         },
+        "KC8ScCZQpH2lN14h": {
+            "name": "Effect: Enfeebled for 1 round",
+            "description": "<p>You are @UUID[Compendium.pf2e.conditionitems.MIRkyAjyBeXivMa7] for 1 round.</p>"
+        },
+        "KmUCaFZSk9efn9AR": {
+            "name": "Effect: Blinded for 1 round",
+            "description": "<p>You are @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2] for 1 round.</p>"
+        },
+        "NKue7w68dX1yH4bA": {
+            "name": "Effect: Enfeebled for 1 round",
+            "description": "<p>You are @UUID[Compendium.pf2e.conditionitems.MIRkyAjyBeXivMa7] for 1 round.</p>"
+        },
         "No Actions": {
-            "name": "No Actions",
-            "description": ""
+            "name": "No Actions"
         },
         "No Reactions": {
-            "name": "No Reactions",
-            "description": ""
+            "name": "No Reactions"
         },
         "Refocus": {
             "name": "Refocus",
@@ -623,7 +586,6 @@
         },
         "Spell Effect: Aberrant Form": {
             "name": "Spell Effect: Aberrant Form",
-            "description": "",
             "rules": {
                 "0": {
                     "prompt": "Select a Effect."
@@ -632,7 +594,6 @@
         },
         "Spell Effect: Adapt Self": {
             "name": "Spell Effect: Adapt Self",
-            "description": "",
             "rules": {
                 "0": {
                     "prompt": "Select a Effect."
@@ -641,7 +602,6 @@
         },
         "Spell Effect: Aerial Form": {
             "name": "Spell Effect: Aerial Form",
-            "description": "",
             "rules": {
                 "0": {
                     "prompt": "Select a Effect."
@@ -650,7 +610,6 @@
         },
         "Spell Effect: Angel Form": {
             "name": "Spell Effect: Angel Form",
-            "description": "",
             "rules": {
                 "0": {
                     "prompt": "Select a Effect."
@@ -659,7 +618,6 @@
         },
         "Spell Effect: Animal Form": {
             "name": "Spell Effect: Animal Form",
-            "description": "",
             "rules": {
                 "0": {
                     "prompt": "Select a Effect."
@@ -667,16 +625,13 @@
             }
         },
         "Spell Effect: Blur": {
-            "name": "Spell Effect: Blur",
-            "description": ""
+            "name": "Spell Effect: Blur"
         },
         "Spell Effect: Buzzing Bites": {
-            "name": "Spell Effect: Buzzing Bites",
-            "description": ""
+            "name": "Spell Effect: Buzzing Bites"
         },
         "Spell Effect: Cosmic Form": {
             "name": "Spell Effect: Cosmic Form",
-            "description": "",
             "rules": {
                 "0": {
                     "prompt": "Select a Effect."
@@ -685,20 +640,14 @@
         },
         "Spell Effect: Daemon Form": {
             "name": "Spell Effect: Daemon Form",
-            "description": "",
             "rules": {
                 "0": {
                     "prompt": "Select a Effect."
                 }
             }
         },
-        "Spell Effect: Daze Weakness": {
-            "name": "Spell Effect: Daze Weakness",
-            "description": ""
-        },
         "Spell Effect: Dinosaur Form": {
             "name": "Spell Effect: Dinosaur Form",
-            "description": "",
             "rules": {
                 "0": {
                     "prompt": "Select a Effect."
@@ -707,7 +656,6 @@
         },
         "Spell Effect: Element Embodied": {
             "name": "Spell Effect: Element Embodied",
-            "description": "",
             "rules": {
                 "0": {
                     "prompt": "Select a Effect."
@@ -716,7 +664,6 @@
         },
         "Spell Effect: Fey Form": {
             "name": "Spell Effect: Fey Form",
-            "description": "",
             "rules": {
                 "0": {
                     "prompt": "Select a Effect."
@@ -733,7 +680,6 @@
         },
         "Spell Effect: Insect Form": {
             "name": "Spell Effect: Insect Form",
-            "description": "",
             "rules": {
                 "0": {
                     "prompt": "Select a Effect."
@@ -753,12 +699,10 @@
             "description": "<p>The target is plagued with uncontrollable laughter. It can't use reactions.</p>"
         },
         "Spell Effect: Mask of Terror": {
-            "name": "Spell Effect: Mask of Terror",
-            "description": ""
+            "name": "Spell Effect: Mask of Terror"
         },
         "Spell Effect: Monstrosity Form": {
             "name": "Spell Effect: Monstrosity Form",
-            "description": "",
             "rules": {
                 "0": {
                     "prompt": "Select a Effect."
@@ -771,7 +715,6 @@
         },
         "Spell Effect: Ooze Form": {
             "name": "Spell Effect: Ooze Form",
-            "description": "",
             "rules": {
                 "0": {
                     "prompt": "Select a Effect."
@@ -780,7 +723,6 @@
         },
         "Spell Effect: Plant Form": {
             "name": "Spell Effect: Plant Form",
-            "description": "",
             "rules": {
                 "0": {
                     "prompt": "Select a Effect."
@@ -789,7 +731,6 @@
         },
         "Spell Effect: Primal Summons": {
             "name": "Spell Effect: Primal Summons",
-            "description": "",
             "rules": {
                 "0": {
                     "prompt": "Select a Effect."
@@ -797,8 +738,7 @@
             }
         },
         "Spell Effect: Shielded Arm": {
-            "name": "Spell Effect: Shielded Arm",
-            "description": ""
+            "name": "Spell Effect: Shielded Arm"
         },
         "Spell Effect: Synesthesia": {
             "name": "Spell Effect: Synesthesia",
@@ -810,12 +750,10 @@
             }
         },
         "Spell Effect: Translocate Immunity": {
-            "name": "Spell Effect: Translocate Immunity",
-            "description": ""
+            "name": "Spell Effect: Translocate Immunity"
         },
         "Stance: Haft Striker": {
             "name": "Stance: Haft Striker",
-            "description": "",
             "rules": {
                 "0": {
                     "label": "Haft"
@@ -825,13 +763,24 @@
         "Track": {
             "name": "Track",
             "description": "<p>@UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]</p>"
-        }
-    },
-    "mapping": {
-        "rules": {
-            "converter": "translateRules",
-            "path": "system.rules"
         },
-        "badges": "system.badge.labels"
+        "UQEqBomwGFkTOomK": {
+            "name": "Effect: Additional damage bloodline"
+        },
+        "VlCgSdh6nl5NowJl": {
+            "name": "Spell Effect: Daze Weakness"
+        },
+        "ahWt5JLMFdCC1E3x": {
+            "name": "Effect: Stupefied for 1 minute",
+            "description": "<p>You are @UUID[Compendium.pf2e.conditionitems.e1XGnhKNSQIm5IXg]{Stupefied 3} for 1 minute.</p>"
+        },
+        "cO2uqFHFoSxJdNNc": {
+            "name": "Effect: Stupefied for 1 minute",
+            "description": "<p>You are @UUID[Compendium.pf2e.conditionitems.e1XGnhKNSQIm5IXg]{Stupefied 2} for 1 minute.</p>"
+        },
+        "iykn477haVn2qI6y": {
+            "name": "Effect: Blinded for 1 round",
+            "description": "<p>You are @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2] for 1 round.</p>"
+        }
     }
 }

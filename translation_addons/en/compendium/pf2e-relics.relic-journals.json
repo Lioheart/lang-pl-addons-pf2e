@@ -1,9 +1,6 @@
 {
-    "label": "Relic-Journals",
+    "label": "Relic Journal Entries",
     "entries": {
-        "Armor Template": {
-            "name": "Armor Template"
-        },
         "Creating Relics": {
             "name": "Creating Relics",
             "pages": {
@@ -37,15 +34,6 @@
                 }
             }
         },
-        "Example Relics": {
-            "name": "Example Relics"
-        },
-        "Goals and Purpose of The Module": {
-            "name": "Goals and Purpose of The Module"
-        },
-        "Introduction": {
-            "name": "Introduction"
-        },
         "Optional: Relic Advancement Templates": {
             "name": "Optional: Relic Advancement Templates",
             "pages": {
@@ -67,29 +55,14 @@
                 }
             }
         },
-        "Skill Item Template": {
-            "name": "Skill Item Template"
-        },
         "Special Thanks": {
-            "name": "Special Thanks"
-        },
-        "Step 0. Study Up The Rules!": {
-            "name": "Step 0. Study Up The Rules!"
-        },
-        "Step 1. Talk With Your Players!": {
-            "name": "Step 1. Talk With Your Players!"
-        },
-        "Step 2. Choosing a Relic Seed": {
-            "name": "Step 2. Choosing a Relic Seed"
-        },
-        "Step 3. Relic Aspects": {
-            "name": "Step 3. Relic Aspects"
-        },
-        "Step 4. Relic Gifts": {
-            "name": "Step 4. Relic Gifts"
-        },
-        "Step 5. Granting Additional Bonuses": {
-            "name": "Step 5. Granting Additional Bonuses"
+            "name": "Special Thanks",
+            "pages": {
+                "Special Thanks": {
+                    "name": "Special Thanks",
+                    "text": "<p>I'd like to give a special thanks to:</p><ul><li><p>My friend Pine for helping me with damage scaling inline rolls for Relic Gifts and general Foundry help.</p></li><li><p>esheyw for general module setup help and providing a Lashing Currents macro from his PF2e Macro Helper Library module, which is now a recommended dependency.</p></li><li><p>Tikael and the rest of the PF2e Foundry Team for general help with PF2e System related questions and development of the best community driven system on Foundry.</p></li><li><p>Paizo for creating a wonderfully balanced and fun Tabletop Game.</p></li><li><p>The Archives of Nethys for providing a very convenient form of referencing Relics, making data entry all the more easier.</p></li><li><p>Many friends of mine for encouraging me to make this module available to all.</p></li><li><p>You all for installing my module!</p></li></ul><p>I'll be adding to this list as more and more folks provide feedback and other forms of assistance! Thank you for reading.</p>"
+                }
+            }
         },
         "The Purpose of this Module": {
             "name": "The Purpose of this Module",
@@ -107,12 +80,6 @@
                     "text": "<p>The module offers a complete compendium for all the existing Relic Gifts for the Pathfinder Second Edition system, some are ones that pre-exist in the PF2e Foundry System, but were revisited to provide proper foundry integration. There are also some example homebrew relics provided for you to use as a baseline when creating your own custom relics, as well as a journal entry providing a step-by-step guide on how to create your own relics.</p>"
                 }
             }
-        },
-        "Weapon Template": {
-            "name": "Weapon Template"
-        },
-        "What The Module Offers": {
-            "name": "What The Module Offers"
         }
     }
 }

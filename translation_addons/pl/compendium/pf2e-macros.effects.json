@@ -1,5 +1,9 @@
 {
     "label": "Efekty",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value"
+    },
     "entries": {
         "Effect: Aid (Critical Failure)": {
             "name": "Efekt: Wsparcie (Krytyczna Porażka)",
@@ -26,16 +30,13 @@
             "description": "<p>Jesteś @UUID[Compendium.pf2e.conditionitems.AJh5ex99aV6VTggg] przez 1 rundę.</p>"
         },
         "Effect: Root to Life": {
-            "name": "Efekt: Korzenie Życia",
-            "description": ""
+            "name": "Efekt: Korzenie Życia"
         },
         "Effect: Twin Feint": {
-            "name": "Efekt: Podwójna Finta",
-            "description": ""
+            "name": "Efekt: Podwójna Finta"
         },
         "Inspire Aura": {
-            "name": "Inspirująca Aura",
-            "description": ""
+            "name": "Inspirująca Aura"
         },
         "Spell Effect: Song of Strength (+2)": {
             "name": "Efekt Zaklęcia: Pieśń Siły (+2)",

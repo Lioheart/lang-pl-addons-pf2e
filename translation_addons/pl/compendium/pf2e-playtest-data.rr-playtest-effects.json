@@ -1,0 +1,114 @@
+{
+    "label": "Testy PF2e – Efekty",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        }
+    },
+    "entries": {
+        "Effect: Adrenaline": {
+            "name": "Efekt: Adrenalina",
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.HAjDJbdawcI5TjTG]{Adrenalina}</p><p>Zyskujesz adrenalinę.</p>"
+        },
+        "Effect: Apply Spirit Oil": {
+            "name": "Efekt: Nałożenie Olejku Duchów",
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.HqeK2CH6iKjBaPuL]{Nałożenie Olejku Duchów}</p><p>Wybrana broń zyskuje cechę mordercze k8. Jeśli już miała cechę mordercze, rozmiar kości tej cechy wzrasta o jeden stopień. Jeśli olejek jest wzmocniony, wybrana broń zadaje też dodatkowe 1k4 trwałych obrażeń wybranego rodzaju.</p>",
+            "rules": {
+                "1": {
+                    "prompt": "PFPT.Slayer.ApplySpiritOil.ReinforcedPrompt"
+                }
+            }
+        },
+        "Effect: Armored Shelter": {
+            "name": "Efekt: Pancerna Osłona",
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.7Wyg7Z4HpK5NABep]{Pancerna Osłona}</p><p>Zyskujesz premię okoliczności +2 do KP i rzutów obronnych na Refleks przeciwko efektom obszarowym.</p>"
+        },
+        "Effect: Blood for Blood (Half Level)": {
+            "name": "Efekt: Krew za Krew (Połowa Poziomu)",
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.A3F3XKjkZVrwefU1]{Krew za Krew}</p><p>Otrzymujesz tymczasowe Punkty Wytrzymałości równe połowie twojego poziomu.</p>"
+        },
+        "Effect: Catalyzing Flask (Reinforced)": {
+            "name": "Efekt: Kolba Katalizująca (Wzmocniona)",
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.x32HdwKV2RiGEPCw]{Kolba Katalizująca}</p><p>Zyskujesz premię statusu +1 do rzutów obronnych na Wytrwałość, Refleks lub Wolę.</p>"
+        },
+        "Effect: Chymist's Eye (Reinforced)": {
+            "name": "Efekt: Oko Chemika (Wzmocnione)",
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.yDiXffIZxAGHQMAv]{Oko Chemika}</p><p>Zyskujesz dodatkowy zmysł wzrokowy.</p>"
+        },
+        "Effect: Fated Foe": {
+            "name": "Efekt: Przeznaczony Wróg",
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.Cf48dHaL719aeQ9B]{Przeznaczony Wróg}</p><p>Zyskujesz tymczasowe Punkty Wytrzymałości w liczbie równej dwukrotności twojego poziomu.</p>"
+        },
+        "Effect: Final Flourish": {
+            "name": "Efekt: Popis na Zakończenie",
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.CdZfI7HreCVZ1TtO]{Popis na Zakończenie}</p><p>Otrzymujesz tymczasowe Punkty Wytrzymałości równe połowie twojego poziomu.</p>"
+        },
+        "Effect: Flying Hurdle Stunt": {
+            "name": "Efekt: Sztuczka – Przelot nad Przeszkodą",
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.fokv6TmlUPqWFCzA]{Sztuczka – Przelot nad Przeszkodą}</p><p>Zyskujesz premię okoliczności +1 do Ataków wręcz przeciwko oznaczonej istocie.</p>"
+        },
+        "Effect: Fortify Self": {
+            "name": "Efekt: Wzmocnienie Siebie",
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.UhvvPxTVhkHC0JSs]{Wzmocnienie Siebie}</p><p>Zyskujesz odporność na wszystkie obrażenia fizyczne równą twojemu poziomowi.</p>"
+        },
+        "Effect: Gouging Strike": {
+            "name": "Efekt: Rozrywający Atak",
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.e60Af3Ej0FY4Unq3]{Rozrywający Atak}</p><p>Zyskujesz podatność 3 na obrażenia fizyczne.</p>"
+        },
+        "Effect: Mark Quarry": {
+            "name": "Efekt: Oznaczenie Zdobyczy",
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.pLEBGC3EMeUlFLqq]{Oznaczenie Zdobyczy}</p><p>Oznaczasz istotę jako swoją zdobycz.</p>"
+        },
+        "Effect: Opening Gambit": {
+            "name": "Efekt: Gambit Otwierający",
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.sdtF7tkMlBSDw5rN]{Gambit Otwierający}</p><p>Przy sukcesie twoja inicjatywa wynosi 19 + twój modyfikator inicjatywy, a przy porażce 1 + twój modyfikator inicjatywy.</p>"
+        },
+        "Effect: Paired Bloodseeker": {
+            "name": "Efekt: Drugie Ostrze Łaknące Krwi",
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.KoAStTpjmvRMyS6x]{Drugie Ostrze Łaknące Krwi}</p><p>Wyznaczasz wybraną jednoręczną broń prostą lub żołnierską jako ostrze łaknące krwi.</p>"
+        },
+        "Effect: Salt Stone": {
+            "name": "Efekt: Kamień Solny",
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.F5Ou81lhzj5hR8FC]{Kamień Solny}</p><p>Wybierasz dzierżoną broń, która zyskuje efekty runy <em>niematerialnego dotyku</em>.</p>"
+        },
+        "Effect: Share Insight": {
+            "name": "Efekt: Podzielenie się Wiedzą",
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.QaPE8FIbbuVxcQCx]{Podzielenie się Wiedzą}</p><p>Zyskujesz korzyść zależną od wybranego narzędzia charakterystycznego.</p><p><strong>@UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.Nl1Aqj6JTdMv0qbB]{Ostrze Łaknące Krwi}</strong> Sojusznicy w odległości do 30 stóp od ciebie ignorują 3 punkty odporności twojej zdobyczy na dowolne zadawane przez nich obrażenia.</p><p><strong>@UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.iihaKfTGSfA3kExA]{Fiolki Chemika}</strong> Sojusznicy w odległości do 30 stóp od ciebie zyskują widzenie w słabym świetle lub widzenie w ciemności, jeśli już widzieli w słabym świetle. Mogą też wykrywać twoją zdobycz w promieniu 30 stóp za pomocą precyzyjnego zmysłu.</p><p><strong>@UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.6Tvz8UCMxDx0nxHa]{Poświęcony Rynsztunek}</strong> Sojusznicy w odległości do 30 stóp od ciebie zyskują premię statusu +1 do rzutów obronnych przeciwko twojej zdobyczy.</p><p><strong>@UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.e2yHoiqZP7PM22Cq]{Chroniona Kolczuga}</strong> Sojusznicy w odległości do 30 stóp od ciebie zyskują odporność 5 na obrażenia zadawane przez twoją zdobycz.</p>",
+            "rules": {
+                "0": {
+                    "choices": {
+                        "0": {
+                            "label": "PFPT.Slayer.BloodseekingBlade.Label"
+                        },
+                        "1": {
+                            "label": "PFPT.Slayer.ChymistsVials.Label"
+                        },
+                        "2": {
+                            "label": "PFPT.Slayer.ConsecratedPanoply.Label"
+                        },
+                        "3": {
+                            "label": "PFPT.Slayer.WardedMail.Label"
+                        }
+                    }
+                },
+                "1": {
+                    "label": "PFPT.Slayer.ShareInsight.ToggleLabel"
+                },
+                "2": {
+                    "text": "PFPT.Slayer.ShareInsight.BloodseekingBlade.Note"
+                }
+            }
+        },
+        "Effect: Vigorous Adrenaline": {
+            "name": "Efekt: Ożywcza Adrenalina",
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.VBuu68KGe9xoTj4K]{Ożywcza Adrenalina}</p><p>Zyskujesz tymczasowe Punkty Wytrzymałości w liczbie równej twojemu poziomowi powiększonemu o modyfikator Kondycji.</p>"
+        },
+        "Effect: Weapon Twist Stunt": {
+            "name": "Efekt: Sztuczka – Wykręcenie Broni",
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.q7NLvMt4M4a6ikTZ]{Sztuczka – Wykręcenie Broni}</p><p>Otrzymujesz karę okoliczności do wybranego ataku.</p>"
+        }
+    }
+}

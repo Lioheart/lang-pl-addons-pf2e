@@ -1,9 +1,22 @@
 {
-    "label": "Auxiliary-Items",
+    "label": "Auxiliary Items",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        }
+    },
     "entries": {
         "Aux Effect: Diamond Dust": {
             "name": "Aux Effect: Diamond Dust",
-            "description": "<p>Auxiliary effect for Trigger Trove's <em>diamond dust</em> trigger</p><p>Link this effect in the spell's description and apply it when the spell is cast.</p>"
+            "description": "<p>Auxiliary effect for Trigger Trove's <em>diamond dust</em> trigger</p><p>Link this effect in the spell's description and apply it when the spell is cast.</p>",
+            "rules": {
+                "0": {
+                    "label": "TRIGGERTROVE.DiamondDust.Item.ToggleLabel"
+                }
+            }
         },
         "Aux Effect: Nettleskin": {
             "name": "Aux Effect: Nettleskin",
@@ -27,11 +40,22 @@
         },
         "Aux Effect: Trickster's Mirrors": {
             "name": "Aux Effect: Trickster's Mirrors",
-            "description": "<p>Auxiliary effect for <em>trickster's mirrors</em></p><p>This effect keeps track of the number of mirrors. The number must be manually increased when the spell is sustained, but it will be automatically reduced when appropriate if its associated trigger is active.</p><p>Additionally, if the recipient receives area or splash damage, a reminder that all images are destroyed will be displayed.</p>"
+            "description": "<p>Auxiliary effect for <em>trickster's mirrors</em></p><p>This effect keeps track of the number of mirrors. The number must be manually increased when the spell is sustained, but it will be automatically reduced when appropriate if its associated trigger is active.</p><p>Additionally, if the recipient receives area or splash damage, a reminder that all images are destroyed will be displayed.</p>",
+            "rules": {
+                "0": {
+                    "text": "TRIGGERTROVE.TrickstersMirrors.Item.Note",
+                    "title": "TRIGGERTROVE.Generic.Note.Label"
+                }
+            }
         },
         "Aux Effect: Vibrant Thorns": {
             "name": "Aux Effect: Vibrant Thorns",
-            "description": "<p>Auxiliary effect for <em>vibrant thorns</em></p><p>When a character has this effect and the Vibrant Thorns trigger is enabled, damage will be rolled automatically when adjacent creatures that hit them with a melee attack, as well as creatures that hit them with unarmed attacks.</p>"
+            "description": "<p>Auxiliary effect for <em>vibrant thorns</em></p><p>When a character has this effect and the Vibrant Thorns trigger is enabled, damage will be rolled automatically when adjacent creatures that hit them with a melee attack, as well as creatures that hit them with unarmed attacks.</p>",
+            "rules": {
+                "0": {
+                    "label": "TRIGGERTROVE.Generic.Note.Label"
+                }
+            }
         },
         "Aux Effect: Vibrant Thorns (Increase Damage)": {
             "name": "Aux Effect: Vibrant Thorns (Increase Damage)",
@@ -41,8 +65,5 @@
             "name": "Aux Effect: Warning Stripes",
             "description": "<p>Auxiliary effect for Trigger Trove's <em>warning stripes</em> trigger.</p><p>When a character has this effect and the <em>warning stripes</em> trigger is enabled, damage will be rolled automatically when they're hit with an unarmed melee attack.</p>"
         }
-    },
-    "mapping": {
-        "badges": "system.badge.labels"
     }
 }

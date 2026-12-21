@@ -1,6 +1,26 @@
 {
-    "label": "Pf2E Summons Assistant - Przedmioty",
+    "label": "PF2e Summons Assistant – Przedmioty",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "target": "system.target.value",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        }
+    },
+    "folders": {
+        "Actions": "Akcje",
+        "Chromatic Wall": "Chromatyczna Ściana",
+        "Effects": "Efekty",
+        "Incarnate": "Wcielenie",
+        "Spells": "Zaklęcia"
+    },
     "entries": {
+        "Effect: Adjacent to Healing Well": {
+            "name": "Efekt: Sąsiedztwo Studni Leczenia",
+            "description": "<p>Przez cały czas działania efektu, gdy ty lub sojusznik sąsiadujecie ze studnią, postać sąsiadująca z nią może wykonać Interakcję, by zaczerpnąć z jej mocy i odzyskać 4k8 Punktów Wytrzymałości.</p>"
+        },
         "Effect: Advantageous Roots": {
             "name": "Efekt: Korzystne Korzenie",
             "description": "<p>Przyznany przez @UUID[Compendium.pf2e-summons-assistant.pf2e-summons-assistant-actors.Actor.y1WKpar1MIgAN45Y]</p><p>Każdy wróg, któremu nie powiedzie się rzut obronny, otrzymuje karę statusu -10 stóp do swojej szybkości, dopóki zwiastun nie odejdzie.</p>"
@@ -13,6 +33,38 @@
             "name": "Efekt: Aura Zemsty",
             "description": "<p>Gdy znajdujesz się w promieniu 100 stóp od zwiastuna, ty i twoi sojusznicy zyskują reakcję czempiona @UUID[Compendium.pf2e.actionspf2e.Item.EAP98XaChJEbgKcK].</p>"
         },
+        "Effect: Bismuth Leopard (Flash)": {
+            "name": "Efekt: Bizmutowy Lampart (Błysk)",
+            "description": "<p>@Embed[Compendium.pf2e.equipment-srd.Item.04V1qwob0JGPEx3k inline]</p>"
+        },
+        "Effect: Chromatic Wall (Blue)": {
+            "name": "Efekt: Chromatyczna Ściana (Niebieska)",
+            "description": "<p>Ściana zatrzymuje efekty słuchowe, petryfikujące, dźwiękowe i wizualne, a przechodzące przez nią istoty podlegają działaniu zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.znv4ECL7ZtuiagtA]{Petryfikacja}. Zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Salwa Mocy} może przeciwdziałać <em>niebieskiej chromatycznej ścianie</em>.</p>"
+        },
+        "Effect: Chromatic Wall (Green)": {
+            "name": "Efekt: Chromatyczna Ściana (Zielona)",
+            "description": "<p>Ściana zatrzymuje toksyny, gazy i zionięcia. Każdemu, kto przez nią przejdzie, zadaje @Damage[10[poison]] obrażeń i nadaje stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 1} na 1 minutę. Udany rzut obronny @Check[fortitude|against:spell|basic] zmniejsza obrażenia i zapobiega osłabieniu. Zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.115Xp9E38CJENhNS]{Magiczne Przejście} może przeciwdziałać <em>zielonej chromatycznej ścianie</em>.</p>"
+        },
+        "Effect: Chromatic Wall (Indigo)": {
+            "name": "Efekt: Chromatyczna Ściana (Indygo)",
+            "description": "<p>Ściana zatrzymuje efekty wróżenia i efekty mentalne, a przechodzący przez nią podlegają działaniu zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.8kJbiBEjMWG4VUjs]{Wypaczenie Umysłu}. Zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.DyiD239dNS7RIxZE]{Święta Światłość} może przeciwdziałać <em>chromatycznej ścianie w kolorze indygo</em>.</p>"
+        },
+        "Effect: Chromatic Wall (Orange)": {
+            "name": "Efekt: Chromatyczna Ściana (Pomarańczowa)",
+            "description": "<p>Ściana niszczy broń rzucaną, która miałaby przez nią przelecieć, i zadaje każdemu, kto przez nią przejdzie, @Damage[25[acid]] obrażeń (rzut obronny @Check[reflex|against:spell|basic]). Zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.g8QqHpv2CWDwmIm1]{Podmuch Wiatru} może przeciwdziałać <em>pomarańczowej chromatycznej ścianie</em>.</p>"
+        },
+        "Effect: Chromatic Wall (Red)": {
+            "name": "Efekt: Chromatyczna Ściana (Czerwona)",
+            "description": "<p>Ściana niszczy amunicję broni dystansowej (np. strzały i bełty), która miałaby przez nią przelecieć, i zadaje każdemu, kto przez nią przejdzie, @Damage[20[fire]] obrażeń (rzut obronny @Check[reflex|against:spell|basic]). Zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.3puDanGfpEt6jK5k]{Stożek Mrozu} może przeciwdziałać <em>czerwonej chromatycznej ścianie</em>.</p>"
+        },
+        "Effect: Chromatic Wall (Violet)": {
+            "name": "Efekt: Chromatyczna Ściana (Fioletowa)",
+            "description": "<p>Ściana uniemożliwia obieranie za cel zaklęć czegokolwiek po drugiej stronie (efekty obszarowe nadal przenikają przez nią normalnie). Przechodząca przez nią istota musi wykonać udany rzut obronny @Check[will|against:spell] albo zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} na 1 minutę. Przy krytycznej porażce zamiast tego zostaje przeniesiona na inny plan zgodnie z działaniem zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.5bTt2CvYHPvaR7QQ]{Planarna Teleportacja}. Zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Rozproszenie Magii} może przeciwdziałać <em>fioletowej chromatycznej ścianie</em>.</p>"
+        },
+        "Effect: Chromatic Wall (Yellow)": {
+            "name": "Efekt: Chromatyczna Ściana (Żółta)",
+            "description": "<p>Ściana zatrzymuje efekty kwasu, zimna, elektryczności, ognia, mocy, dźwięku, witalności i pustki oraz zadaje każdemu, kto przez nią przejdzie, @Damage[30[electricity]] obrażeń (rzut obronny @Check[reflex|against:spell|basic]). Zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.r7ihOgKv19eJQnik]{Dezintegracja} może przeciwdziałać <em>żółtej chromatycznej ścianie</em>.</p>"
+        },
         "Effect: Defy Chaos": {
             "name": "Efekt: Sprzeciwianie się Chaosowi",
             "description": "<p>Ty i każdy sojusznik znajdujący się w promieniu 100 stóp od zwiastuna zyskujecie odporność 20 na obrażenia od ducha, gdy zwiastun jest obecny.</p>"
@@ -21,13 +73,104 @@
             "name": "Efekt: Sprzeciwianie się Prawu",
             "description": "<p>Ty i każdy sojusznik znajdujący się w promieniu 100 stóp od zwiastuna zyskujecie odporność 20 na obrażenia od ducha, gdy zwiastun jest obecny.</p>"
         },
+        "Effect: Guard": {
+            "name": "Efekt: Osłona",
+            "description": "<p><strong>Efekt zapewnia</strong> @UUID[Compendium.pf2e-summons-assistant.pf2e-summons-assistant-items.Item.JdCfKdOAdumgw6aU]{Osłona}</p><p>Broń zapewnia istocie, za którą podąża, premię okoliczności +2 do KP przeciwko atakom wręcz. Premia trwa do początku twojej następnej tury lub do chwili, gdy broń wykona Zmianę Partnera, zależnie od tego, co nastąpi wcześniej.</p>"
+        },
+        "Effect: Ignite the Sun": {
+            "name": "Efekt: Rozpalenie Słońca",
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e.feats-srd.uKeUPPqV1cNnIy0h]{Rozpalenie Słońca}</p><p>Słońce nieustannie napełnia ogniem ciebie i twoich sojuszników. Ty i wszyscy twoi sojusznicy w blasku słońca zadajecie @Damage[1d6[fire]] dodatkowych obrażeń wszystkimi Atakami, zaklęciami zadającymi obrażenia od ognia i impulsami zadającymi obrażenia od ognia (z wyjątkiem samego Rozpalenia Słońca). Obrażenia z wielu słońc nie sumują się.</p>",
+            "rules": {
+                "0": {
+                    "label": "Rozpalenie Słońca"
+                },
+                "1": {
+                    "label": "Rozpalenie Słońca"
+                },
+                "2": {
+                    "label": "Rozpalenie Słońca"
+                }
+            }
+        },
+        "Effect: Ignite the Sun (Single Gate)": {
+            "name": "Efekt: Rozpalenie Słońca (Pojedyncza Brama)",
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e.feats-srd.uKeUPPqV1cNnIy0h]{Rozpalenie Słońca}</p><p>Słońce nieustannie napełnia ogniem ciebie i twoich sojuszników. Ty i wszyscy twoi sojusznicy w blasku słońca zadajecie @Damage[1d8[fire]] dodatkowych obrażeń wszystkimi Atakami, zaklęciami zadającymi obrażenia od ognia i impulsami zadającymi obrażenia od ognia (z wyjątkiem samego Rozpalenia Słońca). Obrażenia z wielu słońc nie sumują się.</p>",
+            "rules": {
+                "0": {
+                    "label": "Rozpalenie Słońca"
+                },
+                "1": {
+                    "label": "Rozpalenie Słońca"
+                },
+                "2": {
+                    "label": "Rozpalenie Słońca"
+                }
+            }
+        },
         "Effect: In Plant Banner Range": {
             "name": "Efekt: Zasięg Osadzonego Sztandaru",
             "description": "<p>Przyznany przez @UUID[Compendium.pf2e-summons-assistant.pf2e-summons-assistant-actors.Actor.D8gtAM19NQKqbBfW.Item.vidOKIYqEJb5aXE5]</p><p></p><p>Ten przedmiot jest używany przez PF2e Summons do oznaczania stworzeń jako zasięg <strong>Osadzonego Sztandaru</strong> w celu zastosowania do nich efektów za pomocą automatyzacji modułów. Efekt ten sam w sobie nie powoduje żadnych zmian.</p><p></p>"
         },
+        "Effect: Mirror's Implement": {
+            "name": "Efekt: Implement Lustra",
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e.actionspf2e.Mh4Vdg6gu8g8RAjh]{Lustrzane Odbicie}</p><p>@Embed[Compendium.pf2e.actionspf2e.Item.Mh4Vdg6gu8g8RAjh inline]</p>"
+        },
         "Effect: Plant Banner": {
             "name": "Efekt: Osadzenie Sztandaru",
             "description": "<p>Przyznany przezy @UUID[Compendium.pf2e.feats-srd.Item.xEeCaJsQeDtRAVk1]</p>\n<p>Zyskujesz 4 tymczasowe Punkty Wytrzymałości oraz dodatkowe 4 tymczasowe Punkty Wytrzymałości, jeśli źródło pochodzi z 4. poziomu i co 4 kolejne poziomy.</p>"
+        },
+        "Effect: Servitor's Protection": {
+            "name": "Efekt: Ochrona Sługi",
+            "description": "<p>Wszyscy sojusznicy w odległości do 20 stóp od sługi zyskują [[/r 20 + max(@item.origin.level - 5, 0)*8]] tymczasowych Punktów Wytrzymałości do chwili jego odejścia.</p><hr><p><strong>Wzmocnienie (+2)</strong> Tymczasowe Punkty Wytrzymałości z efektu Przybycia wzrastają o 8, a leczenie i obrażenia zadawane nieumarłym przez efekt Odejścia wzrastają o 1k8.</p>"
+        },
+        "Effect: Skill Checks Succeed": {
+            "name": "Efekt: Udane Testy Umiejętności",
+            "description": "<p>Testy umiejętności przeciwko niemu automatycznie kończą się sukcesem.</p>"
+        },
+        "Grasping Arms": {
+            "name": "Chwytające Ramiona",
+            "description": "<p><strong>Wyzwalacz</strong> Istota kończy turę w odległości do 5 stóp od ściany.</p><hr><p>Każda istota kończąca turę w odległości do 5 stóp od ściany musi wykonać rzut obronny @Check[reflex|dc:resolve(@actor.flags.pf2e-summons-assistant.dc)].</p><ul><li><p><strong>Sukces</strong> Nie ma to wpływu na stworzenie.</p></li><li><p><strong>Porażka</strong> Ściana nadaje istocie stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} na 1 rundę lub do chwili, gdy istota wykona Uwolnienie przeciwko twojemu ST zaklęć, zależnie od tego, co nastąpi wcześniej.</p></li><li><p><strong>Krytyczna porażka</strong> Ściana nadaje istocie stan @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony} na 1 rundę lub do chwili, gdy istota wykona Uwolnienie przeciwko twojemu ST zaklęć, zależnie od tego, co nastąpi wcześniej.</p></li></ul>"
+        },
+        "Guard": {
+            "name": "Osłona",
+            "description": "<p>Zamiast atakować, broń zapewnia istocie, za którą podąża, premię okoliczności +2 do KP przeciwko atakom wręcz. Premia trwa do początku twojej następnej tury lub do chwili, gdy broń wykona Zmianę Partnera, zależnie od tego, co nastąpi wcześniej.</p><p>@UUID[Compendium.pf2e-summons-assistant.pf2e-summons-assistant-items.Item.YGYYkImDboKBVVIS]{Efekt: Osłona}</p>"
+        },
+        "Push": {
+            "name": "Popchnięcie",
+            "description": "<p>Broń próbuje wykonać przeciwko celowi akcję @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.t6cx9FOODmeZQNYl]{Popchnięcie}, ustalając wynik Popchnięcia za pomocą twojego modyfikatora ataku zaklęciem zamiast testu Atletyki.</p>"
+        },
+        "Shatter Reflection": {
+            "name": "Rozbicie Odbicia",
+            "description": "<p><strong>Wyzwalacz</strong> Wróg sąsiadujący z jednym z twoich pól zadaje ci obrażenia, gdy działa zdolność @UUID[Compendium.pf2e.actionspf2e.Mh4Vdg6gu8g8RAjh]{Lustrzane Odbicie}.</p><hr><p>@Embed[Compendium.pf2e.classfeatures.Item.AEibGHmDzLiqGR0F inline]</p>"
+        },
+        "Spell Effect: Thrall Charge": {
+            "name": "Efekt zaklęcia: Szarża Sługi",
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e.spells-srd.NWDTNTpfPEc821pu]{Szarża Sługi}</p><p>Zadajesz dodatkowe obrażenia zależne od rangi zaklęcia.</p>",
+            "rules": {
+                "1": {
+                    "prompt": "Zniszcz sługę, aby uzyskać premię statusu do ataku",
+                    "choices": {
+                        "0": {
+                            "label": "Zniszcz"
+                        },
+                        "1": {
+                            "label": "Nie niszcz"
+                        }
+                    }
+                },
+                "2": {
+                    "label": "Szarża Sługi (Zniszczenie)"
+                }
+            }
+        },
+        "Thrall Charge": {
+            "name": "Szarża Sługi",
+            "description": "<p>Ponaglasz sługę do ruchu i ataku. Rozkazujesz wybranemu słudze wykonać Bieg, a następnie Atak zadający dodatkowe 1k6 obrażeń. W ramach tego Ataku możesz zniszczyć sługę, by dodać do obrażeń Ataku premię statusu równą randze tego zaklęcia.</p><p>@UUID[Compendium.pf2e-summons-assistant.pf2e-summons-assistant-items.Item.zFyeEWPXwfeQgYku]{Efekt zaklęcia: Szarża Sługi}</p><hr><p><strong>Wzmocnienie (2. ranga)</strong> Dodatkowe obrażenia wzrastają do 2k6.</p><p><strong>Wzmocnienie (6. ranga)</strong> Dodatkowe obrażenia wzrastają do 3k6.</p><p><strong>Wzmocnienie (10. ranga)</strong> Dodatkowe obrażenia wzrastają do 4k6.</p>",
+            "target": "1 z twoich sług"
+        },
+        "Touch the Healing Well": {
+            "name": "Dotknięcie Studni Leczenia",
+            "description": "<p>Wykonaj akcję @UUID[Compendium.pf2e.actionspf2e.pvQ5rY2zrtPI614F]{Interakcja}. Jeśli ty lub sojusznik sąsiadujecie ze studnią, postać sąsiadująca z nią może wykonać Interakcję, by zaczerpnąć z jej mocy i odzyskać @Damage[(4d8 + max(@item.grantedBy.level - 5, 0) * 3)[healing]] Punktów Wytrzymałości.</p>"
         }
     }
 }

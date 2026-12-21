@@ -1,5 +1,13 @@
 {
-    "label": "AC-Atuty-Ewolucji",
+    "label": "AC – Atuty ewolucji",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "prerequisites": {
+            "path": "system.prerequisites.value",
+            "converter": "pf2eText"
+        }
+    },
     "entries": {
         "Advanced Weaponry (CC)": {
             "name": "Zaawansowana Broń (CC)",
@@ -15,7 +23,7 @@
         },
         "Blood Frenzy (CC)": {
             "name": "Krwawy Szał (CC)",
-            "description": "<p><strong>Wymagania</strong> Ostatnia akcja twojego eidolona zadała obrażenia od krwawienia żywej istocie.</p><hr />\n<p>Twój eidolon wpada w szał. Zyskuje korzyści płynące z @Compendium[pf2e.spells-srd.HStu2Yhw3iQER9tY]{Wzmocnienia Eidolona} i zyskuje tymczasowe PW równe twojemu poziomowi, ale otrzymuje karę -2 do KP. Nie może dobrowolnie zakończyć szału ani rozpocząć innego szału, gdy jest w trakcie szału.</p>\n<p>Szał trwa 1 minutę, po czym eidolon jest @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} przez 1 minutę i nie może rozpocząć kolejnego szału przez 1 minutę.</p>",
+            "description": "<p><strong>Wymagania</strong> Ostatnia akcja twojego eidolona zadała obrażenia od krwawienia żywej istocie.</p><hr />\n<p>Twój eidolon wpada w szał. Zyskuje korzyści płynące z @Compendium[pf2e.spells-srd.HStu2Yhw3iQER9tY]{Wzmocnienia Eidolona} i zyskuje tymczasowe PW równe twojemu poziomowi, ale otrzymuje karę -2 do KP. Nie może dobrowolnie zakończyć szału ani rozpocząć innego szału, gdy jest w trakcie szału.</p>\n<p>Szał trwa 1 minutę, po czym eidolon jest @Compendium[pf2e.conditionitems.HL2l2VRSaQHu9lUw]{Zmęczony} przez 1 minutę i nie może rozpocząć kolejnego szału przez 1 minutę.</p>",
             "prerequisites": [
                 {
                     "value": "Krwawe Szpony"
@@ -32,7 +40,7 @@
         },
         "Constricting Hold (CC)": {
             "name": "Duszący Uścisk (CC)",
-            "description": "<p><strong>Wymagania</strong> Twój eidolon ma stworzenie @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycone} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładnione}.</p>\n<p>Twój eidolon krępuje stworzenie, zadając [[/r (@actor.level+@actor.abilities.str.mod)[bludgeoning]]]{obrażenia obuchowe} równe poziomowi twojego eidolona plus jego modyfikator Siły, z podstawowym rzutem obronnym Wytrzymałości przeciwko ST zaklęcia.</p>"
+            "description": "<p><strong>Wymagania</strong> Istota ma za sprawą twojego eidolona stan @Compendium[pf2e.conditionitems.kWc1fhmv9LBiTuei]{Pochwycony} lub @Compendium[pf2e.conditionitems.VcDeM8A5oI6VqhbM]{Obezwładniony}.</p>\n<p>Twój eidolon ściska istotę, zadając jej liczbę [[/r @actor.level+@actor.abilities.str.mod #bludgeoning]]{obrażeń obuchowych} równą swojemu poziomowi powiększonemu o modyfikator Siły (podstawowy rzut obronny na Wytrwałość przeciwko twojemu ST zaklęć).</p>"
         },
         "Defend Summoner (CC)": {
             "name": "Ochrona Przywoływacza (CC)",
@@ -47,8 +55,8 @@
                 }
             ]
         },
-        "Eidolon's Opportunity (CC)": {
-            "name": "Okazja Eidolona (CC)",
+        "Eidolon's Retort (CC)": {
+            "name": "Riposta Eidolona (CC)",
             "description": "<p><strong>Wyzwalacz</strong> Istota znajdująca się w zasięgu twojego eidolona wykonuje akcję manipulacji lub ruchu, wykonuje atak dystansowy lub opuszcza pole podczas wykonywanej przez siebie akcji ruchu.</p>\n<hr />\n<p>Twój eidolon wykonuje Atak w walce wręcz przeciwko wyzwalającemu stworzeniu. Jeśli atak jest trafieniem krytycznym, a wyzwalacz był akcją manipulacji, eidolon przerywa tę akcję. Uderzenie to nie wlicza się do kary za wielokrotny atak, a kara za wielokrotny atak nie ma do niego zastosowania.</p>"
         },
         "Eidolon's Wrath (CC)": {
@@ -70,11 +78,11 @@
         },
         "Ever-Vigilant Senses (CC)": {
             "name": "Zawsze Czujne Zmysły (CC)",
-            "description": "<p>Twój eidolon ma wzmocnione zmysły. Zyskuje premię okoliczności +2 do Percepcji i nie może być flankowany, chyba że przez istoty o wyższym od niego poziomie.</p>\n<p>Widzi @UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{Niewidzialne} stworzenia i przedmioty; wydają się mu półprzezroczyste i są @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięte}.</p>\n<p>Kiedy twój eidolon porusza się w promieniu 30 stóp od iluzji, w którą można nie uwierzyć, MG rzuca ukryty test, aby ją przejrzeć, nawet jeśli twój eidolon nie wydał akcji na Interakcję.</p>"
+            "description": "<p>Twój eidolon ma wzmocnione zmysły. Zyskuje premię okoliczności +2 do Percepcji i nie może być flankowany, chyba że przez istoty o wyższym od niego poziomie.</p>\n<p>Widzi @Compendium[pf2e.conditionitems.zJxUflt9np0q4yML]{Niewidzialne} stworzenia i przedmioty; wydają się mu półprzezroczyste i są @Compendium[pf2e.conditionitems.DmAIPqOBomZ7H95W]{Przysłonięte}.</p>\n<p>Kiedy twój eidolon porusza się w promieniu 30 stóp od iluzji, w którą można nie uwierzyć, MG rzuca ukryty test, aby ją przejrzeć, nawet jeśli twój eidolon nie wydał akcji na Interakcję.</p>"
         },
         "Expanded Senses (CC)": {
             "name": "Rozszerzone Zmysły (CC)",
-            "description": "<p>Twój eidolon zyskuje bardziej wyostrzone zmysły.</p>\n</p>Twój eidolon zyskuje widzenie w słabym świetle i widzenie w ciemności, a także węch jako nieprecyzyjny zmysł o zasięgu 30 stóp.</p>"
+            "description": "<p>Twój eidolon zyskuje bardziej wyostrzone zmysły.</p>\n<p>Twój eidolon zyskuje widzenie w słabym świetle i widzenie w ciemności, a także węch jako nieprecyzyjny zmysł o zasięgu 30 stóp.</p>"
         },
         "Glider Form (CC)": {
             "name": "Postać Szybująca (CC)",
@@ -82,7 +90,7 @@
         },
         "Grasping Limbs (CC)": {
             "name": "Chwytające Kończyny (CC)",
-            "description": "<p>Twój eidolon chwyta wrogów. Wybierz jeden z ataków bez broni eidolona z cechą chwytania. Zyskuje on akcję @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.Tkd8sH4pwFIPzqTr]{Chwyt} podczas tego ataku bez broni.</p>"
+            "description": "<p>Twój eidolon chwyta wrogów. Wybierz jeden z ataków bez broni eidolona z cechą chwytania. Zyskuje on akcję @Compendium[pf2e.bestiary-ability-glossary-srd.Tkd8sH4pwFIPzqTr]{Chwyt} podczas tego ataku bez broni.</p>"
         },
         "Hulking Size (CC)": {
             "name": "Ogromny Rozmiar (CC)",
@@ -121,7 +129,7 @@
         },
         "Phase Out (CC)": {
             "name": "Fazowe Wycofanie (CC)",
-            "description": "<p>Twój eidolon nieznacznie wycofuje się z rzeczywistości, zyskując odporność na wszystkie obrażenia (z wyjątkiem obrażeń od mocy i negatywnych) równą połowie twojego poziomu. Nie jest bezcielesny, ale nie może używać Ataków ani akcji wymagających w pełni fizycznej formy, takich jak @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Pochwycenie}, @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Pchnięcie}, lub @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Przewracanie}.</p>\n<p>Twój eidolon może powrócić do swojej normalnej postaci za pomocą pojedynczej akcji, która posiada cechę koncentracji.</p>",
+            "description": "<p>Twój eidolon nieznacznie wycofuje się z rzeczywistości, zyskując odporność na wszystkie obrażenia (z wyjątkiem obrażeń od mocy i negatywnych) równą połowie twojego poziomu. Nie jest bezcielesny, ale nie może używać Ataków ani akcji wymagających w pełni fizycznej formy, takich jak @Compendium[pf2e.actionspf2e.PMbdMWc2QroouFGD]{Pochwycenie}, @Compendium[pf2e.actionspf2e.7blmbDrQFNfdT731]{Pchnięcie}, lub @Compendium[pf2e.actionspf2e.ge56Lu1xXVFYUnLP]{Przewracanie}.</p>\n<p>Twój eidolon może powrócić do swojej normalnej postaci za pomocą pojedynczej akcji, która posiada cechę koncentracji.</p>",
             "prerequisites": [
                 {
                     "value": "Twój eidolon jest widmem"
@@ -130,7 +138,7 @@
         },
         "Pushing Attack (CC)": {
             "name": "Pchający Atak (CC)",
-            "description": "<p>Twój eidolon dysponuje atakiem, który odpycha wrogów. Wybierz jeden z nieuzbrojonych ataków eidolona z cechą odepchnięcia. Otrzymuje on akcję @UUID[Compendium.pf2e. bestiary-ability-glossary-srd.Item.t6cx9FOODmeZQNYl]{Pchnięcie} dla tego ataku.</p>"
+            "description": "<p>Twój eidolon dysponuje atakiem, który odpycha wrogów. Wybierz jeden z nieuzbrojonych ataków eidolona z cechą odepchnięcia. Otrzymuje on akcję @Compendium[pf2e.bestiary-ability-glossary-srd.t6cx9FOODmeZQNYl]{Pchnięcie} dla tego ataku.</p>"
         },
         "Ranged Combatant (CC)": {
             "name": "Walczący na Dystans (CC)",
@@ -171,14 +179,11 @@
         },
         "Vibration Sense (CC)": {
             "name": "Zmysł Drgań (CC)",
-            "description": "<p>Twój eidolon zyskuje @UUID[Compendium.pf2e.bestiary-glossary-ability-srd.Item.j2wsK6IsW5yMW1jW]{Wyczucie Drgań} jako nieprecyzyjny zmysł o zasięgu 30 stóp. Jeśli jest wodny, otrzymuje @UUID[Compendium.pf2e.bestiary-glossary-ability-srd.Item.VdSMQ6yRZ3YXNXHL]{Wyczucie Fal} jako nieprecyzyjny zmysł o zasięgu 30 stóp. Jeśli jest amfibią, zyskuje oba zmysły.</p>"
+            "description": "<p>Twój eidolon zyskuje @Compendium[pf2e.bestiary-ability-glossary-srd.j2wsK6IsW5yMW1jW]{Wyczucie Drgań} jako nieprecyzyjny zmysł o zasięgu 30 stóp. Jeśli jest wodny, otrzymuje @Compendium[pf2e.bestiary-ability-glossary-srd.VdSMQ6yRZ3YXNXHL]{Wyczucie Fal} jako nieprecyzyjny zmysł o zasięgu 30 stóp. Jeśli jest amfibią, zyskuje oba zmysły.</p>"
         },
         "Weighty Impact (CC)": {
             "name": "Potężny Wpływ (CC)",
             "description": "<p>Twój eidolon powala wrogów. Wybierz jeden z nieuzbrojonych ataków eidolona z cechą przewracania. Otrzymuje on akcję @Compendium[pf2e.bestiary-ability-glossary-srd.BCLvAx4Pz4MLa2pu]{Powalenie} dla tego ataku.</p>"
         }
-    },
-    "mapping": {
-        "prerequisites": "system.prerequisites.value"
     }
 }

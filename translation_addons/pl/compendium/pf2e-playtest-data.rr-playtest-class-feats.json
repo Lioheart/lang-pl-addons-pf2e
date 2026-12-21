@@ -1,0 +1,619 @@
+{
+    "label": "Testy PF2e – Atuty",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "selfEffect": "system.selfEffect.name",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        },
+        "prerequisites": {
+            "path": "system.prerequisites.value",
+            "converter": "pf2eText"
+        }
+    },
+    "folders": {
+        "Daredevil": "Śmiałek",
+        "Level 1": "Poziom 1",
+        "Level 10": "Poziom 10",
+        "Level 12": "Poziom 12",
+        "Level 14": "Poziom 14",
+        "Level 16": "Poziom 16",
+        "Level 18": "Poziom 18",
+        "Level 2": "Poziom 2",
+        "Level 20": "Poziom 20",
+        "Level 4": "Poziom 4",
+        "Level 6": "Poziom 6",
+        "Level 8": "Poziom 8",
+        "Slayer": "Pogromca"
+    },
+    "entries": {
+        "Accompanying Strike": {
+            "name": "Atak Towarzyszący",
+            "description": "<p><strong>Wymagania</strong> Twój Atak wręcz bronią jednoręczną wykonany w ramach poprzedniej akcji chybił.</p><hr /><p>Choć pierwszy atak chybił, wyprowadzasz kolejny cios. Wykonaj Atak tą samą bronią, dodając cechę wymach i zwiększając rozmiar kości obrażeń o jeden stopień.</p>"
+        },
+        "Apply Spirit Oil": {
+            "name": "Nałożenie Olejku Duchów",
+            "description": "<p><strong>Częstotliwość</strong> raz dziennie</p><p><strong>Wymagania</strong> Masz wolną rękę i dzierżysz broń.</p><hr /><p>Twoim narzędziem pomocniczym jest mały słoiczek z cuchnącą miksturą oleju i żywicy. Wyciągasz szmatkę nasączoną olejkiem duchów i przecierasz nią broń, magicznie wzmacniając jej ostrze i spowijając je widmowym ogniem. Na 1 minutę wymagana broń zyskuje cechę mordercze k8. Jeśli już miała cechę mordercze, rozmiar kości tej cechy zwiększa się o jeden stopień.</p><p><strong>Wzmocnienie</strong> Przez 1 minutę wymagana broń zadaje też przy trafieniu krytycznym dodatkowe 1k4 trwałych obrażeń. Rodzaj tych obrażeń wybierasz spośród rodzajów obrażeń trofeum w ramach akcji @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.Wagb9XE34NpQQ8yy]{Wzmocnienie Arsenału}.</p>",
+            "selfEffect": "Efekt: Nałożenie Olejku Duchów"
+        },
+        "Arm Bloodburst Phial": {
+            "name": "Przygotowanie Fiolki Krwawego Wybuchu",
+            "description": "<p><strong>Częstotliwość</strong> raz na 10 minut</p><hr /><p>Fiolka krwawego wybuchu to ampułka z niestabilną krwią potwora, która wybucha po połączeniu z bronią. Zyskujesz ją jako narzędzie pomocnicze. Łączysz fiolkę z dzierżoną bronią. W przypadku broni dystansowej możesz też wykonać Interakcję, by ją przeładować, traktując fiolkę jako amunicję. Twój następny Atak tą bronią w tej turze zyskuje cechę rozprysk i zadaje dodatkowe 12k6 trwałych obrażeń od krwawienia oraz 12 trwałych obrażeń od krwawienia z rozprysku. Masz niewrażliwość na obrażenia od tego rozprysku. Jeśli masz wolną rękę, możesz zamiast tego przygotować fiolkę jako bombę alchemiczną. Przed końcem tury możesz wykonać nią jeden Atak, zadając @Damage[12d6[persistent,bleed]] obrażeń i 12 trwałych obrażeń od krwawienia z rozprysku. Na 17. poziomie w obu przypadkach trwałe obrażenia od krwawienia wzrastają do @Damage[14d6[persistent,bleed]|shortLabel].</p><p><strong>Wzmocnienie</strong> Fiolka krwawego wybuchu zadaje dodatkowe 1k6 obrażeń i 1 punkt obrażeń od rozprysku jednego z niefizycznych rodzajów obrażeń trofeum.</p>"
+        },
+        "Armored Fortress": {
+            "name": "Pancerna Forteca",
+            "description": "<p><strong>Wymagania</strong> Korzystasz z Pancernej Osłony lub masz uniesioną tarczę.</p><hr /><p>Potrafisz osłaniać pancerzem lub tarczą zarówno siebie, jak i sojuszników. Dopóki nie opuścisz obecnego pola ani nie wykonasz akcji z cechą atak, sojusznicy mogą za tobą wykonywać akcję @UUID[Compendium.pf2e.actionspf2e.Item.ust1jJSCZQUhBZIz]{Znalezienie Osłony}.</p>"
+        },
+        "Blood For Blood": {
+            "name": "Krew za Krew",
+            "description": "<p><strong>Wymagania</strong> Od końca twojej poprzedniej tury istota trafiła cię krytycznie atakiem.</p><hr /><p>Zaciekle oddajesz wrogowi cios, a zemsta dodaje ci sił. Wykonaj Atak przeciwko wymaganej istocie. Jeśli trafisz, zyskujesz na 1 minutę tymczasowe Punkty Wytrzymałości w liczbie równej połowie twojego poziomu albo obrażeniom zadanym przez wyzwalający atak, zależnie od tego, która wartość jest niższa.</p><p>@UUID[Compendium.pf2e-playtest-data.rr-playtest-effects.Item.unA01lIdrj424i0Y]{Efekt: Krew za Krew (Połowa Poziomu)}</p>"
+        },
+        "Blood Rush": {
+            "name": "Przypływ Krwi",
+            "description": "<p><strong>Wyzwalacz</strong> Rzucasz na inicjatywę i widzisz swoją zdobycz.</p><hr /><p>Adrenalina towarzysząca rozpoczęciu walki z celem popycha cię naprzód. Używasz @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.O0SU1cAh8ijq7Z4J]{Na Polowaniu} jako akcji darmowej.</p>"
+        },
+        "Bloodscent": {
+            "name": "Zapach Krwi",
+            "description": "<p>Jednym spojrzeniem oceniasz, jak blisko porażki jest twój cel. Wykonujesz akcję @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Przywołanie Wiedzy} na temat jednej widocznej dla ciebie istoty. Przy sukcesie przez następną minutę znasz wszystkie jej stany oraz przybliżony procent pozostałych jej Punktów Wytrzymałości. Możesz użyć tej zdolności jako akcji darmowej, jeśli cel jest twoją zdobyczą lub otrzymuje trwałe obrażenia od krwawienia.</p>"
+        },
+        "Bold Bluffs": {
+            "name": "Śmiałe Blefy",
+            "description": "<p>Twoje sztuczki pozwalają ci znaleźć słaby punkt w obronie wroga, choć ryzykujesz przy tym, że za bardzo się odsłonisz. Twoje próby wykonania akcji [[/act feint traits=risky]] zyskują cechę ryzykowny.</p>"
+        },
+        "Bouncing Hurl": {
+            "name": "Rzut z Odbiciem",
+            "description": "<p>Odbijasz przedmiot od jednego wroga, by trafić drugiego. Możesz wykorzystać @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.MW9pnWb4SPbdJIt0]{Atak Rekwizytem} jako aktywność za 2 akcje, by za pomocą Interakcji podnieść przedmiot i wykonać Atak dystansowy. Gdy przedmiot odbije się od pierwszego celu, możesz wykonać drugi Atak dystansowy z tą samą karą za wielokrotny atak przeciwko innemu wrogowi w odległości do 15 stóp od pierwszego celu. Na potrzeby tego Ataku traktuj cel tak, jakby znajdował się w obrębie pierwszego przyrostu zasięgu od ciebie, niezależnie od rzeczywistej odległości. Po drugim ataku użyty przedmiot nie ulega zniszczeniu ani nie spada na ziemię.</p>",
+            "prerequisites": [
+                {
+                    "value": "Atak z Odskokiem"
+                }
+            ]
+        },
+        "Breakaway Attack": {
+            "name": "Atak Rekwizytem",
+            "description": "<p>Wykorzystujesz element otoczenia do niespodziewanego ataku. Opisz, jak wykorzystujesz otoczenie, np. rzucasz garnkiem lub patelnią, wywracasz chwiejne rusztowanie albo gwałtownie otwierasz lub zatrzaskujesz drzwi. Wykonujesz Interakcję z opisanym przedmiotem, a następnie, zgodnie ze swoim opisem, Atak wręcz lub dystansowy tym przedmiotem. Do tego Ataku stosują się wszystkie runy podstawowe z twoich Owijek Potężnych Ciosów. Atak wręcz ma cechy finezyjny i mordercze k8 oraz zadaje k8 obrażeń obuchowych. Atak dystansowy ma przyrost zasięgu 20 stóp i cechy mordercze k10 oraz siłowy. Zadaje 1k6 obrażeń obuchowych. Zwyczajny przedmiot 0. poziomu, który można by trzymać w ręce, ulega zniszczeniu. Inny przedmiot spada na ziemię na polu celu. W zależności od twojego opisu i okoliczności MG może ustalić, że Atak Rekwizytem zadaje obrażenia innego rodzaju.</p>",
+            "rules": {
+                "1": {
+                    "label": "PFPT.Daredevil.BreakawayAttack.DamageLabel"
+                }
+            }
+        },
+        "Can't Catch Me": {
+            "name": "Nie Możesz Mnie Złapać",
+            "description": "<p>Wymykasz się spod kolejnych ciosów wrogów. Na początku tury każdego wroga zyskujesz dodatkową reakcję, której możesz użyć tylko w tej turze do wykonania akcji @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.JsY7pHr0HDQt0yLX]{Gorączkowy Odwrót}.</p>",
+            "prerequisites": [
+                {
+                    "value": "Gorączkowy Odwrót"
+                }
+            ]
+        },
+        "Caroming Charge": {
+            "name": "Rykoszetująca Szarża",
+            "description": "<p><strong>Wymagania</strong> Działa na ciebie adrenalina.</p><hr /><p>Przemykasz między wrogami, okładając ich po drodze. Dwukrotnie wykonujesz Bieg. W ramach tego ruchu możesz przechodzić przez pola wrogów. Jak zwykle ruch ten może wyzwolić reakcje i nie możesz zakończyć go na polu wroga. Każdemu wrogowi, przez którego pole przejdziesz, zadajesz @Damage[(ceil(@actor.level/4)d6+@actor.system.abilities.str.mod)[bludgeoning]]{Obrażenia od Sztuczek}.</p>"
+        },
+        "Catalyzing Flask": {
+            "name": "Kolba Katalizująca",
+            "description": "<p>Jako narzędzie pomocnicze zyskujesz kolbę katalizującą, specjalną fiolkę alchemiczną zawierającą wybrany przez ciebie powszechny eliksir alchemiczny 0. poziomu. Raz dziennie możesz Aktywować eliksir w kolbie bez zużywania go, ponieważ znajdujące się w niej części potworów reagują z pozostałym płynem, uzupełniając i wzmacniając eliksir. Jeśli Aktywujesz go po raz drugi tego samego dnia, zużywasz go w całości. W ramach akcji @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.Wagb9XE34NpQQ8yy]{Wzmocnienie Arsenału} możesz zastąpić zawartość kolby innym eliksirem alchemicznym twojego lub niższego poziomu, napełniając ją ponownie, jeśli poprzedni eliksir został całkowicie zużyty.</p><p><strong>Wzmocnienie</strong> Gdy Aktywujesz eliksir z kolby katalizującej, zyskujesz też premię statusu +1 do rzutów obronnych na Wytrwałość, Refleks lub Wolę, zależnie od tego, który z tych rzutów miał najwyższy modyfikator u istoty, z której pochodzi trofeum. Premia trwa 1 minutę.</p><p>@UUID[Compendium.pf2e-playtest-data.rr-playtest-effects.Item.usg85pETUqE6EwP5]{Efekt: Kolba Katalizująca (Wzmocniona)}</p>",
+            "prerequisites": [
+                {
+                    "value": "narzędzie charakterystyczne – fiolki chemika"
+                }
+            ]
+        },
+        "Crossbow Slayer": {
+            "name": "Pogromca z Kuszą",
+            "description": "<p>Wszechstronność kuszy doskonale współgra z twoją własną, więc chętnie wracasz z nią do walki. Wykonywana przez ciebie Interakcja w celu przeładowania zyskuje cechę nieustępliwy.</p><hr /><p><strong>Specjalne</strong> Jeśli twoim charakterystycznym narzędziem jest @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.6Tvz8UCMxDx0nxHa]{Poświęcony Rynsztunek}, w ramach przeładowania kuszy możesz wybrać kolec łowiecki. Gdy następnym razem wykonasz akcję @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.BR1P3Dy0gjsuKu7V]{Kolec Łowiecki}, jego cecha rzucane korzysta z przyrostu zasięgu kuszy.</p>"
+        },
+        "Cure-All": {
+            "name": "Panaceum",
+            "description": "<p>Jako narzędzie pomocnicze zyskujesz fiolkę panaceum. Możesz poświęcić 1 minutę, by podać je sojusznikowi i usunąć jeden ze stanów @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany}, @UUID[Compendium.pf2e.conditionitems.Item.dTwPJuKgBQCMxixg]{Spetryfikowany}, @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości} lub @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny}. Jeśli sojusznik był @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny}, odzyskuje też @Damage[1[healing]]{1 Punkt Wytrzymałości}. Następnie cel zyskuje tymczasową niewrażliwość na panaceum na 24 godziny.</p><p><strong>Wzmocnienie</strong> Zamiast tego możesz za pomocą panaceum spróbować przeciwdziałać jednej dowolnej przypadłości wywołanej przez istotę, z której pochodzi trofeum pozyskane w ramach akcji @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.xCzDScyYpmhxPNTF]{Zdobycie Trofeum}. Twoim modyfikatorem testu Przeciwdziałania jest twój ST klasy – 10.</p>",
+            "prerequisites": [
+                {
+                    "value": "narzędzie charakterystyczne – fiolki chemika"
+                }
+            ]
+        },
+        "Daring Critical": {
+            "name": "Śmiały Cios Krytyczny",
+            "description": "<p>Twoje najbardziej ryzykowne ataki są też najbardziej zabójcze. Gdy działa na ciebie adrenalina i w ramach akcji z cechą napieranie wykonujesz Atak bronią lub atakiem bez broni, w którym masz rangę biegłości mistrza, uzyskanie 19 na kości zamienia sukces w krytyczny sukces. Jeśli 19 oznaczałoby porażkę, wynik się nie zmienia.</p>"
+        },
+        "Daring Reversal": {
+            "name": "Śmiałe Odwrócenie Sytuacji",
+            "description": "<p>Po ataku odpychasz przeciwnika z impetem, by zrobić sobie trochę miejsca. Wykonaj Atak wręcz przeciwko jednemu z oskrzydlających cię wrogów w twoim zasięgu, po czym wykonaj test Atletyki w ramach akcji [[/act shove]] przeciwko temu wrogowi. Do tego Pchnięcia nie potrzebujesz wolnej ręki. Do testu stosujesz tę samą karę za wielokrotny atak co do pierwszego ataku, ale test nie wlicza się do tej kary. Drugi oskrzydlający cię wróg jest wobec ciebie @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} do końca twojej następnej tury.</p>"
+        },
+        "Deadly Advantage": {
+            "name": "Zabójcza Przewaga",
+            "description": "<p>Wykorzystujesz słabość przeciwników, by zyskać przewagę. Gdy działa na ciebie adrenalina, zyskujesz premię okoliczności do rzutów na obrażenia przy Atakach przeciwko istotom ze stanem @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny} lub @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony}. Premia równa się dwukrotności wyższej z wartości tych stanów u celu. Jeśli jesteś mistrzem Atletyki, zwiększ premię do trzykrotności wyższej z tych wartości.</p>"
+        },
+        "Deadly Rush": {
+            "name": "Zabójcza Szarża",
+            "description": "<p>Gdy rzucasz się naprzód, by zadać błyskawiczny cios, twoja broń staje się wyjątkowo groźna. Jeśli w ramach akcji @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.lxbXVxze6QhFM2Am]{Bieg Szturmowy} wykonujesz Atak bronią z cechą mordercze i uzyskasz trafienie krytyczne, podwój liczbę kości z tej cechy. Jeśli w ramach Biegu Szturmowego wykonujesz Atak bronią bez tej cechy, na potrzeby tego ataku zyskuje ona cechę mordercze k8.</p>",
+            "prerequisites": [
+                {
+                    "value": "Pospieszny Marsz"
+                }
+            ]
+        },
+        "Defensive Hunt": {
+            "name": "Defensywne Łowy",
+            "description": "<p><strong>Wyzwalacz</strong> Twoja zdobycz trafia cię krytycznie.</p><hr /><p>Nawet w chwili zagrożenia potrafisz obrócić słabość na swoją korzyść. Używasz @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.O0SU1cAh8ijq7Z4J]{Na Polowaniu} jako akcji darmowej.</p>",
+            "prerequisites": [
+                {
+                    "value": "narzędzie charakterystyczne – fiolki chemika"
+                }
+            ]
+        },
+        "Don't Mess with Me": {
+            "name": "Nie Zadzieraj ze Mną",
+            "description": "<p><strong>Wymagania</strong> Działa na ciebie adrenalina.</p><p><strong>Wyzwalacz</strong> Trafiasz wroga krytycznie.</p><hr /><p>Po potężnym ciosie wymierzonym jednemu wrogowi groźnie spoglądasz na innego. Spróbuj wykonać akcję [[/act demoralize]] przeciwko istocie w odległości do 60 stóp innej niż wróg, którego trafiłeś krytycznie. Akcja traci cechę słuchowy, a ty nie otrzymujesz kary, jeśli istota nie rozumie twojego języka. Jeśli masz legendarną biegłość w Zastraszaniu, możesz użyć tej zdolności jako akcji darmowej o tym samym wyzwalaczu.</p>",
+            "prerequisites": [
+                {
+                    "value": "wytrenowany w Zastraszaniu"
+                }
+            ]
+        },
+        "Double Breakaway": {
+            "name": "Podwójny Atak Rekwizytem",
+            "description": "<p>Rozbijasz jednocześnie dwa przedmioty na ciele jednego wroga. Gdy masz obie ręce wolne, możesz wykorzystać @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.MW9pnWb4SPbdJIt0]{Atak Rekwizytem} jako aktywność za 2 akcje, by dwukrotnie wykonać Interakcję, podnieść dwa przedmioty i wykonać jeden Atak wręcz oboma przedmiotami naraz przeciwko jednemu celowi. Ten Atak zadaje dodatkową kość obrażeń. Przy trafieniu krytycznym cel zyskuje też stan @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1} do początku twojej następnej tury. Jak zwykle oba użyte przedmioty ulegają zniszczeniu lub spadają na ziemię.</p>",
+            "prerequisites": [
+                {
+                    "value": "Atak z Odskokiem"
+                }
+            ]
+        },
+        "Double Quarry": {
+            "name": "Podwójna Zdobycz",
+            "description": "<p>Dzięki staranniejszym przygotowaniom możesz dostosować narzędzia do dwóch wrogów jednocześnie. Możesz mieć jednocześnie do dwóch istot oznaczonych jako twoja zdobycz. Jeśli wykonujesz akcję @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.pLEBGC3EMeUlFLqq]{Oznaczenie Zdobyczy}, mając już dwie zdobycze, wybierasz, którą z nich zastąpić.</p>"
+        },
+        "Drink Adaptation Serums": {
+            "name": "Wypicie Serum Adaptacyjnego",
+            "description": "<p>Wypijasz serum adaptacyjne, wyjątkową miksturę chroniącą przed skrajnymi warunkami, którą zyskujesz jako narzędzie pomocnicze. Na następną godzinę zyskujesz jeden z poniższych efektów, wybrany w ramach akcji @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.Wagb9XE34NpQQ8yy]{Wzmocnienie Arsenału}.</p><ul><li>Dotkliwy lub skrajny mróz traktujesz jak łagodny chłód, a niewyobrażalny mróz jak dotkliwy mróz.</li><li>Dotkliwy lub skrajny upał traktujesz jak umiarkowane ciepło, a niewyobrażalny upał jak dotkliwy upał.</li></ul><p><strong>Wzmocnienie</strong> Na czas działania serum zyskujesz też odporność równą twojemu poziomowi na obrażenia każdego z rodzajów przypisanych trofeum, jeśli zadaje je niebezpieczny teren lub efekt, który zadaje ci obrażenia przy wejściu na dany obszar lub rozpoczęciu na nim tury, np. @UUID[Compendium.pf2e.spells-srd.Item.MlpbeZ61Euhl0d60]{Toksyczna Chmura} lub @UUID[Compendium.pf2e.spells-srd.Item.IarZrgCeaiUqOuRu]{Ściana Ognia}.</p>",
+            "prerequisites": [
+                {
+                    "value": "narzędzie charakterystyczne – fiolki chemika"
+                }
+            ]
+        },
+        "Eager Hunter": {
+            "name": "Zapalony Łowca",
+            "description": "<p>Tak bardzo pragniesz dopaść zdobycz, że każda okazja popycha cię naprzód. Gdy używasz zdolności @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.O0SU1cAh8ijq7Z4J]{Na Polowaniu}, możesz wykonać Krok w stronę najbliższego wroga jako akcję darmową.</p>"
+        },
+        "Endless Enmity": {
+            "name": "Wieczna Wrogość",
+            "description": "<p>Zawsze jesteś w gotowości, by stawić czoła istocie, która skrzywdzi ciebie lub twoich sojuszników. Możesz używać zdolności @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.3rDrEZt3dP96OfQW]{Natychmiastowa Wrogość} raz na 10 minut.</p>",
+            "prerequisites": [
+                {
+                    "value": "Natychmiastowa Wrogość"
+                }
+            ]
+        },
+        "Escape Shuffle": {
+            "name": "Wyślizgnięcie się",
+            "description": "<p><strong>Wymagania</strong> Istota cię pochwyciła lub obezwładniła.</p><hr /><p>Choć przeciwnik jest przekonany, że ma cię w garści, wyślizgujesz się z jego uścisku tak, że musi się poruszyć. Podejmujesz próbę wykonania akcji @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Uwolnienie}, by usunąć stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony} narzucony przez istotę. Przy sukcesie możesz też podjąć przeciwko niej próbę wykonania akcji [[/act reposition]]. Zwiększ swoją karę za wielokrotny atak dopiero po wykonaniu obu testów. Niezależnie od wyniku Przemieszczenia celu możesz wykonać Krok.</p>"
+        },
+        "Eternal Hunt": {
+            "name": "Wieczne Łowy",
+            "description": "<p><strong>Wyzwalacz</strong> Kończysz swoją turę.</p><hr /><p>Zawsze dostrzegasz okazję, by rzucić się w wir walki. Nie musisz czekać, aż nadarzy się sama. Używasz zdolności @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.O0SU1cAh8ijq7Z4J]{Na Polowaniu} jako akcji darmowej.</p>"
+        },
+        "Ever Vigilant": {
+            "name": "Zawsze Czujny",
+            "description": "<p>Potrafisz ścigać zdobycz nawet wtedy, gdy coś cię rozprasza. Na początku każdej swojej tury, gdy odzyskujesz akcje, zyskujesz dodatkową reakcję, której możesz użyć wyłącznie do skorzystania ze zdolności @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.O0SU1cAh8ijq7Z4J]{Na Polowaniu}.</p>"
+        },
+        "Exhilarating Athlete": {
+            "name": "Pełen Energii Atleta",
+            "description": "<p>Dreszcz niebezpieczeństwa pozwala ci skakać wyżej i dalej. Dopóki działa na ciebie @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.HAjDJbdawcI5TjTG]{Adrenalina}, zyskujesz następujące korzyści.</p><ul><li>Zyskujesz Szybkość wspinaczki i pływania równą połowie twojej Szybkości na lądzie.</li><li>ST twoich akcji @UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]{Skok wzwyż} i @UUID[Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2]{Skok w dal} zmniejszają się o 10. Ta korzyść nie łączy się z innymi zdolnościami obniżającymi te ST.</li><li><p>Odległość, którą możesz pokonać w pionie za pomocą akcji @UUID[Compendium.pf2e.actionspf2e.Item.Leap], wzrasta do 5 stóp. Długość Skoku w poziomie wzrasta do 15 stóp, jeśli twoja Szybkość wynosi co najmniej 15 stóp, lub do 20 stóp, jeśli wynosi co najmniej 30 stóp.</p><p></p></li></ul>",
+            "rules": {
+                "2": {
+                    "text": "PFPT.Daredevil.ExhilaratingAthlete.Note"
+                }
+            }
+        },
+        "Expanded Spell Slates": {
+            "name": "Rozszerzone Tabliczki Zaklęć",
+            "description": "<p>Jeszcze bardziej poszerzasz swój zasób magicznych sztuczek. Zyskujesz powszechne zaklęcie okultystyczne 4. rangi jako zaklęcie wrodzone, które możesz rzucić raz dziennie. Na 14. poziomie zyskujesz powszechne zaklęcie okultystyczne 5. rangi, a na 16. poziomie kolejne, 6. rangi. Każde z nich możesz rzucić raz dziennie jako zaklęcie wrodzone.</p>",
+            "prerequisites": [
+                {
+                    "value": "Tabliczki Zaklęć"
+                }
+            ]
+        },
+        "Expansive Panoply": {
+            "name": "Rozbudowany Rynsztunek",
+            "description": "<p>Choć krótki, ostry kawałek metalu to niezwykle wszechstronne narzędzie, wiesz, że nie nadaje się na każdą okazję. Kiedy wykonujesz akcję @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.BR1P3Dy0gjsuKu7V]{Kolec Łowiecki}, możesz dobyć kolców, które działają jak pałki, rzutki lub krótkie miecze zamiast sztyletów, i wykonać nimi Atak. Zmienia to ich cechy, obrażenia, kategorię i grupę broni, ale pod innymi względami stosują się do nich zwykłe zasady kolców łowieckich.</p>",
+            "rules": {
+                "1": {
+                    "label": "PFPT.Slayer.ConsecratedPanoply.HuntingSpike.Label"
+                },
+                "2": {
+                    "label": "PFPT.Slayer.ConsecratedPanoply.HuntingSpike.Label"
+                },
+                "3": {
+                    "label": "PFPT.Slayer.ConsecratedPanoply.HuntingSpike.Label"
+                }
+            },
+            "prerequisites": [
+                {
+                    "value": "narzędzie charakterystyczne – poświęcony rynsztunek"
+                }
+            ]
+        },
+        "Field-Forged Tools": {
+            "name": "Narzędzia Wykute w Polu",
+            "description": "<p>Dzięki doświadczeniu w pracy z częściami potworów i odzyskanym wyposażeniem potrafisz tworzyć broń i pancerze bezpośrednio ze swoich trofeów. Zyskujesz atut umiejętności @UUID[Compendium.pf2e.feats-srd.Item.kajI2r9RmtW5xYL7]{Potworne Rzemiosło}, nawet jeśli nie spełniasz jego wymagań wstępnych. Gdy go używasz, możesz oprócz ciała potwora zużyć niewykorzystane trofeum, włączając je w konstrukcję przedmiotu. Jeśli później wybierzesz ten przedmiot jako narzędzie łowieckie (np. narzędzie charakterystyczne Ostrze Łaknące Krwi lub Chroniona Kolczuga), zyskujesz korzyści ze wzmocnienia go zużytym trofeum. Nadal możesz wzmocnić przedmiot innym trofeum na zwykłych zasadach. W ramach trwającej 1 minutę aktywności z cechą manipulacja możesz zmienić, z którego trofeum przedmiot czerpie właściwości.</p>"
+        },
+        "Final Flourish": {
+            "name": "Popis na Zakończenie",
+            "description": "<p><strong>Wymagania</strong> W tej turze twoje działania zmniejszyły Punkty Wytrzymałości istoty do 0.</p><hr /><p>Widowiskowym gestem strząsasz krew z ostrza lub ponownie przygotowujesz broń, dodając sobie animuszu. Na 1 minutę zyskujesz tymczasowe Punkty Wytrzymałości w liczbie równej połowie twojego poziomu. Następnie możesz wykonać Interakcję, by zmienić broń lub przeładować dzierżoną broń.</p>",
+            "selfEffect": "Efekt: Popis na Zakończenie"
+        },
+        "Flying Hurdle Stunt": {
+            "name": "Sztuczka – Przelot nad Przeszkodą",
+            "description": "<p><strong>Wymagania</strong> Cel może być od ciebie większy najwyżej o jedną kategorię rozmiaru.</p><hr /><p>Mocno chwytasz przeciwnika i wykonujesz salto nad jego głową. Wykonaj test @Check[athletics|against:reflex] przeciwko ST Refleksu istoty w twoim zasięgu.</p><hr /><p><strong>Krytyczny sukces</strong> Wchodzisz na pole celu, a cel przemieszcza się o maksymalnie 10 stóp na właśnie opuszczone przez ciebie pole. Twój ruch nie wyzwala reakcji, ale jeśli w zwolnionym przez ciebie miejscu cel się nie zmieści, akcja kończy się porażką. Zyskujesz premię okoliczności +1 do Ataków wręcz przeciwko celowi do początku swojej następnej tury.</p><p>@UUID[Compendium.pf2e-playtest-data.rr-playtest-effects.Item.9zOoYdGPhrR4DRs0]{Efekt: Sztuczka – Przelot nad Przeszkodą}</p><p><strong>Sukces</strong> Jak przy krytycznym sukcesie, ale nie zyskujesz premii do Ataków.</p><p><strong>Porażka</strong> Twój chwyt jest za słaby, by wykonać salto nad celem. Możesz jednak natychmiast wykonać Krok, pod warunkiem że pozostaniesz obok celu.</p><p><strong>Krytyczna porażka</strong> Sztuczka obraca się przeciwko tobie. Do początku swojej następnej tury zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} i wyzwalasz wszystkie reakcje tak, jak po wykonaniu akcji z cechą manipulacja.</p>"
+        },
+        "Forceful Kickoff Stunt": {
+            "name": "Sztuczka – Silne Odbicie",
+            "description": "<p><strong>Wymagania</strong> Cel może być od ciebie większy najwyżej o jedną kategorię rozmiaru.</p><hr /><p>Odbijasz się stopą od piersi wroga i odskakujesz w tył, odpychając go od siebie. Wykonaj test @Check[acrobatics|against:fortitude] przeciwko ST Wytrwałości istoty w twoim zasięgu.</p><hr /><p><strong>Krytyczny sukces</strong> Odpychasz cel o 15 stóp od siebie. Wykonujesz akcję @UUID[Compendium.pf2e.actionspf2e.Item.Leap], oddalając się od celu. Ten ruch nie wyzwala reakcji.</p><p><strong>Sukces</strong> Jak przy krytycznym sukcesie, ale odpychasz cel tylko o 5 stóp.</p><p><strong>Porażka</strong> Wykonujesz Skok, oddalając się od celu.</p><p><strong>Krytyczna porażka</strong> Sztuczka obraca się przeciwko tobie. Do początku swojej następnej tury jesteś @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
+        },
+        "Fortify Self": {
+            "name": "Wzmocnienie Siebie",
+            "description": "<p><strong>Częstotliwość</strong> raz na godzinę</p><p><strong>Wymagania</strong> Działa na ciebie adrenalina.</p><hr /><p>Przygotowujesz ciało na obrażenia, których nieuchronnie doznasz wskutek własnej brawury. Do początku swojej następnej tury zyskujesz odporność na wszystkie obrażenia fizyczne równą połowie twojego poziomu.</p>",
+            "selfEffect": "Efekt: Wzmocnienie Siebie"
+        },
+        "Freewheeling Strike": {
+            "name": "Swobodny Atak",
+            "description": "<p><strong>Wymagania</strong> Sąsiadujesz z co najmniej jednym rekwizytem.</p><hr /><p>Wykorzystujesz otoczenie, by przemknąć obok wrogów i zaatakować każdego po drodze. Wykonaj Bieg. Przez cały ruch musisz sąsiadować z rekwizytami. Wykonaj Atak wręcz przeciwko każdemu wrogowi, który w dowolnym momencie tego ruchu znajdzie się w twoim zasięgu. Każdy atak wlicza się do twojej kary za wielokrotny atak, ale zwiększasz ją dopiero po wykonaniu wszystkich ataków. Podczas tego ruchu możesz wykonać tylko jeden Atak przeciwko danej istocie.</p>"
+        },
+        "Gouging Strike": {
+            "name": "Rozrywający Atak",
+            "description": "<p>Rozrywasz ranę zdobyczy, wystawiając ją na dalsze obrażenia. Wykonaj Atak wręcz. Jeśli trafisz, zadajesz dodatkową kość trwałych obrażeń od krwawienia. Użyj kości takiego samego rozmiaru jak kości obrażeń broni tego Ataku. Cel zyskuje podatność 3 na obrażenia fizyczne do początku twojej następnej tury lub do chwili, gdy przestanie otrzymywać te trwałe obrażenia od krwawienia, zależnie od tego, co nastąpi wcześniej.</p><p>@UUID[Compendium.pf2e-playtest-data.rr-playtest-effects.Item.qzPg2gpSvdYpo375]{Efekt: Rozrywający Atak}</p>"
+        },
+        "Headsmash": {
+            "name": "Grzmotnięcie Głową",
+            "description": "<p><strong>Wymagania</strong> Działa na ciebie adrenalina, trzymasz pochwyconą lub obezwładnioną istotę i oboje sąsiadujecie z tym samym rekwizytem.</p><hr /><p>Pod wpływem adrenaliny uderzasz głową wroga o solidny przedmiot. Wykonaj test @Check[athletics|against:fortitude] przeciwko ST Wytrwałości istoty ze stanem @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}.</p><hr /><p><strong>Krytyczny sukces</strong> Zadajesz celowi @Damage[(ceil(@actor.level/4)d6+@actor.system.abilities.str.mod)[bludgeoning]]{Obrażenia od Sztuczek}. Cel musi wykonać udany rzut obronny @Check[fortitude|against:daredevil|options:inflicts:stunned|traits:incapacitation] przeciwko twojemu ST klasy albo zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony 2}. To efekt z cechą obezwładnienie. Cel pozostaje przez ciebie pochwycony lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony} do końca twojej następnej tury lub dopóki nie wykona Uwolnienia.</p><p><strong>Sukces</strong> Jak przy krytycznym sukcesie, ale cel zyskuje tylko stan @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony 1}. Pozostaje przez ciebie pochwycony lub obezwładniony do końca twojej następnej tury lub dopóki nie wykona Uwolnienia.</p><p><strong>Porażka</strong> Zadajesz celowi połowę swoich obrażeń od sztuczek. Następnie cel przestaje być przez ciebie pochwycony lub obezwładniony.</p><p><strong>Krytyczna porażka</strong> Cel przestaje być przez ciebie pochwycony lub obezwładniony. Może cię pochwycić, jak po udanym użyciu przeciwko tobie akcji @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Chwytanie}, albo powalić cię na ziemię, przez co zyskasz stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
+        },
+        "Heightened Awareness": {
+            "name": "Wzmożona Czujność",
+            "description": "<p>Emocje towarzyszące walce wyostrzają twoje zmysły. Gdy działa na ciebie adrenalina i wykonujesz płaski test, by obrać za cel istotę ze stanem @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} lub @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty}, rzucasz dwukrotnie i wybierasz wyższy wynik. To efekt z cechą szczęście. Ponadto gdy działa na ciebie adrenalina, istota twojego lub niższego poziomu w odległości do 10 stóp, która miałaby wobec ciebie stan @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryty}, jest zamiast tego tylko ukryta.</p>"
+        },
+        "High-Flying Tumble Stunt": {
+            "name": "Sztuczka – Salto w Powietrzu",
+            "description": "<p>Przeskakujesz przez pole wroga, być może wytrącając go z równowagi. Wykonujesz w poziomie akcję @UUID[Compendium.pf2e.actionspf2e.Item.Leap]. W ramach tego ruchu możesz spróbować przemieścić się przez obszar zajmowany przez jednego wroga. Gdy tylko spróbujesz wejść na jego pole, wykonaj test @Check[athletics|against:reflex] przeciwko jego ST Refleksu.</p><hr /><p><strong>Krytyczny sukces</strong> Przemieszczasz się przez obszar zajmowany przez wroga. Jeśli twoja Szybkość nie wystarczy do pokonania całego obszaru, zastosuj efekt porażki. Wróg jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} do końca twojej tury.</p><p><strong>Sukces</strong> Jak przy krytycznym sukcesie, ale wróg nie jest odsłonięty.</p><p><strong>Porażka</strong> Twój ruch się kończy i wyzwalasz reakcje jak przy opuszczeniu początkowego pola.</p><p><strong>Krytyczna porażka</strong> Jak przy porażce, ale przed wyzwoleniem reakcji upadasz i zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
+        },
+        "Hit or Miss": {
+            "name": "Trafisz albo Chybisz",
+            "description": "<p>Czasem trzeba wiele zaryzykować, by pokonać wroga. Wykonaj Atak wręcz. Poniższe efekty krytycznego sukcesu, porażki i krytycznej porażki zastępują wszystkie inne efekty tych wyników.</p><hr /><p><strong>Krytyczny sukces</strong> Wykonujesz rzut na obrażenia stosownie do użytej broni lub ataku bez broni i zadajesz potrójne obrażenia.</p><p><strong>Porażka</strong> Twój atak zadaje połowę obrażeń, które zadałby przy trafieniu, z pominięciem wszystkich kości obrażeń. (Oprócz kości obrażeń broni pomijasz też kości obrażeń z run broni, zaklęć i zdolności specjalnych).</p><p><strong>Krytyczna porażka</strong> Chybiasz, a cel twojego Ataku może w ramach reakcji wykonać przeciwko tobie Atak wręcz.</p>"
+        },
+        "Impenetrable Shelter": {
+            "name": "Nieprzenikniona Osłona",
+            "description": "<p>Twój pancerz pokrywają tak liczne warstwy specjalnych materiałów i powłok, że chroni cię przed niemal każdą krzywdą. Gdy używasz zdolności @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.7Wyg7Z4HpK5NABep]{Pancerna Osłona}, premia okoliczności +2 obejmuje wszystkie rzuty obronne przeciwko efektom obszarowym, również te inne niż na Refleks.</p>",
+            "prerequisites": [
+                {
+                    "value": "narzędzie charakterystyczne – chroniona kolczuga"
+                }
+            ]
+        },
+        "Inferno Vial": {
+            "name": "Fiolka Pożogi",
+            "description": "<p>Opracowujesz o wiele bardziej niestabilną mieszankę do fiolek zapalających, przez co ich energia rozchodzi się znacznie dalej. Gdy korzystasz ze zdolności @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.iCrcpEFp5MJRbgcW]{Fiolka Zapalająca}, zadaje ona obrażenia istotom na obszarze @Template[type:cone|distance:30] zamiast na obszarze 15 stóp.</p>",
+            "prerequisites": [
+                {
+                    "value": "narzędzie charakterystyczne – fiolki chemika"
+                }
+            ]
+        },
+        "Instant Enmity": {
+            "name": "Natychmiastowa Wrogość",
+            "description": "<p><strong>Częstotliwość</strong> raz dziennie</p><p><strong>Wyzwalacz</strong> Widzisz, jak istota podejmuje wrogą akcję przeciwko tobie lub jednemu z twoich sojuszników.</p><hr /><p>Skupiasz łowy na niespodziewanym, lecz odrażającym wrogu. Jeśli wyzwalająca istota ma poziom równy twojemu lub wyższy, na 1 minutę staje się twoją zdobyczą, zastępując na ten czas poprzednią. Jeśli ma niższy poziom, tracisz reakcję, ale po upływie 10 minut możesz ponownie użyć Natychmiastowej Wrogości tego samego dnia. Nie możesz użyć akcji @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.xCzDScyYpmhxPNTF]{Zdobycie Trofeum} wobec zdobyczy wyznaczonej dzięki Natychmiastowej Wrogości.</p>"
+        },
+        "Knee to the Nethers": {
+            "name": "Kolanem w Krocze",
+            "description": "<p>Chwytasz wroga, by celniej uderzyć w czułe miejsce. Podejmij próbę wykonania akcji [[/act grapple]] przeciwko istocie w swoim zasięgu. Przy sukcesie wykonaj Atak wręcz bez broni przeciwko tej istocie, której nadałeś stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}. Do tego Ataku nie potrzebujesz wolnej ręki. Jeśli trafisz i zadasz obrażenia, cel zyskuje też stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}. Zarówno Chwytanie, jak i Atak wliczają się do twojej kary za wielokrotny atak, ale zwiększasz ją dopiero po wykonaniu obu ataków.</p>"
+        },
+        "Lucky Spark": {
+            "name": "Iskra Szczęścia",
+            "description": "<p><strong>Wyzwalacz</strong> Masz wykonać rzut obronny, ale kość jeszcze nie została rzucona.</p><p><strong>Wymagania</strong> Działa na ciebie adrenalina.</p><hr /><p>Sięgasz po adrenalinę w chwili największej potrzeby. Wykonaj wyzwalający rzut obronny dwukrotnie z premią okoliczności +2 i wybierz lepszy wynik. Następnie natychmiast tracisz adrenalinę.</p>"
+        },
+        "Obliterate": {
+            "name": "Zniszczenie",
+            "description": "<p>Skupiasz wszystkie zmysły na celu i szykujesz się do niszczycielskiego ataku. Wykonaj Atak przeciwko swojej zdobyczy. Jeśli trafisz, Atak zadaje maksymalne obrażenia. Po Ataku twoja tura się kończy.</p>"
+        },
+        "Open Wound": {
+            "name": "Otwarta Rana",
+            "description": "<p>Twoja broń zawsze odnajduje rany zdobyczy, prowadząc twoje dłonie. Istoty otrzymujące trwałe obrażenia od krwawienia mają wobec ciebie stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
+        },
+        "Opening Gambit": {
+            "name": "Gambit Otwierający",
+            "description": "<p><strong>Wymagania</strong> Masz zamiar rzucić na inicjatywę.</p><hr /><p>Na początku walki wykonujesz drobną sztuczkę, dzięki której możesz przejąć inicjatywę. Wykonaj test @Check[acrobatics] lub @Check[athletics] przeciwko standardowemu ST istoty o najwyższym poziomie w spotkaniu. MG może wyznaczyć inny ST zależnie od okoliczności. Niezależnie od wyniku w pierwszej rundzie spotkania działa na ciebie @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.HAjDJbdawcI5TjTG]{Adrenalina}.</p><hr /><p><strong>Sukces</strong> Twoja inicjatywa wynosi 19 + twój modyfikator inicjatywy.</p><p><strong>Porażka</strong> Twoja inicjatywa wynosi 1 + twój modyfikator inicjatywy.</p><p>@UUID[Compendium.pf2e-playtest-data.rr-playtest-effects.Item.ntVmBcm7n9SsBPXh]{Efekt: Gambit Otwierający}</p>"
+        },
+        "Opportunistic Maneuver Stunt": {
+            "name": "Sztuczka – Manewr z Okazji",
+            "description": "<p><strong>Wymagania</strong> Cel może być od ciebie większy najwyżej o jedną kategorię rozmiaru.</p><hr /><p>Chwytasz wroga i ustawiasz go na drodze ciosu sojusznika. Wykonujesz Bieg. Jeśli na koniec tego ruchu w twoim zasięgu znajduje się istota, wykonaj test @Check[athletics|against:fortitude] przeciwko ST Wytrwałości tego celu.</p><hr /><p><strong>Krytyczny sukces</strong> Przesuwasz cel o maksymalnie 10 stóp. W czasie tego ruchu cel musi pozostawać w twoim zasięgu i nie możesz przesunąć go na przeszkodę ani przez nią. Jeśli cel kończy ruch w zasięgu jednego z twoich sojuszników, sojusznik ten może w ramach reakcji wykonać przeciwko niemu Atak wręcz. Wobec tego ataku cel jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p><p><strong>Sukces</strong> Jak przy krytycznym sukcesie, ale przesuwasz cel tylko o 5 stóp i nie jest on odsłonięty.</p><p><strong>Porażka</strong> Przesuwasz cel o 5 stóp. W czasie tego ruchu cel musi pozostawać w twoim zasięgu i nie możesz przesunąć go na przeszkodę ani przez nią.</p><p><strong>Krytyczna porażka</strong> Sztuczka obraca się przeciwko tobie. Cel może przesunąć cię o maksymalnie 10 stóp, po czym upadasz i zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
+        },
+        "Pack Slayer": {
+            "name": "Pogromca Stad",
+            "description": "<p>Wiesz, że nawet słabsze potwory w dostatecznie licznej grupie stanowią godną zdobycz. Możesz wykonać akcję @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.pLEBGC3EMeUlFLqq]{Oznaczenie Zdobyczy} wobec grupy co najmniej trzech istot dokładnie tego samego rodzaju, np. watahy wilkołaków, nawet jeśli ich poziom jest niższy od twojego. Na potrzeby atutów i zdolności klasowych pogromcy każdego członka grupy traktujesz jako swoją zdobycz, ale akcję @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.xCzDScyYpmhxPNTF]{Zdobycie Trofeum} możesz wykonać tylko wobec jednego członka grupy.</p>"
+        },
+        "Paired Bloodseeker": {
+            "name": "Drugie Ostrze Łaknące Krwi",
+            "description": "<p>Niezależnie od tego, czy nosisz dwa egzemplarze tej samej broni, czy też przydatną broń boczną, twoja charakterystyczna broń ma do pary drugą. Razem grożą zdobyczy gradem ciosów. Jako narzędzie pomocnicze zyskujesz drugie ostrze łaknące krwi, czyli wybraną przez ciebie powszechną jednoręczną broń prostą lub żołnierską 0. poziomu. W ramach akcji @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.Wagb9XE34NpQQ8yy]{Wzmocnienie Arsenału} możesz wyznaczyć inną jednoręczną broń na swoje drugie ostrze, przenosząc na nią specjalne modyfikacje.</p><p>Drugie ostrze łaknące krwi zyskuje początkową korzyść twojego charakterystycznego narzędzia @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.Nl1Aqj6JTdMv0qbB]{Ostrze Łaknące Krwi}, ale do dodatkowych obrażeń używasz k4 zamiast k6. Gdy Ostrze Łaknące Krwi zyskuje korzyść z Wyspecjalizowanego Arsenału, drugie ostrze również ją zyskuje. Możesz używać drugiego ostrza zamiast Ostrza Łaknącego Krwi przy Wyćwiczonym Ataku oraz każdej innej zdolności wymagającej dzierżenia tego narzędzia charakterystycznego lub wykonania nim Ataku.</p><p>@UUID[Compendium.pf2e-playtest-data.rr-playtest-effects.Item.uCzopTPhAXrFEGTD]{Efekt: Drugie Ostrze Łaknące Krwi}</p>",
+            "prerequisites": [
+                {
+                    "value": "narzędzie charakterystyczne – ostrze łaknące krwi"
+                }
+            ]
+        },
+        "Peculiar Weaponry": {
+            "name": "Osobliwy Oręż",
+            "description": "<p>Specjalizujesz się w nietypowej broni. Może to być oręż zwykłego żołnierza lub unikatowe narzędzie, którym niewielu potrafi się posługiwać. Jeśli twoje charakterystyczne narzędzie Ostrze Łaknące Krwi jest bronią prostą, zwiększ rozmiar jego kości obrażeń o jeden stopień. Ponadto jako Ostrze Łaknące Krwi możesz wybrać broń zaawansowaną, oprócz prostej lub żołnierskiej. Każdą broń zaawansowaną wybraną na narzędzie charakterystyczne traktujesz na potrzeby biegłości jak broń żołnierską.</p>",
+            "prerequisites": [
+                {
+                    "value": "narzędzie charakterystyczne – ostrze łaknące krwi"
+                }
+            ]
+        },
+        "Personalized Gear": {
+            "name": "Spersonalizowany Ekwipunek",
+            "description": "<p>Twoje narzędzie charakterystyczne jest jeszcze lepiej dostosowane do twoich wymagań niż u większości pogromców, co poprawia jego skuteczność. Jeśli twoim narzędziem charakterystycznym jest @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.Nl1Aqj6JTdMv0qbB]{Ostrze Łaknące Krwi} z cechą parowanie, premia okoliczności do KP za przyjęcie pozycji obronnej wzrasta do +2. Jeśli Ostrze Łaknące Krwi ma cechę dźgnięcie w plecy, dodatkowe obrażenia precyzyjne wzrastają o 1. Jeśli twoim narzędziem charakterystycznym jest @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.e2yHoiqZP7PM22Cq]{Chroniona Kolczuga}, zyskuje cechę komfortowa, o ile jeszcze jej nie miała, a ty ignorujesz powodowane przez nią zmniejszenie Szybkości.</p>",
+            "rules": {
+                "1": {
+                    "label": "PFPT.Slayer.PersonalizedGear.PairedBloodseekerToggleLabel"
+                }
+            },
+            "prerequisites": [
+                {
+                    "value": "narzędzie charakterystyczne – ostrze łaknące krwi lub chroniona kolczuga"
+                }
+            ]
+        },
+        "Pressing Pummel": {
+            "name": "Nawał Ciosów",
+            "description": "<p><strong>Wymagania</strong> Działa na ciebie adrenalina.</p><hr /><p>Wkładasz całą siłę w kolejny atak. Wykonaj Atak wręcz. Jeśli trafisz, zadajesz dodatkowe 1k10 obrażeń tego samego rodzaju co obrażenia Ataku. Od 10. poziomu zwiększ tę wartość do 2k10, a od 18. poziomu do 3k10.</p>"
+        },
+        "Rebounding Fall Stunt": {
+            "name": "Sztuczka – Upadek z Odbiciem",
+            "description": "<p><strong>Wymagania</strong> Cel może być od ciebie większy najwyżej o jedną kategorię rozmiaru.</p><hr /><p>Splatasz nogi z nogami przeciwnika, próbując pociągnąć go za sobą na ziemię. Upadasz, zyskując stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}, i wykonujesz test @Check[acrobatics|against:fortitude] przeciwko ST Wytrwałości istoty w swoim zasięgu.</p><hr /><p><strong>Krytyczny sukces</strong> Cel upada i zadajesz mu obrażenia od sztuczek (@Damage[(ceil(@actor.level/4)d6+@actor.system.abilities.str.mod)[bludgeoning]]). Natychmiast wykonujesz akcję @UUID[Compendium.pf2e.actionspf2e.Item.OdIUybJ3ddfL7wzj]{Wstawanie}, która nie wyzwala reakcji.</p><p><strong>Sukces</strong> Jak przy krytycznym sukcesie, ale cel nie otrzymuje obrażeń.</p><p><strong>Porażka</strong> Choć nie udaje ci się przewrócić celu, możesz natychmiast wykonać akcję @UUID[Compendium.pf2e.actionspf2e.Item.Tj055UcNm6UEgtCg]{Czołganie się}, oddalając się od niego.</p><p><strong>Krytyczna porażka</strong> Sztuczka obraca się przeciwko tobie i otrzymujesz @Damage[1d6[bludgeoning]] obrażeń od upadku. Nie możesz wykonać Wstawania do swojej następnej tury.</p>"
+        },
+        "Reckless Abandon": {
+            "name": "Szaleńcza Brawura",
+            "description": "<p>Adrenalina pozwala ci działać z nadnaturalną szybkością. Dopóki na ciebie działa, masz stan @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{Przyspieszony}. Dodatkową akcję możesz wykorzystać tylko do wykonania akcji z cechą ryzykowny.</p>"
+        },
+        "Relentless Counterstrike": {
+            "name": "Nieustępliwy Kontratak",
+            "description": "<p><strong>Wyzwalacz</strong> Masz premię okoliczności do KP za skorzystanie z Pancernej Osłony, wykonanie akcji @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Uniesienie Tarczy} lub przyjęcie pozycji obronnej z bronią z cechą parowanie. Chybia cię atak, który trafiłby bez tej premii.</p><hr /><p>Wykorzystujesz impet ataku, by rzucić się w wir walki. Używasz zdolności @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.O0SU1cAh8ijq7Z4J]{Na Polowaniu} jako akcji darmowej.</p>"
+        },
+        "Repelling Shield": {
+            "name": "Odpychająca Tarcza",
+            "description": "<p>Jako narzędzie pomocnicze zyskujesz odpychającą tarczę, czyli wybraną przez ciebie powszechną tarczę 0. poziomu. W ramach akcji @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.Wagb9XE34NpQQ8yy]{Wzmocnienie Arsenału} możesz wyznaczyć inną tarczę na odpychającą tarczę, przenosząc na nią specjalne modyfikacje. Dopóki masz uniesioną odpychającą tarczę, zyskujesz premię okoliczności +2 do rzutów obronnych na Refleks przeciwko efektom obszarowym wywołanym przez twoją zdobycz. Zyskujesz też atut ogólny @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Blok Tarczą}.</p><p><strong>Wzmocnienie</strong> Możesz wykonać Blok Tarczą za pomocą odpychającej tarczy w odpowiedzi na otrzymanie od ataku obrażeń fizycznych lub dowolnego rodzaju obrażeń przypisanego trofeum.</p>",
+            "rules": {
+                "0": {
+                    "label": "PFPT.Slayer.RepellingShield.ToggleLabel"
+                }
+            }
+        },
+        "Risky Overextension": {
+            "name": "Ryzykowne Wychylenie",
+            "description": "<p>Wkładasz całą siłę w drugi atak. Wykonaj Atak wręcz. Na potrzeby obliczania kary za wielokrotny atak liczy się on jako dwa ataki. Jeśli trafisz, uzyskujesz trafienie krytyczne. Jeśli już sam rzut da trafienie krytyczne, twoja broń lub atak bez broni zyskuje ponadto cechę mordercze k10 (zastępuje ona każdą dotychczasową cechę mordercze). Przy krytycznej porażce zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony 1}. Niezależnie od tego, czy trafisz, jesteś @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} do początku swojej następnej tury.</p>",
+            "rules": {
+                "0": {
+                    "label": "PFPT.Daredevil.RiskyOverextension.Label"
+                }
+            }
+        },
+        "Rushing Stride": {
+            "name": "Bieg Szturmowy",
+            "description": "<p><strong>Wymagania</strong> Nie działa na ciebie adrenalina.</p><hr /><p>Biegniesz prosto w niebezpieczeństwo, by poczuć przypływ adrenaliny. Wykonujesz Bieg. Jeśli na koniec ruchu co najmniej jeden wróg jest w twoim zasięgu wręcz, możesz wykonać przeciwko niemu Atak wręcz. W takim przypadku do początku twojej następnej tury jesteś @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} wobec wszystkich pozostałych wrogów poza tym, którego atakujesz.</p>"
+        },
+        "Salt Stone": {
+            "name": "Kamień Solny",
+            "description": "<p>Wyciągasz kamień solny, niewielką bryłkę wysuszonych magicznych związków, i pocierasz nim dzierżoną broń. Przez następną minutę broń może zadawać obrażenia bezcielesnym istotom, jakby widniała na niej @UUID[Compendium.pf2e.equipment-srd.Item.JQdwHECogcTzdd8R]{Runa Niematerialnego Dotyku}. Jeśli twoja zdobycz ma regenerację, broń również wyłącza tę regenerację, jakby zadawała obrażenia odpowiedniego rodzaju.</p>",
+            "selfEffect": "Efekt: Kamień Solny"
+        },
+        "Scrambling Retreat": {
+            "name": "Gorączkowy Odwrót",
+            "description": "<p><strong>Wyzwalacz</strong> Jesteś celem ataku wręcz.</p><p><strong>Wymagania</strong> Działa na ciebie adrenalina i nie jesteś przeciążony.</p><hr /><p>Zyskujesz premię okoliczności +2 do KP przeciwko temu atakowi. Po ataku możesz wykonać Bieg na odległość do połowy swojej Szybkości. Jeśli to zrobisz, napastnik może w ramach akcji darmowej wykonać Bieg za tobą, utrzymując cię w swoim zasięgu przez cały ruch, dopóki się nie zatrzymasz lub nie wykorzysta swojej pełnej Szybkości.</p>"
+        },
+        "Scrambling Roll": {
+            "name": "Pospieszny Przewrót",
+            "description": "<p>Szybkim nurkiem i przewrotem potrafisz uniknąć niebezpiecznych efektów. Oprócz zwykłego wyzwalacza możesz użyć zdolności @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.JsY7pHr0HDQt0yLX]{Gorączkowy Odwrót} przed wykonaniem rzutu obronnego na Refleks. Premia okoliczności stosuje się wtedy do twojego rzutu obronnego na Refleks przeciwko wyzwalającemu efektowi. Jeśli po rzucie wykonasz Bieg, a źródłem efektu jest istota, może ona w ramach akcji darmowej wykonać Bieg w twoją stronę na odległość nie większą niż pokonana przez ciebie.</p>",
+            "rules": {
+                "0": {
+                    "label": "PFPT.Daredevil.ScramblingRetreat.Label"
+                }
+            },
+            "prerequisites": [
+                {
+                    "value": "Gorączkowy Odwrót"
+                },
+                {
+                    "value": "ekspert w Akrobatyce"
+                }
+            ]
+        },
+        "Share Insight": {
+            "name": "Podzielenie się Wiedzą",
+            "description": "<p>Znasz swoją zdobycz na tyle dobrze, że z łatwością podpowiadasz sojusznikom, jak wykorzystać jej słabości. Każdego dnia w ramach akcji @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.Wagb9XE34NpQQ8yy]{Wzmocnienie Arsenału} wybierz jedną z poniższych korzyści. Możesz wybrać tylko korzyść związaną z posiadanym narzędziem charakterystycznym. Gdy używasz Podzielenia się Wiedzą, sojusznicy zyskują wybraną korzyść na 1 minutę.</p><p><strong>@UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.Nl1Aqj6JTdMv0qbB]{Ostrze Łaknące Krwi}</strong> Sojusznicy w odległości do 30 stóp od ciebie ignorują 3 punkty odporności twojej zdobyczy na dowolne zadawane przez nich obrażenia.</p><p><strong>@UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.iihaKfTGSfA3kExA]{Fiolki Chemika}</strong> Sojusznicy w odległości do 30 stóp od ciebie zyskują widzenie w słabym świetle lub widzenie w ciemności, jeśli już widzieli w słabym świetle. Mogą też wykrywać twoją zdobycz w promieniu 30 stóp za pomocą precyzyjnego zmysłu.</p><p><strong>@UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.6Tvz8UCMxDx0nxHa]{Poświęcony Rynsztunek}</strong> Sojusznicy w odległości do 30 stóp od ciebie zyskują premię statusu +1 do rzutów obronnych przeciwko twojej zdobyczy.</p><p><strong>@UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.e2yHoiqZP7PM22Cq]{Chroniona Kolczuga}</strong> Sojusznicy w odległości do 30 stóp od ciebie zyskują odporność 5 na obrażenia zadawane przez twoją zdobycz.</p><p>@UUID[Compendium.pf2e-playtest-data.rr-playtest-effects.Item.Xwo4jfTkwTLW2RHQ]{Efekt: Podzielenie się Wiedzą}</p>"
+        },
+        "Shattering Breakaway": {
+            "name": "Druzgocący Atak Rekwizytem",
+            "description": "<p>Gdy rozbijasz przedmiot na przeciwniku, odłamki grzęzną w jego skórze. Możesz wykorzystać @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.MW9pnWb4SPbdJIt0]{Atak Rekwizytem} jako aktywność za dwie akcje, by za pomocą Interakcji podnieść przedmiot, np. szklaną butelkę lub coś podobnego, i wykonać nim Atak wręcz. Jeśli trafisz i zadasz obrażenia, przedmiot roztrzaskuje się na ciele celu, zadając trwałe obrażenia od krwawienia równe dwukrotności liczby kości obrażeń. Dopóki cel otrzymuje trwałe obrażenia od krwawienia, ma też stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 2}. Jeśli podniesiony przedmiot jest magiczny, Atak działa jak zwykle i nie zadaje trwałych obrażeń.</p>",
+            "prerequisites": [
+                {
+                    "value": "Atak z Odskokiem"
+                }
+            ]
+        },
+        "Shifting Combination": {
+            "name": "Zmienna Kombinacja",
+            "description": "<p><strong>Wymagania</strong> Dzierżysz broń z cechą kombinacja, modularny lub dwuręczna.</p><hr /><p>W szybkiej sekwencji ruchów wykonujesz Atak wymaganą bronią, Interakcję w celu zmiany jej konfiguracji lub chwytu, po czym ponownie wykonujesz Atak przeciwko temu samemu celowi. Jeśli przy żadnym z Ataków broń nie jest w konfiguracji z cechą zwinny, drugi Atak otrzymuje karę –2. Oba Ataki wykorzystują twoją obecną karę za wielokrotny atak. Jeśli oba trafią, zsumuj obrażenia i zastosuj odporności i podatności tylko raz.</p>",
+            "rules": {
+                "0": {
+                    "label": "PFPT.Slayer.ShiftingCombination.ToggleLabel"
+                }
+            },
+            "prerequisites": [
+                {
+                    "value": "Zmienne Łowy"
+                }
+            ]
+        },
+        "Shifting Hunt": {
+            "name": "Zmienne Łowy",
+            "description": "<p>Zawsze jesteś w gotowości, by dostosować wyposażenie do potrzeb polowania. Wykonywana przez ciebie Interakcja w celu zmiany konfiguracji broni z cechą kombinacja lub modularny albo zmiany chwytu broni z cechą dwuręczna zyskuje cechę nieustępliwy.</p><hr /><p><strong>Specjalne</strong> Jeśli twoim narzędziem charakterystycznym jest @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.Nl1Aqj6JTdMv0qbB]{Ostrze Łaknące Krwi} z cechą kombinacja, modularny lub dwuręczna, dla każdej konfiguracji możesz dokonywać innych wyborów w ramach zdolności klasowych lub atutów pogromcy wymagających decyzji przy Wzmocnieniu Arsenału. Na przykład dla każdej konfiguracji broni możesz wybrać inny rodzaj obrażeń wynikający z początkowej korzyści Ostrza Łaknącego Krwi.</p>"
+        },
+        "Slayer's Tricks": {
+            "name": "Sztuczki Pogromcy",
+            "description": "<p>Znasz kilka prostych magicznych sztuczek, które w potrzebie uzupełniają działanie twoich narzędzi. Zyskujesz dwie powszechne sztuczki okultystyczne jako zaklęcia wrodzone. Przy rzucaniu tych i wszystkich innych zaklęć uzyskanych z atutów pogromcy korzystasz z modyfikatora Mądrości zamiast Charyzmy. Gdy rzucasz zaklęcie pochodzące z atutu pogromcy, akcja Rzucenie Zaklęcia zyskuje dla ciebie cechę nieustępliwy.</p><hr /><p><strong>Specjalne</strong> Jeśli twoim narzędziem charakterystycznym jest @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.6Tvz8UCMxDx0nxHa]{Poświęcony Rynsztunek}, w ramach tego i innych atutów pogromcy pozwalających wybierać zaklęcia wrodzone możesz wybrać zaklęcia boskie zamiast okultystycznych.</p>"
+        },
+        "Spectral Lenses": {
+            "name": "Widmowe Soczewki",
+            "description": "<p>Jako narzędzie pomocnicze zyskujesz widmowe soczewki, które przybierają formę specjalnie przygotowanych okularów albo gryzącej maści nakładanej na oczy. Możesz nałożyć lub zdjąć widmowe soczewki za pomocą pojedynczej akcji Interakcja. Dopóki je nosisz, korzystasz z efektów zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.jwK43yKsHTkJQvQ9].</p><p><strong>Wzmocnienie</strong> Gdy nosisz soczewki, zyskujesz też premię statusu +1 do testów Percepcji w ramach akcji [[/act seek options=spectral-lenses-seek]] lub @UUID[Compendium.pf2e.actionspf2e.Item.TiNDYUGlMmxzxBYU] dotyczących istot mających dowolną z cech trofeum. ST płaskiego testu, by obrać za cel istotę z taką cechą i stanem @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} lub @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty}, zmniejsza się dla ciebie o 2 (zwykle odpowiednio do 3 i 9).</p>"
+        },
+        "Spell Slates": {
+            "name": "Tabliczki Zaklęć",
+            "description": "<p>Rozwijasz swoje magiczne sztuczki dzięki zestawowi specjalnie przygotowanych amuletów lub run, który zyskujesz jako narzędzie pomocnicze. Zyskujesz po jednym powszechnym zaklęciu okultystycznym 1. i 2. rangi jako zaklęcia wrodzone. Każde możesz rzucić raz dziennie. Na 8. poziomie zyskujesz też powszechne zaklęcie okultystyczne 3. rangi jako zaklęcie wrodzone, które możesz rzucić raz dziennie.</p><p><strong>Wzmocnienie</strong> Zyskujesz dodatkowe powszechne zaklęcie wrodzone o randze nie wyższej od najwyższej rangi zaklęcia wrodzonego uzyskanego z atutów pogromcy. Możesz je rzucić raz dziennie. To dodatkowe zaklęcie musi należeć do tradycji trofeum. W ramach akcji @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.Wagb9XE34NpQQ8yy]{Wzmocnienie Arsenału} możesz je zamienić na inne zaklęcie spełniające te same warunki.</p>",
+            "prerequisites": [
+                {
+                    "value": "Sztuczki Pogromcy"
+                }
+            ]
+        },
+        "Spiked Surcoat": {
+            "name": "Opończa z Kolcami",
+            "description": "<p>Na pancerzu nosisz zestaw groźnych kolców, który zyskujesz jako narzędzie pomocnicze. Gdy masz na sobie opończę z kolcami, za każdym razem, gdy trafi cię Atak bez broni lub Atak bronią do walki wręcz bez cechy zasięg albo gdy zostaniesz @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}, napastnik otrzymuje liczbę @Damage[1[piercing]|options:spiked-surcoat]{obrażeń kłutych} równą 1 + wartość runy mocy twojego pancerza.</p><p><strong>Wzmocnienie</strong> Kolce zadają dodatkowo 1 punkt obrażeń jednego z rodzajów przypisanych trofeum.</p>",
+            "rules": {
+                "0": {
+                    "label": "PFPT.Slayer.SpikedSurcoat.Reinforced.ToggleLabel"
+                },
+                "2": {
+                    "label": "PFPT.Slayer.Reinforced.Label"
+                }
+            },
+            "prerequisites": [
+                {
+                    "value": "narzędzie charakterystyczne – chroniona kolczuga"
+                }
+            ]
+        },
+        "Storm of Debris": {
+            "name": "Burza Odłamków",
+            "description": "<p>W pośpiechu ciskasz rozmaitymi przedmiotami w grupę stojących blisko siebie wrogów. Możesz wykorzystać @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.MW9pnWb4SPbdJIt0]{Atak Rekwizytem} jako aktywność za trzy akcje, by wykonać Atak dystansowy przeciwko każdemu wrogowi na obszarze @Template[type:burst|distance:15] w odległości do 20 stóp, przed każdym atakiem wykonując Interakcję w celu podniesienia nowego przedmiotu. Na potrzeby kary za wielokrotny atak liczy się to jako trzy ataki, ale kara wzrasta dopiero po wykonaniu wszystkich ataków.</p>",
+            "prerequisites": [
+                {
+                    "value": "Atak z Odskokiem"
+                }
+            ]
+        },
+        "Stunt Driver": {
+            "name": "Kierowca Kaskader",
+            "description": "<p>Gdy przejmujesz stery pojazdu, czujesz przypływ adrenaliny. Brawurowa akcja wykonana podczas kierowania pojazdem zyskuje cechę ryzykowny. Zyskujesz premię okoliczności +2 do testu pilotażu w celu utrzymania kontroli nad pojazdem. Ponadto traktujesz wszystkie pojazdy jak rekwizyty niezależnie od ich rozmiaru. Możesz używać ich jako rekwizytów, gdy znajdujesz się na pokładzie, nawet w ruchu.</p>",
+            "prerequisites": [
+                {
+                    "value": "wyszkolenie w Wiedzy o Powożeniu, Pilotażu lub Żeglarstwie"
+                }
+            ]
+        },
+        "Sudden Pounce": {
+            "name": "Nagły Skok",
+            "description": "<p>Bez wahania wskakujesz w wir walki. Wykonaj akcję [[/act long-jump]]. Jeśli wylądujesz w zasięgu wręcz co najmniej jednego wroga, możesz wykonać przeciwko niemu Atak wręcz. Jeśli twój skok miał długość co najmniej 15 stóp, wróg jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} wobec tego Ataku.</p>"
+        },
+        "Terrifying Bloodlust": {
+            "name": "Przerażająca Żądza Krwi",
+            "description": "<p><strong>Częstotliwość</strong> raz na 10 minut</p><hr /><p>Sama siła twojej woli budzi grozę. Dajesz upust morderczym zamiarom, zmuszając każdego wroga w odległości do 60 stóp, który cię widzi, do wykonania rzutu obronnego @Check[will|against:slayer|options:area-effect,inflicts:sickened] przeciwko twojemu ST klasy.</p><hr /><p><strong>Krytyczny sukces</strong> Nie ma to wpływu na stworzenie.</p><p><strong>Sukces</strong> Stworzenie jest @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}.</p><p><strong>Porażka</strong> Stworzenie jest @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2}.</p><p><strong>Krytyczna porażka</strong> Stworzenie jest @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 3}.</p>"
+        },
+        "Topple the Dominoes": {
+            "name": "Efekt Domina",
+            "description": "<p>Mijając grupkę wrogów, próbujesz odepchnąć ich jednym szybkim ruchem. Wykonujesz Bieg. Wybierz maksymalnie trzech wrogów, którzy w dowolnym momencie po drodze znajdą się w twoim zasięgu. Dla każdego z osobna wybierz akcję [[/act shove]] albo [[/act trip]]. Wykonaj oddzielny test Atletyki przeciwko każdemu wrogowi. Każdy atak wlicza się do twojej kary za wielokrotny atak, ale zwiększasz ją dopiero po wykonaniu wszystkich prób.</p>",
+            "prerequisites": [
+                {
+                    "value": "mistrz w Atletyce"
+                }
+            ]
+        },
+        "Trip Up": {
+            "name": "Potknięcie",
+            "description": "<p>Po ataku wyprowadzasz zamaszysty cios w nogi celu. Wykonaj Atak wręcz. Jeśli trafisz i zadasz obrażenia, cel do początku twojej następnej tury zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} (przy trafieniu krytycznym @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2}).</p>"
+        },
+        "Tumbling Tricks": {
+            "name": "Akrobatyczne Sztuczki",
+            "description": "<p>Dzięki drobnym sztuczkom przemykasz przez pola wrogów. Twoje próby wykonania akcji [[/act tumble-through traits=risky]] zyskują cechę ryzykowny oraz poniższe efekty krytycznego sukcesu i krytycznej porażki (oprócz zwykłych efektów Przedzierania się).</p><hr /><p><strong>Krytyczny sukces</strong> Twój ruch nie wyzwala reakcji.</p><p><strong>Krytyczna porażka</strong> Jak przy porażce, a ponadto jesteś @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} do początku swojej następnej tury.</p>",
+            "prerequisites": [
+                {
+                    "value": "wytrenowany w Akrobatyce"
+                }
+            ]
+        },
+        "Ultimate Stunt Flexibility": {
+            "name": "Doskonała Wszechstronność Sztuczek",
+            "description": "<p>Doświadczenie pozwala ci dostosować strategię do każdej sytuacji. Gdy dzięki Wszechstronności Sztuczek zyskujesz atuty śmiałka, otrzymujesz trzy zamiast dwóch. Pierwszy nadal może mieć najwyżej 8. poziom, ale drugi może mieć do 14. poziomu, a trzeci do 18.</p><p>Pierwszy atut może posłużyć do spełnienia wymagań wstępnych drugiego lub trzeciego atutu, a drugi do spełnienia wymagań trzeciego. Pozostałe wymagania wstępne wszystkich trzech atutów musisz spełniać na zwykłych zasadach. Każdy z nich musi mieć cechę napieranie.</p><p>Możesz też dostosować się do wyzwań napotkanych podczas przygód, poświęcając 1 godzinę na trening. Możesz wtedy ponownie wybrać atuty z Wszechstronności Sztuczek, jak podczas codziennych przygotowań. Nie możesz zamienić już wykorzystanych zdolności o ograniczonej liczbie użyć, takich jak @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.UhvvPxTVhkHC0JSs]{Wzmocnienie Siebie}.</p>",
+            "prerequisites": [
+                {
+                    "value": "ulepszona wszechstronność sztuczek"
+                }
+            ]
+        },
+        "Unbound Hunt": {
+            "name": "Łowy bez Ograniczeń",
+            "description": "<p>Wykraczasz poza granice swojego szkolenia i możesz włączyć do łowów każdą technikę. Pierwsza akcja lub aktywność, którą wykonujesz w każdej swojej turze, zyskuje dla ciebie cechę nieustępliwy.</p>"
+        },
+        "Unerring Edge": {
+            "name": "Niezawodne Ostrze",
+            "description": "<p>Wykrywasz wroga po najlżejszym poruszeniu, dzięki czemu twoje ostrze trafia bezbłędnie. Gdy wykonujesz akcję @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.Tb9oo0tm4XjudslZ]{Wyćwiczony Atak}, ignorujesz u celu zarówno stan @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty}, jak i @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}, a premia okoliczności do twojego rzutu na atak wzrasta do +3.</p>",
+            "prerequisites": [
+                {
+                    "value": "narzędzie charakterystyczne – ostrze łaknące krwi"
+                }
+            ]
+        },
+        "Vicious Spike": {
+            "name": "Zajadły Kolec",
+            "description": "<p>Dzięki licznym błogosławieństwom twoje kolce łowieckie zawsze utaczają krwi. Gdy wykonujesz akcję @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.BR1P3Dy0gjsuKu7V]{Kolec Łowiecki}, Atak zyskuje poniższy efekt porażki.</p><p><strong>Porażka</strong> Zadajesz obrażenia jak przy trafieniu, przyjmując, że na każdej kości obrażeń wypadło 1. (Dotyczy to zarówno kości obrażeń broni, jak i wszystkich kości z run broni, zaklęć i zdolności specjalnych).</p>",
+            "rules": {
+                "0": {
+                    "text": "PFPT.Slayer.ViciousSpike.Note"
+                }
+            },
+            "prerequisites": [
+                {
+                    "value": "narzędzie charakterystyczne – poświęcony rynsztunek"
+                }
+            ]
+        },
+        "Vigorous Adrenaline": {
+            "name": "Ożywcza Adrenalina",
+            "description": "<p><strong>Wymagania</strong> Działa na ciebie adrenalina.</p><hr /><p>Przystajesz, by zaczerpnąć tchu i zebrać siły. Do początku swojej następnej tury zyskujesz tymczasowe Punkty Wytrzymałości w liczbie równej twojemu poziomowi powiększonemu o modyfikator Kondycji. Ponadto zmniejszasz o 1 wartość jednego ze swoich stanów spośród następujących – @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny}, @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony} lub @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości}. Następnie tracisz adrenalinę.</p>",
+            "selfEffect": "Efekt: Ożywcza Adrenalina"
+        },
+        "Wall Slam": {
+            "name": "Uderzenie o Ścianę",
+            "description": "<p><strong>Wymagania</strong> Po twoich przeciwnych stronach znajdują się co najmniej dwa rekwizyty.</p><hr /><p>Wspinasz się między dwoma rekwizytami, by zyskać przewagę wysokości nad wrogiem. Wykonaj w pionie akcję [[/act leap]]. Możesz zakończyć Skok na niezajętym polu oddalonym o maksymalnie 10 stóp od początkowej pozycji. Jeśli zakończysz ruch w zasięgu wręcz przynajmniej jednego wroga, możesz wykonać przeciwko niemu test Atletyki w ramach akcji [[/act trip options=wall-slam]] z premią okoliczności +2 do testu.</p>"
+        },
+        "Wall Sweep": {
+            "name": "Podcięcie przy Ścianie",
+            "description": "<p><strong>Wyzwalacz</strong> Miałbyś zostać przesunięty przez efekt przymusowego ruchu.</p><p><strong>Wymagania</strong> Działa na ciebie adrenalina i sąsiadujesz z co najmniej jednym rekwizytem.</p><hr /><p>Wykorzystujesz otoczenie, by nabrać rozpędu podczas wymuszonego ruchu. Możesz wydłużyć wymuszony ruch o maksymalnie 10 stóp. W takim przypadku to ty decydujesz, dokąd cię on zaprowadzi, zamiast źródła wymuszonego ruchu. Nie możesz jednak zakończyć go na swoim początkowym polu.</p>"
+        },
+        "Wall of Will": {
+            "name": "Ściana Woli",
+            "description": "<p>Gdy szykujesz się do obrony, twoja niezłomna wola sprawia, że trudno się do ciebie choćby zbliżyć. Dopóki korzystasz z Pancernej Osłony, przy pierwszej w każdej turze próbie wejścia na sąsiadujące z tobą pole w ramach akcji z cechą ruch twoja zdobycz musi najpierw wykonać rzut obronny @Check[will|against:slayer] przeciwko twojemu ST klasy. Przy porażce nie wchodzi na to pole, a akcja zostaje zakłócona.</p>",
+            "prerequisites": [
+                {
+                    "value": "narzędzie charakterystyczne – chroniona kolczuga"
+                }
+            ]
+        },
+        "Weapon Twist Stunt": {
+            "name": "Sztuczka – Wykręcenie Broni",
+            "description": "<p><strong>Wymagania</strong> Masz co najmniej jedną wolną rękę. Cel może być od ciebie większy najwyżej o jedną kategorię rozmiaru.</p><hr /><p>Próbujesz wykręcić broń przeciwnika obrotem ciała. Wykonaj test @Check[acrobatics|against:reflex] przeciwko ST Refleksu istoty w zasięgu. Jeśli w drugiej ręce dzierżysz broń z cechą rozbrojenie, zyskujesz premię okoliczności +1 do tego testu.</p><hr /><p><strong>Krytyczny sukces</strong> Wytrącasz przedmiot z ręki celu. Spada na ziemię na polu celu lub, jeśli z nim sąsiadujesz, na twoim polu, według twojego wyboru.</p><p><strong>Sukces</strong> Do końca swojej następnej tury cel otrzymuje karę okoliczności –2 do ataków tym przedmiotem.</p><p><strong>Porażka</strong> Do końca swojej następnej tury cel otrzymuje karę okoliczności –1 do ataków tym przedmiotem.</p><p>@UUID[Compendium.pf2e-playtest-data.rr-playtest-effects.Item.KPtuzICWfWFGRHIT]{Efekt: Sztuczka – Wykręcenie Broni}</p><p><strong>Krytyczna porażka</strong> Sztuczka obraca się przeciwko tobie. Cel może zmusić cię do upuszczenia jednego z dzierżonych przedmiotów (spada na ziemię na twoim polu) lub natychmiast wykonać przeciwko tobie Atak wręcz jako akcję darmową.</p>",
+            "rules": {
+                "0": {
+                    "label": "Sztuczka – Wykręcenie Broni (Rozbrojenie)"
+                }
+            }
+        },
+        "Wheeling Pull Stunt": {
+            "name": "Sztuczka – Przyciągnięcie z Obrotem",
+            "description": "<p><strong>Wymagania</strong> Cel może być od ciebie większy najwyżej o jedną kategorię rozmiaru.</p><hr /><p>Pociągasz za pancerz lub ubranie wroga, by zmienić jego położenie. Wykonaj test @Check[athletics|against:reflex] przeciwko ST Refleksu istoty w twoim zasięgu.</p><hr /><p><strong>Krytyczny sukces</strong> Cel jest @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} do końca twojej następnej tury, chyba że się poruszysz lub cel wykona Uwolnienie. Wykonujesz Krok, oddalając się od celu, i przesuwasz go o maksymalnie 10 stóp. Musi przez cały czas z tobą sąsiadować i pozostaje przez ciebie pochwycony.</p><p><strong>Sukces</strong> Jak przy krytycznym sukcesie, ale wykonując Krok, przesuwasz cel tylko o 5 stóp.</p><p><strong>Porażka</strong> Jeśli wcześniej cel był już przez ciebie pochwycony lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}, te stany się kończą. Możesz wykonać Krok, oddalając się od celu.</p><p><strong>Krytyczna porażka</strong> Sztuczka obraca się przeciwko tobie. Wyzwalasz reakcje jak przy opuszczeniu początkowego pola.</p>"
+        }
+    }
+}

@@ -1,5 +1,9 @@
 {
     "label": "Akcje",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value"
+    },
     "entries": {
         "Travel on mount": {
             "name": "Podróż na wierzchowcu",

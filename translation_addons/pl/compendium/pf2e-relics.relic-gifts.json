@@ -1,34 +1,43 @@
 {
     "label": "Relikty - Dary",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "selfEffect": "system.selfEffect.name",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        }
+    },
     "folders": {
-        "Grand Gifts": "Wielkie Dary",
-        "Major Gifts": "Potężniejsze Dary",
-        "Minor Gifts": "Pomniejsze Dary",
-        "Celestial": "Niebiański",
-        "Luck": "Szczęście",
-        "Plant": "Roślina",
-        "Dancing Shadow": "Tańczący Cień",
-        "Water": "Woda",
-        "Fire": "Ogień",
         "Air": "Powietrze",
-        "Death": "Śmierć",
-        "Life": "Życie",
-        "Mind": "Umysł",
-        "Shadow": "Runa Cienia",
-        "Dragon": "Smok",
-        "Encompassing Darkness": "Otaczająca Ciemność",
-        "Beast": "Bestia",
-        "Forge": "Kuźnia",
-        "Metal": "Metal",
-        "Emotion": "Emocje",
-        "Artistry": "Artystyczny",
-        "Fiends": "Czarty",
-        "Soul": "Dusza",
-        "Breath of Dragons": "Smocze Zionięcie",
-        "Earth": "Ziemny",
-        "Time": "Czas",
         "Apothecary's Garden": "Ogród Aptekarza",
-        "Intelligent Relic Gifts": "Inteligentny Relikt: Dary"
+        "Artistry": "Artystyczny",
+        "Beast": "Bestia",
+        "Celestial": "Niebiański",
+        "Dancing Shadow": "Tańczący Cień",
+        "Death": "Śmierć",
+        "Dragon": "Smok",
+        "Earth": "Ziemny",
+        "Emotion": "Emocje",
+        "Encompassing Darkness": "Otaczająca Ciemność",
+        "Fiends": "Czarty",
+        "Fire": "Ogień",
+        "Forge": "Kuźnia",
+        "Grand Gifts": "Wielkie Dary",
+        "Intelligent Relic Gifts": "Inteligentny Relikt: Dary",
+        "Life": "Życie",
+        "Luck": "Szczęście",
+        "Major Gifts": "Potężniejsze Dary",
+        "Metal": "Metal",
+        "Mind": "Umysł",
+        "Minor Gifts": "Pomniejsze Dary",
+        "Plant": "Roślina",
+        "Shadow": "Runa Cienia",
+        "Soul": "Dusza",
+        "Special (ADD FIRST)": "Specjalne (DODAJ NAJPIERW)",
+        "Time": "Czas",
+        "Water": "Woda"
     },
     "entries": {
         "Absorb Injury": {
@@ -49,7 +58,8 @@
         },
         "Angelic Vessel": {
             "name": "Anielskie Naczynie",
-            "description": "<p><strong>Aspekt</strong> niebiański</p>\n<p><strong>Częstotliwość</strong> raz na dzień</p>\n<div id=\"page\" class=\"page clearfix\">\n<div id=\"ctl00_RadDrawer1_Content\" class=\"k-drawer-content\">\n<div id=\"main-wrapper\" class=\"main-wrapper compressed\">\n<div id=\"main\" class=\"main\"><strong>Aktywacja</strong> <span class=\"action action-glyph\" title=\"Two Actions\" aria-label=\"Two Actions\">2</span> (koncentracja, manipulacja)<hr /><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Efekt</strong> Na twoje zaproszenie niebiańska istota nasyca twoje ciało boskością. Zyskujesz 50 dodatkowych Punktów Wytrzymałości, zwiększając zarówno swoje maksymalne, jak i aktualne Punkty Wytrzymałości, a także podatność 10 na nieświęte. Jeśli relikt posiada dar Sprawiedliwy Zew, aktywacja ta zapewnia również efekty tego daru, bez zużywania jego dziennego użycia. Możesz odrzucić ten efekt. Jeśli to zrobisz, możesz wyzwolić falę świętej mocy, powodując, że relikt rzuci 8. rangę @UUID[Compendium.pf2e.spells-srd.Item.sX2o0HH4RjJDAZ8C], z cechą świętości.</span></div>\n</div>\n</div>\n</div>\n<div id=\"footer\" class=\"footer\"></div>"
+            "description": "<p><strong>Aspekt</strong> niebiański</p>\n<p><strong>Częstotliwość</strong> raz na dzień</p>\n<div id=\"page\" class=\"page clearfix\">\n<div id=\"ctl00_RadDrawer1_Content\" class=\"k-drawer-content\">\n<div id=\"main-wrapper\" class=\"main-wrapper compressed\">\n<div id=\"main\" class=\"main\"><strong>Aktywacja</strong> <span class=\"action action-glyph\" title=\"Two Actions\" aria-label=\"Two Actions\">2</span> (koncentracja, manipulacja)<hr /><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Efekt</strong> Na twoje zaproszenie niebiańska istota nasyca twoje ciało boskością. Zyskujesz 50 dodatkowych Punktów Wytrzymałości, zwiększając zarówno swoje maksymalne, jak i aktualne Punkty Wytrzymałości, a także podatność 10 na nieświęte. Jeśli relikt posiada dar Sprawiedliwy Zew, aktywacja ta zapewnia również efekty tego daru, bez zużywania jego dziennego użycia. Możesz odrzucić ten efekt. Jeśli to zrobisz, możesz wyzwolić falę świętej mocy, powodując, że relikt rzuci 8. rangę @UUID[Compendium.pf2e.spells-srd.Item.sX2o0HH4RjJDAZ8C], z cechą świętości.</span></div>\n</div>\n</div>\n</div>\n<div id=\"footer\" class=\"footer\"></div>",
+            "selfEffect": "Efekt: Anielskie Naczynie"
         },
         "Apothecary's Garden": {
             "name": "Ogród Aptekarza",
@@ -86,7 +96,8 @@
         },
         "Beginner's Luck": {
             "name": "Szczęście Początkującego",
-            "description": "<p><strong>Aspekt</strong> szczęście</p><p><strong>Aktywacja</strong> <span class=\"action-glyph\">r</span> (koncentracja)</p><p><strong>Częstotliwość</strong> raz na dzień</p><p><strong>Wyzwalacz</strong> Próbujesz wykonać rzut k20, w którym nie jesteś wytrenowany</p><hr /><p><strong>Efekt</strong> Traktujesz swoją premię do biegłości jako równą połowie swojego poziomu lub, jeśli relikt ma 7. poziom lub wyższy, jako równą swojemu poziomowi. Następnie rzuć dwukrotnie, wybierając lepszy z dwóch wyników. Nie pozwala to na korzystanie z akcji wytrenowanych umiejętności.</p>"
+            "description": "<p><strong>Aspekt</strong> szczęście</p><p><strong>Aktywacja</strong> <span class=\"action-glyph\">r</span> (koncentracja)</p><p><strong>Częstotliwość</strong> raz na dzień</p><p><strong>Wyzwalacz</strong> Próbujesz wykonać rzut k20, w którym nie jesteś wytrenowany</p><hr /><p><strong>Efekt</strong> Traktujesz swoją premię do biegłości jako równą połowie swojego poziomu lub, jeśli relikt ma 7. poziom lub wyższy, jako równą swojemu poziomowi. Następnie rzuć dwukrotnie, wybierając lepszy z dwóch wyników. Nie pozwala to na korzystanie z akcji wytrenowanych umiejętności.</p>",
+            "selfEffect": "Efekt: Szczęście Początkującego"
         },
         "Bestow Life": {
             "name": "Obdaruj Życiem",
@@ -104,97 +115,9 @@
             "name": "Zbiornik bez Dna",
             "description": "<p><strong>Aspekt</strong> woda</p><p><strong>Aktywacja</strong> <span class=\"pf2-icon\">1</span> (manipulacja)</p><hr /><p><strong>Efekt</strong> Twój relikt może wchłaniać i uwalniać wodę, przechowując ją w niekończącym się zbiorniku. Dotykasz reliktem sąsiedniego zbiornika wodnego i wchłaniasz 1 galon wody do zbiornika lub uwalniasz 1 galon cieczy ze zbiornika. Możesz dodać kolejną akcję do aktywacji, aby wchłonąć wodę od dotkniętej istoty stworzonej w całości z wody, takiej jak żywiołak wody. Jeśli to zrobisz, otrzyma ona @Damage[(max(1,floor(@actor.level)))d6] obrażeń na poziom reliktu (rzut obronny @Check[type:fortitude|against:class-spell|basic:true]).</p><hr /><p><strong>Aktywacja</strong> <span class=\"pf2-icon\">R</span> (manipulacja)</p><p><strong>Częstotliwość</strong> Jesteś celem efektu kwasu lub wody</p><p><strong>Efekt</strong> Twój relikt próbuje przeciwdziałać efektowi, zużywając 1 galon zgromadzonego płynu. Według uznania MG, możesz użyć tej zdolności na efektach stworzonych z innych płynów, takich jak krew.</p>"
         },
-        "Breath of Dragons (Adamantine)": {
-            "name": "Zionięcie Smoka (Adamantyna)",
-            "description": "<p><strong>Aspekt</strong> smok</p><p><strong>Aktywacja—Lawinowe Zionięcie</strong> <span class=\"action-glyph\">2</span> (koncentracja); <strong>Efekt</strong> Wyrzucasz z siebie stożek głazów. Zadajesz obrażenia @Damage[(2*max(1,floor((@actor.level)/2)))d6[bludgeoning]] za każde 2 poziomy nasienia duszy wszystkim istotom w @Template[type:cone|distance:30], z rzutem obronnym @Check[type:reflex|against:class-spell|basic:true].</p>"
-        },
-        "Breath of Dragons (BASE)": {
-            "name": "Smocze Zionięcie (PODSTAWOWE)",
-            "description": "<p><strong>Aspekt</strong> smok</p><p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> polecenie, przewidywanie; <strong>Efekt</strong> Wydychasz stożek lub linię energii. Zadajesz [[/r 2d6[untyped]] obrażeń za każde 2 poziomy nasienia duszy wszystkim istotom w stożku o promieniu 30 stóp lub linii o promieniu 80 stóp, z rzutem obronnym @Check[type:reflex|against:class-spell|basic:true]. Kształt jest odpowiedni dla smoczego pochodzenia nasienia duszy, podobnie jak rodzaj obrażeń. Zdolność ta posiada cechę odpowiadającą typowi obrażeń.</p><p>@Template[type:cone|distance:30]</p><p>@Template[type:line|distance:80]</p><p>@Damage[(2*max(1,floor((@actor.level)/2)))d6[untyped]]{Zwiększone nieokreślone obrażenia}</p><p>@Check[type:reflex|against:class-spell|basic:true]</p><p><em><strong>Uwaga redaktora</strong></em> Ta wersja jest przeznaczona dla MG do tworzenia własnych zdolności Smoczych Zdolności dla dowolnych niestandardowych smoków lub zmian w istniejących smokach, które mogą stworzyć.</p>"
-        },
-        "Breath of Dragons (Black)": {
-            "name": "Smocze Zionięcie (Czarny)",
-            "description": "<p><strong>Aspekt</strong> smok</p><p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> polecenie, przewidywanie; <strong>Efekt</strong> Wydychasz linię energii. Zadajesz @Damage[(2*max(1,floor((@actor.level)/2)))d6[acid]] obrażeń za każde 2 poziomy nasienia duszy wszystkim istotom w @Template[type:line|distance:80], z rzutem obronnym @Check[type:reflex|against:class-spell|basic:true].</p>"
-        },
-        "Breath of Dragons (Blue)": {
-            "name": "Smocze Zionięcie (Niebieski)",
-            "description": "<p><strong>Aspekt</strong> smok</p><p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> polecenie, przewidywanie; <strong>Efekt</strong> Wydychasz linię energii. Zadajesz @Damage[(2*max(1,floor((@actor.level)/2)))d6[electricity]] obrażeń za każde 2 poziomy nasienia duszy wszystkim istotom w @Template[type:line|distance:80], z rzutem obronnym @Check[type:reflex|against:class-spell|basic:true].</p>"
-        },
-        "Breath of Dragons (Brass)": {
-            "name": "Smocze Zionięcie (Mosiężny)",
-            "description": "<p><strong>Aspekt</strong> smok</p><p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> polecenie, przewidywanie; <strong>Efekt</strong> Wydychasz linię energii. Zadajesz @Damage[(2*max(1,floor((@actor.level/2))))d6[fire]] obrażeń za każde 2 poziomy nasienia duszy wszystkim istotom w @Template[type:line|distance:80], z rzutem obronnym @Check[type:reflex|dc:resolve(@actor.system.attributes.classOrSpellDC.value)|basic:true].</p>"
-        },
-        "Breath of Dragons (Brine)": {
-            "name": "Smocze Zionięcie (Słonowodny)",
-            "description": "<p><strong>Aspekt</strong> smok</p><p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> polecenie, przewidywanie; <strong>Efekt</strong> Wydychasz linię energii. Zadajesz @Damage[(2*max(1,floor((@actor.level)/2)))d6[acid]] obrażeń za każde 2 poziomy nasienia duszy wszystkim istotom w @Template[type:line|distance:80], z rzutem obronnym @Check[type:reflex|against:class-spell|basic:true].</p>"
-        },
-        "Breath of Dragons (Bronze)": {
-            "name": "Smocze Zionięcie (Brązowy)",
-            "description": "<p><strong>Aspekt</strong> smok</p><p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> polecenie, przewidywanie; <strong>Efekt</strong> Wydychasz linię energii. Zadajesz @Damage[(2*max(1,floor((@actor.level)/2)))d6[electricity]] obrażeń za każde 2 poziomy nasienia duszy wszystkim istotom w @Template[type:line|distance:80], z rzutem obronnym @Check[type:reflex|against:class-spell|basic:true].</p>"
-        },
-        "Breath of Dragons (Cloud)": {
-            "name": "Smocze Zionięcie (Chmurowy)",
-            "description": "<p><strong>Aspekt</strong> smok</p><p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> polecenie, przewidywanie; <strong>Efekt</strong> Wydychasz stożek energii. Zadajesz @Damage[(2*max(1,floor((@actor.level)/2)))d6[electricity]] obrażeń za każde 2 poziomy nasienia duszy wszystkim istotom w @Template[type:cone|distance:30], z rzutem obronnym @Check[type:reflex|against:class-spell|basic:true].</p>"
-        },
-        "Breath of Dragons (Conspirator)": {
-            "name": "Smocze Zionięcie (Spiskujący)",
-            "description": "<p><strong>Aspekt</strong> smok</p><p><strong>Aktywacja—Zionięcie Dymem</strong> <span class=\"action-glyph\">2</span> (koncentracja); <strong>Efekt</strong> Wydychasz stożek szkodliwego dymu. Zadajesz @Damage[(2*max(1,floor((@actor.level)/2)))d6[poison]] obrażeń za każde 2 poziomy nasienia duszy wszystkim istotom w @Template[type:cone|distance:30], z rzutem obronnym @Check[type:reflex|against:class-spell|basic:true].</p>"
-        },
-        "Breath of Dragons (Copper)": {
-            "name": "Smocze Zionięcie (Miedziany)",
-            "description": "<p><strong>Aspekt</strong> smok</p><p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> polecenie, przewidywanie; <strong>Efekt</strong> Wydychasz linię energii. Zadajesz @Damage[(2*max(1,floor((@actor.level)/2)))d6[acid]] obrażeń za każde 2 poziomy nasienia duszy wszystkim istotom w @Template[type:line|distance:80], z rzutem obronnym @Check[type:reflex|against:class-spell|basic:true].</p>"
-        },
-        "Breath of Dragons (Diabolic)": {
-            "name": "Smocze Zionięcie (Diaboliczny)",
-            "description": "<p><strong>Aspekt</strong> smok</p><p><strong>Aktywacja—Piekielne Zionięcie</strong> <span class=\"action-glyph\">2</span> (koncentracja); <strong>Efekt</strong> Wydychasz stożek nieświętego ognia. Zadajesz @Damage[(2*max(1,floor((@actor.level)/2)))d6[fire,unholy]] obrażeń za każde 2 poziomy nasienia duszy wszystkim istotom w @Template[type:cone|distance:30], z rzutem obronnym @Check[type:reflex|against:class-spell|basic:true].</p>"
-        },
-        "Breath of Dragons (Empyreal)": {
-            "name": "Smocze Zionięcie (Empirejski)",
-            "description": "<p><strong>Aspekt</strong> smok</p><p><strong>Aktywacja—Duchowe Zionięcie</strong> <span class=\"action-glyph\">2</span> (koncentracja); <strong>Efekt</strong> Wydychasz stożek świętego ognia. Zadajesz @Damage[(2*max(1,floor((@actor.level)/2)))d6[spirit,holy]] obrażeń za każde 2 poziomy nasienia duszy wszystkim istotom w @Template[type:cone|distance:30], z rzutem obronnym @Check[type:reflex|against:class-spell|basic:true].</p>"
-        },
-        "Breath of Dragons (Fortune)": {
-            "name": "Smocze Zionięcie (Pazerny)",
-            "description": "<p><strong>Aspekt</strong> smok</p><p><strong>Aktywacja—Zakłócające Zionięcie</strong> <span class=\"action-glyph\">2</span> (koncentracja); <strong>Efekt</strong> Wydychasz stożek energii niszczącej magię. Zadajesz @Damage[(2*max(1,floor((@actor.level)/2)))d6[force]] obrażeń za każde 2 poziomy nasienia duszy wszystkim istotom w @Template[type:cone|distance:30], z rzutem obronnym @Check[type:reflex|against:class-spell|basic:true].</p>"
-        },
-        "Breath of Dragons (Gold)": {
-            "name": "Smocze Zionięcie (Złoty)",
-            "description": "<p><strong>Aspekt</strong> smok</p><p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> polecenie, przewidywanie; <strong>Efekt</strong> Wydychasz stożek energii. Zadajesz @Damage[(2*max(1,floor((@actor.level)/2)))d6[fire]] obrażeń za każde 2 poziomy nasienia duszy wszystkim istotom w @Template[type:cone|distance:30], z rzutem obronnym @Check[type:reflex|against:class-spell|basic:true].</p>"
-        },
-        "Breath of Dragons (Green)": {
-            "name": "Smocze Zionięcie (Zielony)",
-            "description": "<p><strong>Aspekt</strong> smok</p><p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> polecenie, przewidywanie; <strong>Efekt</strong> Wydychasz stożek energii. Zadajesz @Damage[(2*max(1,floor((@actor.level)/2)))d6[poison]] obrażeń za każde 2 poziomy nasienia duszy wszystkim istotom w @Template[type:cone|distance:30], z rzutem obronnym @Check[type:reflex|against:class-spell|basic:true].</p>"
-        },
-        "Breath of Dragons (Horned)": {
-            "name": "Smocze Zionięcie (Rogaty)",
-            "description": "<p><strong>Aspekt</strong> smok</p><p><strong>Aktywacja—Trujące Zionięcie</strong> <span class=\"action-glyph\">2</span> (koncentracja); <strong>Efekt</strong> Wydychasz stożek energii. Zadajesz @Damage[(2*max(1,floor((@actor.level)/2)))d6[poison]] obrażeń za każde 2 poziomy nasienia duszy wszystkim istotom w @Template[type:cone|distance:30], z rzutem obronnym @Check[type:reflex|against:class-spell|basic:true].</p>"
-        },
-        "Breath of Dragons (Mirage)": {
-            "name": "Smocze Zionięcie (Mirażowy)",
-            "description": "<p><strong>Aspekt</strong> smok</p><p><strong>Aktywacja—Halucynacyjne Zionięcie</strong> <span class=\"action-glyph\">2</span> (koncentracja); <strong>Efekt</strong> Wydychasz stożkową chmurę, która atakuje zmysły. Zadajesz @Damage[(2*max(1,floor((@actor.level)/2)))d6[mental]] obrażeń za każde 2 poziomy nasienia duszy wszystkim istotom w @Template[type:cone|distance:30], z rzutem obronnym @Check[type:reflex|against:class-spell|basic:true].</p>"
-        },
-        "Breath of Dragons (Omen)": {
-            "name": "Smocze Zionięcie (Wróżebny)",
-            "description": "<p><strong>Aspekt</strong> smok</p><p><strong>Aktywacja—Oddech Przeznaczenia</strong> <span class=\"action-glyph\">2</span> (koncentracja); <strong>Efekt</strong> Wydychasz stożkową chmurę, która atakuje zmysły. Zadajesz @Damage[(2*max(1,floor((@actor.level)/2)))d6[mental]] obrażeń za każde 2 poziomy nasienia duszy wszystkim istotom w @Template[type:cone|distance:30], z rzutem obronnym @Check[type:reflex|against:class-spell|basic:true].</p>"
-        },
-        "Breath of Dragons (Red)": {
-            "name": "Smocze Zionięcie (Czerwony)",
-            "description": "<p><strong>Aspekt</strong> smok</p><p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> polecenie, przewidywanie; <strong>Efekt</strong> Wydychasz stożek energii. Zadajesz @Damage[(2*max(1,floor((@actor.level)/2)))d6[fire]] obrażeń za każde 2 poziomy nasienia duszy wszystkim istotom w @Template[type:cone|distance:30], z rzutem obronnym @Check[type:reflex|against:class-spell|basic:true].</p>"
-        },
-        "Breath of Dragons (Silver)": {
-            "name": "Smocze Zionięcie (Srebrny)",
-            "description": "<p><strong>Aspekt</strong> smok</p><p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> polecenie, przewidywanie; <strong>Efekt</strong> Wydychasz stożek energii. Zadajesz @Damage[(2*max(1,floor((@actor.level)/2)))d6[cold]] obrażeń za każde 2 poziomy nasienia duszy wszystkim istotom w @Template[type:cone|distance:30], z rzutem obronnym @Check[type:reflex|against:class-spell|basic:true].</p>"
-        },
-        "Breath of Dragons (Sovereign)": {
-            "name": "Smocze Zionięcie (Królewski)",
-            "description": "<p><strong>Aspekt</strong> smok</p><p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> polecenie, przewidywanie; <strong>Efekt</strong> Wydychasz stożek energii. Zadajesz @Damage[(2*max(1,floor((@actor.level)/2)))d6[mental]] obrażeń za każde 2 poziomy nasienia duszy wszystkim istotom w @Template[type:cone|distance:30], z rzutem obronnym @Check[type:reflex|against:class-spell|basic:true].</p>"
-        },
-        "Breath of Dragons (Umbral)": {
-            "name": "Smocze Zionięcie (Cienisty)",
-            "description": "<p><strong>Aspekt</strong> smok</p><p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> polecenie, przewidywanie; <strong>Efekt</strong> Wydychasz stożek energii. Zadajesz @Damage[(2*max(1,floor((@actor.level)/2)))d6[void]] obrażeń za każde 2 poziomy nasienia duszy wszystkim istotom w @Template[type:cone|distance:30], z rzutem obronnym @Check[type:reflex|against:class-spell|basic:true].</p>"
-        },
-        "Breath of Dragons (White)": {
-            "name": "Smocze Zionięcie (Biały)",
-            "description": "<p><strong>Aspekt</strong> smok</p><p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> polecenie, przewidywanie; <strong>Efekt</strong> Wydychasz stożek energii. Zadajesz @Damage[(2*max(1,floor((@actor.level)/2)))d6[cold]] obrażeń za każde 2 poziomy nasienia duszy wszystkim istotom w @Template[type:cone|distance:30], z rzutem obronnym @Check[type:reflex|against:class-spell|basic:true].</p><p></p>"
+        "Breath of Dragons": {
+            "name": "Smocze Zionięcie",
+            "description": "<p><strong>Aspekt</strong> smok</p><p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> komenda, wyobrażenie, <strong>Efekt</strong> Zioniesz energią w kształcie stożka lub linii. Za każde 2 poziomy nasiona duszy zadajesz @Damage[(2*max(1,floor((@actor.level)/2)))d6[untyped]] obrażeń wszystkim istotom w 30-stopowym stożku lub na 80-stopowej linii (rzut obronny @Check[type:reflex|against:class-spell|basic:true]). Zarówno kształt obszaru, jak i rodzaj obrażeń odpowiadają smoczemu pochodzeniu nasiona duszy. Zdolność ma cechę odpowiadającą rodzajowi obrażeń.</p><p>@Template[type:cone|distance:30]</p><p>@Template[type:line|distance:80]</p>"
         },
         "Call of the Wild": {
             "name": "Zew Natury",
@@ -222,7 +145,8 @@
         },
         "Dancing Shadow": {
             "name": "Tańczący Cień",
-            "description": "<p><strong>Aspekt</strong> cień</p><p><strong>Wymagania wstępne</strong> Relikt jest bronią.</p><p><strong>Aktywacja</strong> <span class=\"pf2-icon\">2</span> (koncentracja, manipulacja)</p><p><strong>Częstotliwość</strong> raz na godzinę</p><hr /><p><strong>Efekt</strong> Cień reliktu odłącza się od reliktu i tańczy w powietrzu, atakując wroga. Kiedy aktywujesz relikt, wskaż cel. Cień reliktu leci na odległość do 60 stóp, aż znajdzie się w pobliżu wroga, a następnie wykonuje Atak, zadając @Damage[5d8[untyped]] obrażeń w przypadku powodzenia lub podwójne obrażenia w przypadku powodzenia krytycznego; typ obrażeń jest dowolny z typów normalnie zadawanych przez relikt. Cień używa twojej premii do ataku z reliktem, a także używa i przyczynia się do twojej kary za wielokrotny atak. Podczas trwania tej aktywacji możesz użyć pojedynczej akcji, która ma cechy ataku i koncentracji, aby mentalnie skierować cień do wykonania kolejnego Ataku przeciwko temu samemu celowi. Cień utrzymuje się do momentu, w którym liczba Punktów Wytrzymałości celu spadnie do 0, cel przemieści się na odległość większą niż 400 stóp od ciebie lub cel przemieści się do obszaru, na który nie można rzucić cienia, takiego jak obszar całkowitej ciemności, w zależności od tego, co nastąpi wcześniej.</p><p>Cień nie zajmuje miejsca, nie daje możliwości flankowania ani nie posiada żadnych innych atrybutów, które posiada istota i automatycznie podąża za wybranym przeciwnikiem. Cień nie może wykonywać ataków innych niż Atak, a atuty i zaklęcia wpływające na broń nie mają do niego zastosowania.</p><hr /><p><strong>Uwaga autora</strong> Efekt zapewnia wsparcie dla każdego rodzaju obrażeń (z wyjątkiem nieokreślonych), aby umożliwić użycie broni własnej produkcji oraz różne interpretacje znaczenia wyrażenia „obrażenia normalnie zadawane przez broń”. Jednak w przypadku większości broni najprawdopodobniej będziesz ograniczony do obrażeń obuchowych, kłutych lub ciętych.</p>"
+            "description": "<p><strong>Aspekt</strong> cień</p><p><strong>Wymagania wstępne</strong> Relikt jest bronią.</p><p><strong>Aktywacja</strong> <span class=\"pf2-icon\">2</span> (koncentracja, manipulacja)</p><p><strong>Częstotliwość</strong> raz na godzinę</p><hr /><p><strong>Efekt</strong> Cień reliktu odłącza się od reliktu i tańczy w powietrzu, atakując wroga. Kiedy aktywujesz relikt, wskaż cel. Cień reliktu leci na odległość do 60 stóp, aż znajdzie się w pobliżu wroga, a następnie wykonuje Atak, zadając @Damage[5d8[untyped]] obrażeń w przypadku powodzenia lub podwójne obrażenia w przypadku powodzenia krytycznego; typ obrażeń jest dowolny z typów normalnie zadawanych przez relikt. Cień używa twojej premii do ataku z reliktem, a także używa i przyczynia się do twojej kary za wielokrotny atak. Podczas trwania tej aktywacji możesz użyć pojedynczej akcji, która ma cechy ataku i koncentracji, aby mentalnie skierować cień do wykonania kolejnego Ataku przeciwko temu samemu celowi. Cień utrzymuje się do momentu, w którym liczba Punktów Wytrzymałości celu spadnie do 0, cel przemieści się na odległość większą niż 400 stóp od ciebie lub cel przemieści się do obszaru, na który nie można rzucić cienia, takiego jak obszar całkowitej ciemności, w zależności od tego, co nastąpi wcześniej.</p><p>Cień nie zajmuje miejsca, nie daje możliwości flankowania ani nie posiada żadnych innych atrybutów, które posiada istota i automatycznie podąża za wybranym przeciwnikiem. Cień nie może wykonywać ataków innych niż Atak, a atuty i zaklęcia wpływające na broń nie mają do niego zastosowania.</p><hr /><p><strong>Uwaga autora</strong> Efekt zapewnia wsparcie dla każdego rodzaju obrażeń (z wyjątkiem nieokreślonych), aby umożliwić użycie broni własnej produkcji oraz różne interpretacje znaczenia wyrażenia „obrażenia normalnie zadawane przez broń”. Jednak w przypadku większości broni najprawdopodobniej będziesz ograniczony do obrażeń obuchowych, kłutych lub ciętych.</p>",
+            "selfEffect": "Efekt: Tańczący Cień"
         },
         "Dancing Shadow Strike": {
             "name": "Atak Tańczącego Cienia",
@@ -230,11 +154,11 @@
         },
         "Dark Roads": {
             "name": "Mroczne Drogi",
-            "description": "<p><strong>Aspekt</strong> Cień</p><p><strong>Aktywacja</strong> <span class=\"pf2-icon\">2</span> (koncentracja)</p><hr /><p><strong>Efekt</strong> Twój relikt tworzy ścieżkę od twojego cienia do pobliskiego, teleportując ciebie i wszystkie przedmioty, które nosisz lub trzymasz, z bieżącej przestrzeni do niezajętej przestrzeni w promieniu 30 stóp, którą możesz zobaczyć. Nie możesz ponownie użyć daru mrocznych dróg przez [[/r 1d4 #Recharge dar mrocznych dróg]]{1k4 rundy}.</p><p>Jeśli miejsce docelowe nie znajduje się w obszarze jasnego światła, zasięg wynosi 60 stóp. Jeśli przyniesiesz ze sobą inną istotę - nawet jeśli przenosisz ją w pozawymiarowym pojemniku - dar nie powiedzie się.</p>"
+            "description": "<p><strong>Aspekt</strong> cień</p><p><strong>Aktywacja</strong> <span class=\"pf2-icon\">2</span> (koncentracja)</p><hr /><p><strong>Efekt</strong> Relikt tworzy przejście między twoim cieniem a innym pobliskim cieniem. Teleportuje cię wraz ze wszystkimi przedmiotami, które nosisz lub trzymasz, z obecnego pola na widoczne dla ciebie niezajęte pole w odległości do 30 stóp. Przez [[/r 1d4 #Recharge the dark roads gift]]{1k4 rundy} nie możesz ponownie skorzystać z daru Mrocznych Dróg.</p><p>Jeśli miejsce docelowe znajduje się poza obszarem jasnego światła, zasięg wynosi zamiast tego 60 stóp.</p>"
         },
         "Deadly Spark": {
             "name": "Zabójcza Iskra",
-            "description": "<p><strong>Aspekt</strong> powietrze</p><p><strong>Aktywacja</strong> <span class=\"action-glyph\">2 </span>(koncentracja, manipulacja)</p><hr /><p><strong>Efekt</strong> Iskra wystrzeliwuje z reliktu w kierunku istoty w promieniu 20 stóp. Iskra zadaje obrażenia @Damage[1d12[electricity]] (rzut obronny @Check[type:reflex|against:class-spell|basic:true]). Obrażenia wzrastają o 1k12 na 6. poziomie, a następnie o kolejne 1k12 co 4 poziomy.</p><p>@Damage[(1+max(0,floor((@actor.level -2)/4)))d12[electricity]]{Poziom obrażeń od elektryczności}</p>"
+            "description": "<p><strong>Aspekt</strong> powietrze</p><p><strong>Aktywacja</strong> <span class=\"action-glyph\">2 </span>(koncentracja, manipulacja)</p><hr /><p><strong>Efekt</strong> Z reliktu przeskakuje iskra ku istocie w odległości do 20 stóp. Iskra zadaje @Damage[(1+max(0,floor((@actor.level -2)/4)))d12[electricity]|damaging-effect] obrażeń (rzut obronny @Check[type:reflex|against:class-spell|basic:true]). Na 6. poziomie obrażenia wzrastają o 1k12, a następnie o kolejne 1k12 co 4 poziomy.</p>"
         },
         "Death Gaze": {
             "name": "Spojrzenie Śmierci",
@@ -258,38 +182,12 @@
         },
         "Draconic Resistance": {
             "name": "Smocza Odporność",
-            "description": "<p><strong>Aspekt</strong> smok</p><p>Wyrastają ci łuski chroniące przed atakami smoków. Zyskujesz premię statusu +1 do KP przeciwko atakom smoków oraz odporność na typ energii odpowiadający smoczemu pochodzeniu nasienia duszy (np. odporność na ogień od czerwonego smoka) równą połowie poziomu reliktu (minimalna odporność 1).</p>",
-            "rules": {
-                "2": {
-                    "choices": {
-                        "0": {
-                            "label": "Kwas"
-                        },
-                        "1": {
-                            "label": "Zimno"
-                        },
-                        "2": {
-                            "label": "Elektryczność"
-                        },
-                        "3": {
-                            "label": "Ogień"
-                        },
-                        "4": {
-                            "label": "Mentalny"
-                        },
-                        "5": {
-                            "label": "Trucizna"
-                        },
-                        "6": {
-                            "label": "Pustka"
-                        }
-                    }
-                }
-            }
+            "description": "<p><strong>Aspekt</strong> smok</p><p>Wyrastają ci łuski chroniące przed atakami smoków. Zyskujesz premię statusu +1 do KP przeciwko atakom smoków oraz odporność na typ energii odpowiadający smoczemu pochodzeniu nasienia duszy (np. odporność na ogień od czerwonego smoka) równą połowie poziomu reliktu (minimalna odporność 1).</p>"
         },
         "Dragon Strike": {
             "name": "Atak Smoka",
-            "description": "<p><strong>Aspekt </strong>smok</p><p><strong>Aktywacja</strong> <span class=\"action-glyph\">1</span> (polecenie, przewidywanie)</p><hr /><p><strong>Efekt</strong> Wokół twoich dłoni tworzą się widmowe postacie smoczych szponów, które unoszą się w powietrzu podczas ataku. Przez 1 minutę, gdy wykonasz udany atak w walce wręcz bez broni, zadajesz dodatkowe 1k6 obrażeń kłutych. Na 11. poziomie możesz używać tej umiejętności raz na 10 minut zamiast raz na godzinę.</p><hr /><p>@UUID[Compendium.pf2e-relics.relic-effects.Item.3jptXZxp07IJejPX]{Czas odnowienia: Atak Smoka}</p>"
+            "description": "<p><strong>Aspekt </strong>smok</p><p><strong>Aktywacja</strong> <span class=\"action-glyph\">1</span> (polecenie, przewidywanie)</p><hr /><p><strong>Efekt</strong> Wokół twoich dłoni tworzą się widmowe postacie smoczych szponów, które unoszą się w powietrzu podczas ataku. Przez 1 minutę, gdy wykonasz udany atak w walce wręcz bez broni, zadajesz dodatkowe 1k6 obrażeń kłutych. Na 11. poziomie możesz używać tej umiejętności raz na 10 minut zamiast raz na godzinę.</p><hr /><p>@UUID[Compendium.pf2e-relics.relic-effects.Item.3jptXZxp07IJejPX]{Czas odnowienia: Atak Smoka}</p>",
+            "selfEffect": "Efekt: Atak Smoka"
         },
         "Ease Burden": {
             "name": "Zmniejszenie Brzemienia",
@@ -301,11 +199,8 @@
         },
         "Emotion Surge": {
             "name": "Fala Emocji",
-            "description": "<p><strong>Aspekt</strong> emocje</p><p><strong>Częstotliwość </strong>raz na godzinę</p><p><strong>Aktywacja</strong> <span class=\"action-glyph\">1 </span>(koncentracja)</p><hr /><p><strong>Efekt</strong> Z reliktu emanuje przypływ emocji, który zapewnia premię statusu +1 do testów umiejętności określonych przez emocje reliktu. Premia ta utrzymuje się przez 1 minutę.</p><p><strong>Gniew</strong> Testy Atletyki<br /><strong>Podziw</strong> Testy Występów<br /><strong>Dedykacja</strong> Testy na Przywołanie Wiedzy<br /><strong>Strach</strong> Testy na Ukrycie<br /><strong>Nienawiść</strong> Testy Zastraszania<br /><strong>Radość </strong>Testy Dyplomacji<br /><strong>Miłość </strong>Testy Medycyny<br /><strong>Nędza </strong>Testy Przetrwania<br /><strong>Duma</strong> Testy Społeczeństwa<br /><strong>Skrucha</strong> Testy Oszustwa</p><p><em><strong>Uwaga redaktora </strong>Wybierasz jedną emocję dla swojego Reliktu. Wskazówką może być napisanie w nawiasie, którą emocję wybrałeś dla swojego Reliktu w nazwie tej zdolności i usunięcie wszystkich nieistotnych emocji z powyższej listy. Dla ułatwienia efekt posiada przełącznik.</em></p>"
-        },
-        "Encompassing Darkness": {
-            "name": "Otaczająca Ciemność",
-            "description": "<p><strong>Aspekt</strong> Cień</p><hr /><p>Cienie u twoich stóp mogą przechowywać przedmioty. Możesz wchodzić w interakcje ze swoim cieniem, aby przechowywać lub usuwać przedmioty, tak jak w przypadku zwykłego pojemnika. Twój cień może pomieścić przedmioty o łącznej Masie 3, które nie wliczają się do przenoszonych przez ciebie Masy przedmiotów. Na 6. poziomie, a następnie co 4 poziomy, możesz przechowywać w swoim cieniu 1 dodatkową masę przedmiotów. Podczas gdy przedmioty znajdują się w twoim cieniu i mogą zostać normalnie wykryte, zyskujesz premię okolicznosciową +4 do <span data-pf2-action=\"concealAnObject\" data-pf2-glyph=\"A\">Ukrycia</span> aby uzyć @UUID[Compendium.pf2e.actionspf2e.Item.qVNVSmsgpKFGk9hV] chyba że ktoś wie, jak sprawdzić cień w poszukiwaniu przedmiotów.</p><hr /><p>@UUID[Compendium.pf2e-relics.relic-gifts.Item.IMJ5ikDYuAj1eQdo]</p>"
+            "description": "<p><strong>Aspekt</strong> emocje</p><p><strong>Częstotliwość </strong>raz na godzinę</p><p><strong>Aktywacja </strong><span class=\"action-glyph\">1 </span>(koncentracja)</p><hr><p><strong>Efekt</strong> Z reliktu emanuje fala emocji, zapewniająca premię statusu +1 do testów umiejętności zależnych od emocji reliktu. Premia trwa 1 minutę.</p><p><strong>Gniew</strong> testy Atletyki<br><strong>Podziw</strong> testy Występów<br><strong>Oddanie</strong> testy Przywołania Wiedzy<br><strong>Strach</strong> testy Ukrycia<br><strong>Nienawiść</strong> testy Zastraszania<br><strong>Radość </strong>testy Dyplomacji<br><strong>Miłość </strong>testy Medycyny<br><strong>Niedola </strong>testy Przetrwania<br><strong>Duma</strong> testy Społeczeństwa<br><strong>Wyrzuty sumienia</strong> testy Oszustwa</p>",
+            "selfEffect": "Efekt: Przypływ Emocji"
         },
         "Enhancing Circuitry": {
             "name": "Obwody Wzmacniające",
@@ -333,7 +228,8 @@
         },
         "Feral Claws": {
             "name": "Zdziczałe Pazury",
-            "description": "<p><strong>Aspekt</strong> bestia</p>\n<p><strong>Wymagania wstępne</strong> Relikt jest zużytym przedmiotem</p>\n<p><strong>Aktywacja</strong> <span class=\"action-glyph\">1</span> (koncentracja)</p>\n<hr />\n<p><strong>Efekt</strong> Twoje dłonie przekształcają się w parę szponów. Dają ci one atak bez broni pazurami, który zadaje 1k6 obrażeń kłutych i posiada cechy zwinności i finezyjny. Efekt ten trwa do momentu jego anulowania.</p>"
+            "description": "<p><strong>Aspekt</strong> bestia</p>\n<p><strong>Wymagania wstępne</strong> Relikt jest zużytym przedmiotem</p>\n<p><strong>Aktywacja</strong> <span class=\"action-glyph\">1</span> (koncentracja)</p>\n<hr />\n<p><strong>Efekt</strong> Twoje dłonie przekształcają się w parę szponów. Dają ci one atak bez broni pazurami, który zadaje 1k6 obrażeń kłutych i posiada cechy zwinności i finezyjny. Efekt ten trwa do momentu jego anulowania.</p>",
+            "selfEffect": "Efekt: Zdziczały Pazury"
         },
         "Fervent Spell": {
             "name": "Żarliwe Zaklęcie",
@@ -341,7 +237,8 @@
         },
         "Fervor": {
             "name": "Zapał",
-            "description": "<p><strong>Aspekt</strong> emocje</p><p><strong>Aktywacja</strong> <span class=\"action action-glyph\" title=\"Single Action\" aria-label=\"Single Action\">1</span> (koncentracja)</p><hr /><p><strong>Efekt</strong> Zyskujesz korzyści emocjonalnego zapału związane ze stanem emocjonalnym reliktu na następne 3 rundy, ale ignorujesz zaklęcie związane z zapałem. Uczucie szybko mija, więc nie doświadczasz żadnych skutków emocjonalnych.</p><hr /><p><em><strong>Uwaga redaktora </strong>Wybierasz jedną emocję dla swojego Reliktu. Wskazówką może być napisanie w nawiasie, którą emocję wybrałeś dla swojego Reliktu w nazwie tej zdolności i usunięcie wszystkich nieistotnych emocji z powyższej listy. Dla ułatwienia efekt posiada przełącznik.</em></p>"
+            "description": "<p><strong>Aspekt</strong> emocje</p><p><strong>Aktywacja</strong> <span title=\"Single Action\" aria-label=\"Single Action\" class=\"action action-glyph\">1</span> (koncentracja)</p><hr><p><strong>Efekt</strong> Na następne 3 rundy zyskujesz korzyści emocjonalnego zapału odpowiadające stanowi emocjonalnemu reliktu, ale pomijasz zaklęcie związane z zapałem. Uczucie szybko przemija, więc nie odczuwasz jego emocjonalnych następstw.</p><hr><p><strong>Uwaga redakcji</strong> Aby poznać korzyści emocjonalnego zapału, @UUID[Compendium.pf2e.journals.JournalEntry.vx5FGEG34AxI2dow.JournalEntryPage.EWiUv3UiR3RHSGlA#cathartic-mage-dedication-feat-2]{zobacz tutaj}.</p>",
+            "selfEffect": "Efekt: Emocjonalny Zapał"
         },
         "Fiendish Bargain": {
             "name": "Diabelski Układ",
@@ -408,15 +305,18 @@
         },
         "Grim Specter": {
             "name": "Ponure Widmo",
-            "description": "<p><strong>Aspekt</strong> śmierć</p>\n<p><strong>Częstotliwość </strong>raz na dzień</p>\n<p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> (koncentracja, polimorfia, pustka)</p>\n<hr />\n<p><strong>Efekt</strong> Możesz wezwać przerażające moce, które zasilają twój relikt, aby przekształcić się w widmo śmierci. Stajesz się niematerialny, nie masz fizycznego ciała. Jesteś odporny na efekty wymagające fizycznego ciała, w tym obrażenia precyzyjne, a także na większość chorób i trucizn. Masz również odporność na wszystkie obrażenia równe połowie poziomu relikwii; obrażenia od mocy, ataki @UUID[Compendium.pf2e.equipment-srd.Item.JQdwHECogcTzdd8R]{Niematerialnego Dotyku}, obrażenia duchowe, obrażenia od pustki i obrażenia witalności ignorują tę odporność, a odporność podwaja się w przypadku obrażeń niemagicznych.</p>\n<p>Możesz przenikać przez obiekty stałe. Znajdując się wewnątrz obiektu, nie możesz postrzegać, atakować ani wchodzić w interakcje z niczym na zewnątrz i zawsze masz stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} w turach, które rozpoczynasz w obiekcie. Istoty materialne mogą przechodzić przez ciebie, ale nie mogą zakończyć ruchu w twojej przestrzeni. Nie możesz wykonywać testów Siły przeciwko istotom materialnym lub obiektom, chyba że obiekty te mają runę właściwości niematerialnego dotyku. Podobnie, istoty materialne nie mogą wykonywać testów Siły przeciwko tobie.</p>\n<p>Aktywację można utrzymać do 1 minuty.</p>"
+            "description": "<p><strong>Aspekt</strong> śmierć</p>\n<p><strong>Częstotliwość </strong>raz na dzień</p>\n<p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> (koncentracja, polimorfia, pustka)</p>\n<hr />\n<p><strong>Efekt</strong> Możesz wezwać przerażające moce, które zasilają twój relikt, aby przekształcić się w widmo śmierci. Stajesz się niematerialny, nie masz fizycznego ciała. Jesteś odporny na efekty wymagające fizycznego ciała, w tym obrażenia precyzyjne, a także na większość chorób i trucizn. Masz również odporność na wszystkie obrażenia równe połowie poziomu relikwii; obrażenia od mocy, ataki @UUID[Compendium.pf2e.equipment-srd.Item.JQdwHECogcTzdd8R]{Niematerialnego Dotyku}, obrażenia duchowe, obrażenia od pustki i obrażenia witalności ignorują tę odporność, a odporność podwaja się w przypadku obrażeń niemagicznych.</p>\n<p>Możesz przenikać przez obiekty stałe. Znajdując się wewnątrz obiektu, nie możesz postrzegać, atakować ani wchodzić w interakcje z niczym na zewnątrz i zawsze masz stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} w turach, które rozpoczynasz w obiekcie. Istoty materialne mogą przechodzić przez ciebie, ale nie mogą zakończyć ruchu w twojej przestrzeni. Nie możesz wykonywać testów Siły przeciwko istotom materialnym lub obiektom, chyba że obiekty te mają runę właściwości niematerialnego dotyku. Podobnie, istoty materialne nie mogą wykonywać testów Siły przeciwko tobie.</p>\n<p>Aktywację można utrzymać do 1 minuty.</p>",
+            "selfEffect": "Efekt: Ponure Widmo"
         },
         "Healing Wave": {
             "name": "Fala Uzdrowienia",
-            "description": "<p><strong>Aspekt</strong> życie</p><p><strong>Częstotliwość </strong>raz na godzinę</p><p><strong>Aktywacja</strong> <span class=\"action action-glyph\" title=\"Two Actions\" aria-label=\"Two Actions\">2</span> (koncentracja)</p><hr /><p><strong>Efekt</strong> Uwalniasz falę pozytywnej energii w @Template[type:cone|distance:15]. Ty i każdy żywy cel na tym obszarze odzyskujecie @Damage[(max(1,floor(@actor.level)))d4[healing,vitality]] PW na poziom reliktu.</p>"
+            "description": "<p><strong>Aspekt</strong> życie</p><p><strong>Częstotliwość </strong>raz na godzinę</p><p><strong>Aktywacja</strong> <span class=\"action action-glyph\" title=\"Two Actions\" aria-label=\"Two Actions\">2</span> (koncentracja)</p><hr /><p><strong>Efekt</strong> Uwalniasz falę pozytywnej energii w @Template[type:cone|distance:15]. Ty i każdy żywy cel na tym obszarze odzyskujecie @Damage[(max(1,floor(@actor.level)))d4[healing,vitality]] PW na poziom reliktu.</p>",
+            "selfEffect": "Czas odnowienia: Fala Uzdrowienia"
         },
         "Heat Haze": {
             "name": "Cieplne Opary",
-            "description": "<p><strong>Aspekt</strong> ogień</p>\n<hr />\n<p>Ciepło relikwii utrzymuje przyjemnie ciepłe powietrze wokół użytkownika. Gdy trzymasz lub nosisz relikt, chroni cię on przed silnym zimnem otoczenia. Na 9. poziomie chroni także przed ekstremalnym zimnem, a na 17. poziomie przed niesamowitym zimnem. Na 4. poziomie relikt zyskuje również następującą aktywację.</p>\n<hr />\n<p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> (koncentracja)</p>\n<p><strong>Częstotliwość</strong> raz na dzień</p>\n<p><strong>Efekt</strong> Twój relikt nieregularnie podnosi temperaturę powietrza wokół ciebie, tworząc migotanie ciepła, które zniekształca twój wygląd i zapewnia ci stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} na 1 minutę. Ponieważ natura tego efektu nadal pozostawia twoją lokalizację oczywistą, nie możesz użyć tego przysłoniętego stanu do @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Ukrycia} lub @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Skradania się}.</p>"
+            "description": "<p><strong>Aspekt</strong> ogień</p>\n<hr />\n<p>Ciepło relikwii utrzymuje przyjemnie ciepłe powietrze wokół użytkownika. Gdy trzymasz lub nosisz relikt, chroni cię on przed silnym zimnem otoczenia. Na 9. poziomie chroni także przed ekstremalnym zimnem, a na 17. poziomie przed niesamowitym zimnem. Na 4. poziomie relikt zyskuje również następującą aktywację.</p>\n<hr />\n<p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> (koncentracja)</p>\n<p><strong>Częstotliwość</strong> raz na dzień</p>\n<p><strong>Efekt</strong> Twój relikt nieregularnie podnosi temperaturę powietrza wokół ciebie, tworząc migotanie ciepła, które zniekształca twój wygląd i zapewnia ci stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} na 1 minutę. Ponieważ natura tego efektu nadal pozostawia twoją lokalizację oczywistą, nie możesz użyć tego przysłoniętego stanu do @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Ukrycia} lub @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Skradania się}.</p>",
+            "selfEffect": "Efekt: Cieplne Opary"
         },
         "Heaven's Grace": {
             "name": "Łaska Niebios",
@@ -449,9 +349,14 @@
                 }
             }
         },
+        "IMJ5ikDYuAj1eQdo": {
+            "name": "Otaczająca Ciemność",
+            "description": "<p>Cienie u twoich stóp mogą przechowywać przedmioty. Za pomocą Interakcji możesz wkładać przedmioty do swojego cienia lub je wyjmować, jak ze zwykłego pojemnika. Cień mieści przedmioty o łącznej Masie 3, które nie wliczają się do noszonej przez ciebie Masy. Na 6. poziomie, a następnie co 4 poziomy, możesz przechowywać w cieniu przedmioty o 1 dodatkowej jednostce Masy. Przedmioty w cieniu można wykryć na zwykłych zasadach, ale zyskujesz premię okoliczności +4 do testów umiejętności <span data-pf2-action=\"concealAnObject\" data-pf2-glyph=\"A\">Ukrycie</span> w ramach akcji @UUID[Compendium.pf2e.actionspf2e.Item.qVNVSmsgpKFGk9hV]{Ukrycie Przedmiotów}, chyba że ktoś wie, by poszukać ich w twoim cieniu.</p><hr /><p><strong>Uwaga redakcji</strong> Limity Masy będą wymagały automatycznej aktualizacji.</p>"
+        },
         "Incandescent Sight": {
             "name": "Widzenie w stanie Rozżarzenia",
-            "description": "<p><strong>Aspekt</strong> ogień</p>\n<p><strong>Częstotliwość </strong>raz na dzień</p>\n<p><strong>Aktywacja</strong> <span class=\"action action-glyph\" title=\"Two Actions\" aria-label=\"Two Actions\">2</span> (koncentracja)</p>\n<hr />\n<p><strong>Efekt</strong> Twoje oczy dostrajają się do sygnatur cieplnych, gdy twoje widzenie rozszerza się na podczerwień, zapewniając ci precyzyjny zmysł termowizyjny na 1 minutę. Widzisz gradienty temperatury w promieniu 30 stóp, co pozwala ci wykrywać żywe stworzenia i ciepłe przedmioty nawet w ciemności. Ciepłe obiekty blokują twój wzrok, nawet jeśli są przezroczyste, takie jak gorąca woda.</p>"
+            "description": "<p><strong>Aspekt</strong> ogień</p>\n<p><strong>Częstotliwość </strong>raz na dzień</p>\n<p><strong>Aktywacja</strong> <span class=\"action action-glyph\" title=\"Two Actions\" aria-label=\"Two Actions\">2</span> (koncentracja)</p>\n<hr />\n<p><strong>Efekt</strong> Twoje oczy dostrajają się do sygnatur cieplnych, gdy twoje widzenie rozszerza się na podczerwień, zapewniając ci precyzyjny zmysł termowizyjny na 1 minutę. Widzisz gradienty temperatury w promieniu 30 stóp, co pozwala ci wykrywać żywe stworzenia i ciepłe przedmioty nawet w ciemności. Ciepłe obiekty blokują twój wzrok, nawet jeśli są przezroczyste, takie jak gorąca woda.</p>",
+            "selfEffect": "Efekt: Widzenie w stanie Rozżarzenia"
         },
         "Inextinguishable": {
             "name": "Niegasnący",
@@ -467,19 +372,22 @@
         },
         "Jet Propulsion": {
             "name": "Napęd Odrzutowy",
-            "description": "<p><strong>Aspekt</strong> ogień</p>\n<p><strong>Częstotliwość </strong>raz na godzinę</p>\n<p><strong>Aktywacja</strong><span class=\"action-glyph\"> <span class=\"action\" title=\"Single Action\" aria-label=\"Single Action\">1</span> </span>(koncentracja)</p>\n<hr />\n<p><strong>Efekt</strong> Płomienie z twojej relikwii przepływają przez twoje ciało, wybuchając z twoich stóp, dłoni lub innych kończyn z wystarczającą mocą, aby wyrzucić cię w powietrze i wyrzucić w powietrze. Przez 1 minutę zyskujesz premię statusu do szybkości wynoszącą +10 stóp oraz szybkość lotu równą twojej nowej szybkości lub 20 stóp, w zależności od tego, która z tych wartości jest większa. Musisz zakończyć swoją turę na twardym podłożu, w przeciwnym razie upadniesz.</p>"
+            "description": "<p><strong>Aspekt</strong> ogień</p>\n<p><strong>Częstotliwość </strong>raz na godzinę</p>\n<p><strong>Aktywacja</strong><span class=\"action-glyph\"> <span class=\"action\" title=\"Single Action\" aria-label=\"Single Action\">1</span> </span>(koncentracja)</p>\n<hr />\n<p><strong>Efekt</strong> Płomienie z twojej relikwii przepływają przez twoje ciało, wybuchając z twoich stóp, dłoni lub innych kończyn z wystarczającą mocą, aby wyrzucić cię w powietrze i wyrzucić w powietrze. Przez 1 minutę zyskujesz premię statusu do szybkości wynoszącą +10 stóp oraz szybkość lotu równą twojej nowej szybkości lub 20 stóp, w zależności od tego, która z tych wartości jest większa. Musisz zakończyć swoją turę na twardym podłożu, w przeciwnym razie upadniesz.</p>",
+            "selfEffect": "Efekt: Napęd Odrzutowy"
         },
         "Lashing Currents": {
             "name": "Rwące Prądy",
-            "description": "<p><strong>Aspekt</strong> woda</p><p><strong>Wymagania wstępne</strong> Relikt jest bronią.</p><hr /><p>Na czubku reliktu zbiera się woda. Możesz dostosować swój chwyt na relikwii za pomocą akcji Interakcji, aby umożliwić sobie wykonywanie ataków z użyciem relikwii, które zadają @Damage[1d4[bludgeoning]] obrażenia; posiadają cechy rozbrojenia, finezyjny, zasięgu 10, przewracania i różnorodnych obrażeń ciętych; i należą do grupy cepów. Twoje ataki prądem rwącym zyskują korzyści z run podstawowych i run właściwości reliktu, choć runy właściwości, które nie miałyby zastosowania do prądów rwących, nie są stosowane. Możesz użyć kolejnej akcji Interakcji, aby powrócić do normalnego chwytu i wykonywać ataki reliktem.</p><hr /><p>@UUID[Compendium.pf2e-macro-helper-library.helper-library-macros.Macro.hRCi5uHwsTJHQ4Dt]{Rwące Prądy}</p><hr /><p><em><strong>Uwaga redaktora</strong></em> Makro Rwące Prądy nie ma możliwości sprawdzenia, która z broni jest faktycznie reliktem, więc podczas korzystania z makra będziesz musiał wybrać, która broń ma być reliktem.</p>"
+            "description": "<p><strong>Aspekt</strong> woda</p><p><strong>Wymaganie wstępne</strong> Relikt jest bronią.</p><hr><p>Na końcu reliktu zbiera się woda. W ramach akcji Interakcja możesz zmienić chwyt, by wykonywać reliktem Ataki rwącym prądem. Zadają one @Damage[1d4[bludgeoning]] obrażeń, mają cechy rozbrojenie, finezyjny, zasięg 10, przewracanie i różnorodne obr. cięte oraz należą do grupy kiścieni. Ataki rwącym prądem korzystają z run podstawowych i run właściwości reliktu z pominięciem tych run właściwości, które nie mogą działać na rwące prądy. Kolejna Interakcja pozwala ci powrócić do zwykłego chwytu i wykonywać Ataki reliktem.</p><hr><p>@UUID[Compendium.pf2e-relics.relic-macros.Macro.hRCi5uHwsTJHQ4Dt]{Rwące Prądy}</p><hr><p><em><strong>Uwaga redakcji</strong></em> Makro Rwące Prądy nie rozpoznaje, która z twoich broni jest reliktem, dlatego przy jego użyciu musisz wybrać broń mającą pełnić tę funkcję.</p>"
         },
         "Life Everlasting": {
             "name": "Życie Wieczne",
-            "description": "<p><strong>Aspekt</strong> życie</p><p><strong>Częstotliwość </strong>raz na dzień</p><p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> (koncentracja)</p><hr /><p><strong>Efekt</strong> Pojawiają się ogromne ilości energii witalnej. Przez 1 minutę emitujesz energię witalną w emanacji o zasięgu 10 stóp skupionej na tobie. Pod koniec twojej tury ty (jeśli żyjesz) i sojusznicze żywe istoty w emanacji odzyskują @Damage[10[healing,vitality]] Punktów Wytrzymałości. Jeśli ty lub sojusznicza istota umrzecie z powodu zwiększonej wartości umierania, możesz Odrzucić aktywację jako darmową akcję, aby zapobiec śmierci; jeśli to zrobisz, ich wartość umierania nie wzrośnie.</p><p><em><strong>Uwaga redaktora:</strong> Aura i efekt służą wyłącznie do zarządzania pomiarami i określania, kto znajduje się w twojej emanacji, nie powodują automatycznego leczenia.</em></p>"
+            "description": "<p><strong>Aspekt</strong> życie</p><p><strong>Częstotliwość </strong>raz na dzień</p><p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> (koncentracja)</p><hr /><p><strong>Efekt</strong> Pojawiają się ogromne ilości energii witalnej. Przez 1 minutę emitujesz energię witalną w emanacji o zasięgu 10 stóp skupionej na tobie. Pod koniec twojej tury ty (jeśli żyjesz) i sojusznicze żywe istoty w emanacji odzyskują @Damage[10[healing,vitality]] Punktów Wytrzymałości. Jeśli ty lub sojusznicza istota umrzecie z powodu zwiększonej wartości umierania, możesz Odrzucić aktywację jako darmową akcję, aby zapobiec śmierci; jeśli to zrobisz, ich wartość umierania nie wzrośnie.</p><p><em><strong>Uwaga redaktora:</strong> Aura i efekt służą wyłącznie do zarządzania pomiarami i określania, kto znajduje się w twojej emanacji, nie powodują automatycznego leczenia.</em></p>",
+            "selfEffect": "Efekt: Życie Wieczne"
         },
         "Lightning Storm": {
             "name": "Burza z Piorunami",
-            "description": "<p><strong>Aspekt</strong> powietrze</p><p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> (koncentracja)</p><hr /><p><strong>Efekt</strong> Relikt otacza cię burzą wiatru, deszczu i błyskawic w promieniu 30 stóp. Burza ta jest trudnym terenem dla istot innych niż ty. Każda istota inna niż ty, która wejdzie lub rozpocznie swoją turę w burzy, otrzymuje @Damage[1d12[electricity]] z rzutem obronnym @Check[type:reflex|against:class-spell|basic:true] (@Damage[2d12[electricity]] na 15 poziomie). Możesz utrzymać tę aktywację do 1 minuty.</p>"
+            "description": "<p><strong>Aspekt</strong> powietrze</p><p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> (koncentracja)</p><hr /><p><strong>Efekt</strong> Relikt otacza cię burzą wiatru, deszczu i błyskawic w promieniu 30 stóp. Burza ta jest trudnym terenem dla istot innych niż ty. Każda istota inna niż ty, która wejdzie lub rozpocznie swoją turę w burzy, otrzymuje @Damage[1d12[electricity]] z rzutem obronnym @Check[type:reflex|against:class-spell|basic:true] (@Damage[2d12[electricity]] na 15 poziomie). Możesz utrzymać tę aktywację do 1 minuty.</p>",
+            "selfEffect": "Efekt: Burza z Piorunami"
         },
         "Linguistics Nexus": {
             "name": "Lingwistyczny Splot",
@@ -495,7 +403,8 @@
         },
         "Living Forge": {
             "name": "Żywa Kuźnia",
-            "description": "<p><strong>Aspekt</strong> kuźnia</p><p><strong>Aktywacja</strong> <span class=\"action action-glyph\" title=\"Two Actions\" aria-label=\"Two Actions\">2</span> polecenie, Interakcja <strong>Częstotliwość</strong> raz na dzień</p><hr /><p><strong>Efekt</strong> Relikt zostaje wchłonięty do twojego ciała, a ty przekształcasz się w żywiołaka rozgrzanej do czerwoności stali. Zyskujesz efekty 7. rangi @UUID[Compendium.pf2e.spells-srd.Item.1K6AYGisvo9gqdhs] i korzystasz z poniższych statystyk dla postaci bojowej kuźni. W tej postaci możesz zmienić kształt swoich kończyn w różne przedmioty, takie jak ostrze lub młot, używając akcji Interakcji. Zmiana kończyn w ten sposób pozwala na wybór między obrażeniami obuchowymi, fizycznymi lub tnącymi.</p><ul><li><strong>Szybkość Kuźni</strong> 30 stóp; odporność na ogień 10, podatność na zimno i wodę 5; <strong>Walka Wręcz</strong> <span class=\"action action-glyph\" title=\"Single Action\" aria-label=\"Single Action\">1</span> atak kuźni, <strong>Obrażenia</strong> 1k10 modułowy; 1k4 trwałe obrażenia od ognia.</li></ul>"
+            "description": "<p><strong>Aspekt</strong> kuźnia</p><p><strong>Aktywacja</strong> <span class=\"action action-glyph\" title=\"Two Actions\" aria-label=\"Two Actions\">2</span> polecenie, Interakcja <strong>Częstotliwość</strong> raz na dzień</p><hr /><p><strong>Efekt</strong> Relikt zostaje wchłonięty do twojego ciała, a ty przekształcasz się w żywiołaka rozgrzanej do czerwoności stali. Zyskujesz efekty 7. rangi @UUID[Compendium.pf2e.spells-srd.Item.1K6AYGisvo9gqdhs] i korzystasz z poniższych statystyk dla postaci bojowej kuźni. W tej postaci możesz zmienić kształt swoich kończyn w różne przedmioty, takie jak ostrze lub młot, używając akcji Interakcji. Zmiana kończyn w ten sposób pozwala na wybór między obrażeniami obuchowymi, fizycznymi lub tnącymi.</p><ul><li><strong>Szybkość Kuźni</strong> 30 stóp; odporność na ogień 10, podatność na zimno i wodę 5; <strong>Walka Wręcz</strong> <span class=\"action action-glyph\" title=\"Single Action\" aria-label=\"Single Action\">1</span> atak kuźni, <strong>Obrażenia</strong> 1k10 modułowy; 1k4 trwałe obrażenia od ognia.</li></ul>",
+            "selfEffect": "Efekt Zaklęcia: Postać Żywiołaka (Kuźnia)"
         },
         "Living Statue": {
             "name": "Żywa Statua",
@@ -562,7 +471,8 @@
         },
         "Petal Dance": {
             "name": "Taniec Płatków",
-            "description": "<p><strong>Aspekt</strong> roślina</p>\n<p><strong>Aktywacja</strong> <span class=\"pf2-icon\">2</span> (koncentracja)</p>\n<p><strong>Częstotliwość</strong> raz na godzinę</p>\n<hr />\n<p><strong>Efekt</strong> Rozpadasz się w chmurę płatków i liści. Otrzymujesz cechę roju, niewrażliwość na obrażenia od upadku, odporność 5 na obrażenia obuchowe i kłute oraz podatność 5 na obrażenia obszarowe i rozpryskowe. Możesz zmieścić się w przestrzeniach o szerokości zaledwie kilku cali, przesuwając swoje płatki przez szczelinę. Nie zyskujesz zdolności umysłu roju, więc nadal działają na ciebie efekty umysłowe. Jako rój nie możesz mówić, rzucać zaklęć, wykonywać akcji wymagających użycia rąk, aktywować magicznych przedmiotów ani wykonywać ataków swoim normalnym ciałem. Pozostajesz w tej postaci przez 1 minutę lub do momentu, aż anulujesz aktywację. Na 13. poziomie relikt zyskuje reakcję, która uruchamia się, gdy upadniesz lub otrzymasz obrażenia, nakładając odporności, podatności i niewrażliwość na obrażenia od upadku na efekt, który ją wywołał.</p>"
+            "description": "<p><strong>Aspekt</strong> roślina</p>\n<p><strong>Aktywacja</strong> <span class=\"pf2-icon\">2</span> (koncentracja)</p>\n<p><strong>Częstotliwość</strong> raz na godzinę</p>\n<hr />\n<p><strong>Efekt</strong> Rozpadasz się w chmurę płatków i liści. Otrzymujesz cechę roju, niewrażliwość na obrażenia od upadku, odporność 5 na obrażenia obuchowe i kłute oraz podatność 5 na obrażenia obszarowe i rozpryskowe. Możesz zmieścić się w przestrzeniach o szerokości zaledwie kilku cali, przesuwając swoje płatki przez szczelinę. Nie zyskujesz zdolności umysłu roju, więc nadal działają na ciebie efekty umysłowe. Jako rój nie możesz mówić, rzucać zaklęć, wykonywać akcji wymagających użycia rąk, aktywować magicznych przedmiotów ani wykonywać ataków swoim normalnym ciałem. Pozostajesz w tej postaci przez 1 minutę lub do momentu, aż anulujesz aktywację. Na 13. poziomie relikt zyskuje reakcję, która uruchamia się, gdy upadniesz lub otrzymasz obrażenia, nakładając odporności, podatności i niewrażliwość na obrażenia od upadku na efekt, który ją wywołał.</p>",
+            "selfEffect": "Efekt: Taniec Płatków"
         },
         "Pierce the Veil": {
             "name": "Przebicie Zasłony",
@@ -570,7 +480,7 @@
         },
         "Pollen Spray": {
             "name": "Rozpylenie Pyłku",
-            "description": "<p><strong>Aspekt </strong>roślina</p><p><strong>Aktywacja </strong><span class=\"pf2-icon\">2</span> (koncentracja, manipulacja)</p><hr /><p><strong>Efekt</strong> Pyłki i zarodniki trucizny rozpylają się z reliktu, zadając @Damage[(max(1,floor((@actor.level)/2)))d6[poison]] obrażeń na każde 2 poziomy reliktu (minimum 1k6) wszystkim istotom w @Template[type:cone|distance:15] (rzut obronny @Check[type:fortitude|against:class-spell|basic:true]). W przypadku krytycznej porażki, cele są również @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczone} przez 1 rundę. Nie możesz ponownie użyć Rozpylacza Pyłków przez [[/r 1d4 #Recharge Rozpylenie Pyłku]]{1k4 rundy}.</p>"
+            "description": "<p><strong>Aspekt </strong>roślina</p><p><strong>Aktywacja </strong><span class=\"pf2-icon\">2</span> (koncentracja, manipulacja)</p><hr /><p><strong>Efekt</strong> Pyłki i zarodniki trucizny rozpylają się z reliktu, zadając @Damage[(max(1,floor((@actor.level)/2)))d6[poison]] obrażeń na każde 2 poziomy reliktu (minimum 1k6) wszystkim istotom w @Template[type:cone|distance:15] (rzut obronny @Check[type:fortitude|against:class-spell|basic:true]). W przypadku krytycznej porażki, cele są również @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczone} przez 1 rundę. Nie możesz ponownie użyć Rozpylacza Pyłków przez [[/r 1d4 #Recharge Pollen Spray]]{1k4 rundy}.</p>"
         },
         "Precious Anodization": {
             "name": "Szlachetna Anodyzacja",
@@ -591,7 +501,8 @@
         },
         "Propelling Winds": {
             "name": "Wiatry Napędzające",
-            "description": "<p><strong>Aspekt</strong> powietrze</p>\n<p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> (koncentracja, manipulacja)</p>\n<p><strong>Częstotliwość</strong> raz na godzinę</p>\n<hr />\n<p><strong>Efekt</strong> Relikt rzuca <em>@UUID[Compendium.pf2e.spells-srd.Item.A2JfEKe6BZcTG1S8]{Lot}</em> celując w ciebie.</p>"
+            "description": "<p><strong>Aspekt</strong> powietrze</p>\n<p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> (koncentracja, manipulacja)</p>\n<p><strong>Częstotliwość</strong> raz na godzinę</p>\n<hr />\n<p><strong>Efekt</strong> Relikt rzuca <em>@UUID[Compendium.pf2e.spells-srd.Item.A2JfEKe6BZcTG1S8]{Lot}</em> celując w ciebie.</p>",
+            "selfEffect": "Efekt zaklęcia: Lot"
         },
         "Psychic Scream": {
             "name": "Psychiczny Krzyk",
@@ -599,7 +510,7 @@
         },
         "Quickening Emotion": {
             "name": "Przyspieszenie Emocji",
-            "description": "<p><strong>Aspekt</strong> emocje</p><p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Aktywacja</strong></span><span class=\"action action-glyph\" title=\"Reaction\" aria-label=\"Reaction\">R</span><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"> (koncentracja) </span></p><div id=\"page\" class=\"page clearfix\"><div id=\"ctl00_RadDrawer1_Content\" class=\"k-drawer-content\"><div id=\"main-wrapper\" class=\"main-wrapper compressed\"><p><strong>Wyzwalacz</strong> Jesteś celem efektu emocji z wrogiego źródła</p><hr /><p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Efekt</strong> Relikt próbuje wykonać test przeciwdziałania. Jeśli test się powiedzie, relikt całkowicie pochłonie efekt, negując go. Zamiast tego jesteś @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{Przyspieszony} przez maksymalnie 1 minutę, ale nie dłużej niż czas trwania efektu wyzwalającego. Następnie stajesz się tymczasowo niewrażliwy na ten efekt przez 1 godzinę.</span></p><div class=\"main\"></div></div></div>"
+            "description": "<p><strong>Aspekt</strong> emocje</p><p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Aktywacja</strong> </span><span class=\"action action-glyph\" title=\"Reaction\" aria-label=\"Reaction\">R</span><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"> (koncentracja)</span></p><div id=\"page\" class=\"page clearfix\"><div id=\"ctl00_RadDrawer1_Content\" class=\"k-drawer-content\"><div id=\"main-wrapper\" class=\"main-wrapper compressed\"><div class=\"main\"><p><strong>Wyzwalacz</strong> Jesteś celem efektu z cechą emocje pochodzącego z wrogiego źródła.</p><hr /><p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Efekt</strong> Relikt wykonuje test Przeciwdziałania. Przy sukcesie całkowicie pochłania efekt, niwelując jego działanie. Zamiast tego zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{Przyspieszony} na maksymalnie 1 minutę, ale nie dłużej niż czas trwania wyzwalającego efektu. Następnie zyskujesz tymczasową niewrażliwość na ten efekt na 1 godzinę.</span></p></div></div></div></div><div id=\"footer\" class=\"footer\"><p></p></div>"
         },
         "Rail Dash": {
             "name": "Magnetyczny Sprint",
@@ -612,6 +523,47 @@
         "Recalculate": {
             "name": "Przeliczanie",
             "description": "<p><strong>Aspekt</strong> umysł</p>\n<p><strong>Aktywacja</strong> <span class=\"pf2-icon\">R</span> (koncentracja)</p>\n<p><strong>Wyzwalacz</strong> Nie udał ci się rzut ataku</p>\n<hr />\n<p><strong>Efekt</strong> Analiza kątów, prawdopodobieństwa i niezliczonych innych czynników przepływa z reliktu do twojego umysłu po nieudanym ataku, przygotowując cię do następnego. Zyskujesz premię okoliczności +1 do następnego rzutu ataku przeciwko chybionemu celowi, o ile zostanie on wykonany przed rozpoczęciem twojej następnej tury.</p>"
+        },
+        "Relic Emotion": {
+            "name": "Emocja Reliktu",
+            "description": "<p>Ta zdolność określa emocję uosabianą przez relikt. Wybierz gniew, podziw, oddanie, strach, nienawiść, radość, miłość, niedolę, dumę lub wyrzuty sumienia. Wybór ten określa działanie niektórych darów reliktu o aspekcie emocji, takich jak Fala Emocji i Zapał.</p>",
+            "rules": {
+                "0": {
+                    "prompt": "Wybierz emocję",
+                    "choices": {
+                        "0": {
+                            "label": "Gniew"
+                        },
+                        "1": {
+                            "label": "Zachwyt"
+                        },
+                        "2": {
+                            "label": "Oddanie"
+                        },
+                        "3": {
+                            "label": "Strach"
+                        },
+                        "4": {
+                            "label": "Nienawiść"
+                        },
+                        "5": {
+                            "label": "Radość"
+                        },
+                        "6": {
+                            "label": "Miłość"
+                        },
+                        "7": {
+                            "label": "Niedola"
+                        },
+                        "8": {
+                            "label": "Duma"
+                        },
+                        "9": {
+                            "label": "Wyrzuty sumienia"
+                        }
+                    }
+                }
+            }
         },
         "Repository of Knowledge": {
             "name": "Repozytorium Informacji",
@@ -628,7 +580,8 @@
         },
         "Ripples and Waves": {
             "name": "Kręgi i Fale",
-            "description": "<p><strong>Aspekt</strong> woda</p><p>Dostrajasz się do przypływów i odpływów wszystkich rzeczy. Zyskujesz @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.VdSMQ6yRZ3YXNXHL] 60 jako precyzyjny zmysł i możesz rzucać zaklęcia 5. rangi @UUID[Compendium.pf2e.spells-srd.Item.jfVCuOpzC6mUrf6f] do woli jako zaklęcie wrodzone.</p><hr /><p><strong> Aktywacja</strong> <span class=\"pf2-icon\">2</span> (koncentracja)</p><p><strong>Częstotliwość</strong> raz na dzień</p><p><strong>Efekt</strong> Woda głęboka po kostki wylewa się z ciebie, wypełniając obszar @Template[type:emanation|distance:60] skupiony na tobie przez 1 minutę. Wrogowie znajdujący się na tym obszarze bez szybkości pływania traktują ten obszar jako trudny teren do poruszania się po lądzie. Podczas trwania tego efektu możesz sprawić, że wszelkie generowane przez ciebie efekty wodne będą pochodzić z dowolnego punktu w obrębie emanacji, oprócz ich normalnego zasięgu i obszaru działania.</p>"
+            "description": "<p><strong>Aspekt</strong> woda</p><p>Dostrajasz się do przypływów i odpływów wszystkich rzeczy. Zyskujesz @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.VdSMQ6yRZ3YXNXHL] 60 jako precyzyjny zmysł i możesz rzucać zaklęcia 5. rangi @UUID[Compendium.pf2e.spells-srd.Item.jfVCuOpzC6mUrf6f] do woli jako zaklęcie wrodzone.</p><hr /><p><strong> Aktywacja</strong> <span class=\"pf2-icon\">2</span> (koncentracja)</p><p><strong>Częstotliwość</strong> raz na dzień</p><p><strong>Efekt</strong> Woda głęboka po kostki wylewa się z ciebie, wypełniając obszar @Template[type:emanation|distance:60] skupiony na tobie przez 1 minutę. Wrogowie znajdujący się na tym obszarze bez szybkości pływania traktują ten obszar jako trudny teren do poruszania się po lądzie. Podczas trwania tego efektu możesz sprawić, że wszelkie generowane przez ciebie efekty wodne będą pochodzić z dowolnego punktu w obrębie emanacji, oprócz ich normalnego zasięgu i obszaru działania.</p>",
+            "selfEffect": "Efekt: Kręgi i Fale"
         },
         "Rolling Geode": {
             "name": "Tocząca się Geoda",
@@ -673,7 +626,8 @@
         },
         "Shroud of the Afterlife": {
             "name": "Całun z Zaświatów",
-            "description": "<p><strong>Aspekt</strong> śmierć</p>\n<p><strong>Częstotliwość </strong>raz na dzień</p>\n<p><strong>Aktywacja</strong> <span class=\"action action-glyph\" title=\"Single Action\" aria-label=\"Single Action\">1</span> (koncentracja, manipulacja)</p>\n<hr />\n<p><strong>Efekt</strong> Na 1 minutę otulasz się mocą pochodzącą z zaświatów. Podczas działania tej zasłony przybierasz bladą postać i zyskujesz odporność na truciznę równą połowie poziomu relikwii oraz premię statusową +1 do rzutów obronnych przeciwko efektom śmierci, chorobom, efektom powodującym paraliż, zatrucie i efektom usypiającym. Ponadto ST twoich testów na umieranie wynosi 9 + twoja wartość umierająca zamiast 10 + twoja wartość umierająca.</p>"
+            "description": "<p><strong>Aspekt</strong> śmierć</p>\n<p><strong>Częstotliwość </strong>raz na dzień</p>\n<p><strong>Aktywacja</strong> <span class=\"action action-glyph\" title=\"Single Action\" aria-label=\"Single Action\">1</span> (koncentracja, manipulacja)</p>\n<hr />\n<p><strong>Efekt</strong> Na 1 minutę otulasz się mocą pochodzącą z zaświatów. Podczas działania tej zasłony przybierasz bladą postać i zyskujesz odporność na truciznę równą połowie poziomu relikwii oraz premię statusową +1 do rzutów obronnych przeciwko efektom śmierci, chorobom, efektom powodującym paraliż, zatrucie i efektom usypiającym. Ponadto ST twoich testów na umieranie wynosi 9 + twoja wartość umierająca zamiast 10 + twoja wartość umierająca.</p>",
+            "selfEffect": "Efekt: Całun z Zaświatów"
         },
         "Soul Magic": {
             "name": "Magia Duszy",
@@ -683,9 +637,14 @@
             "name": "Marionetka Duszy",
             "description": "<p><strong>Aspekt</strong> dusza</p><p><strong>Aktywacja</strong> <span class=\"pf2-icon\">3</span> (polecenie, przewidywanie)</p><p><strong>Częstotliwość</strong> raz na dzień</p><hr /><p><strong>Efekt</strong> Wiążesz luźne dusze, ożywiając na chwilę nieumarłą istotę. Ziarno duszy rzuca @UUID[Compendium.pf2e.spells-srd.Item.9WGeBwIIbbUuWKq0] o randze równej połowie poziomu ziarna duszy, zaokrąglając w górę. Możesz podtrzymać tę aktywację tak, jak w przypadku zaklęcia.</p>"
         },
+        "Soul Seed Draconic Origin": {
+            "name": "Smocze Pochodzenie Nasiona Duszy",
+            "description": "<p>Ta zdolność określa smocze pochodzenie twojego nasiona duszy, od którego zależy działanie niektórych zdolności reliktu, takich jak Smocze Zionięcie i Smocza Odporność.</p>"
+        },
         "Spirit Blink": {
             "name": "Błysk Ducha",
-            "description": "<p><strong>Aspekt</strong> dusza</p>\n<p><strong>Aktywacja</strong> <span class=\"pf2-icon\">2</span> polecenie, przewidywanie</p>\n<p><strong>Częstotliwość</strong> raz na dzień</p>\n<hr />\n<p><strong>Efekt</strong> Mrugasz pomiędzy światem śmiertelników a Planem Eterycznym. Daje ci to efekty @UUID[Compendium.pf2e.spells-srd.Item.zR67Rt3UMHKC5evy], z wyjątkiem odporności równej poziomowi nasienia duszy zamiast 5.</p>"
+            "description": "<p><strong>Aspekt</strong> dusza</p>\n<p><strong>Aktywacja</strong> <span class=\"pf2-icon\">2</span> polecenie, przewidywanie</p>\n<p><strong>Częstotliwość</strong> raz na dzień</p>\n<hr />\n<p><strong>Efekt</strong> Mrugasz pomiędzy światem śmiertelników a Planem Eterycznym. Daje ci to efekty @UUID[Compendium.pf2e.spells-srd.Item.zR67Rt3UMHKC5evy], z wyjątkiem odporności równej poziomowi nasienia duszy zamiast 5.</p>",
+            "selfEffect": "Efekt Zaklęcia: Błysk Ducha"
         },
         "Sprout Ally": {
             "name": "Sprzymierzeniec Kiełków",
@@ -724,6 +683,7 @@
             "description": "<p>Przepełnia cię duch zwierzęcia. Relikt daje jedną z następujących korzyści, wybraną przez MG, gdy relikt zyskuje ten dar.</p>\n<ul>\n<li>Premia statusu do szybkości lądowej +10 stóp.</li>\n<li>Szybkość wspinaczki równa twojej szybkości lądowej.</li>\n<li>Szybkość pływania równa szybkości lądowej.</li>\n</ul>\n<p><em><strong>Uwaga redaktora:</strong> Zignoruj tę zdolność, ponieważ służy ona jako oryginalna „podstawa” zdolności Ślad bestii. Istnieją oddzielne zdolności dla różnych szybkości, które mają zmodyfikowany tekst dla zachowania spójności.</em></p>",
             "rules": {
                 "0": {
+                    "prompt": "Wybierz Szybkość",
                     "choices": {
                         "0": {
                             "label": "Wspinanie"
@@ -734,14 +694,13 @@
                         "2": {
                             "label": "Pływanie"
                         }
-                    },
-                    "prompt": "Wybierz Szybkość"
+                    }
                 }
             }
         },
         "Umbral Body": {
             "name": "Cieniste Ciało",
-            "description": "<p><strong>Aspekt</strong> cień</p>\n<p><strong>Aktywacja</strong> <span class=\"pf2-icon\">2</span> (koncentracja, manipulacja)</p>\n<hr />\n<p><strong>Efekt</strong> Cienista esencja wypełnia twoje ciało i możesz przekształcić ogniki siebie w różne obrażenia cienia. Daje to efekt 6. rangi @UUID[Compendium.pf2e.spells-srd.Item.IqJ9URobmJ9L9UBG], wybierając spośród obuchowych, tnących lub kłutych obrażeń. Nie możesz użyć tej aktywacji ponownie przez [[/r 1d4 #Recharge tę aktywację]]{1k4 rundy}.</p>"
+            "description": "<p><strong>Aspekt</strong> cień</p>\n<p><strong>Aktywacja</strong> <span class=\"pf2-icon\">2</span> (koncentracja, manipulacja)</p>\n<hr />\n<p><strong>Efekt</strong> Cienista esencja wypełnia twoje ciało i możesz przekształcić ogniki siebie w różne obrażenia cienia. Daje to efekt 6. rangi @UUID[Compendium.pf2e.spells-srd.Item.IqJ9URobmJ9L9UBG], wybierając spośród obuchowych, tnących lub kłutych obrażeń. Nie możesz użyć tej aktywacji ponownie przez [[/r 1d4 #Recharge this activation]]{1k4 rundy}.</p>"
         },
         "Underground Bounty": {
             "name": "Podziemna Nagroda",
@@ -752,16 +711,18 @@
             "description": "<p><strong>Aspekt</strong> życie</p>\n<p><strong>Aktywacja</strong> <span class=\"action action-glyph\" title=\"Reaction\" aria-label=\"Reaction\">R</span> (koncentracja)</p>\n<p><strong>Wyzwalacz</strong> Sojusznik znajdujący się w promieniu 60 stóp odzyskuje więcej Punktów Wytrzymałości niż wynosi jego aktualny poziom dzięki ukierunkowanemu efektowi witalności bez czasu trwania</p>\n<hr />\n<p><strong>Efekt</strong> Twój relikt działa jak przekaźnik witalności. Ty lub sąsiadująca z tobą chętna istota odzyskujecie liczbę Punktów Wytrzymałości równą ilości przekraczającej maksymalną liczbę Punktów Wytrzymałości wyzwalającej istoty; na przykład, jeśli wyzwalającej istocie brakowało 5 Punktów Wytrzymałości i została ona namierzona przez zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs], które przywróciło 12 Punktów Wytrzymałości, ty lub sąsiadująca z tobą chętna istota odzyskacie pozostałe 7 Punktów Wytrzymałości.</p>"
         },
         "Whammy": {
-            "name": "Whammy",
+            "name": "Urok",
             "description": "<p><strong>Aspekt</strong> szczęście</p><p><strong>Aktywacja</strong> <span class=\"action-glyph\">R</span> (koncentracja)</p><p><strong>Częstotliwość </strong>raz na dzień</p><p><strong>Wyzwalacz</strong> Wróg znajdujący się w promieniu 30 stóp uzyskuje sukces w rzucie ataku, rzucie obronnym lub teście umiejętności</p><hr /><p><strong>Efekt </strong>Twój relikt wysyła falę pecha, mocując istotę do ponownego rzutu i wybrania gorszego wyniku.</p>"
         },
         "Wind Barrier": {
             "name": "Bariera Wiatru",
-            "description": "<p><strong>Aspekt</strong> powietrze</p>\n<p><strong>Aktywacja</strong> <span class=\"action-glyph\">1</span> (koncentracja)</p>\n<hr />\n<p><strong>Efekt</strong> Niewidzialna bariera powietrza odbija ataki dystansowe, dając ci premię +2 do KP przeciwko atakom dystansowym do początku twojej następnej tury. Na 13. poziomie premia ta wzrasta do +3 do KP przeciwko atakom dystansowym.</p>"
+            "description": "<p><strong>Aspekt</strong> powietrze</p>\n<p><strong>Aktywacja</strong> <span class=\"action-glyph\">1</span> (koncentracja)</p>\n<hr />\n<p><strong>Efekt</strong> Niewidzialna bariera powietrza odbija ataki dystansowe, dając ci premię +2 do KP przeciwko atakom dystansowym do początku twojej następnej tury. Na 13. poziomie premia ta wzrasta do +3 do KP przeciwko atakom dystansowym.</p>",
+            "selfEffect": "Efekt: Bariera Wiatru"
         },
         "Word of Faith": {
             "name": "Słowo Wiary",
-            "description": "<p><strong>Aspekt</strong> niebiański</p><p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> (koncentracja, manipulacja)</p><p><strong>Częstotliwość</strong> raz na godzinę</p><hr /><p><strong>Efekt</strong> Kładąc dłoń na sobie lub sojuszniku, leczysz ich rany i wzmacniasz ich ducha. Cel odzyskuje @Damage[(max(1,floor(@actor.level)))d8[healing,vitality]] PW na poziom przedmiotu i zmniejsza jego wartość @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony} o 1.</p>"
+            "description": "<p><strong>Aspekt</strong> niebiański</p><p><strong>Aktywacja</strong> <span class=\"action-glyph\">2</span> (koncentracja, manipulacja)</p><p><strong>Częstotliwość</strong> raz na godzinę</p><hr /><p><strong>Efekt</strong> Kładąc dłoń na sobie lub sojuszniku, leczysz ich rany i wzmacniasz ich ducha. Cel odzyskuje @Damage[(max(1,floor(@actor.level)))d8[healing,vitality]] PW na poziom przedmiotu i zmniejsza jego wartość @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony} o 1.</p>",
+            "selfEffect": "Czas odnowienia: Słowo Wiary"
         },
         "Work Harden": {
             "name": "Utwardzanie",
@@ -769,13 +730,12 @@
         },
         "Wyrm's Flight": {
             "name": "Pęd Żmija",
-            "description": "<p><strong>Aspekt</strong> smok</p>\n<p><strong>Częstotliwość </strong>raz na dzień</p>\n<p><strong>Aktywacja</strong> <span class=\"action action-glyph\" title=\"Two Actions\" aria-label=\"Two Actions\">2</span> (polecenie, przewidywanie)</p>\n<hr />\n<p><strong>Efekt</strong> Upiorne smocze skrzydła zapewniają ci szybkość lotu równą twojej szybkości lub 20 stopom, w zależności od tego, która wartość jest większa. Efekt ten utrzymuje się przez 10 minut lub do momentu jego anulowania. Na 17. poziomie możesz aktywować i dezaktywować tę umiejętność tak często, jak chcesz, a jej czas trwania jest nieograniczony.</p>"
-        }
-    },
-    "mapping": {
-        "rules": {
-            "converter": "translateRules",
-            "path": "system.rules"
+            "description": "<p><strong>Aspekt</strong> smok</p>\n<p><strong>Częstotliwość </strong>raz na dzień</p>\n<p><strong>Aktywacja</strong> <span class=\"action action-glyph\" title=\"Two Actions\" aria-label=\"Two Actions\">2</span> (polecenie, przewidywanie)</p>\n<hr />\n<p><strong>Efekt</strong> Upiorne smocze skrzydła zapewniają ci szybkość lotu równą twojej szybkości lub 20 stopom, w zależności od tego, która wartość jest większa. Efekt ten utrzymuje się przez 10 minut lub do momentu jego anulowania. Na 17. poziomie możesz aktywować i dezaktywować tę umiejętność tak często, jak chcesz, a jej czas trwania jest nieograniczony.</p>",
+            "selfEffect": "Efekt: Pęd Żmija"
+        },
+        "z0EqsAlU6zjB3nFv": {
+            "name": "Otaczająca Ciemność",
+            "description": "<p><strong>Aspekt</strong> Cień</p><hr /><p>Cienie u twoich stóp mogą przechowywać przedmioty. Możesz wchodzić w interakcje ze swoim cieniem, aby przechowywać lub usuwać przedmioty, tak jak w przypadku zwykłego pojemnika. Twój cień może pomieścić przedmioty o łącznej Masie 3, które nie wliczają się do przenoszonych przez ciebie Masy przedmiotów. Na 6. poziomie, a następnie co 4 poziomy, możesz przechowywać w swoim cieniu 1 dodatkową masę przedmiotów. Podczas gdy przedmioty znajdują się w twoim cieniu i mogą zostać normalnie wykryte, zyskujesz premię okolicznosciową +4 do <span data-pf2-action=\"concealAnObject\" data-pf2-glyph=\"A\">Ukrycia</span> aby uzyć @UUID[Compendium.pf2e.actionspf2e.Item.qVNVSmsgpKFGk9hV] chyba że ktoś wie, jak sprawdzić cień w poszukiwaniu przedmiotów.</p><hr /><p>@UUID[Compendium.pf2e-relics.relic-gifts.Item.IMJ5ikDYuAj1eQdo]</p>"
         }
     }
 }

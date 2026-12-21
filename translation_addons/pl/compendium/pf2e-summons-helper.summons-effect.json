@@ -1,9 +1,11 @@
 {
-    "label": "Efekty Przywołania",
+    "label": "Efekty przywołań",
+    "mapping": {
+        "name": "name"
+    },
     "entries": {
-        "Owner of minion:": {
-            "name": "Właściciel sługusa:",
-            "description": ""
+        "Owner of minion: ": {
+            "name": "Właściciel sługusa:"
         }
     }
 }

@@ -1,5 +1,17 @@
 {
-    "label": "Ac-Construct-Companions",
+    "label": "Construct Companions",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        },
+        "prerequisites": {
+            "path": "system.prerequisites.value",
+            "converter": "pf2eText"
+        }
+    },
     "entries": {
         "Advanced Construct (CC)": {
             "name": "Advanced Construct (CC)",
@@ -28,8 +40,7 @@
             "description": "<p>To improve an incredible construct companion to a paragon construct companion, make the following adjustments.</p>\n<ul>\n<li>Increase its Strength, Dexterity, Constitution, and Wisdom modifiers by 1.</li>\n<li>Increase its proficiency rank for unarmed attacks and unarmored defense to expert.</li>\n<li>Increase its proficiency ranks for Athletics, Acrobatics, saving throws, and Perception to master.</li>\n<li>Increase its unarmed attack damage from two dice to three dice, and its additional damage with unarmed attacks from 2 to 4.\n<p> </p>\n</li>\n</ul>"
         },
         "Prototype Construct": {
-            "name": "Prototype Construct",
-            "description": ""
+            "name": "Prototype Construct"
         },
         "Unarmed Strike 1": {
             "name": "Unarmed Strike 1",
@@ -38,13 +49,6 @@
         "Unarmed Strike 2": {
             "name": "Unarmed Strike 2",
             "description": "<p>Rename this feat to rename the strike created by it, the image of this feat can also be adjusted to the image you want for the strike.</p>"
-        }
-    },
-    "mapping": {
-        "prerequisites": "system.prerequisites.value",
-        "rules": {
-            "converter": "translateRules",
-            "path": "system.rules"
         }
     }
 }

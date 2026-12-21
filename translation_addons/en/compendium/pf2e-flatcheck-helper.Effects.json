@@ -1,0 +1,17 @@
+{
+    "label": "Effects",
+    "mapping": {
+        "name": "name"
+    },
+    "entries": {
+        "Life Linked": {
+            "name": "Life Linked"
+        },
+        "Share Life": {
+            "name": "Share Life"
+        },
+        "Spirit Linked": {
+            "name": "Spirit Linked"
+        }
+    }
+}

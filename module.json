@@ -6,7 +6,7 @@
     "minimum": "14",
     "verified": "14"
   },
-  "description": "<p>Jest to moduł zawierający tłumaczenia dodatkowych paczek do Pathfindera 2e.</p><p>Zawiera tłumaczenia kompendium, a także kilka dodatkowych opcji, nie ujętych w podstawowym tłumaczeniu.</p>",
+  "description": "<p>Polskie tłumaczenia interfejsów i kompendiów dodatkowych modułów do Pathfindera 2e. Tłumaczenie kompendiów wymaga Babele.</p>",
   "authors": [
     {
       "name": "Lioheart",
@@ -51,8 +51,50 @@
       "name": "English",
       "path": "lang/en.json",
       "flags": {}
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl/modules/pf2e-animist.json",
+      "system": "pf2e",
+      "module": "pf2e-animist"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl/modules/pf2e-award-xp.json",
+      "system": "pf2e",
+      "module": "pf2e-award-xp"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl/modules/pf2e-decks-harrow.json",
+      "system": "pf2e",
+      "module": "pf2e-decks-harrow"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl/modules/pf2e-kingmaker.json",
+      "system": "pf2e",
+      "module": "pf2e-kingmaker"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl/modules/pf2e-tokens-characters.json",
+      "system": "pf2e",
+      "module": "pf2e-tokens-characters"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl/modules/wayfinder.json",
+      "system": "pf2e",
+      "module": "wayfinder"
     }
-  ],  
+  ],
   "packs": [
     {
       "name": "macros-lang-pf2e-addons",
@@ -67,7 +109,7 @@
       "module": "lang-pl-addons-pf2e"
     }
   ],
-    "packFolders": [
+  "packFolders": [
     {
       "name": "PF2e Polskie Tłumaczenie",
       "sorting": "m",
@@ -80,5 +122,26 @@
   ],
   "url": "Filled in by the release workflow",
   "manifest": "Filled in by the release workflow",
-  "download": "Filled in by the release workflow"
+  "download": "Filled in by the release workflow",
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf2e",
+        "type": "system",
+        "compatibility": {
+          "verified": "8.7.2"
+        }
+      }
+    ],
+    "recommends": [
+      {
+        "id": "babele",
+        "type": "module",
+        "compatibility": {
+          "minimum": "2.9.1",
+          "verified": "2.9.1"
+        }
+      }
+    ]
+  }
 }

@@ -1,14 +1,22 @@
 {
-    "label": "Efekty",
+    "label": "Walka dystansowa – Efekty",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        }
+    },
     "folders": {
-        "Hunt Prey": "Naznaczona Ofiara",
         "Ammunition": "Amunicja",
-        "Feats": "Atuty"
+        "Feats": "Atuty",
+        "Hunt Prey": "Naznaczona Ofiara"
     },
     "entries": {
         "Alchemical Shot": {
             "name": "Alchemiczny Strzał",
-            "description": "<p>Przelałeś zawartość bomby na amunicję, używając atutu @Kompendium[pf2e.feats-srd.Q1O4P1YIkCfeedHH]{Alchemiczny Strzał}.</p>",
+            "description": "<p>Przelałeś zawartość bomby na amunicję, używając atutu @Compendium[pf2e.feats-srd.Q1O4P1YIkCfeedHH]{Alchemiczny Strzał}.</p>",
             "rules": {
                 "1": {
                     "choices": {
@@ -67,7 +75,8 @@
                     }
                 },
                 "5": {
-                    "text": "<p class='compact-text'>Otrzymujesz [[/r 1d6[{item|flags.pf2e.rulesSelections.damageType}]]]{1k6 {item|flags.pf2e.rulesSelections.damageType} obrażeń} i twoja broń nie wypala.</p>"
+                    "text": "<p class='compact-text'>Otrzymujesz [[/r 1d6[{item|flags.pf2e.rulesSelections.damageType}]]]{1k6 {item|flags.pf2e.rulesSelections.damageType} obrażeń} i twoja broń nie wypala.</p>",
+                    "title": "Alchemiczny Strzał (Porażka)"
                 }
             }
         },
@@ -105,7 +114,8 @@
                     "label": "Ryzykowne Przeładowanie"
                 },
                 "2": {
-                    "text": "Jeśli Atak się nie powiedzie, broń nie wypali i stanie się @UUID[Compendium.pf2e-ranged-combat.effects.Item.gWyiBrwEyHTvua6t]."
+                    "text": "Jeśli Atak się nie powiedzie, broń nie wypali i stanie się @UUID[Compendium.pf2e-ranged-combat.effects.Item.gWyiBrwEyHTvua6t].",
+                    "title": "Ryzykowne Przeładowanie"
                 }
             }
         },
@@ -159,19 +169,14 @@
             "description": "<p>Twój następny Atak dystansowy przeciwko temu samemu wrogowi z jednoręczną bronią palną lub jednoręczną kuszą nie wywołuje reakcji, które zostałyby wywołane przy ataku dystansowym, ale nie przy ataku w walce wręcz, takich jak @UUID[Compendium.pf2e.actionspf2e.KAVf7AmRnbCAHrkT]{Reaktywne Uderzenie}.</p>",
             "rules": {
                 "1": {
-                    "text": "Atak ten nie wywołuje reakcji, które wywołałby atak dystansowy, ale nie atak wręcz."
+                    "text": "Atak ten nie wywołuje reakcji, które wywołałby atak dystansowy, ale nie atak wręcz.",
+                    "title": "Miecz i Pistolet"
                 }
             }
         },
         "Sword and Pistol (Ranged)": {
             "name": "Miecz i Pistolet (Dystans)",
             "description": "<p>Wróg jest @UUID[Compendium.pf2e.conditionitems.AJh5ex99aV6VTggg]{Odsłonięty} przeciwko następnemu atakowi w walce wręcz bronią jednoręczną.</p>"
-        }
-    },
-    "mapping": {
-        "rules": {
-            "converter": "translateRules",
-            "path": "system.rules"
         }
     }
 }

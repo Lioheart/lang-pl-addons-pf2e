@@ -1,0 +1,20 @@
+{
+    "label": "PF2e Workbench Customizable Macros (xdy-customizable-macros)",
+    "entries": {
+        "customizableBasicActionMacros": {
+            "name": "customizableBasicActionMacros"
+        },
+        "customizableIsSpellAvailable": {
+            "name": "customizableIsSpellAvailable"
+        },
+        "customizableProceduralChecks": {
+            "name": "customizableProceduralChecks"
+        },
+        "customizableRefocusPremaster": {
+            "name": "customizableRefocusPremaster"
+        },
+        "customizableSearchAndInvestigateChecks": {
+            "name": "customizableSearchAndInvestigateChecks"
+        }
+    }
+}

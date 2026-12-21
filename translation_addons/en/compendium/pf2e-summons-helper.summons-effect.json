@@ -1,9 +1,11 @@
 {
-    "label": "Summons-Effect",
+    "label": "Summons Effects",
+    "mapping": {
+        "name": "name"
+    },
     "entries": {
-        "Owner of minion:": {
-            "name": "Owner of minion:",
-            "description": ""
+        "Owner of minion: ": {
+            "name": "Owner of minion: "
         }
     }
 }

@@ -1,5 +1,14 @@
 {
-    "label": "Ac-Advanced-Maneuvers",
+    "label": "Advanced Maneuvers",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "selfEffect": "system.selfEffect.name",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        }
+    },
     "entries": {
         "Aerial Retreat": {
             "name": "Aerial Retreat",
@@ -11,7 +20,12 @@
         },
         "Badger Rage": {
             "name": "Badger Rage",
-            "description": "<p><strong>Requirements</strong> The badger isn't @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Fatigued} or raging.</p><hr /><p>The badger enters a state of pure rage that lasts for 1 minute, until there are no enemies it can perceive, or until it falls @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Unconscious}, whichever comes first. It can't voluntarily stop raging. While raging, the badger is affected in the following ways.</p><ul><li>It deals 4 additional damage with its bite attacks and 2 additional damage with its claw attacks.</li><li>It takes a –1 penalty to AC.</li><li>It can't use actions that have the concentrate trait. The animal companion can @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Seek} even while raging. After it has stopped raging, it can't use Badger Rage again for 1 minute.</li></ul>"
+            "description": "<p><strong>Requirements</strong> The badger isn't @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Fatigued} or raging.</p><hr /><p>The badger enters a state of pure rage that lasts for 1 minute, until there are no enemies it can perceive, or until it falls @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Unconscious}, whichever comes first. It can't voluntarily stop raging. While raging, the badger is affected in the following ways.</p><ul><li>It deals 4 additional damage with its bite attacks and 2 additional damage with its claw attacks.</li><li>It takes a –1 penalty to AC.</li><li>It can't use actions that have the concentrate trait. The animal companion can @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Seek} even while raging. After it has stopped raging, it can't use Badger Rage again for 1 minute.</li></ul>",
+            "selfEffect": "Effect: Badger Rage"
+        },
+        "Barbed Dash": {
+            "name": "Barbed Dash",
+            "description": "<p>The pufferfish inflates and swims past an enemy, piercing it with its spines. It attempts to [[/act tumble-through]] a foe. On a success, the pufferfish deals @Damage[1[piercing]] damage and an additional @Damage[1d6[persistent,poison]] damage to the foe as it passes through its space. If your pufferfish is nimble or savage, the persistent poison increases to @Damage[2d6[persistent,poison]|shortLabel].</p>"
         },
         "Bay": {
             "name": "Bay",
@@ -20,6 +34,10 @@
         "Bear Hug": {
             "name": "Bear Hug",
             "description": "<p><strong>Requirements</strong> The bear's last action was a successful claw Strike.</p><hr /><p>The bear makes another claw Strike against the same target. If this Strike hits, the target is also @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Grabbed}, as if the bear had successfully @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Grappled} the target.</p>"
+        },
+        "Bellowing Croak": {
+            "name": "Bellowing Croak",
+            "description": "<p>Your regal toad lets loose an ear-bleeding croak. All creatures in a @Template[type:emanation|distance:15] take @Damage[floor(@actor.level/2)d6[sonic]|options:area-damage] damage for every 2 levels the toad has (@Check[type:fortitude|against:bellowing-croak|basic:true]). This uses a trained DC using the regal toad's Constitution modifier or an expert DC if the toad is specialized.</p>"
         },
         "Blood Feast": {
             "name": "Blood Feast",
@@ -31,7 +49,7 @@
         },
         "Bony Constriction": {
             "name": "Bony Constriction",
-            "description": "<p><strong>Requirements</strong> The constrictor has a creature @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Grabbed}.</p><hr /><p>The skeletal constrictor deals @Damage[12[piercing]] damage to the grabbed creature with its sharp ribs; the creature must attempt a @Check[fortitude|basic|against:bony-constriction] save. If the constrictor is a specialized companion, increase this damage to @Damage[20[piercing]|shortLabel]. This uses a trained DC using the constrictor's Constitution modifier, or an expert DC if the constrictor is specialized.</p>"
+            "description": "<p><strong>Requirements</strong> The constrictor has a creature @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Grabbed}.</p><hr><p>The skeletal constrictor deals @Damage[12[piercing]] damage to the grabbed creature with its sharp ribs; the creature must attempt a @Check[fortitude|basic|against:bony-constriction] save. If the constrictor is a specialized companion, increase this damage to @Damage[20[piercing]|shortLabel]. This uses a trained DC using the constrictor's Constitution modifier, or an expert DC if the constrictor is specialized.</p>"
         },
         "Bouncing Slam": {
             "name": "Bouncing Slam",
@@ -47,7 +65,11 @@
         },
         "Bucking Frenzy": {
             "name": "Bucking Frenzy",
-            "description": "<p>The war pig transforms any fear it feels into fury before kicking wildly. Reduce the war pig's frightened value by 1 (minimum 0). The war pig then makes hoof Strikes against up to three different foes within its reach. These Strikes each take a –2 penalty to their attack rolls unless the war pig began its turn with the frightened condition. Each attack counts toward the war pig's multiple attack penalty, but the penalty only increases after all the attacks have been made.</p>"
+            "description": "<p>The war pig transforms any fear it feels into fury before kicking wildly. Reduce the war pig's @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL] value by 1 (minimum 0). The war pig then makes hoof Strikes against up to three different foes within its reach. These Strikes each take a –2 penalty to their attack rolls unless the war pig began its turn with the frightened condition. Each attack counts toward the war pig's multiple attack penalty, but the penalty only increases after all the attacks have been made.</p>"
+        },
+        "Bucking Trample": {
+            "name": "Bucking Trample",
+            "description": "<p>The yzobu Strides up to its Speed. During this movement, it can Strike up to two times. Each of these Strikes can be made at any point during its movement, but they must be made against different targets.</p>"
         },
         "Burrowing Ambush": {
             "name": "Burrowing Ambush",
@@ -65,6 +87,10 @@
             "name": "Circling Flyby",
             "description": "<p>Your air elemental flies in a circle, blowing gusts at your foes before returning back to its starting position. The air elemental Flies up to half its Speed, makes two gust Strikes, then Flies up to half its Speed again to return to its original location. Both attacks count toward the air elemental's multiple attack penalty, but the penalty doesn't increase until after it makes both attacks.</p>"
         },
+        "Color Swirl": {
+            "name": "Color Swirl",
+            "description": "<p>Your salamander rapidly changes color in a dizzying pattern. A creature within 30 feet must attempt a Fortitude save against the higher of your class DC or spell DC. On a failure, the creature is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}, or @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} on a critical failure.</p>"
+        },
         "Constrict": {
             "name": "Constrict",
             "description": "<p><strong>Requirements</strong> The snake has a smaller creature @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Grabbed}.</p><hr /><p>The snake deals @Damage[12[bludgeoning]] damage to the grabbed creature; the creature must attempt a @Check[fortitude|basic] save against your class DC. If the snake is a specialized animal companion, increase this damage to @Damage[20[bludgeoning]|shortLabel].</p>"
@@ -72,6 +98,10 @@
         "Crab Cannon": {
             "name": "Crab Cannon",
             "description": "<p>Your durian crab curls itself up tightly, taking the shape of a ball. It then launches itself with its powerful claw at a target within 20 feet. When it lands, it makes a claw Strike, except the damage is bludgeoning instead of piercing. On a hit, the target becomes @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Dazzled} for 1 round and the Strike deals an additional @Damage[1d8[untyped]] damage, or 2d8 additional damage if your crab is specialized.</p>"
+        },
+        "Crushing Embrace": {
+            "name": "Crushing Embrace",
+            "description": "<p>The cephalopod wraps its tentacles around a foe and crushes them. It makes an arm Strike. If the Strike hits, the target creature automatically becomes @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Grabbed} by the cephalopod, then takes @Damage[1d6[bludgeoning]] damage. If your cephalopod is nimble or savage, the bludgeoning damage increases to @Damage[2d6[bludgeoning]|shortLabel].</p>"
         },
         "Darting Attack": {
             "name": "Darting Attack",
@@ -91,11 +121,13 @@
         },
         "Defensive Curl": {
             "name": "Defensive Curl",
-            "description": "<p>The pangolin coils into a ball to defend itself. It gains a +2 circumstance bonus to AC. Any creature that hits the pangolin with a melee unarmed attack while it's in its Defensive Curl take [[/r 2d6[persistent,bleed]]] damage. The pangolin can't move, use its unarmed attacks, or take other actions that require it to use its limbs while in its Defensive Curl, but it can unfurl as a single action, ending the effects of Defensive Curl.</p>"
+            "description": "<p>The pangolin coils into a ball to defend itself. It gains a +2 circumstance bonus to AC. Any creature that hits the pangolin with a melee unarmed attack while it's in its Defensive Curl take [[/r 2d6[persistent,bleed]]] damage. The pangolin can't move, use its unarmed attacks, or take other actions that require it to use its limbs while in its Defensive Curl, but it can unfurl as a single action, ending the effects of Defensive Curl.</p>",
+            "selfEffect": "Effect: Defensive Curl"
         },
         "Defensive Curl (Hermit Krait)": {
             "name": "Defensive Curl (Hermit Krait)",
-            "description": "<p>The hermit krait pulls its heads into its shell to protect itself. It gains a +2 circumstance bonus to AC and a +4 circumstance bonus to any check to pretend to be a mundane shell. Any creature that hits the hermit krait with a melee unarmed attack while it's in its Defensive Curl takes @Damage[2d6[persistent,poison]] damage as one of the krait's heads lashes out from within the shell. While in its shell, the hermit krait can't move or take other actions that require using its limbs, but it can extend out of the shell as a single action, ending the effects of Defensive Curl.</p>"
+            "description": "<p>The hermit krait pulls its heads into its shell to protect itself. It gains a +2 circumstance bonus to AC and a +4 circumstance bonus to any check to pretend to be a mundane shell. Any creature that hits the hermit krait with a melee unarmed attack while it's in its Defensive Curl takes @Damage[2d6[persistent,poison]] damage as one of the krait's heads lashes out from within the shell. While in its shell, the hermit krait can't move or take other actions that require using its limbs, but it can extend out of the shell as a single action, ending the effects of Defensive Curl.</p>",
+            "selfEffect": "Effect: Defensive Curl (Hermit Krait)"
         },
         "Disgusting Gallop": {
             "name": "Disgusting Gallop",
@@ -107,7 +139,16 @@
         },
         "Diving Skewer": {
             "name": "Diving Skewer",
-            "description": "<p>The wyvern Flies up to half its Speed and then makes a stinger Strike. If the Strike hits, the target is also knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone}. If the Strike critically succeeds, the target also takes @Damage[2d6[persistent,poison]] damage.</p>"
+            "description": "<p>The wyvern Flies up to half its Speed and then makes a stinger Strike. If the Strike hits, the target is also knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone}. If the Strike critically succeeds, the target also takes @Damage[2d6[persistent,poison]] damage.</p>",
+            "rules": {
+                "1": {
+                    "text": "COMP.SpecificRule.Wyvern.DivingSkewer.Note"
+                }
+            }
+        },
+        "Dragonfly Swoop": {
+            "name": "Dragonfly Swoop",
+            "description": "<p>The giant dragonfly Flies and makes a mandible Strike at any point during its movement.</p>"
         },
         "Drench": {
             "name": "Drench",
@@ -191,11 +232,23 @@
         },
         "Hair Barrage": {
             "name": "Hair Barrage",
-            "description": "<p>The tarantula flicks its legs, flinging spiky hairs in a @Template[type:cone|distance:15]. This deals @Damage[(4 + max(0,floor((@actor.level - 6) / 4)))d6[piercing]] damage with a @Check[type:reflex|against:hair-barrage|basic:true]. This uses a trained DC using the tarantula's Dexterity modifier or an expert DC if the tarantula is specialized. This damage increases by an additional 1d6 for every 4 levels you have beyond 6th.</p>"
+            "description": "<p>The tarantula flicks its legs, flinging spiky hairs in a @Template[type:cone|distance:15]. This deals @Damage[(4 + max(0,floor((@actor.level - 6) / 4)))d6[piercing]|options:area-damage] damage with a @Check[type:reflex|against:hair-barrage|basic:true]. This uses a trained DC using the tarantula's Dexterity modifier or an expert DC if the tarantula is specialized. This damage increases by an additional 1d6 for every 4 levels you have beyond 6th.</p>"
+        },
+        "Hellfire Gaze": {
+            "name": "Hellfire Gaze",
+            "description": "<p>The thruneosaurus's eyes project a line of fire in a @Template[type:line|distance:30], dealing @Damage[(floor(@actor.level/2))d6[fire]] damage for every 2 levels the thruneosaurus has to all creatures in the area (@Check[type:reflex|against:hellfire-gaze|basic:true]). A creature that critically fails its save also takes persistent fire damage equal to the number of damage dice. This uses a trained DC using the thruneosaurus's Constitution modifier or an expert DC if the beast is specialized.</p>"
         },
         "Hustle": {
             "name": "Hustle",
             "description": "<p>The beetle moves at incredible speed. It Strides three times.</p>"
+        },
+        "Ingest Magic": {
+            "name": "Ingest Magic",
+            "description": "<p>The silt frog makes a jaws Strike. If the Strike hits, it attempts to counteract a spell or magical effect on the target (its counteract modifier is equal to its attack modifier with its tongue Strike, unmodified by any bonuses or effects that apply to attack rolls, and its counteract rank is equal to half its level, rounded up).</p>"
+        },
+        "Invigorating Nobility": {
+            "name": "Invigorating Nobility",
+            "description": "<p>The unicorn touches their horn to the virtuous fallen, bringing them away from death's brink. The unicorn heals an adjacent creature an amount of Hit Points equal to your @Damage[(2d8+@actor.level)[healing,vitality]]{2d8 + your level}. If the target is @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone}, it can Stand as a free action. The creature then becomes immune to Invigorating Nobility for 10 minutes.</p>"
         },
         "Knock Aside": {
             "name": "Knock Aside",
@@ -249,13 +302,22 @@
             "name": "Raging Stampede",
             "description": "<p>The yzobu Strides and then makes a horn Strike. If the Strike hits, the target is pushed 10 feet.</p>"
         },
+        "Regurgitate Soil": {
+            "name": "Regurgitate Soil",
+            "description": "<p>Your knurled worm violently regurgitates a @Template[type:cone|distance:30] of dirt and soil, dealing @Damage[floor(@actor.level/2)d6[bludgeoning]|options:area-damage] damage for every 2 levels the worm has to all creatures in the area (@Check[type:reflex|against:regurgitate-soil|basic:true]). This uses a trained DC using the worm's Constitution modifier or an expert DC if the worm is specialized.</p>"
+        },
         "Rhinoceros Charge": {
             "name": "Rhinoceros Charge",
             "description": "<p>The rhino Strides and makes a horn Strike at the end of its Stride. As long as the rhino moved at least 20 feet, the horn Strike deals 1d8 additional piercing damage, or 2d8 additional damage if your rhino is nimble or savage.</p>"
         },
         "Rolling Charge": {
             "name": "Rolling Charge",
-            "description": "<p>The cragstone bear tucks itself into a ball and Strides twice in a straight line. It can make a slam Strike against one creature it's adjacent to at any point during this movement. If the Strike is a critical hit, the target is also knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone}.</p>"
+            "description": "<p>The cragstone bear tucks itself into a ball and Strides twice in a straight line. It can make a slam Strike against one creature it's adjacent to at any point during this movement. If the Strike is a critical hit, the target is also knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone}.</p>",
+            "rules": {
+                "1": {
+                    "text": "COMP.SpecificRule.CragstoneBear.RollingCharge.Note"
+                }
+            }
         },
         "Rolling Knockdown": {
             "name": "Rolling Knockdown",
@@ -279,7 +341,11 @@
         },
         "Shred": {
             "name": "Shred",
-            "description": "<p>The shark viciously rips into the wound. The target of the shark's Strike takes @Damage[1d8[slashing]] damage (@Damage[2d8[slashing]|shortLabel] for a mature shark or @Damage[3d8[slashing]|shortLabel] for a specialized companion).</p>"
+            "description": "<p>The shark viciously rips into the wound. The target of the shark's Strike takes 2d8 slashing damage (3d8 for a specialized companion).</p>"
+        },
+        "Slobbering Bite": {
+            "name": "Slobbering Bite",
+            "description": "<p>Your goblin dog makes a jaws Strike. If the Strike hits, the target is covered in viscous saliva and can't use reactions until it Interacts to wipe away the drool.</p>"
         },
         "Snatch": {
             "name": "Snatch",
@@ -291,11 +357,17 @@
         },
         "Spiked Bunker": {
             "name": "Spiked Bunker",
-            "description": "<p>Your metal elemental surrounds itself with protective metal spikes, hunkering down defensively. It gains a +2 circumstance bonus to AC. Any creature that hits the metal elemental with a melee unarmed attack while it's in its Spiked Bunker takes @Damage[2d6[piercing]] damage (or @Damage[3d6[piercing]] damage if your metal elemental has a specialization). The metal elemental can't move, Strike, or take other actions that require it to use its body while in its Spiked Bunker, but it can retract the bunker as a single action, ending the effects.</p>"
+            "description": "<p>Your metal elemental surrounds itself with protective metal spikes, hunkering down defensively. It gains a +2 circumstance bonus to AC. Any creature that hits the metal elemental with a melee unarmed attack while it's in its Spiked Bunker takes @Damage[2d6[piercing]] damage (or @Damage[3d6[piercing]] damage if your metal elemental has a specialization). The metal elemental can't move, Strike, or take other actions that require it to use its body while in its Spiked Bunker, but it can retract the bunker as a single action, ending the effects.</p>",
+            "selfEffect": "Effect: Spiked Bunker"
         },
         "Spit": {
             "name": "Spit",
-            "description": "<p>The bacallia regurgitates a portion of its stomach's contents as a ranged spit Strike that deals a base of 1d6 acid damage with a range increment of 10 feet. The damage is 2d6 for a mature bacallia and 3d6 for a specialized one. A living creature hit with this Strike is also @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1} (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} on a critical hit).</p>"
+            "description": "<p>The bacallia regurgitates a portion of its stomach's contents as a ranged spit Strike that deals a base of 1d6 acid damage with a range increment of 10 feet. The damage is 2d6 for a mature bacallia and 3d6 for a specialized one. A living creature hit with this Strike is also @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1} (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} on a critical hit).</p>",
+            "rules": {
+                "3": {
+                    "text": "COMP.SpecificRule.Bacallia.AdvancedManeuver.Note"
+                }
+            }
         },
         "Spring Kick": {
             "name": "Spring Kick",
@@ -343,9 +415,9 @@
         },
         "Throw Rock": {
             "name": "Throw Rock",
-            "description": "<p>The arboreal sapling Interacts to pick up a rock within reach or retrieve a stowed rock, then throws it with a ranged rock Strike that deals a base of 1d6 bludgeoning damage with a range increment of 30 feet. The damage is 2d6 for a mature arboreal sapling and 3d6 for a specialized one.</p>",
+            "description": "<p>The arboreal sapling Interacts to pick up a rock within reach or retrieve a stowed rock, then throws it with a ranged rock Strike that deals 2d6 bludgeoning (3d6 for a specialized companion) damage with a range increment of 30 feet.</p>",
             "rules": {
-                "1": {
+                "0": {
                     "label": "Rock"
                 }
             }
@@ -358,6 +430,10 @@
             "name": "Tongue Pull",
             "description": "<p>The cave gecko snaps out its tongue, attempting to pull a foe within 10 feet toward it. The gecko attempts an Athletics check against the foe's Fortitude DC. On a success, the cave gecko pulls the foe next to it. This movement is forced movement. On a critical success, the foe is also @Compendium[pf2e.conditionitems.kWc1fhmv9LBiTuei]{Grabbed} until the beginning of your next turn.</p>"
         },
+        "Tumbling Swipe": {
+            "name": "Tumbling Swipe",
+            "description": "<p>Jimothy Strides up to his Speed. During this movement, he can try to move through the space of one enemy and take a small object from them. Jimothy attempts a Stealth check against the enemy's Reflex DC as soon as he tries to enter its space.</p><hr><p><strong>Critical Success</strong> Jimothy moves through the enemy's space and takes an object of negligible Bulk from the enemy that is worn but not closely guarded (such as a pouch). Jimothy must have a free hand to take the object. If he doesn't have enough Speed to move all the way through its space, Jimothy gets the same effect as a failure.</p><p><strong>Success</strong> As critical success, but Jimothy treats the squares in the enemy's space as difficult terrain (every 5 feet costs 10 feet of movement).</p><p><strong>Failure</strong> Jimothy's movement ends, and he triggers reactions as if he had moved out of the square he started in.</p><p><strong>Critical Failure</strong> As failure, but Jimothy also then falls @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone}.</p>"
+        },
         "Ultrasonic Scream": {
             "name": "Ultrasonic Scream",
             "description": "<p>The moth flaps its wings and emits ultrasonic squeaks that scramble the senses of nearby creatures. Choose one creature within 30 feet of the moth. That creature must attempt a @Check[fortitude|against:ultrasonic-scream] save. This uses a trained DC using the moth's Constitution modifier or an expert DC if the moth is specialized.</p><hr /><p><strong>Success</strong> The target treats all creatures as @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Concealed} on its next attack before the start of your next turn.</p><p><strong>Failure</strong> The target treats all creatures as concealed until the start of your next turn.</p><p><strong>Critical Failure</strong> As failure, and the target is also @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}.</p>"
@@ -365,6 +441,10 @@
         "Unnerving Screech": {
             "name": "Unnerving Screech",
             "description": "<p>Your skeletal bird of prey makes an earsplitting, unnatural screech, deafening and startling an enemy within 30 feet. The target must attempt a @Check[fortitude] save. The target is then temporarily immune for 1 hour. The frightened condition is a mental, emotion, and fear effect, but the creature can still be @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Deafened} if it's immune to these.</p><hr /><p><strong>Critical Success</strong> The target is unaffected.</p><p><strong>Success</strong> The target is deafened for 1 round and @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1}.</p><p><strong>Failure</strong> The target is deafened for 1 minute and frightened 1.</p><p><strong>Critical Failure</strong> The target is deafened for 10 minutes and @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2}.</p>"
+        },
+        "Unsettling Stridulation": {
+            "name": "Unsettling Stridulation",
+            "description": "<p>The Thorngrip shuffler rubs its legs together, creating a dissonant creak. It attempts to [[/act demoralize]] a creature within 30 feet; this attempt gains the auditory trait, and the shuffler doesn't take a penalty to the check for not sharing a language with the target. While frightened by this ability, the target is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} to your Thorngrip shuffler.</p>"
         },
         "Weighted Kick": {
             "name": "Weighted Kick",
@@ -374,15 +454,13 @@
             "name": "Wing Thrash",
             "description": "<p>The bat thrashes wildly with its wings, making wing Strikes against up to three adjacent foes. Each attack counts toward the bat's multiple attack penalty, but the penalty only increases after all the attacks have been made.</p>"
         },
+        "Worrying Doom": {
+            "name": "Worrying Doom",
+            "description": "<p>The cu sith tears into a creature they have @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Grabbed} or @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Restrained}, dragging it closer to its demise. The creature becomes @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1} and can't reduce its frightened condition below 1 until the beginning of your next turn.</p>"
+        },
         "Wrapping Tendrils": {
             "name": "Wrapping Tendrils",
             "description": "<p><strong>Requirements</strong> The urchinpad's last action was a successful tendril Strike. </p><hr /><p>The urchinpad makes another tendril Strike against the same target. If this Strike hits, the target is also @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Grabbed}, as if the urchinpad had successfully Grappled the target.</p>"
-        }
-    },
-    "mapping": {
-        "rules": {
-            "converter": "translateRules",
-            "path": "system.rules"
         }
     }
 }

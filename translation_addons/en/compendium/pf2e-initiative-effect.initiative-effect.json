@@ -1,5 +1,9 @@
 {
-    "label": "Initiative-Effect",
+    "label": "Initiative Effect",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value"
+    },
     "entries": {
         "Effect: Roll 1 on initiative": {
             "name": "Effect: Roll 1 on initiative",

@@ -1,5 +1,13 @@
 {
-    "label": "Alchemist-Duct-Tape-Items",
+    "label": "Alchemist Duct Tape Items",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        }
+    },
     "entries": {
         "Effect: Coagulant Immunity": {
             "name": "Effect: Coagulant Immunity",
@@ -19,7 +27,6 @@
         },
         "Poison Quick Vial": {
             "name": "Poison Quick Vial",
-            "description": "",
             "rules": {
                 "0": {
                     "label": "Poison Quick Vial"
@@ -36,7 +43,6 @@
         },
         "Toxicologist Advanced Vial Poison": {
             "name": "Toxicologist Advanced Vial Poison",
-            "description": "",
             "rules": {
                 "0": {
                     "prompt": "Choose a weapon to poison"
@@ -51,7 +57,6 @@
         },
         "Toxicologist Field Vial Poison": {
             "name": "Toxicologist Field Vial Poison",
-            "description": "",
             "rules": {
                 "0": {
                     "prompt": "Choose a weapon to poison"
@@ -60,12 +65,6 @@
                     "label": "Field Vial Injury Poison"
                 }
             }
-        }
-    },
-    "mapping": {
-        "rules": {
-            "converter": "translateRules",
-            "path": "system.rules"
         }
     }
 }

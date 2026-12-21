@@ -1,5 +1,5 @@
 {
-    "label": "Mysurvives-Thaumaturge-Macros",
+    "label": "MySurvive's Thaumaturge Macros",
     "entries": {
         "Check For Abandoned Tokens": {
             "name": "Check For Abandoned Tokens"
@@ -24,6 +24,9 @@
         },
         "Intensify Vulnerability": {
             "name": "Intensify Vulnerability"
+        },
+        "Intensify Vulnerability (Shield): Heal Shield": {
+            "name": "Intensify Vulnerability (Shield): Heal Shield"
         },
         "Recall Knowledge (Esoteric Lore)": {
             "name": "Recall Knowledge (Esoteric Lore)"

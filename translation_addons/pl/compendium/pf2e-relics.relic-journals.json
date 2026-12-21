@@ -1,9 +1,6 @@
 {
     "label": "Relikty - Dzienniki",
     "entries": {
-        "Armor Template": {
-            "name": "Szablon Zbroi"
-        },
         "Creating Relics": {
             "name": "Tworzenie Reliktów",
             "pages": {
@@ -37,15 +34,6 @@
                 }
             }
         },
-        "Example Relics": {
-            "name": "Przykładowe Relikty"
-        },
-        "Goals and Purpose of The Module": {
-            "name": "Cele i przeznaczenie modułu"
-        },
-        "Introduction": {
-            "name": "Wprowadzenie"
-        },
         "Optional: Relic Advancement Templates": {
             "name": "Opcjonalnie: Szablony rozwoju reliktów",
             "pages": {
@@ -67,29 +55,14 @@
                 }
             }
         },
-        "Skill Item Template": {
-            "name": "Szablon Przedmiotu Umiejętności"
-        },
         "Special Thanks": {
-            "name": "Specjalne podziękowania"
-        },
-        "Step 0. Study Up The Rules!": {
-            "name": "Krok 0. Zapoznaj się z zasadami!"
-        },
-        "Step 1. Talk With Your Players!": {
-            "name": "Krok 1. Porozmawiaj z graczami!"
-        },
-        "Step 2. Choosing a Relic Seed": {
-            "name": "Krok 2. Wybór nasion reliktu"
-        },
-        "Step 3. Relic Aspects": {
-            "name": "Krok 3. Aspekty reliktów"
-        },
-        "Step 4. Relic Gifts": {
-            "name": "Krok 4. Dary reliktów"
-        },
-        "Step 5. Granting Additional Bonuses": {
-            "name": "Krok 5. Przyznanie dodatkowych premii"
+            "name": "Specjalne podziękowania",
+            "pages": {
+                "Special Thanks": {
+                    "name": "Specjalne podziękowania",
+                    "text": "<p>I'd like to give a special thanks to:</p><ul><li><p>My friend Pine for helping me with damage scaling inline rolls for Relic Gifts and general Foundry help.</p></li><li><p>esheyw for general module setup help and providing a Lashing Currents macro from his PF2e Macro Helper Library module, which is now a recommended dependency.</p></li><li><p>Tikael and the rest of the PF2e Foundry Team for general help with PF2e System related questions and development of the best community driven system on Foundry.</p></li><li><p>Paizo for creating a wonderfully balanced and fun Tabletop Game.</p></li><li><p>The Archives of Nethys for providing a very convenient form of referencing Relics, making data entry all the more easier.</p></li><li><p>Many friends of mine for encouraging me to make this module available to all.</p></li><li><p>You all for installing my module!</p></li></ul><p>I'll be adding to this list as more and more folks provide feedback and other forms of assistance! Thank you for reading.</p>"
+                }
+            }
         },
         "The Purpose of this Module": {
             "name": "Cel tego modułu",
@@ -107,12 +80,6 @@
                     "text": "<p>Moduł zawiera kompletny zbiór wszystkich istniejących Darów Reliktów dla systemu Pathfinder Second Edition. Niektóre z nich istnieją już w systemie PF2e Foundry, ale zostały ponownie opracowane, aby zapewnić odpowiednią integrację z Foundry. Znajdziesz tu również kilka przykładowych reliktów własnego autorstwa, które możesz wykorzystać jako punkt wyjścia do tworzenia własnych reliktów, a także dziennik zawierający szczegółowy przewodnik krok po kroku, jak tworzyć własne relikty.</p>"
                 }
             }
-        },
-        "Weapon Template": {
-            "name": "Szablon Broni"
-        },
-        "What The Module Offers": {
-            "name": "Co oferuje moduł"
         }
     }
 }

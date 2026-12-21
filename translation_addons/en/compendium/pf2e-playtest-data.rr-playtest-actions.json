@@ -1,0 +1,74 @@
+{
+    "label": "Actions",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "selfEffect": "system.selfEffect.name",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        }
+    },
+    "folders": {
+        "Daredevil": "Daredevil",
+        "Slayer": "Slayer"
+    },
+    "entries": {
+        "Armored Shelter": {
+            "name": "Armored Shelter",
+            "description": "<p><strong>Requirements</strong> You are wearing your @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.e2yHoiqZP7PM22Cq]{Warded Mail} signature tool</p><hr /><p><strong>Effect</strong> You position your armor to better protect you. You gain a +2 circumstance bonus to your AC and to Reflex saves against area effects until the end of your next turn or until you move from your current space or use an attack action, whichever comes first.</p>",
+            "selfEffect": "Effect: Armored Shelter"
+        },
+        "Chymist's Eye": {
+            "name": "Chymist's Eye",
+            "description": "<p><strong>Frequency</strong> once per hour</p><hr /><p><strong>Effect</strong> You drink a chymist's eye vial, gaining the ability to detect your quarry within 30 feet as a precise sense for the next 10 minutes.</p><p><strong>Reinforced</strong> You also gain one special vision ability the creature the trophy was claimed from had, such as darkvision or a cloud giant's cloudsight, for the duration.</p><p>@UUID[Compendium.pf2e-playtest-data.rr-playtest-effects.Item.o7YVfZi0c84Ds4sY]{Effect: Chymist's Eye (Reinforced)}</p>"
+        },
+        "Claim Trophy": {
+            "name": "Claim Trophy",
+            "description": "<p><strong>Requirements</strong> You have access to the remains of a creature that was your quarry when it died.</p><hr /><p>You spend 1 minute gathering a trophy from your defeated quarry and add it to your trophy case, preparing it to reinforce your slayer's arsenal. The exact nature of the trophy varies depending on the quarry; it might be a dragon's fang or hide, a lich's empty soul cage, or fragments of a tyrant's armor. If you Claim a Trophy while your trophy case is full, you choose which to discard.</p><p>As part of Claiming a Trophy, you can also immediately @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.Wagb9XE34NpQQ8yy]{Reinforce your Arsenal} with it. This allows you to reinforce one of your hunting tools with the new trophy and make any choices about its properties that you normally make when you Reinforce your Arsenal during your daily preparations. When you Reinforce your Arsenal this way, you can't reinforce or make any choices about the properties of any hunting tools except the one you reinforce with the new trophy.</p>"
+        },
+        "Daring Stunt": {
+            "name": "Daring Stunt",
+            "description": "<p><strong>Frequency</strong> once per round</p><hr /><p>You hurl yourself into the fray and try to maneuver a foe. You Stride or @UUID[Compendium.pf2e.actionspf2e.Item.Leap]. You can use Daring Stunt while Burrowing, Climbing, Flying, or Swimming instead of Striding if you have the corresponding movement type. You must move at least 10 feet and end your movement adjacent to at least one enemy. At the end of your movement, you can attempt to [[/act grapple]], [[/act reposition]], [[/act shove]], or [[/act trip]] one enemy within your reach. You must meet all the requirements of that action.</p>"
+        },
+        "Fated Foe": {
+            "name": "Fated Foe",
+            "description": "<p><strong>Frequency</strong> once per 10 minutes</p><p><strong>Trigger</strong> A creature would reduce you to 0 Hit Points.</p><hr /><p>You refuse to be slain, turning on one who would try to fell you. You avoid being knocked out and remain at 1 Hit Point, your @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{Wounded} condition increases by 1, and you gain temporary Hit Points equal to twice your level for 1 minute. You immediately declare the triggering creature your quarry if its level is higher than yours, replacing your existing one, and can choose new options for any of your hunting tools that allow you to change their properties when you @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.Wagb9XE34NpQQ8yy]{Reinforce your Arsenal} (such as the damage type dealt by a bloodseeking blade signature tool's initial benefit).</p>",
+            "selfEffect": "Effect: Fated Foe"
+        },
+        "Honed Strike": {
+            "name": "Honed Strike",
+            "description": "<p>You center yourself and calm your breathing, then strike. Make a Strike with your bloodseeking blade signature tool. You gain a +2 circumstance bonus to your attack roll and ignore the target's @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Concealed} condition.</p>"
+        },
+        "Hunting Spike": {
+            "name": "Hunting Spike",
+            "description": "<p><strong>Requirements</strong> You have a free hand and are wearing your @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.6Tvz8UCMxDx0nxHa]{Consecrated Panoply} signature tool</p><hr /><p><strong>Effect</strong> You draw and Strike with one of your hunting spikes, specially consecrated tools which function as daggers. Your hunting spikes have either the holy or unholy trait, chosen when you @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.Wagb9XE34NpQQ8yy]{Reinforce your Arsenal}. Your panoply always contains more spikes to draw, but they are worthless to anyone but you and cannot be etched with runes or otherwise modified.</p>",
+            "rules": {
+                "1": {
+                    "label": "PFPT.Slayer.ConsecratedPanoply.HuntingSpike.TraitLabel"
+                }
+            }
+        },
+        "Ignition Vial": {
+            "name": "Ignition Vial",
+            "description": "<p><strong>Frequency</strong> once per minute</p><hr /><p><strong>Effect</strong> You drink an ignition vial, then blow a cloud of deadly energy from your mouth. Creatures in a @Template[cone|distance:15] take @Damage[(1+ceil(@actor.level / 2))d4[fire]|options:area-damage] damage with a @Check[reflex|against:slayer|basic|options:area-effect] save against your class DC. The damage increases by 1d4 at 3rd level and every 2 levels thereafter.</p><p><strong>Reinforced</strong> Ignition Vial deals one of the trophy's non-physical damage types, if any, instead of fire, and has the matching trait instead of fire.</p>",
+            "rules": {
+                "0": {
+                    "label": "PFPT.Slayer.ChymistsVials.IgnitionVial.Reinforced.ToggleLabel"
+                }
+            }
+        },
+        "Mark Quarry": {
+            "name": "Mark Quarry",
+            "description": "<p>You designate a single creature, spending 10 minutes listening to rumors about it, researching it in a library, or taking note of its tracks. After you finish gathering details, the GM tells you whether or not the creature's level is equal to or higher than yours. If it is, you can mark that creature as your quarry, preparing your tools to hunt it.</p><p>You gain a +2 circumstance bonus to Survival checks when you [[/act track options=target:mark:quarry]] your quarry and to Monster Lore checks to [[/act recall-knowledge skill=monster-lore options=target:mark:quarry]] about your quarry. You also gain additional benefits based on your slayer's arsenal. You can have only one creature designated as your quarry at a time, and the designation lasts until you use Mark Quarry again or until your level exceeds your quarry's. If you already had a creature designated as your quarry when you used Mark Quarry, the first creature can't be your quarry again for 24 hours.</p><p>@UUID[Compendium.pf2e-playtest-data.rr-playtest-effects.Item.tAFw2ybe6aI9Sxe2]{Effect: Mark Quarry}</p>"
+        },
+        "On the Hunt": {
+            "name": "On the Hunt",
+            "description": "<p><strong>Trigger</strong> You see your quarry be critically hit, or any creature within 60 feet be reduced to 0 Hit Points.</p><hr /><p>You throw yourself into battle, redoubling your efforts. You gain the @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{Quickened} condition until the end of your next turn, but can use the extra action only to Step, Stride, or use an action with the relentless trait.</p>"
+        },
+        "Reinforce Arsenal": {
+            "name": "Reinforce Arsenal",
+            "description": "<p><strong>Requirements</strong> You are performing your daily preparations.</p><hr /><p>You can reinforce any number of your hunting tools with unused trophies from your trophy case, granting them any additional benefits listed in their reinforced entry. A hunting tool can be reinforced with only a single trophy at a time; if you reinforce the same tool again, you return the previous trophy to your trophy case. Even if you didn't reinforce any of your hunting tools, some hunting tools also allow you to make choices about their properties when you Reinforce your Arsenal, such as the damage type dealt by a bloodseeking blade signature tool's initial benefit.</p>"
+        }
+    }
+}

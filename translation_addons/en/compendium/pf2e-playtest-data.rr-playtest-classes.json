@@ -1,0 +1,17 @@
+{
+    "label": "Classes",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value"
+    },
+    "entries": {
+        "Daredevil": {
+            "name": "Daredevil",
+            "description": "<p><em>You rush headlong where others fear to tread, heedless of any dangers. You thrive in those moments where your back is up against the wall and the odds are against you. You dash across the battlefield seemingly to face an enemy only to catch them by surprise with an astounding stunt that sends them reeling. All the while, adrenaline courses through your body, fueling your appetite for risk.</em></p><p>@UUID[Compendium.pf2e-playtest-data.rr-playtest-journals.JournalEntry.ySXKYCwTMwG7xpmk.JournalEntryPage.9ZLYbyo7uf9xnmF9]{Daredevil}</p>"
+        },
+        "Slayer": {
+            "name": "Slayer",
+            "description": "<p><em>The world is full of dangerous and mighty beings, but slayers know that no threat is unbeatable. You could be a trapper in pursuit of rarer game, a brave defender of the weak, or a dogged pursuer of a hated nemesis; whatever your reasons, few are more skilled than you at hunting singular and deadly foes. Equipped with an arsenal of specialized tools, the spoils of your previous hunts, and your indomitable spirit, you are always more prepared for each new quarry than the last.</em></p><p>@UUID[Compendium.pf2e-playtest-data.rr-playtest-journals.JournalEntry.ySXKYCwTMwG7xpmk.JournalEntryPage.50V7VJjmpl8Q4yia]{Slayer}</p>"
+        }
+    }
+}

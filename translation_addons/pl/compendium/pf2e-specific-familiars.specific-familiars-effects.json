@@ -1,6 +1,41 @@
 {
     "label": "Specyficzne Chowańce - Efekty",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        }
+    },
     "entries": {
+        "4PJMjcmVf5kkgUbp": {
+            "name": "Efekt: Rezonans (Woda)",
+            "description": "<p>Stworzenia w okolicy zyskują premię statusową +1 do rzutów na obrażenia za efekty alchemiczne i magiczne z tą samą cechą żywiołu co twój ognik.</p>",
+            "rules": {
+                "0": {
+                    "label": "Rezonans"
+                }
+            }
+        },
+        "8vufNIOmCNDL5MVx": {
+            "name": "Efekt: Rezonans (Powietrze)",
+            "description": "<p>Stworzenia w okolicy zyskują premię statusową +1 do rzutów na obrażenia za efekty z tą samą cechą żywiołów co twój ognik.</p>",
+            "rules": {
+                "0": {
+                    "label": "Rezonans"
+                }
+            }
+        },
+        "DIKeUr4JOPPEYDHx": {
+            "name": "Efekt: Rezonans (Ogień)",
+            "description": "<p>Stworzenia w okolicy zyskują premię statusową +1 do rzutów na obrażenia za efekty alchemiczne i magiczne z tą samą cechą żywiołu co twój ognik.</p>",
+            "rules": {
+                "0": {
+                    "label": "Rezonans"
+                }
+            }
+        },
         "Effect: Become Shadow": {
             "name": "Efekt: Stań się Cieniem",
             "description": "<p>Chowaniec cienia przekształca swoje ciało w ledwie namacalny cień. Zyskuje odporność na wszystkie obrażenia (z wyjątkiem mocy) równą połowie twojego poziomu, ale nie może używać żadnych akcji wymagających fizycznej postaci. Chowaniec może również prześlizgiwać się przez szczeliny o szerokości co najmniej 2 cali lub 1 cala, jeśli używa @UUID[Compendium.pf2e.actionspf2e.kMcV8e5EZUxa6evt]{Przeciskania się}.</p>"
@@ -22,45 +57,9 @@
             "name": "Efekt: Pierwszy Napar",
             "description": "<p><span style=\"font-family:Roboto, sans-serif\">Otrzymujesz premię +4 do następnego rzutu obronnego przeciwko chorobie wywołanej trucizną wykonanego w ciągu 24 godzin.</span></p>"
         },
-        "Effect: Resonance (Air)": {
-            "name": "Efekt: Rezonans (Powietrze)",
-            "description": "<p>Stworzenia w okolicy zyskują premię statusową +1 do rzutów na obrażenia za efekty alchemiczne i magiczne z tą samą cechą żywiołu co twój ognik.</p>",
-            "rules": {
-                "0": {
-                    "label": "Rezonans"
-                }
-            }
-        },
-        "Effect: Resonance (Earth)": {
-            "name": "Efekt: Rezonans (Ziemia)",
-            "description": "<p>Stworzenia w okolicy zyskują premię statusową +1 do rzutów na obrażenia za efekty z tą samą cechą żywiołów co twój ognik.</p>",
-            "rules": {
-                "0": {
-                    "label": "Rezonans"
-                }
-            }
-        },
-        "Effect: Resonance (Fire)": {
-            "name": "Efekt: Rezonans (Ogień)",
-            "description": "<p>Stworzenia w okolicy zyskują premię statusową +1 do rzutów na obrażenia za efekty z tą samą cechą żywiołów co twój ognik.</p>",
-            "rules": {
-                "0": {
-                    "label": "Rezonans"
-                }
-            }
-        },
         "Effect: Resonance (Metal)": {
             "name": "Efekt: Resonance (Metal)",
             "description": "<p>Stworzenia w okolicy zyskują premię statusową +1 do rzutów na obrażenia za efekty alchemiczne i magiczne z tą samą cechą żywiołu co twój ognik.</p>",
-            "rules": {
-                "0": {
-                    "label": "Rezonans"
-                }
-            }
-        },
-        "Effect: Resonance (Water)": {
-            "name": "Efekt: Rezonans (Woda)",
-            "description": "<p>Stworzenia w okolicy zyskują premię statusową +1 do rzutów na obrażenia za efekty z tą samą cechą żywiołów co twój ognik.</p>",
             "rules": {
                 "0": {
                     "label": "Rezonans"
@@ -122,12 +121,69 @@
         "Effect: Third Infusion": {
             "name": "Efekt: Trzeci Napar",
             "description": "<p><span style=\"font-family:Roboto, sans-serif\">Napar ten zapewnia tymczasowe Punkty Wytrzymałości równe twojemu poziomowi na 1 godzinę.</span></p>"
-        }
-    },
-    "mapping": {
-        "rules": {
-            "converter": "translateRules",
-            "path": "system.rules"
+        },
+        "Effect: Tooth Tug": {
+            "name": "Efekt: Wyrwiząb",
+            "description": "<p>Otrzymujesz karę statusu –1 do testów umiejętności opartych na Charyzmie i przy Rzucaniu Zaklęcia musisz wykonać udany test @Check[flat|dc:5], inaczej zaklęcie zostanie zakłócone.</p>",
+            "rules": {
+                "0": {
+                    "label": "Pociągnięcie Zębami"
+                }
+            }
+        },
+        "Effect: Twinkle Tail": {
+            "name": "Efekt: Migoczący Ogon",
+            "description": "<p>Dar pozwala celowi dwukrotnie wykonać rzut na atak lub rzut obronny i wybrać wyższy wynik.</p>",
+            "rules": {
+                "0": {
+                    "label": "Migoczący Ogon"
+                }
+            }
+        },
+        "Rbw8UpjZImY17RWH": {
+            "name": "Efekt: Rezonans (Woda)",
+            "description": "<p>Stworzenia w okolicy zyskują premię statusową +1 do rzutów na obrażenia za efekty z tą samą cechą żywiołów co twój ognik.</p>",
+            "rules": {
+                "0": {
+                    "label": "Rezonans"
+                }
+            }
+        },
+        "VKr7OttGm7nPnzeT": {
+            "name": "Efekt: Rezonans (Ogień)",
+            "description": "<p>Stworzenia w okolicy zyskują premię statusową +1 do rzutów na obrażenia za efekty z tą samą cechą żywiołów co twój ognik.</p>",
+            "rules": {
+                "0": {
+                    "label": "Rezonans"
+                }
+            }
+        },
+        "ku0BLn5yfat6bGBz": {
+            "name": "Efekt: Rezonans (Ziemia)",
+            "description": "<p>Stworzenia w okolicy zyskują premię statusową +1 do rzutów na obrażenia za efekty alchemiczne i magiczne z tą samą cechą żywiołu co twój ognik.</p>",
+            "rules": {
+                "0": {
+                    "label": "Rezonans"
+                }
+            }
+        },
+        "mDNDTvx3XTZtyJ0B": {
+            "name": "Efekt: Rezonans (Ziemia)",
+            "description": "<p>Stworzenia w okolicy zyskują premię statusową +1 do rzutów na obrażenia za efekty z tą samą cechą żywiołów co twój ognik.</p>",
+            "rules": {
+                "0": {
+                    "label": "Rezonans"
+                }
+            }
+        },
+        "vO9GkL74FjkLlscQ": {
+            "name": "Efekt: Rezonans (Powietrze)",
+            "description": "<p>Stworzenia w okolicy zyskują premię statusową +1 do rzutów na obrażenia za efekty alchemiczne i magiczne z tą samą cechą żywiołu co twój ognik.</p>",
+            "rules": {
+                "0": {
+                    "label": "Rezonans"
+                }
+            }
         }
     }
 }

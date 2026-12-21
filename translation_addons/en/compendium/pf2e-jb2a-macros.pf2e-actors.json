@@ -1,0 +1,13 @@
+{
+    "label": "PF2e Animation Actors",
+    "mapping": {
+        "name": "name",
+        "tokenName": "prototypeToken.name"
+    },
+    "entries": {
+        "Dancing Light": {
+            "name": "Dancing Light",
+            "tokenName": "Dancing Light"
+        }
+    }
+}

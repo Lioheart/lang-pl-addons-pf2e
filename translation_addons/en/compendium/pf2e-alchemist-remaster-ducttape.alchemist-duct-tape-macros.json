@@ -1,5 +1,5 @@
 {
-    "label": "Alchemist-Duct-Tape-Macros",
+    "label": "Alchemist Duct Tape Macros",
     "folders": {
         "Tools": "Tools"
     },
@@ -9,6 +9,9 @@
         },
         "Index Table": {
             "name": "Index Table"
+        },
+        "Mutagenist Versatile Vial": {
+            "name": "Mutagenist Versatile Vial"
         },
         "Quick Alchemy": {
             "name": "Quick Alchemy"

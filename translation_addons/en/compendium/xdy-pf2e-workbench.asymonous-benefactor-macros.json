@@ -1,0 +1,194 @@
+{
+    "label": "Symon-provided macros (asymonous-benefactor-macros)",
+    "entries": {
+        "Adjust Merchant Prices": {
+            "name": "Adjust Merchant Prices"
+        },
+        "Advanced Countdown": {
+            "name": "Advanced Countdown"
+        },
+        "Ancestral Memories": {
+            "name": "Ancestral Memories"
+        },
+        "Apply Conditions": {
+            "name": "Apply Conditions"
+        },
+        "Assign Standby Spell": {
+            "name": "Assign Standby Spell"
+        },
+        "Automatic Arcane Cascade": {
+            "name": "Automatic Arcane Cascade"
+        },
+        "Avoid Notice": {
+            "name": "Avoid Notice"
+        },
+        "BM Immunity CD": {
+            "name": "BM Immunity CD"
+        },
+        "Bard Songs": {
+            "name": "Bard Songs"
+        },
+        "Basic Save Resolver": {
+            "name": "Basic Save Resolver"
+        },
+        "BattleMedicineImmunity": {
+            "name": "BattleMedicineImmunity"
+        },
+        "Casters Spellbook": {
+            "name": "Casters Spellbook"
+        },
+        "Conditions Manager": {
+            "name": "Conditions Manager"
+        },
+        "Countdown-Cooldown": {
+            "name": "Countdown-Cooldown"
+        },
+        "Custom Mixed Heritage": {
+            "name": "Custom Mixed Heritage"
+        },
+        "Custom Saves and Skill Checks": {
+            "name": "Custom Saves and Skill Checks"
+        },
+        "Dance of the Mousedeer": {
+            "name": "Dance of the Mousedeer"
+        },
+        "Demoralize": {
+            "name": "Demoralize"
+        },
+        "Demoralize Immunity CD": {
+            "name": "Demoralize Immunity CD"
+        },
+        "Dual Class": {
+            "name": "Dual Class"
+        },
+        "Eldritch Shot": {
+            "name": "Eldritch Shot"
+        },
+        "Evangelize": {
+            "name": "Evangelize"
+        },
+        "Evangelize Immunity CD": {
+            "name": "Evangelize Immunity CD"
+        },
+        "Explosive Arrival": {
+            "name": "Explosive Arrival"
+        },
+        "Force Barrage": {
+            "name": "Force Barrage"
+        },
+        "Generate All Scrolls": {
+            "name": "Generate All Scrolls"
+        },
+        "Group Perception Roller": {
+            "name": "Group Perception Roller"
+        },
+        "Hearts and Distance": {
+            "name": "Hearts and Distance"
+        },
+        "Heroic Recovery": {
+            "name": "Heroic Recovery"
+        },
+        "How Much Stuff": {
+            "name": "How Much Stuff"
+        },
+        "Hunt Double Shared Triple Prey": {
+            "name": "Hunt Double Shared Triple Prey"
+        },
+        "Let Fate Decide": {
+            "name": "Let Fate Decide"
+        },
+        "Level Based DCs": {
+            "name": "Level Based DCs"
+        },
+        "Lingering Fortissimo": {
+            "name": "Lingering Fortissimo"
+        },
+        "Loot Generator": {
+            "name": "Loot Generator"
+        },
+        "Marshal Stances": {
+            "name": "Marshal Stances"
+        },
+        "Mass Initiative Roller": {
+            "name": "Mass Initiative Roller"
+        },
+        "Modded Countdown Cooldown": {
+            "name": "Modded Countdown Cooldown"
+        },
+        "One_for_All": {
+            "name": "One_for_All"
+        },
+        "Ooze Split": {
+            "name": "Ooze Split"
+        },
+        "Overdrive": {
+            "name": "Overdrive"
+        },
+        "QuickSkillActions": {
+            "name": "QuickSkillActions"
+        },
+        "Ration Consumer": {
+            "name": "Ration Consumer"
+        },
+        "Recall_Knowledge": {
+            "name": "Recall_Knowledge"
+        },
+        "Repair": {
+            "name": "Repair"
+        },
+        "RequestChecksMenu": {
+            "name": "RequestChecksMenu"
+        },
+        "Research Template": {
+            "name": "Research Template"
+        },
+        "Scare to Death": {
+            "name": "Scare to Death"
+        },
+        "Simulate Falling": {
+            "name": "Simulate Falling"
+        },
+        "Skill Action Dialog": {
+            "name": "Skill Action Dialog"
+        },
+        "Spell DCs by Rank": {
+            "name": "Spell DCs by Rank"
+        },
+        "Spellsling": {
+            "name": "Spellsling"
+        },
+        "Spellstrike": {
+            "name": "Spellstrike"
+        },
+        "StD Immunity CD": {
+            "name": "StD Immunity CD"
+        },
+        "TW Immunity CD": {
+            "name": "TW Immunity CD"
+        },
+        "Target tokens within a template": {
+            "name": "Target tokens within a template"
+        },
+        "Token names and hp on hover": {
+            "name": "Token names and hp on hover"
+        },
+        "Treat Wounds and Battle Medicine": {
+            "name": "Treat Wounds and Battle Medicine"
+        },
+        "Update Aura Radius": {
+            "name": "Update Aura Radius"
+        },
+        "Use Scroll or Wand": {
+            "name": "Use Scroll or Wand"
+        },
+        "Versatile Performance": {
+            "name": "Versatile Performance"
+        },
+        "Wand and Scroll Generator": {
+            "name": "Wand and Scroll Generator"
+        },
+        "weaponshifting": {
+            "name": "weaponshifting"
+        }
+    }
+}

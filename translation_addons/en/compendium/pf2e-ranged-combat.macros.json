@@ -1,9 +1,9 @@
 {
-    "label": "Macros",
+    "label": "Ranged Combat Macros",
     "folders": {
-        "Utility": "Utility",
         "Ammunition System": "Ammunition System",
         "Feats & Features": "Feats & Features",
+        "Utility": "Utility",
         "Weapon Actions": "Weapon Actions"
     },
     "entries": {

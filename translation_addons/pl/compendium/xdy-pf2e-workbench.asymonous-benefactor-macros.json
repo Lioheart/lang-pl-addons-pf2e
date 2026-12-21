@@ -1,0 +1,194 @@
+{
+    "label": "Makra Symona (asymonous-benefactor-macros)",
+    "entries": {
+        "Adjust Merchant Prices": {
+            "name": "Dostosuj ceny kupca"
+        },
+        "Advanced Countdown": {
+            "name": "Zaawansowane odliczanie"
+        },
+        "Ancestral Memories": {
+            "name": "Pamięć Przodków"
+        },
+        "Apply Conditions": {
+            "name": "Nałóż stany"
+        },
+        "Assign Standby Spell": {
+            "name": "Przypisz zapasowe zaklęcie"
+        },
+        "Automatic Arcane Cascade": {
+            "name": "Automatyczna Kaskada Tajemna"
+        },
+        "Avoid Notice": {
+            "name": "Unikanie Wykrycia"
+        },
+        "BM Immunity CD": {
+            "name": "Czas niewrażliwości na Medycynę Polową"
+        },
+        "Bard Songs": {
+            "name": "Pieśni barda"
+        },
+        "Basic Save Resolver": {
+            "name": "Rozstrzygnij podstawowy rzut obronny"
+        },
+        "BattleMedicineImmunity": {
+            "name": "Niewrażliwość na Medycynę Polową"
+        },
+        "Casters Spellbook": {
+            "name": "Księga zaklęć czarującego"
+        },
+        "Conditions Manager": {
+            "name": "Zarządzanie stanami"
+        },
+        "Countdown-Cooldown": {
+            "name": "Odliczanie czasu odnowienia"
+        },
+        "Custom Mixed Heritage": {
+            "name": "Własne mieszane dziedzictwo"
+        },
+        "Custom Saves and Skill Checks": {
+            "name": "Własne rzuty obronne i testy umiejętności"
+        },
+        "Dance of the Mousedeer": {
+            "name": "Taniec Myszojelenia"
+        },
+        "Demoralize": {
+            "name": "Demoralizacja"
+        },
+        "Demoralize Immunity CD": {
+            "name": "Czas niewrażliwości na Demoralizację"
+        },
+        "Dual Class": {
+            "name": "Podwójna klasa"
+        },
+        "Eldritch Shot": {
+            "name": "Niesamowity Strzał"
+        },
+        "Evangelize": {
+            "name": "Ewangelizacja"
+        },
+        "Evangelize Immunity CD": {
+            "name": "Czas niewrażliwości na Ewangelizację"
+        },
+        "Explosive Arrival": {
+            "name": "Wybuchowe Przybycie"
+        },
+        "Force Barrage": {
+            "name": "Salwa Mocy"
+        },
+        "Generate All Scrolls": {
+            "name": "Wygeneruj wszystkie zwoje"
+        },
+        "Group Perception Roller": {
+            "name": "Grupowy test Percepcji"
+        },
+        "Hearts and Distance": {
+            "name": "Serca i odległość"
+        },
+        "Heroic Recovery": {
+            "name": "Bohaterska Regeneracja"
+        },
+        "How Much Stuff": {
+            "name": "Ile tego jest?"
+        },
+        "Hunt Double Shared Triple Prey": {
+            "name": "Łowy – podwójna, współdzielona lub potrójna zdobycz"
+        },
+        "Let Fate Decide": {
+            "name": "Niech los zdecyduje"
+        },
+        "Level Based DCs": {
+            "name": "ST według poziomu"
+        },
+        "Lingering Fortissimo": {
+            "name": "Przedłużone Fortissimo"
+        },
+        "Loot Generator": {
+            "name": "Generator łupów"
+        },
+        "Marshal Stances": {
+            "name": "Postawy marszałka"
+        },
+        "Mass Initiative Roller": {
+            "name": "Zbiorowy rzut na inicjatywę"
+        },
+        "Modded Countdown Cooldown": {
+            "name": "Zmienione odliczanie czasu odnowienia"
+        },
+        "One_for_All": {
+            "name": "Jeden za wszystkich"
+        },
+        "Ooze Split": {
+            "name": "Podział śluzu"
+        },
+        "Overdrive": {
+            "name": "Podkręcenie"
+        },
+        "QuickSkillActions": {
+            "name": "Szybkie akcje umiejętności"
+        },
+        "Ration Consumer": {
+            "name": "Zużyj racje"
+        },
+        "Recall_Knowledge": {
+            "name": "Przywołanie Wiedzy"
+        },
+        "Repair": {
+            "name": "Naprawa"
+        },
+        "RequestChecksMenu": {
+            "name": "Menu próśb o testy"
+        },
+        "Research Template": {
+            "name": "Szablon badań"
+        },
+        "Scare to Death": {
+            "name": "Śmiertelne Przerażenie"
+        },
+        "Simulate Falling": {
+            "name": "Symuluj upadek"
+        },
+        "Skill Action Dialog": {
+            "name": "Okno akcji umiejętności"
+        },
+        "Spell DCs by Rank": {
+            "name": "ST zaklęć według rangi"
+        },
+        "Spellsling": {
+            "name": "Czar-amunicja"
+        },
+        "Spellstrike": {
+            "name": "Cios Zaklęciem"
+        },
+        "StD Immunity CD": {
+            "name": "Czas niewrażliwości na Śmiertelne Przerażenie"
+        },
+        "TW Immunity CD": {
+            "name": "Czas niewrażliwości na Leczenie Ran"
+        },
+        "Target tokens within a template": {
+            "name": "Wskaż tokeny wewnątrz szablonu"
+        },
+        "Token names and hp on hover": {
+            "name": "Nazwy i PW tokenów po najechaniu kursorem"
+        },
+        "Treat Wounds and Battle Medicine": {
+            "name": "Leczenie Ran i Medycyna Polowa"
+        },
+        "Update Aura Radius": {
+            "name": "Zmień promień aury"
+        },
+        "Use Scroll or Wand": {
+            "name": "Użyj zwoju lub różdżki"
+        },
+        "Versatile Performance": {
+            "name": "Wszechstronne Występy"
+        },
+        "Wand and Scroll Generator": {
+            "name": "Generator różdżek i zwojów"
+        },
+        "weaponshifting": {
+            "name": "Zmiana postaci broni"
+        }
+    }
+}

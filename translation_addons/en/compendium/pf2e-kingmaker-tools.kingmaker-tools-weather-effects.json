@@ -1,5 +1,13 @@
 {
-    "label": "Kingmaker-Tools-Weather-Effects",
+    "label": "Weather Effects",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        }
+    },
     "entries": {
         "Blizzard": {
             "name": "Blizzard",
@@ -36,12 +44,6 @@
                     "label": "Light Precipitation"
                 }
             }
-        }
-    },
-    "mapping": {
-        "rules": {
-            "converter": "translateRules",
-            "path": "system.rules"
         }
     }
 }

@@ -1,5 +1,13 @@
 {
-    "label": "Kingmaker-Tools-Meal-Effects",
+    "label": "Meal Effects",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        }
+    },
     "entries": {
         "Activate Black Linnorn Stew": {
             "name": "Activate Black Linnorn Stew",
@@ -1406,12 +1414,6 @@
         "Sweet Pancakes (Success)": {
             "name": "Sweet Pancakes (Success)",
             "description": "<p>The meal grants a +1 status bonus to Reflex saves for the remainder of the camping session.</p>"
-        }
-    },
-    "mapping": {
-        "rules": {
-            "converter": "translateRules",
-            "path": "system.rules"
         }
     }
 }

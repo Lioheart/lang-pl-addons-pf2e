@@ -1,5 +1,13 @@
 {
     "label": "Specyficzne Chowańce - Zdolności",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        }
+    },
     "entries": {
         "Aeon Stone Reservoir": {
             "name": "Rezerwuar Kamienia Eonów",
@@ -7,7 +15,7 @@
         },
         "Anchored Incorporeality": {
             "name": "Zakotwiczona Bezcielesność",
-            "description": "<p>Podczas gdy większość duchów jest związana z miejscem, w którym zmarli lub zostali pochowani, niektórzy zamiast tego są związani z określonymi przedmiotami, takimi jak konkretna biżuteria, ubranie, obroża zwierzęcia lub kamień z budynku, w którym mieszkali. Przedmioty te, znane jako kotwice, były ważne dla ducha za życia lub miały kluczowe znaczenie dla wydarzeń związanych z jego śmiercią i nawiedzeniem.</p>\n<p>Istota z zakotwiczoną bezcielesnością posiada cechę bezcielesny, co oznacza, że może poruszać się przez istoty fizyczne, a takie istoty mogą poruszać się przez nią. Nie może próbować wykonywać testów opartych na Sile (takich jak @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Pochwycenie}) przeciwko istotom cielesnym, a istoty cielesne nie mogą próbować wykonywać takich testów przeciwko niej. Chociaż bezcielesna, istota z zakotwiczoną bezcielesnością może podróżować nie dalej niż 60 stóp od swojej kotwicy i musi utrzymywać linię efektu do kotwicy. Zazwyczaj uniemożliwia to jej przemieszczanie się przez ściany. W przeciwieństwie do wielu innych bezcielesnych stworzeń, istota z zakotwiczoną bezcielesnością nie posiada odporności na wszystkie obrażenia ani odporności na obrażenia precyzyjne.</p>\n<p>Postać posiadająca zwierzęcego towarzysza lub chowańca, który zakotwiczył bezcielesność, może przenieść kotwicę na nowy przedmiot za pomocą specjalnego rytuału. Wymaga to spędzenia 1 tygodnia w porozumieniu z towarzyszem, aby stworzyć nową kotwicę. Postać, która zna tę technikę, może być w stanie dostosować ją do przeniesienia zdolności ducha Związany z miejscem (lub podobnego ograniczenia), aby przywiązać go do kotwicy zamiast do miejsca.</p>"
+            "description": "<p>Większość duchów jest związana z miejscem swojej śmierci lub pochówku, ale niektóre wiążą się z konkretnymi przedmiotami, takimi jak klejnot, część garderoby, obroża ulubieńca czy kamień z budynku, w którym mieszkały. Przedmioty te, zwane kotwicami, miały dla ducha szczególne znaczenie za życia lub odegrały kluczową rolę w okolicznościach jego śmierci i nawiedzenia.</p>\n<p>Istota z zakotwiczoną bezcielesnością ma cechę bezcielesny. Może przechodzić przez istoty cielesne, a one przez nią. Nie może wykonywać przeciwko istotom cielesnym testów opartych na Sile (np. Chwytania), a one nie mogą wykonywać przeciwko niej takich testów. Mimo bezcielesności istota z tą zdolnością nie może oddalić się od kotwicy na więcej niż 60 stóp i musi zachować do niej linię efektu. Zazwyczaj uniemożliwia jej to przechodzenie przez ściany. W przeciwieństwie do wielu innych istot bezcielesnych nie posiada odporności na wszystkie obrażenia ani niewrażliwości na obrażenia precyzyjne.</p>\n<p>Postać, której zwierzęcy towarzysz lub chowaniec ma zakotwiczoną bezcielesność, może przenieść kotwicę na nowy przedmiot za pomocą specjalnego rytuału. Stworzenie nowej kotwicy wymaga 1 tygodnia wspólnych działań z towarzyszem. Postać znająca tę technikę może zdołać dostosować ją do zmiany zdolności ducha Związanie z Miejscem (lub podobnego ograniczenia), by związać go z kotwicą zamiast z miejscem.</p>"
         },
         "Blood Link": {
             "name": "Krwawe Połączenie",
@@ -18,6 +26,7 @@
             "description": "<p>Twój chowaniec zyskuje wyjątkowe korzyści dzięki więzi z tobą. <br />Twój chowaniec zyskuje dodatkowe 10 Punktów Wytrzymałości i może wykonać atak bez broni z użyciem szczęk lub pazurów, korzystając z normalnej premii do ataku w walce wręcz. Wybierasz, czy ma atak bez broni szczękami czy pazurami, gdy po raz pierwszy zyskujesz duchowego przewodnika jako swojego chowańca. <br />Jeśli posiada atak bez broni z użyciem szczęk, atak zadaje @Damage[1d6[piercing]] obrażeń i znajduje się w grupie bijatyk. <br />Jeśli wybierzesz atak bez broni z pazurami, zadaje on @Damage[1d4[slashing]] obrażeń, posiada cechę zwinności i znajduje się w grupie bijatyk</p>",
             "rules": {
                 "1": {
+                    "label": "Atak Więzi ze Śmiertelnikiem",
                     "choices": {
                         "0": {
                             "label": "Szczęki"
@@ -37,7 +46,7 @@
         },
         "Created Magic": {
             "name": "Stworzona Magia",
-            "description": "<p>Twój chowaniec ceru zapewnia ci sztuczki @UUID[Compendium.pf2e.spells-srd.pwzdSlJgYqN7bs2w] i @UUID[Compendium.pf2e.spells-srd. izcxFQFwf3woCnFs] przez przyznaną zdolność @UUID[Compendium.pf2e.familiar-abilities.rs4Awf4k1e0Mj797]{Połączenie ze Sztuczką}. <br />Jeśli jednej lub więcej z tych sztuczek nie ma na twojej liście zaklęć, możesz zastąpić sztuczkę lub sztuczki, których nie ma na twojej liście zaklęć, sztuczką lub sztuczkami z twojej listy zaklęć.</p>"
+            "description": "<p>Twój chowaniec ceru zapewnia ci sztuczki @UUID[Compendium.pf2e.spells-srd.pwzdSlJgYqN7bs2w] i @UUID[Compendium.pf2e.spells-srd.izcxFQFwf3woCnFs] przez przyznaną zdolność @UUID[Compendium.pf2e.familiar-abilities.rs4Awf4k1e0Mj797]{Połączenie ze Sztuczką}. <br />Jeśli jednej lub więcej z tych sztuczek nie ma na twojej liście zaklęć, możesz zastąpić sztuczkę lub sztuczki, których nie ma na twojej liście zaklęć, sztuczką lub sztuczkami z twojej listy zaklęć.</p>"
         },
         "Crystal Scent": {
             "name": "Kryształowy Zmysł Węchu",
@@ -80,6 +89,14 @@
             "name": "Chowaniec Żywiołów (Drewno)",
             "description": "<p>Jeśli twój chowaniec pozostaje w jasnym świetle przez 1 rundę, zyskuje szybkie leczenie równe połowie twojego poziomu. Po wyjściu z jasnego światła efekt ten wygasa. (nie zautomatyzowane)</p>"
         },
+        "Fruity Ambrosia": {
+            "name": "Owocowa Ambrozja",
+            "description": "<p><strong>Efekt</strong> Brzoskwinia wyrastająca z rogu dzikiej gałązki jest magiczna. Smakuje jak ulubiony owoc jedzącej ją istoty i na pewien czas przywraca jej siły. Zerwany owoc zachowuje właściwości przez 8 godzin. Spożyta w ramach akcji Interakcja brzoskwinia zapewnia na 1 godzinę tymczasowe Punkty Wytrzymałości w liczbie równej poziomowi istoty. Zjedzenie drugiego owocu w ciągu godziny nie przynosi korzyści i zamiast tego wywołuje @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1} na 10 minut. Wyhodowanie następnego owocu zajmuje dzikiej gałązce 10 minut. W tym czasie musi zachować spokój i skupić się na tworzeniu owocu, więc nie może wykonywać innych akcji.</p><p>@UUID[Compendium.pf2e-specific-familiars.specific-familiars-equipments.Item.8Y2TA4svwTyc7EPi]{Owocowa Ambrozja}</p>"
+        },
+        "Gold Scent": {
+            "name": "Zapach Złota",
+            "description": "<p>Twój chowaniec, złoty gronostaj, zyskuje nieprecyzyjny zmysł o zasięgu 30 stóp, pozwalający wyczuwać węchem przedmioty ze złota.</p>"
+        },
         "Heads Will Roll": {
             "name": "Głowy się potoczą",
             "description": "<p>O ile jej mistrz nie nada gadającej głowie zdolności latania, gadająca głowa jest w stanie poruszać się tylko poprzez toczenie się po ziemi, co zmniejsza jej szybkość do 15 stóp. Alternatywnie, stworzenie może, jako pojedynczą akcję, kopnąć lub rzucić głową na odległość 30 stóp. Nie można tego użyć jako ataku; głowa odbija się nieszkodliwie od wszystkiego, w co uderzy.</p>"
@@ -95,6 +112,15 @@
         "Lend a Hand": {
             "name": "Pomocna Dłoń",
             "description": "<p>Pełzająca ręka pomaga sojusznikowi znajdującemu się w tej samej przestrzeni zaatakować wroga, czołgając się nad nim i chwytając go, aby odwrócić jego uwagę. Pomimo bycia sługusem, zyskuje 1 reakcję na początku swojej tury, której może użyć tylko do @UUID[Compendium.pf2e.actionspf2e.HCl3pzVefiv9ZKQW]{Wsparcia} rzutu ataku wykonanego przez sojusznika, który dzieli przestrzeń ręki (nadal musi przygotować się do wsparcia, jak zwykle w przypadku reakcji Wsparcie). Ta próba automatycznie się powiedzie. Jeśli pełzająca ręka ma podobną zdolność, jak partner w zbrodni, nadal otrzymuje tylko 1 reakcję i może wybrać, jak ją wydać.</p>"
+        },
+        "Luminous Fire": {
+            "name": "Świetlisty Ogień",
+            "description": "<p>Duszek z natury świeci jak pochodnia. Może zgasić światło, rozpalić je na nowo lub zmienić jego barwę za pomocą pojedynczej akcji z cechą koncentracja.</p>",
+            "rules": {
+                "0": {
+                    "label": "Świetlisty Ogień"
+                }
+            }
         },
         "Magic Scent": {
             "name": "Magiczny Zmysł Węchu",
@@ -136,15 +162,6 @@
             "name": "Odporność (Trucizna)",
             "description": "<p>Twój chowaniec zyskuje odporność na truciznę równą połowie twojego poziomu (minimalna odporność 1).</p>"
         },
-        "Resonance": {
-            "name": "Rezonans",
-            "description": "<p><strong>Aura, Zasięg</strong> 30 stóp.</p><hr /><p>Twój ognik wibruje z częstotliwością dostosowaną do jego żywiołu, rezonując i wzmacniając wszystkie efekty posiadające tę samą cechę. Istoty znajdujące się w pobliżu zyskują premię +1 do rzutów na obrażenia za efekty o tej samej charakterystyce żywiołu co twój ognik (powietrze, ziemia, ogień lub woda).</p>",
-            "rules": {
-                "0": {
-                    "label": "Rezonans"
-                }
-            }
-        },
         "Scholarly Linguist": {
             "name": "Naukowy Lingwista",
             "description": "<p>Dzięki wrodzonej erudycji, twój Smoczy Lis mówi i rozumie wszystkie języki, które znasz (zamiast tylko jednego), a także jeden wspólny język, którego nie znasz.</p>"
@@ -172,12 +189,24 @@
         "Stylus Claws": {
             "name": "Stylowe Szpony",
             "description": "<p>Twój żmij kaligraficzny ma pazury w kształcie rysika, które może wypełnić swoim naturalnym atramentem, używając pazura jako pióra bez konieczności kupowania atramentu.</p>"
-        }
-    },
-    "mapping": {
-        "rules": {
-            "converter": "translateRules",
-            "path": "system.rules"
+        },
+        "co7ukp3X71Nk220E": {
+            "name": "Rezonans",
+            "description": "<p><strong>Aura, zasięg</strong> 30 stóp. </p><hr /><p>Twój ognik drga z częstotliwością dostrojoną do swojego żywiołu, wprawiając w rezonans i wzmacniając wszystkie efekty o tej samej cesze. Istoty na tym obszarze zyskują premię statusu +1 do rzutów na obrażenia od efektów alchemicznych i magicznych o tej samej cesze żywiołu co twój ognik. Jeśli masz ognika drewna, premia statusu stosuje się też do rzutów na obrażenia od efektów z cechą roślina.</p>",
+            "rules": {
+                "0": {
+                    "label": "Rezonans"
+                }
+            }
+        },
+        "g9DW4uKh4HbjF2BE": {
+            "name": "Rezonans",
+            "description": "<p><strong>Aura, Zasięg</strong> 30 stóp.</p><hr /><p>Twój ognik wibruje z częstotliwością dostosowaną do jego żywiołu, rezonując i wzmacniając wszystkie efekty posiadające tę samą cechę. Istoty znajdujące się w pobliżu zyskują premię +1 do rzutów na obrażenia za efekty o tej samej charakterystyce żywiołu co twój ognik (powietrze, ziemia, ogień lub woda).</p>",
+            "rules": {
+                "0": {
+                    "label": "Rezonans"
+                }
+            }
         }
     }
 }

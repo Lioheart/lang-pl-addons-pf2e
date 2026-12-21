@@ -1,3 +1,4 @@
+import { pf2eText } from "./pf2e-text.js";
 import { registerSettings, registerAddonTranslationSetting } from "./settings.js";
 import { toggleJournalStyle } from "./toggle-journal-style.js";
 import { initializeJournalFont, addJournalFontResetButton } from "./journal-font.js";
@@ -17,6 +18,7 @@ Hooks.once("ready", () => {
 });
 
 Hooks.once("babele.init", (babele) => {
+    if (game.system.id !== "pf2e") return;
     registerAddonTranslationSetting();
 
     const useAddonTranslations = game.settings.get(MOD_ID, "enableAddonTranslations");
@@ -26,6 +28,9 @@ Hooks.once("babele.init", (babele) => {
         return;
     }
 
+    if (!game.modules.get("lang-pl-pf2e")?.active) {
+        babele.registerConverters({ pf2eText });
+    }
     babele.register({
         module: MOD_ID,
         lang: LANG,

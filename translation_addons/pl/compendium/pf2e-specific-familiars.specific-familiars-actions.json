@@ -1,13 +1,19 @@
 {
     "label": "Specyficzne Chowańce - Akcje",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "selfEffect": "system.selfEffect.name"
+    },
     "entries": {
         "Alter Dweomer": {
-            "name": "Przemień Kugle",
-            "description": "<p><strong>Częstotliwość</strong> raz na 10 minut;</p> <p><strong>Wymagania</strong> Młody Kuglokot był celem zaklęcia lub znajdował się w obszarze działania zaklęcia rzuconego od czasu jego ostatniej tury.;</p><hr /><strong>Efekt</strong> Młode Kuglokot zyskuje efekt związany ze szkołą zaklęcia wyzwalającego. Poza obrażeniami, efekt utrzymuje się przez 1k4 rundy lub do momentu, gdy dweomercat go anuluje, w zależności od tego, co nastąpi wcześniej.<ul><li><strong>Odpychanie</strong> Młode zyskuje premię +1 do KP do statusu.</li><li><strong>Przywoływanie</strong> Chmura mgły pojawia się w promieniu 5 stóp i skupia się na rogu przestrzeni, w której znajduje się młode. Wszystko w chmurze jest przysłonięte.</li><li><strong>Wieszczenie</strong> Młode zyskuje premię +1 do testów umiejętności.</li><li><strong>Uroki</strong> Młode zyskuje premię +1 do rzutu obronnego.</li><li><strong>Wywoływanie</strong> Magiczne sprzężenie zwrotne zadaje 1k6 obrażeń od mocy za każde 2 poziomy posiadane przez wyzwalającego zaklęcie (podstawowy rzut obronny na Refleks przy użyciu twojego klasowego ST lub ST zaklęcia, w zależności od tego, która wartość jest wyższa).</li><li><strong>Iluzje</strong> Młode staje się niewidzialne. Efekt ten kończy się, jeśli młode wykona wrogą akcję, oprócz normalnych stanów końcowych.</li><li><strong>Nekromacja</strong> Młode zyskuje tymczasowo PW równe twojemu poziomowi.</li><li><strong>Transmutacja</strong> Młode zyskuje premię +1 do rzutów ataku.</li></ul>"
+            "name": "Przemiana Magii",
+            "description": "<p><strong>Częstotliwość</strong> raz na 10 minut</p><p><strong>Wymagania</strong> Od swojej ostatniej tury młody kuglokot był celem zaklęcia lub znajdował się w jego obszarze w chwili rzucania.</p><hr><p><strong>Efekt </strong>Młody kuglokot zyskuje efekt związany ze szkołą wyzwalającego zaklęcia. Poza obrażeniami efekt utrzymuje się przez [[/r 1d4]] rundy lub dopóki kuglokot go nie Odwoła, zależnie od tego, co nastąpi wcześniej.</p><ul><li><p><strong>Odpychanie</strong> Kuglokot zyskuje premię statusu +1 do KP.</p></li><li><p><strong>Przywoływanie</strong> Pojawia się obłok mgły w formie wybuchu o promieniu 5 stóp ze środkiem w narożniku pola kuglokota. Wszystko w obłoku jest przysłonięte.</p></li><li><p><strong>Wróżenie</strong> Kuglokot zyskuje premię statusu +1 do testów umiejętności.</p></li><li><p><strong>Zaklinanie</strong> Kuglokot zyskuje premię statusu +1 do rzutów obronnych.</p></li><li><p><strong>Wywoływanie</strong> Magiczne sprzężenie zwrotne zadaje rzucającemu wyzwalające zaklęcie 1k6 obrażeń od mocy za każde 2 twoje poziomy (podstawowy rzut obronny na Refleks przeciwko twojemu ST klasy lub ST zaklęć, zależnie od tego, który jest wyższy).</p></li><li><p><strong>Iluzja</strong> Kuglokot staje się niewidzialny. Oprócz zwykłych warunków zakończenia efekt ustaje również wtedy, gdy kuglokot wykona wrogą akcję.</p></li><li><p><strong>Nekromancja</strong> Kuglokot zyskuje tymczasowe PW w liczbie równej twojemu poziomowi.</p></li><li><p><strong>Przemiana</strong> Kuglokot zyskuje premię statusu +1 do rzutów na atak.</p></li></ul>"
         },
         "Become Shadow": {
             "name": "Stań się Cieniem",
-            "description": "<p>Chowaniec cienia przekształca swoje ciało w ledwie namacalny cień. Zyskuje odporność na wszystkie obrażenia (z wyjątkiem mocy) równą połowie twojego poziomu, ale nie może używać żadnych akcji wymagających fizycznej postaci. Chowaniec może również prześlizgnąć się przez szczeliny o szerokości co najmniej 2 cali lub 1 cala, jeśli @UUID[Compendium.pf2e.actionspf2e.kMcV8e5EZUxa6evt]{Przeciska się}. Może użyć tej akcji ponownie, aby powrócić do swojej normalnej postaci.</p>\n<p>Ta akcja ma cechę odpowiadającą twojej tradycji magii lub okultyzmu, jeśli nie jesteś czarodziejem.</p>"
+            "description": "<p>Chowaniec cienia przekształca swoje ciało w ledwie namacalny cień. Zyskuje odporność na wszystkie obrażenia (z wyjątkiem mocy) równą połowie twojego poziomu, ale nie może używać żadnych akcji wymagających fizycznej postaci. Chowaniec może również prześlizgnąć się przez szczeliny o szerokości co najmniej 2 cali lub 1 cala, jeśli @UUID[Compendium.pf2e.actionspf2e.kMcV8e5EZUxa6evt]{Przeciska się}. Może użyć tej akcji ponownie, aby powrócić do swojej normalnej postaci.</p>\n<p>Ta akcja ma cechę odpowiadającą twojej tradycji magii lub okultyzmu, jeśli nie jesteś czarodziejem.</p>",
+            "selfEffect": "Efekt: Stań się Cieniem"
         },
         "Breath Weapon (House Drake)": {
             "name": "Breath Weapon (Udomowione Smoczydło)",
@@ -23,7 +29,11 @@
         },
         "Euphoric Breath": {
             "name": "Euforyczne Zionięcie",
-            "description": "<p><strong>Częstotliwość</strong> Raz na godzinę</p><hr /><p><strong>Efekt</strong> Wróżkowe Smoczątko zionie euforyczny gaz w @Template[type:cone|distance:10]. Każda istota na tym obszarze musi wykonać rzut obronny @Check[type:fortitude|dc:resolve(@actor.master.attributes.classOrSpellDC.value)] przeciwko twojemu klasowemu ST lub zaklęciowemu ST, w zależności od tego, który jest wyższy. Istota, która nie wykona rzutu obronnego, zostaje @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiona 2} i @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniona 1} na [[/r 1d4]] rund; w przypadku krytycznej porażki czas trwania wynosi 1 minutę.</p>"
+            "description": "<p><strong>Częstotliwość</strong> raz na godzinę</p><hr><p><strong>Efekt</strong> Wróżkowe smoczątko zionie gazem wywołującym euforię na obszarze @Template[type:cone|distance:10]. Każda istota na tym obszarze musi wykonać rzut obronny @Check[type:fortitude|dc:resolve(@actor.master.attributes.classOrSpellDC.value)] przeciwko twojemu ST klasy lub ST zaklęć, zależnie od tego, który jest wyższy. Przy porażce zyskuje stany @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 2} i @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} na [[/r 1d4]] rundy. Przy krytycznej porażce czas trwania wynosi 1 minutę.</p>"
+        },
+        "Fascinating Fluttering": {
+            "name": "Fascynujący Trzepot",
+            "description": "<p><strong>Częstotliwość</strong> raz na godzinę</p><hr><p><strong>Efekt</strong> Królewska mewa trzepocze skrzydłami, uwalniając opalizujący pył na obszarze @Template[type:cone|distance:10]. Każda istota na tym obszarze musi wykonać rzut obronny @Check[type:will|dc:resolve(@actor.master.attributes.classOrSpellDC.value)] przeciwko twojemu ST klasy lub ST zaklęć, zależnie od tego, który jest wyższy. Przy porażce zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} na 1 rundę. Przy krytycznej porażce czas trwania wynosi 1 minutę.</p>"
         },
         "Ferocious Will": {
             "name": "Dzika Wola",
@@ -43,11 +53,15 @@
         },
         "Haunting Melody": {
             "name": "Upiorna Melodia",
-            "description": "<p><strong>Częstotliwość</strong> raz na godzinę</p><hr /><p><strong>Efekt</strong> Nosoi śpiewa porywającą pieśń. <br />Każda żywa lub nieumarła istota w promieniu 60 stóp musi wykonać rzut obronny @Check[type:will|dc:resolve(@actor.master.attributes.classOrSpellDC.value)] przeciwko twojemu klasowemu ST lub ST zaklęcia, w zależności od tego, która wartość jest wyższa, albo zostanie @UUID[Compendium.pf2e.conditionitems.AdPVz7rbaVSRxHFg]{Zafascynowana} na 1 rundę.<br />Nosoi może użyć aktywności 2-akcyjnej, która ma cechy słuchu, koncentracji, boskości, uroku i umysłu, aby zmusić dotknięte istoty do podjęcia kolejnej próby @Check[type:will|dc:resolve(@actor.master.attributes.classOrSpellDC.value)] rzutu obronnego; w przypadku porażki są one @UUID[Compendium.pf2e.conditionitems.AdPVz7rbaVSRxHFg]{Zafascynowane} przez dodatkową rundę.<br />Istota, której uda się rzut obronny lub której zauroczenie zostanie przełamane, zyskuje tymczasową niewrażliwość na 24 godziny.<br />Mimo że jest to efekt mentalny, zdolność ta wpływa na bezmyślnych nieumarłych.<br />Psychopompy są niewrażliwe na tę umiejętność.</p>"
+            "description": "<p><strong>Częstotliwość</strong> raz na godzinę</p><hr><p><strong>Efekt</strong> Nosoi nuci urzekającą pieśń. <br>Każda żywa lub nieumarła istota na obszarze @Template[type:emanation|distance:60] musi wykonać udany rzut obronny @Check[type:will|dc:resolve(@actor.master.attributes.classOrSpellDC.value)] przeciwko twojemu ST klasy lub ST zaklęć, zależnie od tego, który jest wyższy, albo zyskuje stan @UUID[Compendium.pf2e.conditionitems.AdPVz7rbaVSRxHFg]{Zafascynowany} na 1 rundę. <br>Nosoi może wykonać aktywność za 2 akcje z cechami słuchowy, koncentracja, boski, zaklinanie i mentalny, by zmusić istoty objęte efektem do kolejnego rzutu obronnego @Check[type:will|dc:resolve(@actor.master.attributes.classOrSpellDC.value)]. Przy porażce zachowują stan @UUID[Compendium.pf2e.conditionitems.AdPVz7rbaVSRxHFg]{Zafascynowany} przez dodatkową rundę. <br>Istota, która odniesie sukces w dowolnym z tych rzutów obronnych lub której fascynacja zostanie przerwana, zyskuje tymczasową niewrażliwość na 24 godziny. <br>Mimo że jest to efekt mentalny, zdolność ta działa także na bezmyślnych nieumarłych. <br>Psychopompy są niewrażliwe na tę zdolność.</p>"
+        },
+        "Helping Hand": {
+            "name": "Pomocna Dłoń",
+            "description": "<p><strong>Częstotliwość</strong> raz na rundę</p><hr><p><strong>Efekt</strong> Duch domowy przygotowuje się, by udzielić ci Wsparcia w teście Rzemiosła, Medycyny lub Społeczeństwa. Zyskuje na tę rundę reakcję, której może użyć wyłącznie do udzielenia ci takiego Wsparcia. W teście Wsparcia przy użyciu tej umiejętności automatycznie uzyskuje sukces, a jeśli jesteś mistrzem danej umiejętności, automatycznie uzyskuje krytyczny sukces.</p>"
         },
         "Ink Spray": {
             "name": "Rozprysk Tuszu",
-            "description": "<p><strong>Częstotliwość</strong> raz na 10 minut;</p><hr /><p><strong>Efekt</strong> Żmij rozpryskuje atrament w @Template[type:cone|distance:10]. Każda istota na tym obszarze musi wykonać rzut obronny @Check[type:reflex|dc:resolve(@actor.master.attributes.classOrSpellST.value)] o ST równym ST zaklęcia jej mistrza lub ST klasy, w zależności od tego, która wartość jest wyższa.</p><p><strong>Krytyczny Sukces</strong> Nie ma to wpływu na stworzenie.</p><p><strong>Sukces</strong> Jeśli istota była niewidzialna, zamiast tego jest @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięta} przez 2 rundy.</p><p><strong>Porażka</strong> Jak sukces, ale przez 1 minutę.</p><p><strong>Krytyczna Porażka</strong> Jak sukces, ale na 10 minut. Stworzenie zostaje również @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepione} na 1 rundę lub do czasu, aż zetrze atrament z oczu za pomocą akcji Interakcji.</p>"
+            "description": "<p><strong>Częstotliwość</strong> raz na 10 minut;</p><hr /><p><strong>Efekt</strong> Żmij rozpryskuje atrament w @Template[type:cone|distance:10]. Każda istota na tym obszarze musi wykonać rzut obronny @Check[type:reflex|dc:resolve(@actor.master.attributes.classOrSpellDC.value)] o ST równym ST zaklęcia jej mistrza lub ST klasy, w zależności od tego, która wartość jest wyższa.</p><p><strong>Krytyczny Sukces</strong> Nie ma to wpływu na stworzenie.</p><p><strong>Sukces</strong> Jeśli istota była niewidzialna, zamiast tego jest @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięta} przez 2 rundy.</p><p><strong>Porażka</strong> Jak sukces, ale przez 1 minutę.</p><p><strong>Krytyczna Porażka</strong> Jak sukces, ale na 10 minut. Stworzenie zostaje również @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepione} na 1 rundę lub do czasu, aż zetrze atrament z oczu za pomocą akcji Interakcji.</p>"
         },
         "Kick Up Dust": {
             "name": "Wzniecanie Kurzu",
@@ -59,7 +73,7 @@
         },
         "Orc Ferocity (Ferocious Beasts)": {
             "name": "Orkowa Zaciekłość (Zaciekłe Bestie)",
-            "description": "<p><strong>Częstotliwość</strong> raz na dzień</p>\n<p><strong>Wyzwalacz</strong> Zostaniesz zredukowany do 0 Punktów Wytrzymałości, ale nie zostaniesz natychmiast zabity.</p>\n<hr />\n<p>Zaciekłość w walce płynie w twojej krwi i nie poddajesz się po odniesionych obrażeniach, bez względu na to, jak straszne by one nie były. Unikasz powalenia i pozostajesz z 1 Punktem Wytrzymałości, a twój stan @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{Ranny} wzrasta o 1.</p>\n<p>Jeśli posiadasz atut Niezmordowana Zaciekłość, twój chowaniec opiera się szponom śmierci z nadnaturalnym wigorem, ośmielając się, by śmierć cię zabrała, jednocześnie obiecując, że każda taka próba na pewno się nie powiedzie. Kiedy użyje @UUID[Compendium.pf2e.feats-srd.Item.PlhPpdwIV0rIAJ8K]{Orkowej Zaciekłości}, zyskuje tymczasowe Punkty Wytrzymałości równe jego poziomowi.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.Px4E3Hyx2pmvSWAA]{Efekt: Niezmordowana Zaciekłość}</p>"
+            "description": "<p><strong>Częstotliwość</strong> raz na dzień</p>\n<p><strong>Wyzwalacz</strong> Twoje Punkty Wytrzymałości spadną do 0, ale nie zostajesz od razu zabity.</p>\n<hr />\n<p>Waleczna zaciekłość płynie w twojej krwi i niezależnie od tego, jak straszne mogą być twoje obrażenia, nie poddajesz się. Unikasz utraty przytomności i pozostajesz z 1 Punktem Wytrzymałości, a twój stan @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{Ranny} zwiększa się o 1.</p>\n<p>Jeśli posiadasz atut Niezmordowana Zaciekłość, twój chowaniec opiera się szponom śmierci z nadnaturalnym wigorem, ośmielając się, by śmierć cię zabrała, jednocześnie obiecując, że każda taka próba na pewno się nie powiedzie. Kiedy użyje @UUID[Compendium.pf2e.feats-srd.Item.PlhPpdwIV0rIAJ8K]{Orkowej Zaciekłości}, zyskuje tymczasowe Punkty Wytrzymałości równe jego poziomowi.</p>\n<p>@UUID[Compendium.pf2e.feat-effects.Item.Px4E3Hyx2pmvSWAA]{Efekt: Niezmordowana Zaciekłość}</p>"
         },
         "Polong Possession": {
             "name": "Opętanie Polonga",
@@ -71,7 +85,8 @@
         },
         "Spiritual Recall": {
             "name": "Duchowe Przywołanie",
-            "description": "<p><strong>Częstotliwość</strong> raz na dzień</p><p><strong>Wyzwalacz</strong> Atak zmniejszyłby liczbę Punktów Wytrzymałości twojego chowańca do 0</p><hr /><p><strong>Efekt</strong> Używasz więzi, aby uratować swojego chowańca. Chowaniec przeżywa atak z 1 Punktem Wytrzymałości i staje się bezcielesny do końca twojej następnej tury.</p>"
+            "description": "<p><strong>Częstotliwość</strong> raz na dzień</p><p><strong>Wyzwalacz</strong> Atak zmniejszyłby liczbę Punktów Wytrzymałości twojego chowańca do 0</p><hr /><p><strong>Efekt</strong> Używasz więzi, aby uratować swojego chowańca. Chowaniec przeżywa atak z 1 Punktem Wytrzymałości i staje się bezcielesny do końca twojej następnej tury.</p>",
+            "selfEffect": "Efekt: Duchowe Przywołanie"
         },
         "Steal Shadow": {
             "name": "Kradzież Cienia",
@@ -79,7 +94,8 @@
         },
         "Steam Screen": {
             "name": "Parowy Pokaz",
-            "description": "<p><strong>Częstotliwość</strong> raz na minutę;</p><hr /><p><strong>Efekt</strong> Twój mechaniczny chowaniec wydmuchuje kłębiący się pióropusz pary do otaczającego go kwadratu. Zyskuje premię +1 do okoliczności do swoich testów Zastraszania, a każda istota w kwadracie chowańca jest przysłonięta, choć istoty w kwadracie nie mogą użyć tego przysłonięcia do Ukrycia lub Skradania się.</p><p>Para i jej efekty utrzymują się przez 1 rundę.</p><p>Aby użyć tej zdolności, twój chowaniec musi poświęcić 1 godzinę czasu operacyjnego.</p>"
+            "description": "<p><strong>Częstotliwość</strong> raz na minutę;</p><hr /><p><strong>Efekt</strong> Twój mechaniczny chowaniec wydmuchuje kłębiący się pióropusz pary do otaczającego go kwadratu. Zyskuje premię +1 do okoliczności do swoich testów Zastraszania, a każda istota w kwadracie chowańca jest przysłonięta, choć istoty w kwadracie nie mogą użyć tego przysłonięcia do Ukrycia lub Skradania się.</p><p>Para i jej efekty utrzymują się przez 1 rundę.</p><p>Aby użyć tej zdolności, twój chowaniec musi poświęcić 1 godzinę czasu operacyjnego.</p>",
+            "selfEffect": "Efekt: Parowy Pokaz"
         },
         "Sure and Steady": {
             "name": "Pewnie i Stabilnie",
@@ -89,9 +105,17 @@
             "name": "Przełączanie Trybu Czuwania",
             "description": "<p>Twój mechaniczny chowaniec przechodzi w tryb czuwania. Jego czas działania nie skraca się w trybie czuwania, ale może wyczuwać otoczenie (z karą -2 do Percepcji). Nie może działać, z jednym wyjątkiem: kiedy rozkażesz mu wyjść z trybu czuwania, zrobi to, ponownie używając tej akcji.</p>"
         },
+        "Tooth Tug": {
+            "name": "Wyrwiząb",
+            "description": "<p><strong>Częstotliwość</strong> raz na 10 minut</p><hr><p><strong>Efekt</strong> Wróżka zębuszka próbuje wyrwać ząb istocie, z którą zajmuje to samo pole. Cel wykonuje rzut obronny na Wytrwałość przeciwko ST zaklęć lub ST klasy mistrza chowańca, zależnie od tego, który jest wyższy.</p><p><strong>Sukces</strong> Nie ma to wpływu na stworzenie.</p><p><strong>Porażka</strong> Istota otrzymuje @Damage[1d4[bleed]] trwałych obrażeń od krwawienia. Obrażenia wzrastają do @Damage[2d4[bleed]] na 12. poziomie i do @Damage[3d4[bleed]] na 18. poziomie.</p><p><strong>Krytyczna porażka</strong> Jak przy porażce, a ponadto wróżka zębuszka wyrywa celowi jeden ząb. Jeśli istota straci ząb, otrzymuje karę statusu –1 do testów umiejętności opartych na Charyzmie i przy Rzucaniu Zaklęcia musi wykonać udany test @Check[flat|dc:5], inaczej zaklęcie zostanie zakłócone. Zaklęcia z cechą subtelny automatycznie uzyskują sukces w tym płaskim teście. Efekty trwają 1 dzień lub do chwili, gdy skradziony ząb zostanie zwrócony, a cel odzyska co najmniej 1 Punkt Wytrzymałości.</p><p>@UUID[Compendium.pf2e-specific-familiars.specific-familiars-effects.Item.Mn37IMiXLRMrb6Hp]{Efekt: Wyrwiząb}</p>"
+        },
         "Turn of Fate": {
             "name": "Odwrócenie Losu",
             "description": "<p><strong>Częstotliwość</strong> raz na dzień;</p><p><strong>Zasięg</strong>30 stóp</p><hr /><p><strong>Efekt</strong></p><p>Twoja ceru przesuwa szalę fortuny dla następnej próby rzutu ataku, rzutu obronnego lub testu umiejętności jednego celu.</p><p>Jeśli cel zostanie objęty działaniem pecha, wykona rzut obronny @Check[type:will|dc:resolve(@actor.master.attributes.classOrSpellDC.value)] przeciwko ST klasy lub ST zaklęcia, w zależności od tego, która wartość jest wyższa, z efektami zależnymi od wyniku rzutu obronnego; jest to efekt pecha.</p><p>Jeśli cel jest objęty szczęściem, rzuca dwa razy i wykorzystuje lepszy wynik; jest to efekt szczęścia.</p><p>Niezależnie od wyniku, cele są niewrażliwe na Odwrócenie Losu przez jeden dzień.</p><p><strong>Sukces</strong> Nie ma to wpływu na cel.</p><p><strong>Porażka</strong> Cel rzuca dwa razy i wykorzystuje gorszy wynik.</p><p><strong>Krytyczna Porażka</strong> Jak porażka, z tą różnicą, że cel jest dotknięty przez następne trzy próby.</p>"
+        },
+        "Twinkle Tail": {
+            "name": "Migoczący Ogon",
+            "description": "<p><strong>Częstotliwość</strong> raz dziennie</p><hr><p><strong>Efekt</strong> Złoty gronostaj potrząsa ogonem i obdarza chętny cel w odległości do 30 stóp darem szczęścia. Dar pozwala celowi dwukrotnie wykonać rzut na atak lub rzut obronny i wybrać wyższy wynik. Cel decyduje o skorzystaniu z daru przed rzutem. Dar znika po wykorzystaniu lub po upływie 1 minuty.</p><p>@UUID[Compendium.pf2e-specific-familiars.specific-familiars-effects.Item.hoRLM3NKBv8S3njJ]{Efekt: Migoczący Ogon}</p>"
         }
     }
 }

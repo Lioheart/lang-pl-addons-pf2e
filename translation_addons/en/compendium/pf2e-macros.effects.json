@@ -1,5 +1,9 @@
 {
     "label": "Effects",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value"
+    },
     "entries": {
         "Effect: Aid (Critical Failure)": {
             "name": "Effect: Aid (Critical Failure)",
@@ -26,16 +30,13 @@
             "description": "<p>You are @UUID[Compendium.pf2e.conditionitems.AJh5ex99aV6VTggg] for 1 round.</p>"
         },
         "Effect: Root to Life": {
-            "name": "Effect: Root to Life",
-            "description": ""
+            "name": "Effect: Root to Life"
         },
         "Effect: Twin Feint": {
-            "name": "Effect: Twin Feint",
-            "description": ""
+            "name": "Effect: Twin Feint"
         },
         "Inspire Aura": {
-            "name": "Inspire Aura",
-            "description": ""
+            "name": "Inspire Aura"
         },
         "Spell Effect: Song of Strength (+2)": {
             "name": "Spell Effect: Song of Strength (+2)",

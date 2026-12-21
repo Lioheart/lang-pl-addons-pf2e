@@ -1,0 +1,17 @@
+{
+    "label": "Efekty",
+    "mapping": {
+        "name": "name"
+    },
+    "entries": {
+        "Life Linked": {
+            "name": "Więzy Życia"
+        },
+        "Share Life": {
+            "name": "Współdzielenie Życia"
+        },
+        "Spirit Linked": {
+            "name": "Duchowa Więź"
+        }
+    }
+}

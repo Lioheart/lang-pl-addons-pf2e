@@ -1,0 +1,17 @@
+{
+    "label": "PF2e Workbench – Makra (xdy-pf2e-workbench-macros)",
+    "entries": {
+        "Basic Action Macros": {
+            "name": "Makra akcji podstawowych"
+        },
+        "Build Npc Spellbook Journal": {
+            "name": "Utwórz dziennik księgi zaklęć BN"
+        },
+        "NPC Scaler": {
+            "name": "Skalowanie BN"
+        },
+        "Refocus": {
+            "name": "Ponowne Skupienie"
+        }
+    }
+}

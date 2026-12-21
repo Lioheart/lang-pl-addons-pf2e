@@ -1,5 +1,13 @@
 {
     "label": "Kingmaker Tools - Efekty pogodowe",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        }
+    },
     "entries": {
         "Blizzard": {
             "name": "Zamieć",
@@ -36,12 +44,6 @@
                     "label": "Lekkie opady"
                 }
             }
-        }
-    },
-    "mapping": {
-        "rules": {
-            "converter": "translateRules",
-            "path": "system.rules"
         }
     }
 }

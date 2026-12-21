@@ -1,5 +1,9 @@
 {
-    "label": "Ac-Construct-Breakthroughs",
+    "label": "Construct Breakthroughs",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value"
+    },
     "entries": {
         "Accelerated Mobility": {
             "name": "Accelerated Mobility",

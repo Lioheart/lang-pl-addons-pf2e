@@ -1,0 +1,42 @@
+{
+  "PF2EAXP.Award": {
+    "Title": "Przyznaj PD",
+    "Header": "Wybierz poziom trudności spotkania lub wprowadź wartość niestandardową.",
+    "Action": "Rozdziel PD",
+    "Reason": "Przyczyna",
+    "Message": "{name} otrzymuje {award} PD za {description}.",
+    "NoDestinations": "Drużyna nie ma członków",
+    "NotGMError": "Komenda /award jest dostępna tylko dla MG.",
+    "UnrecognizedWarning": "Nie można odczytać {commands}. Przykładowe polecenie to „/award 10 Wykonanie zadania”.",
+    "combatPopup": "Otwieraj okno po walce",
+    "combatPopupHint": "Automatycznie otwiera okno przyznawania PD po zakończeniu walki.",
+    "Encounters": {
+      "Encounter": "Spotkanie",
+      "Trivial": "Spotkanie (Trywialne)",
+      "Low": "Spotkanie (Niskie)",
+      "Moderate": "Spotkanie (Umiarkowane)",
+      "Severe": "Spotkanie (Ciężkie)",
+      "Extreme": "Spotkanie (Ekstremalne)"
+    },
+    "Accomplishments": {
+      "Accomplishment": "Osiągnięcie",
+      "Minor": "Osiągnięcie (Niewielkie)",
+      "Moderate": "Osiągnięcie (Średnie)",
+      "Major": "Osiągnięcie (Znaczące)"
+    },
+    "Exp": "PD",
+    "Description": "Opis",
+    "DescriptionPlaceholder": "Opis niestandardowy",
+    "Destination": "Odbiorcy"
+  },
+  "PF2EAXP.Welcome": {
+    "Title": "Przyznawanie PD za pomocą odnośników i poleceń",
+    "WelcomeMessage1": "Witaj w module PF2E Award Exp!",
+    "WelcomeMessage2": "W dziennikach i na czacie możesz wstawiać odnośniki do przyznawania PD.",
+    "WelcomeMessageOutput": "utworzy taki odnośnik ",
+    "WelcomeEnricher": "[[/award 10 Accomplishment (Minor)]]{Niewielkie osiągnięcie}",
+    "WelcomeEnricherJank": "[[/aw<span></span>ard 10 Accomplishment (Minor)]]{Niewielkie osiągnięcie}",
+    "WelcomeMessage3": "Okno przyznawania PD możesz też otworzyć poleceniem czatu z opcjonalnymi argumentami",
+    "WelcomeCommand": "/award 10 Accomplishment (Minor)"
+  }
+}

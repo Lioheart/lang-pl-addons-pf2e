@@ -1,5 +1,13 @@
 {
-    "label": "Ac-Evolution-Feats",
+    "label": "Evolution Feats",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "prerequisites": {
+            "path": "system.prerequisites.value",
+            "converter": "pf2eText"
+        }
+    },
     "entries": {
         "Advanced Weaponry (CC)": {
             "name": "Advanced Weaponry (CC)",
@@ -15,7 +23,7 @@
         },
         "Blood Frenzy (CC)": {
             "name": "Blood Frenzy (CC)",
-            "description": "<p><strong>Requirements</strong> Your eidolon's last action dealt bleed damage to a living creature.</p>\n<hr />\n<p>Your eidolon flies into a frenzy. It gains the benefits of @Compendium[pf2e.spells-srd.HStu2Yhw3iQER9tY]{Boost Eidolon} and gains temporary HP equal to your level, but takes a -2 penalty to AC. It can't voluntarily end the frenzy or start another frenzy while in the frenzy.</p>\n<p>The frenzy lasts for 1 minute, after which your eidolon is @Compendium[pf2e.conditionitems.HL2l2VRSaQHu9lUw]{Fatigued} for 1 minute and can't start another frenzy for 1 minute.</p>",
+            "description": "<p><strong>Requirements</strong> Your eidolon's last action dealt bleed damage to a living creature.</p>\n<hr />\n<p>Your eidolon flies into a frenzy. It gains the benefits of @Compendium[pf2e.spells-srd.HStu2Yhw3iQER9tY]{Boost Eidolon} and gains temporary HP equal to your level, but takes a -2 penalty to AC. It can't voluntarily end the frenzy or start another frenzy while in the frenzy.</p>\n<p>The frenzy lasts for 1 minute, after which your eidolon is @Compendium[pf2e.conditionitems.HL2l2VRSaQHu9lUw]{Fatigued} for 1 minute and can't start another frenzy for 1 minute.</p>",
             "prerequisites": [
                 {
                     "value": "Bloodletting Claws"
@@ -47,8 +55,8 @@
                 }
             ]
         },
-        "Eidolon's Opportunity (CC)": {
-            "name": "Eidolon's Opportunity (CC)",
+        "Eidolon's Retort (CC)": {
+            "name": "Eidolon's Retort (CC)",
             "description": "<p><strong>Trigger</strong> A creature within your eidolon's reach uses a manipulate action or a move action, makes a ranged attack, or leaves a square during a move action it's using.</p>\n<hr />\n<p>Your eidolon makes a melee Strike against the triggering creature. If the attack is a critical hit and the trigger was a manipulate action, your eidolon disrupts that action. This Strike doesn't count toward your multiple attack penalty, and your multiple attack penalty doesn't apply to this Strike.</p>"
         },
         "Eidolon's Wrath (CC)": {
@@ -177,8 +185,5 @@
             "name": "Weighty Impact (CC)",
             "description": "<p>Your eidolon knocks enemies down. Choose one of the eidolon's unarmed attacks with the trip trait. It gains the @Compendium[pf2e.bestiary-ability-glossary-srd.BCLvAx4Pz4MLa2pu]{Knockdown} action for that attack.</p>"
         }
-    },
-    "mapping": {
-        "prerequisites": "system.prerequisites.value"
     }
 }

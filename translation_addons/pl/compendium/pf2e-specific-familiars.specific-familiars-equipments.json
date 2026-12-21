@@ -1,9 +1,17 @@
 {
     "label": "Specyficzne Chowańce - Ekwipunek",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value"
+    },
     "entries": {
         "First Infusion": {
             "name": "Pierwszy Napar",
             "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">2 </span>Interakcja (Połknięcie)</p><p>Napar przywraca liczbę Punktów Wytrzymałości równą 1k8 razy połowa twojego poziomu (minimum 1k8) i zapewnia premię +4 do następnego rzutu obronnego przeciwko chorobie lub truciźnie wykonanego w ciągu 24 godzin.</p><p>@Damage[(ceil((@actor.level/2),1))d8[healing]]{Uzdrawianie na wyższym poziomie}</p><p>@UUID[Compendium.pf2e-specific-familiars.specific-familiars-effects.Item.6pI6nDLfhlGBUEiO]{Efekt: Pierwszy Napar}</p>"
+        },
+        "Fruity Ambrosia": {
+            "name": "Owocowa Ambrozja",
+            "description": "<p><strong>Aktywacja</strong> <span class=\"action-glyph\">A</span> Interakcja (spożywany)</p><p>Brzoskwinia wyrastająca z rogu dzikiej gałązki jest magiczna. Smakuje jak ulubiony owoc jedzącej ją istoty i na pewien czas przywraca jej siły. Zerwany owoc zachowuje właściwości przez 8 godzin. Spożyta w ramach akcji Interakcja brzoskwinia zapewnia na 1 godzinę tymczasowe Punkty Wytrzymałości w liczbie równej poziomowi istoty. Zjedzenie drugiego owocu w ciągu godziny nie przynosi korzyści i zamiast tego wywołuje @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1} na 10 minut.</p>"
         },
         "Second Infusion": {
             "name": "Drugi Napar",

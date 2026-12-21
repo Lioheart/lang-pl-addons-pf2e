@@ -1,5 +1,9 @@
 {
-    "label": "AC-Przełomowe-Konstrukty",
+    "label": "AC – Przełomowe ulepszenia konstruktów",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value"
+    },
     "entries": {
         "Accelerated Mobility": {
             "name": "Przyspieszona Mobilność",
@@ -67,7 +71,7 @@
         },
         "Wall Configuration": {
             "name": "Konfiguracja Ściany",
-            "description": "<p>Twoja innowacja może przekształcić się z mobilnej konstrukcji w stacjonarną placówkę na polu bitwy. Może się ona rozwinąć w ramach 2 akcji z cechą manipulacji, zmieniając swoją zwykłą postać w cienką, prostą ścianę z metalu i kół zębatych o wysokości do 10 stóp i długości do 30 stóp. Ściana musi rozciągać się przez oryginalną przestrzeń innowacji. Podczas gdy twój konstrukt jest ścianą, nie może wykonywać żadnych akcji poza użyciem tej samej czynności do ponownej transformacji i nie może się łatwo bronić, co czyni go @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętym} i daje mu dodatkową karę -2 do KP. Ściana blokuje linię wzroku i efekt, chyba że innowacja ma połowę swojego maksymalnego PW lub mniej, w którym to momencie dziury w ścianie pozwalają stworzeniom widzieć przez nią i atakować z ukrycia, a Malutkie stworzenia mogą się przez nią prześlizgnąć.</p>"
+            "description": "<p>Twoja innowacja może przekształcić się z mobilnej konstrukcji w stacjonarną placówkę na polu bitwy. Może się ona rozwinąć w ramach 2 akcji z cechą manipulacji, zmieniając swoją zwykłą postać w cienką, prostą ścianę z metalu i kół zębatych o wysokości do 10 stóp i długości do 30 stóp. Ściana musi rozciągać się przez oryginalną przestrzeń innowacji. Podczas gdy twój konstrukt jest ścianą, nie może wykonywać żadnych akcji poza użyciem tej samej czynności do ponownej transformacji i nie może się łatwo bronić, co czyni go @Compendium[pf2e.conditionitems.Off-Guard]{Odsłoniętym} i daje mu dodatkową karę -2 do KP. Ściana blokuje linię wzroku i efekt, chyba że innowacja ma połowę swojego maksymalnego PW lub mniej, w którym to momencie dziury w ścianie pozwalają stworzeniom widzieć przez nią i atakować z ukrycia, a Malutkie stworzenia mogą się przez nią prześlizgnąć.</p>"
         },
         "Wonder Gears": {
             "name": "Cudowne Zębatki",

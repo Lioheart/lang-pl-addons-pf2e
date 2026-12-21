@@ -1,0 +1,9 @@
+{
+    "label": "xdy-internal-tables, nie importuj",
+    "entries": {
+        "Workbench Adjectives": {
+            "name": "Workbench Adjectives",
+            "description": "Źródło: https://github.com/andreasonny83/unique-names-generator/blob/main/src/dictionaries/adjectives.ts\nLicencja: https://github.com/andreasonny83/unique-names-generator/blob/main/LICENSE"
+        }
+    }
+}

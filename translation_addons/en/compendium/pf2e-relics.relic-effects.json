@@ -1,17 +1,22 @@
 {
-    "label": "Relic-Effects",
+    "label": "Relic Effects",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        }
+    },
     "entries": {
         "Cooldown: Dragon Strike": {
-            "name": "Cooldown: Dragon Strike",
-            "description": ""
+            "name": "Cooldown: Dragon Strike"
         },
         "Cooldown: Healing Wave": {
-            "name": "Cooldown: Healing Wave",
-            "description": ""
+            "name": "Cooldown: Healing Wave"
         },
         "Cooldown: Word of Faith": {
-            "name": "Cooldown: Word of Faith",
-            "description": ""
+            "name": "Cooldown: Word of Faith"
         },
         "Effect: Angelic Vessel": {
             "name": "Effect: Angelic Vessel",
@@ -38,6 +43,10 @@
                     "label": "Dragon Strike"
                 }
             }
+        },
+        "Effect: Emotion Surge": {
+            "name": "Effect: Emotion Surge",
+            "description": "<p>You gain a +1 status bonus to skill checks determined by the relic's emotion for 1 minute.</p>"
         },
         "Effect: Feral Claws": {
             "name": "Effect: Feral Claws",
@@ -156,7 +165,18 @@
                     }
                 },
                 "1": {
-                    "label": "Forgestrike Modular Damage"
+                    "label": "Forgestrike Modular Damage",
+                    "suboptions": {
+                        "0": {
+                            "label": "Bludgeoning"
+                        },
+                        "1": {
+                            "label": "Piercing"
+                        },
+                        "2": {
+                            "label": "Slashing"
+                        }
+                    }
                 },
                 "5": {
                     "label": "Forgestrike Fire"
@@ -166,12 +186,6 @@
         "Spell Effect: Spirit Blink": {
             "name": "Spell Effect: Spirit Blink",
             "description": "<p>You blink between the realm of mortals and the Ethereal Plane. This grants you the effects of @UUID[Compendium.pf2e.spells-srd.Item.zR67Rt3UMHKC5evy]{Flicker}, except the resistance is equal to the soul seed's level instead of 5.</p>"
-        }
-    },
-    "mapping": {
-        "rules": {
-            "converter": "translateRules",
-            "path": "system.rules"
         }
     }
 }

@@ -1,0 +1,13 @@
+{
+    "label": "PF2e – Aktorzy animacji",
+    "mapping": {
+        "name": "name",
+        "tokenName": "prototypeToken.name"
+    },
+    "entries": {
+        "Dancing Light": {
+            "name": "Tańczące Światło",
+            "tokenName": "Tańczące Światło"
+        }
+    }
+}

@@ -1,5 +1,13 @@
 {
     "label": "Alchemist Duct Tape - Przedmioty",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        }
+    },
     "entries": {
         "Effect: Coagulant Immunity": {
             "name": "Efekt: Niewrażliwość na koagulant",
@@ -19,7 +27,6 @@
         },
         "Poison Quick Vial": {
             "name": "Fiolka Szybkiej Trucizny",
-            "description": "",
             "rules": {
                 "0": {
                     "label": "Fiolka Szybkiej Trucizny"
@@ -36,7 +43,6 @@
         },
         "Toxicologist Advanced Vial Poison": {
             "name": "Zaawansowana Fiolka z Trucizną Toksykologa",
-            "description": "",
             "rules": {
                 "0": {
                     "prompt": "Wybierz broń, którą chcesz otruć"
@@ -51,7 +57,6 @@
         },
         "Toxicologist Field Vial Poison": {
             "name": "Polowa Fiolka z Trucizną Toksykologa",
-            "description": "",
             "rules": {
                 "0": {
                     "prompt": "Wybierz broń, którą chcesz otruć"
@@ -60,12 +65,6 @@
                     "label": "Polowa Fiolka z Trucizną Urazową"
                 }
             }
-        }
-    },
-    "mapping": {
-        "rules": {
-            "converter": "translateRules",
-            "path": "system.rules"
         }
     }
 }

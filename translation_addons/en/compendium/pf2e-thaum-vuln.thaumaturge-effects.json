@@ -1,22 +1,29 @@
 {
-    "label": "Thaumaturge-Effects",
+    "label": "Thaumaturge Effects",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        }
+    },
     "folders": {
-        "Weapon": "Weapon",
+        "Amulet": "Amulet",
         "Chalice": "Chalice",
         "Implement Effects": "Implement Effects",
-        "Tome": "Tome",
-        "Amulet": "Amulet",
         "Lantern": "Lantern",
-        "Regalia": "Regalia"
+        "Regalia": "Regalia",
+        "Shield": "Shield",
+        "Tome": "Tome",
+        "Weapon": "Weapon"
     },
     "entries": {
         "Breached Defenses": {
-            "name": "Breached Defenses",
-            "description": ""
+            "name": "Breached Defenses"
         },
         "Breached Defenses Target": {
-            "name": "Breached Defenses Target",
-            "description": ""
+            "name": "Breached Defenses Target"
         },
         "Cursed Effigy": {
             "name": "Cursed Effigy",
@@ -35,16 +42,14 @@
             "description": "<p>The life essence shed from blood empowers your chalice. If you or an ally within 30 feet takes piercing or slashing damage from a foe's critical hit or takes persistent bleed damage, Drinking from the Chalice before the end of your next turn grants that injured creature greater restoration to make up for its lost vitality. On a sip, the temporary Hit Points granted to the creature increase to 2 + your Charisma modifier + your level. When drained, the chalice heals the creature 5 Hit Points for each level you have.</p>"
         },
         "Effect: Chalice Drained": {
-            "name": "Effect: Chalice Drained",
-            "description": ""
+            "name": "Effect: Chalice Drained"
         },
         "Effect: Chalice Intensify Enabled": {
             "name": "Effect: Chalice Intensify Enabled",
             "description": "<p>Your reinforced chalice can collect a creature's life force to become empowered. If you succeed at a Strike against the target of your Exploit Vulnerability, you increase the effect if someone Drinks from the Chalice before the end of that turn. Add an additional half your level to the temporary HP if the drinker sips, or add your level to the HP regained if the drinker drains the chalice. This effect isn't cumulative if you hit with more than one Strike.</p>"
         },
         "Effect: Chalice Temp HP": {
-            "name": "Effect: Chalice Temp HP",
-            "description": ""
+            "name": "Effect: Chalice Temp HP"
         },
         "Effect: Divine Disharmony": {
             "name": "Effect: Divine Disharmony",
@@ -91,8 +96,7 @@
             }
         },
         "Effect: In Lantern Light (Enemy)": {
-            "name": "Effect: In Lantern Light (Enemy)",
-            "description": ""
+            "name": "Effect: In Lantern Light (Enemy)"
         },
         "Effect: Intensify Vulnerability (Amulet)": {
             "name": "Effect: Intensify Vulnerability (Amulet)",
@@ -107,7 +111,14 @@
             "description": "<p>Your lantern's light flares and burns bright, leaving no shadows in which secrets and enemies can hide. Against the target of your Exploit Vulnerability, the status bonuses from the lantern's initiate benefit increase to +2. The creature takes a -2 status penalty to Deception checks and Stealth checks as long as it's within the lantern's light. The creature can't be @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W] while it's in the lantern's light, though it still can potentially become @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC] or @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf] using cover or means other than the concealed condition.</p>",
             "rules": {
                 "0": {
-                    "text": "Against the target of your Exploit Vulnerability, the status bonuses from the lantern's initiate benefit increase to +2. The creature takes a -2 status penalty to Deception checks and Stealth checks as long as it's within the lantern's light. The creature can't be @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W] while it's in the lantern's light, though it still can potentially become @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC] or @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf] using cover or means other than the concealed condition."
+                    "text": "Against the target of your Exploit Vulnerability, the status bonuses from the lantern's initiate benefit increase to +2. The creature takes a -2 status penalty to Deception checks and Stealth checks as long as it's within the lantern's light. The creature can't be @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W] while it's in the lantern's light, though it still can potentially become @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC] or @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf] using cover or means other than the concealed condition.",
+                    "title": "Lantern Intensify Vulnerability"
+                },
+                "1": {
+                    "relabel": "In Lantern Light (Intensified)"
+                },
+                "2": {
+                    "relabel": "In Lantern Light (Intensified)"
                 }
             }
         },
@@ -116,10 +127,12 @@
             "description": "<p>Your regalia implement makes you seem more confident and inspiring with each success. Whenever you successfully Strike the target of your Exploit Vulnerability, choose an ally that you can see. That ally gains a +1 circumstance bonus to its attack rolls against the creature until the beginning of your next turn. If the attack roll was a critical hit, the circumstance bonus increases to +2.</p>",
             "rules": {
                 "0": {
-                    "text": "Choose an ally that you can see to gain a +1 circumstance bonus to attack rolls against your target until the beginning of your next turn.\n\n@UUID[Compendium.pf2e-thaum-vuln.thaumaturge-effects.Item.gEfHdas8he98C9rR]{Regalia Intensify: Success}"
+                    "text": "Choose an ally that you can see to gain a +1 circumstance bonus to attack rolls against your target until the beginning of your next turn.\n\n@UUID[Compendium.pf2e-thaum-vuln.thaumaturge-effects.Item.gEfHdas8he98C9rR]{Regalia Intensify: Success}",
+                    "title": "Regalia: Intensify Vulnerability"
                 },
                 "1": {
-                    "text": "Choose an ally that you can see to gain a +2 circumstance bonus to attack rolls against your target until the beginning of your next turn.\n\n@UUID[Compendium.pf2e-thaum-vuln.thaumaturge-effects.Item.CGANYKdu4lVXj0nk]{Regalia Intensify: Critical Success}"
+                    "text": "Choose an ally that you can see to gain a +2 circumstance bonus to attack rolls against your target until the beginning of your next turn.\n\n@UUID[Compendium.pf2e-thaum-vuln.thaumaturge-effects.Item.CGANYKdu4lVXj0nk]{Regalia Intensify: Critical Success}",
+                    "title": "Regalia: Intensify Vulnerability"
                 }
             }
         },
@@ -138,6 +151,20 @@
             "rules": {
                 "0": {
                     "label": "Regalia Intensify Vulnerability Success"
+                }
+            }
+        },
+        "Effect: Intensify Vulnerability (Shield)": {
+            "name": "Effect: Intensify Vulnerability (Shield)",
+            "description": "<p>Every drop of blood you spill bolsters your shield. If you succeed at a Strike against the target of your Exploit Vulnerability, your shield regains a number of Hit Points equal to half your level. If your shield is already at full Hit Points, you instead increase your shield’s Hardness by your Charisma modifier until the beginning of your next turn. These effects aren’t cumulative if you hit with more than one Strike.</p>",
+            "rules": {
+                "0": {
+                    "text": "If you succeed at a Strike against the target of your Exploit Vulnerability, your shield regains a number of Hit Points equal to half your level. If your shield is already at full Hit Points, you instead increase your shield’s Hardness by your Charisma modifier until the beginning of your next turn. These effects aren’t cumulative if you hit with more than one Strike.",
+                    "title": "Intensify Vulnerability (Shield)"
+                },
+                "1": {
+                    "text": "If you succeed at a Strike against the target of your Exploit Vulnerability, your shield regains a number of Hit Points equal to half your level. If your shield is already at full Hit Points, you instead increase your shield’s Hardness by your Charisma modifier until the beginning of your next turn. These effects aren’t cumulative if you hit with more than one Strike.\n@UUID[Compendium.pf2e-thaum-vuln.thaumaturge-effects.Item.DQSD4KUhieZmqPWr]",
+                    "title": "Intensify Vulnerability (Shield)"
                 }
             }
         },
@@ -180,6 +207,9 @@
                 }
             }
         },
+        "Effect: Shield Intensified": {
+            "name": "Effect: Shield Intensified"
+        },
         "Effect: Tome Implement": {
             "name": "Effect: Tome Implement",
             "description": "<p>Tome implements embody lost knowledge and otherworldly insights. While a weathered book is most common, tome implements can have as many different form factors as there are ways to store knowledge, from carved clay tablets to bundles of knotted cords. Tome implements are associated with the harrow suit of books and the astrological signs of the stargazer and the underworld dragon.</p>\n<h3><strong>Initiate Benefit</strong></h3>\n<p>While you hold your tome, lines of text appear on the open pages, revealing useful information. While you hold your tome, you gain a +1 circumstance bonus to all skill checks to Recall Knowledge.</p>\n<p>During your daily preparations, you can gain the trained proficiency rank in two skills of your choice until you prepare again. You retain the benefit as long as the tome is on your person, even if you aren't holding it. At 3rd level, you're an expert in one of the skills and trained in the other, and at 5th level, you're an expert in both skills. Since these proficiencies are temporary, you can't use them as a prerequisite for a skill increase or a permanent character option like a feat.</p>\n<h3><strong>Adept Benefit</strong></h3>\n<p>In addition to the initiate benefits, your tome inscribes insights into creatures that you can use to strike them down. While holding your tome, at the start of your turn each round, attempt a check to Recall Knowledge about a creature of your choice that you're observing. If this check succeeds, you gain a +1 circumstance bonus to your next attack roll against that creature before the start of your next turn.</p>\n<p>When you gain temporary skill proficiencies during your daily preparations, one is at expert proficiency and the other at master proficiency. At 9th level, you have master proficiency in both.</p>\n<h3><strong>Paragon Benefit</strong></h3>\n<p>In addition to the other benefits, your tome's information alerts you to ambushes and attacks from your foes. While holding your tome, you can always roll a skill check for initiative against creatures or haunts using Esoteric Lore. If you do, you gain a +3 circumstance bonus to your initiative roll.</p>\n<p>The initiate benefit's circumstance bonus to Recall Knowledge from holding your tome increases from +1 to +2. When you succeed at the Recall Knowledge check granted by the tome's adept benefit, the bonus applies to all attack rolls you make before the start of your next turn, not just your next one. Lastly, when you gain temporary skill proficiencies, both are legendary.</p>"
@@ -189,24 +219,19 @@
             "description": "<p>When you apply antithetical material against a creature successfully, you also ward yourself against its next attacks. When you succeed at your check to Exploit a Vulnerability, you gain a +1 status bonus to your AC against the creature's next attack and a +1 status bonus to your next saving throw against the creature; if you critically succeed, these bonuses are +2 instead. You can gain these bonuses only once per day against a particular creature, and the benefit ends if you Exploit Vulnerability again.</p>"
         },
         "Exploit Mortal Weakness": {
-            "name": "Exploit Mortal Weakness",
-            "description": ""
+            "name": "Exploit Mortal Weakness"
         },
         "Exploit Personal Antithesis": {
-            "name": "Exploit Personal Antithesis",
-            "description": ""
+            "name": "Exploit Personal Antithesis"
         },
         "Glimpse Vulnerability": {
-            "name": "Glimpse Vulnerability",
-            "description": ""
+            "name": "Glimpse Vulnerability"
         },
         "Glimpse Vulnerability Target": {
-            "name": "Glimpse Vulnerability Target",
-            "description": ""
+            "name": "Glimpse Vulnerability Target"
         },
         "Mortal Weakness Target": {
-            "name": "Mortal Weakness Target",
-            "description": ""
+            "name": "Mortal Weakness Target"
         },
         "Off-Guard (EV Critical Failure)": {
             "name": "Off-Guard (EV Critical Failure)",
@@ -214,7 +239,6 @@
         },
         "Personal Antithesis Target": {
             "name": "Personal Antithesis Target",
-            "description": "",
             "rules": {
                 "0": {
                     "label": "Personal Antithesis ({item|origin.name})"
@@ -228,12 +252,6 @@
         "Tome Adept RK": {
             "name": "Tome Adept RK",
             "description": "<p>A Tome Adept Recall Knowledge check was done.  On a success, marks the token that was the check's target.</p>"
-        }
-    },
-    "mapping": {
-        "rules": {
-            "converter": "translateRules",
-            "path": "system.rules"
         }
     }
 }

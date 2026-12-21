@@ -1,0 +1,194 @@
+{
+    "label": "asymonous-benefactor-macros-internal, do not import",
+    "entries": {
+        "XDY DO_NOT_IMPORT Adjust Merchant Prices": {
+            "name": "XDY DO_NOT_IMPORT Adjust Merchant Prices"
+        },
+        "XDY DO_NOT_IMPORT Advanced Countdown": {
+            "name": "XDY DO_NOT_IMPORT Advanced Countdown"
+        },
+        "XDY DO_NOT_IMPORT Ancestral Memories": {
+            "name": "XDY DO_NOT_IMPORT Ancestral Memories"
+        },
+        "XDY DO_NOT_IMPORT Apply Conditions": {
+            "name": "XDY DO_NOT_IMPORT Apply Conditions"
+        },
+        "XDY DO_NOT_IMPORT Assign Standby Spell": {
+            "name": "XDY DO_NOT_IMPORT Assign Standby Spell"
+        },
+        "XDY DO_NOT_IMPORT Automatic Arcane Cascade": {
+            "name": "XDY DO_NOT_IMPORT Automatic Arcane Cascade"
+        },
+        "XDY DO_NOT_IMPORT Avoid Notice": {
+            "name": "XDY DO_NOT_IMPORT Avoid Notice"
+        },
+        "XDY DO_NOT_IMPORT BM Immunity CD": {
+            "name": "XDY DO_NOT_IMPORT BM Immunity CD"
+        },
+        "XDY DO_NOT_IMPORT Bard Songs": {
+            "name": "XDY DO_NOT_IMPORT Bard Songs"
+        },
+        "XDY DO_NOT_IMPORT Basic Save Resolver": {
+            "name": "XDY DO_NOT_IMPORT Basic Save Resolver"
+        },
+        "XDY DO_NOT_IMPORT BattleMedicineImmunity": {
+            "name": "XDY DO_NOT_IMPORT BattleMedicineImmunity"
+        },
+        "XDY DO_NOT_IMPORT Casters Spellbook": {
+            "name": "XDY DO_NOT_IMPORT Casters Spellbook"
+        },
+        "XDY DO_NOT_IMPORT Conditions Manager": {
+            "name": "XDY DO_NOT_IMPORT Conditions Manager"
+        },
+        "XDY DO_NOT_IMPORT Countdown-Cooldown": {
+            "name": "XDY DO_NOT_IMPORT Countdown-Cooldown"
+        },
+        "XDY DO_NOT_IMPORT Custom Mixed Heritage": {
+            "name": "XDY DO_NOT_IMPORT Custom Mixed Heritage"
+        },
+        "XDY DO_NOT_IMPORT Custom Saves and Skill Checks": {
+            "name": "XDY DO_NOT_IMPORT Custom Saves and Skill Checks"
+        },
+        "XDY DO_NOT_IMPORT Dance of the Mousedeer": {
+            "name": "XDY DO_NOT_IMPORT Dance of the Mousedeer"
+        },
+        "XDY DO_NOT_IMPORT Demoralize": {
+            "name": "XDY DO_NOT_IMPORT Demoralize"
+        },
+        "XDY DO_NOT_IMPORT Demoralize Immunity CD": {
+            "name": "XDY DO_NOT_IMPORT Demoralize Immunity CD"
+        },
+        "XDY DO_NOT_IMPORT Dual Class": {
+            "name": "XDY DO_NOT_IMPORT Dual Class"
+        },
+        "XDY DO_NOT_IMPORT Eldritch Shot": {
+            "name": "XDY DO_NOT_IMPORT Eldritch Shot"
+        },
+        "XDY DO_NOT_IMPORT Evangelize": {
+            "name": "XDY DO_NOT_IMPORT Evangelize"
+        },
+        "XDY DO_NOT_IMPORT Evangelize Immunity CD": {
+            "name": "XDY DO_NOT_IMPORT Evangelize Immunity CD"
+        },
+        "XDY DO_NOT_IMPORT Explosive Arrival": {
+            "name": "XDY DO_NOT_IMPORT Explosive Arrival"
+        },
+        "XDY DO_NOT_IMPORT Force Barrage": {
+            "name": "XDY DO_NOT_IMPORT Force Barrage"
+        },
+        "XDY DO_NOT_IMPORT Generate All Scrolls": {
+            "name": "XDY DO_NOT_IMPORT Generate All Scrolls"
+        },
+        "XDY DO_NOT_IMPORT Group Perception Roller": {
+            "name": "XDY DO_NOT_IMPORT Group Perception Roller"
+        },
+        "XDY DO_NOT_IMPORT Hearts and Distance": {
+            "name": "XDY DO_NOT_IMPORT Hearts and Distance"
+        },
+        "XDY DO_NOT_IMPORT Heroic Recovery": {
+            "name": "XDY DO_NOT_IMPORT Heroic Recovery"
+        },
+        "XDY DO_NOT_IMPORT How Much Stuff": {
+            "name": "XDY DO_NOT_IMPORT How Much Stuff"
+        },
+        "XDY DO_NOT_IMPORT Hunt Double Shared Triple Prey": {
+            "name": "XDY DO_NOT_IMPORT Hunt Double Shared Triple Prey"
+        },
+        "XDY DO_NOT_IMPORT Let Fate Decide": {
+            "name": "XDY DO_NOT_IMPORT Let Fate Decide"
+        },
+        "XDY DO_NOT_IMPORT Level Based DCs": {
+            "name": "XDY DO_NOT_IMPORT Level Based DCs"
+        },
+        "XDY DO_NOT_IMPORT Lingering Fortissimo": {
+            "name": "XDY DO_NOT_IMPORT Lingering Fortissimo"
+        },
+        "XDY DO_NOT_IMPORT Loot Generator": {
+            "name": "XDY DO_NOT_IMPORT Loot Generator"
+        },
+        "XDY DO_NOT_IMPORT Marshal Stances": {
+            "name": "XDY DO_NOT_IMPORT Marshal Stances"
+        },
+        "XDY DO_NOT_IMPORT Mass Initiative Roller": {
+            "name": "XDY DO_NOT_IMPORT Mass Initiative Roller"
+        },
+        "XDY DO_NOT_IMPORT Modded Countdown Cooldown": {
+            "name": "XDY DO_NOT_IMPORT Modded Countdown Cooldown"
+        },
+        "XDY DO_NOT_IMPORT One_for_All": {
+            "name": "XDY DO_NOT_IMPORT One_for_All"
+        },
+        "XDY DO_NOT_IMPORT Ooze Split": {
+            "name": "XDY DO_NOT_IMPORT Ooze Split"
+        },
+        "XDY DO_NOT_IMPORT Overdrive": {
+            "name": "XDY DO_NOT_IMPORT Overdrive"
+        },
+        "XDY DO_NOT_IMPORT QuickSkillActions": {
+            "name": "XDY DO_NOT_IMPORT QuickSkillActions"
+        },
+        "XDY DO_NOT_IMPORT Ration Consumer": {
+            "name": "XDY DO_NOT_IMPORT Ration Consumer"
+        },
+        "XDY DO_NOT_IMPORT Recall_Knowledge": {
+            "name": "XDY DO_NOT_IMPORT Recall_Knowledge"
+        },
+        "XDY DO_NOT_IMPORT Repair": {
+            "name": "XDY DO_NOT_IMPORT Repair"
+        },
+        "XDY DO_NOT_IMPORT RequestChecksMenu": {
+            "name": "XDY DO_NOT_IMPORT RequestChecksMenu"
+        },
+        "XDY DO_NOT_IMPORT Research Template": {
+            "name": "XDY DO_NOT_IMPORT Research Template"
+        },
+        "XDY DO_NOT_IMPORT Scare to Death": {
+            "name": "XDY DO_NOT_IMPORT Scare to Death"
+        },
+        "XDY DO_NOT_IMPORT Simulate Falling": {
+            "name": "XDY DO_NOT_IMPORT Simulate Falling"
+        },
+        "XDY DO_NOT_IMPORT Skill Action Dialog": {
+            "name": "XDY DO_NOT_IMPORT Skill Action Dialog"
+        },
+        "XDY DO_NOT_IMPORT Spell DCs by Rank": {
+            "name": "XDY DO_NOT_IMPORT Spell DCs by Rank"
+        },
+        "XDY DO_NOT_IMPORT Spellsling": {
+            "name": "XDY DO_NOT_IMPORT Spellsling"
+        },
+        "XDY DO_NOT_IMPORT Spellstrike": {
+            "name": "XDY DO_NOT_IMPORT Spellstrike"
+        },
+        "XDY DO_NOT_IMPORT StD Immunity CD": {
+            "name": "XDY DO_NOT_IMPORT StD Immunity CD"
+        },
+        "XDY DO_NOT_IMPORT TW Immunity CD": {
+            "name": "XDY DO_NOT_IMPORT TW Immunity CD"
+        },
+        "XDY DO_NOT_IMPORT Target tokens within a template": {
+            "name": "XDY DO_NOT_IMPORT Target tokens within a template"
+        },
+        "XDY DO_NOT_IMPORT Token names and hp on hover": {
+            "name": "XDY DO_NOT_IMPORT Token names and hp on hover"
+        },
+        "XDY DO_NOT_IMPORT Treat Wounds and Battle Medicine": {
+            "name": "XDY DO_NOT_IMPORT Treat Wounds and Battle Medicine"
+        },
+        "XDY DO_NOT_IMPORT Update Aura Radius": {
+            "name": "XDY DO_NOT_IMPORT Update Aura Radius"
+        },
+        "XDY DO_NOT_IMPORT Use Scroll or Wand": {
+            "name": "XDY DO_NOT_IMPORT Use Scroll or Wand"
+        },
+        "XDY DO_NOT_IMPORT Versatile Performance": {
+            "name": "XDY DO_NOT_IMPORT Versatile Performance"
+        },
+        "XDY DO_NOT_IMPORT Wand and Scroll Generator": {
+            "name": "XDY DO_NOT_IMPORT Wand and Scroll Generator"
+        },
+        "XDY DO_NOT_IMPORT weaponshifting": {
+            "name": "XDY DO_NOT_IMPORT weaponshifting"
+        }
+    }
+}

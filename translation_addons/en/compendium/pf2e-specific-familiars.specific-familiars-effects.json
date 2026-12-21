@@ -1,6 +1,41 @@
 {
-    "label": "Specific-Familiars-Effects",
+    "label": "Specific Familiars Effects",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        }
+    },
     "entries": {
+        "4PJMjcmVf5kkgUbp": {
+            "name": "Effect: Resonance (Water)",
+            "description": "<p>Creatures in the area gain a +1 status bonus to damage rolls for alchemical and magical effects with the same elemental trait as your wisp</p>",
+            "rules": {
+                "0": {
+                    "label": "Resonance"
+                }
+            }
+        },
+        "8vufNIOmCNDL5MVx": {
+            "name": "Effect: Resonance (Air)",
+            "description": "<p>Creatures in the area gain a +1 status bonus to damage rolls for effects with the same elemental trait as your wisp</p>",
+            "rules": {
+                "0": {
+                    "label": "Resonance"
+                }
+            }
+        },
+        "DIKeUr4JOPPEYDHx": {
+            "name": "Effect: Resonance (Fire)",
+            "description": "<p>Creatures in the area gain a +1 status bonus to damage rolls for alchemical and magical effects with the same elemental trait as your wisp</p>",
+            "rules": {
+                "0": {
+                    "label": "Resonance"
+                }
+            }
+        },
         "Effect: Become Shadow": {
             "name": "Effect: Become Shadow",
             "description": "<p>The shadow familiar transforms its body into barely tangible shadow. It gains resistance to all damage (except force) equal to half your level but can't use any actions requiring a physical form. The familiar can also slip through gaps at least 2 inches wide, or 1 inch wide if it @UUID[Compendium.pf2e.actionspf2e.kMcV8e5EZUxa6evt]{Squeezes}.</p>"
@@ -22,45 +57,9 @@
             "name": "Effect: First Infusion",
             "description": "<p><span style=\"font-family:Roboto, sans-serif\">You gain a +4 circumstance bonus to the next saving throw against disease of poison attempted within 24 hours.</span></p>"
         },
-        "Effect: Resonance (Air)": {
-            "name": "Effect: Resonance (Air)",
-            "description": "<p>Creatures in the area gain a +1 status bonus to damage rolls for alchemical and magical effects with the same elemental trait as your wisp</p>",
-            "rules": {
-                "0": {
-                    "label": "Resonance"
-                }
-            }
-        },
-        "Effect: Resonance (Earth)": {
-            "name": "Effect: Resonance (Earth)",
-            "description": "<p>Creatures in the area gain a +1 status bonus to damage rolls for effects with the same elemental trait as your wisp</p>",
-            "rules": {
-                "0": {
-                    "label": "Resonance"
-                }
-            }
-        },
-        "Effect: Resonance (Fire)": {
-            "name": "Effect: Resonance (Fire)",
-            "description": "<p>Creatures in the area gain a +1 status bonus to damage rolls for effects with the same elemental trait as your wisp</p>",
-            "rules": {
-                "0": {
-                    "label": "Resonance"
-                }
-            }
-        },
         "Effect: Resonance (Metal)": {
             "name": "Effect: Resonance (Metal)",
             "description": "<p>Creatures in the area gain a +1 status bonus to damage rolls for alchemical and magical effects with the same elemental trait as your wisp</p>",
-            "rules": {
-                "0": {
-                    "label": "Resonance"
-                }
-            }
-        },
-        "Effect: Resonance (Water)": {
-            "name": "Effect: Resonance (Water)",
-            "description": "<p>Creatures in the area gain a +1 status bonus to damage rolls for effects with the same elemental trait as your wisp</p>",
             "rules": {
                 "0": {
                     "label": "Resonance"
@@ -122,12 +121,69 @@
         "Effect: Third Infusion": {
             "name": "Effect: Third Infusion",
             "description": "<p><span style=\"font-family:Roboto, sans-serif\">This infusion grants temporary Hit Points equal to your level for 1 hour.</span></p>"
-        }
-    },
-    "mapping": {
-        "rules": {
-            "converter": "translateRules",
-            "path": "system.rules"
+        },
+        "Effect: Tooth Tug": {
+            "name": "Effect: Tooth Tug",
+            "description": "<p>You take a –1 status penalty to Charisma-based skill checks and must succeed at a @Check[flat|dc:5] to Cast a Spell or the spell is disrupted</p>",
+            "rules": {
+                "0": {
+                    "label": "Tooth Tug"
+                }
+            }
+        },
+        "Effect: Twinkle Tail": {
+            "name": "Effect: Twinkle Tail",
+            "description": "<p>The boon allows the target to roll an attack roll or saving throw twice and use the higher result.</p>",
+            "rules": {
+                "0": {
+                    "label": "Twinkle Tail"
+                }
+            }
+        },
+        "Rbw8UpjZImY17RWH": {
+            "name": "Effect: Resonance (Water)",
+            "description": "<p>Creatures in the area gain a +1 status bonus to damage rolls for effects with the same elemental trait as your wisp</p>",
+            "rules": {
+                "0": {
+                    "label": "Resonance"
+                }
+            }
+        },
+        "VKr7OttGm7nPnzeT": {
+            "name": "Effect: Resonance (Fire)",
+            "description": "<p>Creatures in the area gain a +1 status bonus to damage rolls for effects with the same elemental trait as your wisp</p>",
+            "rules": {
+                "0": {
+                    "label": "Resonance"
+                }
+            }
+        },
+        "ku0BLn5yfat6bGBz": {
+            "name": "Effect: Resonance (Earth)",
+            "description": "<p>Creatures in the area gain a +1 status bonus to damage rolls for alchemical and magical effects with the same elemental trait as your wisp</p>",
+            "rules": {
+                "0": {
+                    "label": "Resonance"
+                }
+            }
+        },
+        "mDNDTvx3XTZtyJ0B": {
+            "name": "Effect: Resonance (Earth)",
+            "description": "<p>Creatures in the area gain a +1 status bonus to damage rolls for effects with the same elemental trait as your wisp</p>",
+            "rules": {
+                "0": {
+                    "label": "Resonance"
+                }
+            }
+        },
+        "vO9GkL74FjkLlscQ": {
+            "name": "Effect: Resonance (Air)",
+            "description": "<p>Creatures in the area gain a +1 status bonus to damage rolls for alchemical and magical effects with the same elemental trait as your wisp</p>",
+            "rules": {
+                "0": {
+                    "label": "Resonance"
+                }
+            }
         }
     }
 }

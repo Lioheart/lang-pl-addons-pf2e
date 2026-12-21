@@ -1,0 +1,619 @@
+{
+    "label": "Feats",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "selfEffect": "system.selfEffect.name",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        },
+        "prerequisites": {
+            "path": "system.prerequisites.value",
+            "converter": "pf2eText"
+        }
+    },
+    "folders": {
+        "Daredevil": "Daredevil",
+        "Level 1": "Level 1",
+        "Level 10": "Level 10",
+        "Level 12": "Level 12",
+        "Level 14": "Level 14",
+        "Level 16": "Level 16",
+        "Level 18": "Level 18",
+        "Level 2": "Level 2",
+        "Level 20": "Level 20",
+        "Level 4": "Level 4",
+        "Level 6": "Level 6",
+        "Level 8": "Level 8",
+        "Slayer": "Slayer"
+    },
+    "entries": {
+        "Accompanying Strike": {
+            "name": "Accompanying Strike",
+            "description": "<p><strong>Requirements</strong> You used your previous action to make a melee Strike with a one-handed weapon that missed.</p><hr /><p>Though your first attack missed, you bring your weapon around for another blow. Make a Strike with the same weapon, adding the backswing trait and increasing the size of the damage die by one step.</p>"
+        },
+        "Apply Spirit Oil": {
+            "name": "Apply Spirit Oil",
+            "description": "<p><strong>Frequency</strong> once per day</p><p><strong>Requirements</strong> You have a free hand and are wielding a weapon.</p><hr /><p>You have a small pot containing a foul concoction of oil and resin as a secondary tool. You draw a cloth coated in your spirit oil and wipe it along your weapon, magically enhancing its edge and limning it in ghostly fire. For 1 minute, the required weapon gains the deadly d8 trait, or increases the die size of its deadly trait by one step if it already had it.</p><p><strong>Reinforced</strong> For 1 minute, the required weapon also deals an additional 1d4 persistent damage on a critical hit. The persistent damage is of one of the trophy's damage types, chosen when you @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.Wagb9XE34NpQQ8yy]{Reinforce your Arsenal}.</p>",
+            "selfEffect": "Effect: Apply Spirit Oil"
+        },
+        "Arm Bloodburst Phial": {
+            "name": "Arm Bloodburst Phial",
+            "description": "<p><strong>Frequency</strong> once per 10 minutes</p><hr /><p>Your bloodburst phial is an ampoule of volatile monster blood designed to detonate when attached to a weapon, which you gain as a secondary tool. You lock your bloodburst phial into a weapon you're wielding. If that weapon is a ranged weapon, you can also Interact to reload it as you load the phial as ammunition. Your next Strike with that weapon this turn gains the splash trait and deals an additional 12d6 persistent bleed damage and 12 persistent bleed splash damage. You are immune to this splash damage. If you have a free hand, you can instead arm your bloodburst phial to treat it as an alchemical bomb, which you can Strike with once before the end of the turn to deal @Damage[12d6[persistent,bleed]] damage and 12 persistent bleed splash damage. At 17th level, the persistent bleed damage increases to @Damage[14d6[persistent,bleed]|shortLabel] in either case.</p><p><strong>Reinforced</strong> Your bloodburst phial deals an additional 1d6 damage and 1 splash damage of one of the trophy's non-physical damage types.</p>"
+        },
+        "Armored Fortress": {
+            "name": "Armored Fortress",
+            "description": "<p><strong>Requirements</strong> You are benefiting from Armored Shelter or have a shield raised.</p><hr /><p>You know how to position your armor or shield to protect your allies as well as yourself. Until you move from your current space or use an attack action, your allies can @UUID[Compendium.pf2e.actionspf2e.Item.ust1jJSCZQUhBZIz]{Take Cover} behind you.</p>"
+        },
+        "Blood For Blood": {
+            "name": "Blood For Blood",
+            "description": "<p><strong>Requirements</strong> A creature critically hit you with an attack since the end of your previous turn.</p><hr /><p>You viciously return your foe's attack, reinvigorating yourself with your vengeance. Make a Strike against the required creature. If this Strike hits, you gain temporary Hit Points equal to half your level or the damage the triggering attack dealt, whichever is lower, which last for 1 minute.</p><p>@UUID[Compendium.pf2e-playtest-data.rr-playtest-effects.Item.unA01lIdrj424i0Y]{Effect: Blood for Blood (Half Level)}</p>"
+        },
+        "Blood Rush": {
+            "name": "Blood Rush",
+            "description": "<p><strong>Trigger</strong> You roll initiative, and you can see your quarry.</p><hr /><p>The adrenaline of entering combat with your target pushes you forward. You go @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.O0SU1cAh8ijq7Z4J]{On the Hunt} as a free action.</p>"
+        },
+        "Bloodscent": {
+            "name": "Bloodscent",
+            "description": "<p>With a glance, you can judge how close your target is to falling. You @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Recall Knowledge} about a single creature you can see. If you succeed, for the next minute you know all conditions that creature has and an approximate percentage of its remaining Hit Points. You can use this ability as a free action if the creature you target is your quarry or is taking persistent bleed damage.</p>"
+        },
+        "Bold Bluffs": {
+            "name": "Bold Bluffs",
+            "description": "<p>Your tricks allow you to find a weak spot in your foe's defenses, though you risk overextending yourself. Your attempts to [[/act feint traits=risky]] gain the risky trait.</p>"
+        },
+        "Bouncing Hurl": {
+            "name": "Bouncing Hurl",
+            "description": "<p>You bounce an item off one foe to hit another. You can use @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.MW9pnWb4SPbdJIt0]{Breakaway Attack} as a 2-action activity to Interact to pick up an object and make a ranged Strike. Then, as the item ricochets off your first target, you can then make a second ranged Strike at the same multiple attack penalty against a different enemy that is within 15 feet of the first target; this Strike functions as if the target were within one range increment of you, regardless of the actual distance. The item used to make these attacks isn't destroyed or doesn't fall to the ground after you make the second attack.</p>",
+            "prerequisites": [
+                {
+                    "value": "Breakaway Attack"
+                }
+            ]
+        },
+        "Breakaway Attack": {
+            "name": "Breakaway Attack",
+            "description": "<p>You use a piece of your surroundings to make a surprising attack. Describe how you are using your environment (throwing a pot or pan, kicking a loose post to make scaffolding fall, or slamming a door open or shut, for example). You Interact with the described object and then make a melee or ranged Strike with it, as appropriate for your description. Any fundamental runes you have on a handwraps of might blows apply to this Strike. A melee Strike has the finesse and deadly d8 traits; it deals d8 bludgeoning damage. A ranged Strike has a range increment of 20 feet and the deadly d10 and propulsive traits; it deals 1d6 bludgeoning damage. If the object is a mundane level 0 item that you could have held in your hand, it is destroyed; otherwise, it falls to the ground in your target's space. The GM can determine that your Breakaway Attack deals a different type of damage, depending on your description and the circumstances.</p>",
+            "rules": {
+                "1": {
+                    "label": "PFPT.Daredevil.BreakawayAttack.DamageLabel"
+                }
+            }
+        },
+        "Can't Catch Me": {
+            "name": "Can't Catch Me",
+            "description": "<p>You slip away from each of your enemy's attacks. At the start of each enemy's turn, you gain an extra reaction you can use only during that turn to perform @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.JsY7pHr0HDQt0yLX]{Scrambling Retreat}.</p>",
+            "prerequisites": [
+                {
+                    "value": "Scrambling Retreat"
+                }
+            ]
+        },
+        "Caroming Charge": {
+            "name": "Caroming Charge",
+            "description": "<p><strong>Requirements</strong> You have adrenaline.</p><hr /><p>You move between your foes and batter them as you pass by. You Stride twice. You can move through enemies as part of this movement. As normal, this movement can trigger reactions, and you can't end your movement in an enemy's space. You deal @Damage[(ceil(@actor.level/4)d6+@actor.system.abilities.str.mod)[bludgeoning]]{stunt damage} to each enemy you move through.</p>"
+        },
+        "Catalyzing Flask": {
+            "name": "Catalyzing Flask",
+            "description": "<p>You gain a catalyzing flask as a secondary tool, a special alchemical vial which contains a level 0 common alchemical elixir of your choice. You can Activate the elixir within without consuming it once per day, as the monster parts within react with the remaining fluid to produce more and fortify the elixir. If you Activate the elixir a second time on the same day, it is fully consumed. You can designate a different alchemical elixir of your level or lower as the contents of your catalyzing flask when you @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.Wagb9XE34NpQQ8yy]{Reinforce your Arsenal}, replacing the previous elixir and refilling the flask if it was fully consumed.</p><p><strong>Reinforced</strong> When you Activate the elixir within your catalyzing flask, you also gain a +1 status bonus to Fortitude, Reflex, or Will saves, whichever the creature the trophy was claimed from had the highest modifier in. This bonus lasts for 1 minute.</p><p>@UUID[Compendium.pf2e-playtest-data.rr-playtest-effects.Item.usg85pETUqE6EwP5]{Effect: Catalyzing Flask (Reinforced)}</p>",
+            "prerequisites": [
+                {
+                    "value": "chymist's vials signature tool"
+                }
+            ]
+        },
+        "Crossbow Slayer": {
+            "name": "Crossbow Slayer",
+            "description": "<p>You find that a crossbow's versatility is the perfect companion to your own, and you eagerly reload it to get back in the fight. Interacting to reload gains the relentless trait for you.</p><hr /><p><strong>Special</strong> If you have a @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.6Tvz8UCMxDx0nxHa]{Consecrated Panoply} signature tool, you can load a hunting spike into a crossbow when you reload it. The next time you use @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.BR1P3Dy0gjsuKu7V]{Hunting Spike}, its thrown trait uses the crossbow's range increment.</p>"
+        },
+        "Cure-All": {
+            "name": "Cure-All",
+            "description": "<p>You gain a vial of cure-all as a secondary tool. You can spend 1 minute to apply it to an ally, removing one of the following conditions: @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Paralyzed}, @UUID[Compendium.pf2e.conditionitems.Item.dTwPJuKgBQCMxixg]{Petrified}, @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened}, or @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Unconscious}. If the ally was @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Unconscious}, they also gain @Damage[1[healing]]{1 Hit Point}. The target is then temporarily immune to cure-alls for 24 hours.</p><p><strong>Reinforced</strong> You can instead use a cure-all to attempt to counteract any one affliction applied by the creature the trophy was @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.xCzDScyYpmhxPNTF]{Claimed} from, using your Class DC – 10 as your counteract check modifier.</p>",
+            "prerequisites": [
+                {
+                    "value": "chymist's vials signature tool"
+                }
+            ]
+        },
+        "Daring Critical": {
+            "name": "Daring Critical",
+            "description": "<p>Your riskiest attacks are also your deadliest. When you have adrenaline and Strike with a weapon or unarmed attack for which you have master proficiency during a press action, you critically succeed if you roll a 19 on the die as long as that result would be a success. This has no effect on a 19 if the result would be a failure.</p>"
+        },
+        "Daring Reversal": {
+            "name": "Daring Reversal",
+            "description": "<p>You follow up an attack with a punishing shove to give yourself some space. Make a melee Strike against one of the flanking enemies that is within your reach and then attempt an Athletics check to [[/act shove]] that enemy. You don't need a hand free to attempt this Shove. This check has the same multiple attack penalty of the initial attack and doesn't count toward your multiple attack penalty. The other enemy flanking you is then @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} to you until the end of your next turn.</p>"
+        },
+        "Deadly Advantage": {
+            "name": "Deadly Advantage",
+            "description": "<p>You take the upper hand against foes in a weakened state. When you have adrenaline, you gain a circumstance bonus to damage rolls for Strikes against @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy} or @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled} creatures. The bonus is equal to double the target's clumsy or enfeebled condition, whichever is higher. If you're a master in Athletics, increase the bonus to triple the target's clumsy or enfeebled condition, whichever is higher.</p>"
+        },
+        "Deadly Rush": {
+            "name": "Deadly Rush",
+            "description": "<p>When you dash forward to make a swift attack, your weapon becomes a deadly instrument. When you score a critical hit during the Strike you make with @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.lxbXVxze6QhFM2Am]{Rushing Stride} with a weapon that has the deadly trait, you double the number of dice from that trait. When you Strike during Rushing Stride with a weapon doesn't have the deadly trait, it gains the deadly d8 trait for that attack instead.</p>",
+            "prerequisites": [
+                {
+                    "value": "Rushing Stride"
+                }
+            ]
+        },
+        "Defensive Hunt": {
+            "name": "Defensive Hunt",
+            "description": "<p><strong>Trigger</strong> You are critically hit by your quarry.</p><hr /><p>Even in a moment of danger, you turn weakness into opportunity. You go @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.O0SU1cAh8ijq7Z4J]{On the Hunt} as a free action.</p>",
+            "prerequisites": [
+                {
+                    "value": "chymist's vials signature tool"
+                }
+            ]
+        },
+        "Don't Mess with Me": {
+            "name": "Don't Mess with Me",
+            "description": "<p><strong>Requirements</strong> You have adrenaline.</p><p><strong>Trigger</strong> You get a critical hit on an enemy.</p><hr /><p>After striking an enemy hard, you glare menacingly at another. Attempt to [[/act demoralize]] a creature within 60 feet that isn't the enemy you critically hit; the action loses the auditory trait, and you don't take a penalty if the creature doesn't understand your language. If you have legendary proficiency in Intimidation, you can use this as a free action with the same trigger.</p>",
+            "prerequisites": [
+                {
+                    "value": "trained in Intimidation"
+                }
+            ]
+        },
+        "Double Breakaway": {
+            "name": "Double Breakaway",
+            "description": "<p>You break two items simultaneously against a single enemy's body. When you have two hands free, you can use @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.MW9pnWb4SPbdJIt0]{Breakaway Attack} as a 2-action activity to Interact twice to pick up two objects and make a melee Strike with both objects simultaneously against one target. This Strike deals an extra die of damage. If you critically hit with this Strike, the target is also @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 1} until the beginning of your next turn. As normal, both items used to make these attacks are destroyed (or fall to the ground).</p>",
+            "prerequisites": [
+                {
+                    "value": "Breakaway Attack"
+                }
+            ]
+        },
+        "Double Quarry": {
+            "name": "Double Quarry",
+            "description": "<p>Your improved preparations allow you to ready your tools for two foes at once. You can have up to two creatures designated as your quarry at the same time. If you @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.pLEBGC3EMeUlFLqq]{Mark Quarry} while you already have two quarries, you choose which to replace.</p>"
+        },
+        "Drink Adaptation Serums": {
+            "name": "Drink Adaptation Serums",
+            "description": "<p>You drink your adaptation serums, a unique brew intended to protect you from extreme conditions which you gain as a secondary tool. For the next hour, you gain one of the following effects, chosen when you @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.Wagb9XE34NpQQ8yy]{Reinforce your Arsenal}.</p><ul><li>You treat severe or extreme cold as mild cold, and you treat incredible cold as severe cold.</li><li>You treat severe or extreme heat as mild heat, and you treat incredible heat as severe heat.</li></ul><p><strong>Reinforced</strong> For the duration, you also gain resistance equal to your level to damage of any of the trophy's damage types dealt by hazardous terrain or by an effect that would damage you upon entering or starting your turn in a particular area, such as @UUID[Compendium.pf2e.spells-srd.Item.MlpbeZ61Euhl0d60]{Toxic Cloud} or @UUID[Compendium.pf2e.spells-srd.Item.IarZrgCeaiUqOuRu]{Wall of Fire}.</p>",
+            "prerequisites": [
+                {
+                    "value": "chymist's vials signature tool"
+                }
+            ]
+        },
+        "Eager Hunter": {
+            "name": "Eager Hunter",
+            "description": "<p>You are so eager to reach your prey that every opening propels you forward. When you go @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.O0SU1cAh8ijq7Z4J]{On the Hunt}, you can Step towards the nearest enemy as a free action.</p>"
+        },
+        "Endless Enmity": {
+            "name": "Endless Enmity",
+            "description": "<p>You are always ready to face a creature that harms you or your allies. The frequency of @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.3rDrEZt3dP96OfQW]{Instant Enmity} becomes once per 10 minutes.</p>",
+            "prerequisites": [
+                {
+                    "value": "Instant Enmity"
+                }
+            ]
+        },
+        "Escape Shuffle": {
+            "name": "Escape Shuffle",
+            "description": "<p><strong>Requirements</strong> You’re grabbed or restrained by a creature.</p><hr /><p>Even if they think they've got you right where they want you, you squirm from their grasp in a way that forces them to move. You attempt to @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Escape} from being @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Grabbed} or @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Restrained} by a creature. If you succeed, you can also attempt to [[/act reposition]] that creature. Don't increase your multiple attack penalty until after you attempted both checks. Regardless of whether you succeed at Repositioning your target, you can Step.</p>"
+        },
+        "Eternal Hunt": {
+            "name": "Eternal Hunt",
+            "description": "<p><strong>Trigger</strong> You end your turn.</p><hr /><p>You can always see an opening to throw yourself into battle, and don't need to wait for one to present itself. You go @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.O0SU1cAh8ijq7Z4J]{On the Hunt} as a free action.</p>"
+        },
+        "Ever Vigilant": {
+            "name": "Ever Vigilant",
+            "description": "<p>You can pursue your prey even when distracted. At the start of each of your turns when you regain your actions, you gain an additional reaction that can be used only to go @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.O0SU1cAh8ijq7Z4J]{On the Hunt}.</p>"
+        },
+        "Exhilarating Athlete": {
+            "name": "Exhilarating Athlete",
+            "description": "<p>The thrill of danger helps you to jump higher and farther. While you have @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.HAjDJbdawcI5TjTG]{Adrenaline}, you gain the following benefits.</p><ul><li>You gain climb and swim Speeds equal to half your land Speed.</li><li>The DCs of your @UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]{High Jumps} and @UUID[Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2]{Long Jumps} decrease by 10. This doesn't combine with other abilities that reduce those DCs.</li><li><p>The distance you can move with a vertical @UUID[Compendium.pf2e.actionspf2e.Item.Leap] increases to 5 feet. Your distance for a horizontal Leap increases to 15 feet if your Speed is at least 15 feet, or to 20 feet if your Speed is at least 30 feet.</p><p></p></li></ul>",
+            "rules": {
+                "2": {
+                    "text": "PFPT.Daredevil.ExhilaratingAthlete.Note"
+                }
+            }
+        },
+        "Expanded Spell Slates": {
+            "name": "Expanded Spell Slates",
+            "description": "<p>You have further expanded your collection of magical tricks. You gain a 4th-rank common occult spell as an innate spell, which you can cast once per day. At 14th level, you gain a 5th-rank common occult spell, and at 16th level you gain a 6th-rank common occult spell, each as an innate spell which you can cast once per day.</p>",
+            "prerequisites": [
+                {
+                    "value": "Spell Slates"
+                }
+            ]
+        },
+        "Expansive Panoply": {
+            "name": "Expansive Panoply",
+            "description": "<p>While a short, sharp piece of metal is a remarkably versatile tool, you know that it is not appropriate for every occasion. When you use @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.BR1P3Dy0gjsuKu7V]{Hunting Spike}, you can draw and Strike with spikes that function as clubs, darts, or shortswords, rather than daggers. This changes their traits, damage, and weapon category and group, but they otherwise follow the same rules as your normal hunting spikes.</p>",
+            "rules": {
+                "1": {
+                    "label": "PFPT.Slayer.ConsecratedPanoply.HuntingSpike.Label"
+                },
+                "2": {
+                    "label": "PFPT.Slayer.ConsecratedPanoply.HuntingSpike.Label"
+                },
+                "3": {
+                    "label": "PFPT.Slayer.ConsecratedPanoply.HuntingSpike.Label"
+                }
+            },
+            "prerequisites": [
+                {
+                    "value": "consecrated panoply signature tool"
+                }
+            ]
+        },
+        "Field-Forged Tools": {
+            "name": "Field-Forged Tools",
+            "description": "<p>Your experience working with monster parts and salvaged equipment makes you adept enough to create weapons and armor directly from your trophies. You gain the @UUID[Compendium.pf2e.feats-srd.Item.kajI2r9RmtW5xYL7]{Monster Crafting} skill feat even if you don't qualify for its prerequisites, and when you use it you can consume an unused trophy in addition to the body of a monster, incorporating the trophy into the item's construction. If you later designate the item as a hunting tool (for example, a bloodseeking blade or warded mail signature tool), you gain its reinforced benefits as if you had reinforced it with the consumed trophy. You can still reinforce the item normally with another trophy, and you can switch which trophy's characteristics it uses as a 1-minute activity with the manipulate trait.</p>"
+        },
+        "Final Flourish": {
+            "name": "Final Flourish",
+            "description": "<p><strong>Requirements</strong> You reduced a creature to 0 Hit Points this turn.</p><hr /><p>With a showy flourish, you flick blood off your blade or rearm your weapon, invigorating yourself. You gain temporary Hit Points equal to half your level, which last for 1 minute. You can then Interact to swap weapons or reload a weapon you're wielding.</p>",
+            "selfEffect": "Effect: Final Flourish"
+        },
+        "Flying Hurdle Stunt": {
+            "name": "Flying Hurdle Stunt",
+            "description": "<p><strong>Requirements</strong> The target can't be more than one size larger than you.</p><hr /><p>You forcefully grab an opponent and flip yourself over their head. Attempt an @Check[athletics|against:reflex] check against the Reflex DC of a creature within your reach.</p><hr /><p><strong>Critical Success</strong> You enter the target's space and the target is moved up to 10 feet into the space you just left. Your movement doesn't trigger reactions, though if there isn't enough room for the target to fit in the area you just vacated, the action fails. You gain a +1 circumstance bonus to melee Strikes against the target until the beginning of your next turn.</p><p>@UUID[Compendium.pf2e-playtest-data.rr-playtest-effects.Item.9zOoYdGPhrR4DRs0]{Effect: Flying Hurdle Stunt}</p><p><strong>Success</strong> As critical success, but you don't gain the bonus to Strikes.</p><p><strong>Failure</strong> You don't get enough of a grip on your target to flip over them, but you can immediately Step, through you must remain adjacent to the target.</p><p><strong>Critical Failure</strong> Your stunt backfires. You become @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 1} until the beginning of your next turn and you trigger any reactions as if you had performed a manipulate action.</p>"
+        },
+        "Forceful Kickoff Stunt": {
+            "name": "Forceful Kickoff Stunt",
+            "description": "<p><strong>Requirements</strong> The target can't be more than one size larger than you.</p><hr /><p>You plant a foot in an enemy's chest, pushing them away as your leap backward. Attempt an @Check[acrobatics|against:fortitude] check against the Fortitude DC of a creature within your reach.</p><hr /><p><strong>Critical Success</strong> The target is pushed 15 feet away from you. You @UUID[Compendium.pf2e.actionspf2e.Item.Leap] away from the target, and this movement doesn't trigger reactions.</p><p><strong>Success</strong> As critical success, but the target is pushed only 5 feet.</p><p><strong>Failure</strong> You Leap away from the target.</p><p><strong>Critical Failure</strong> Your stunt backfires. You are @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} until the beginning of your next turn.</p>"
+        },
+        "Fortify Self": {
+            "name": "Fortify Self",
+            "description": "<p><strong>Frequency</strong> once per hour</p><p><strong>Requirements</strong> You have adrenaline.</p><hr /><p>You brace your body for the damage you will inevitably take due to your recklessness. You gain resistance to all physical damage equal to half your level until the beginning of your next turn.</p>",
+            "selfEffect": "Effect: Fortify Self"
+        },
+        "Freewheeling Strike": {
+            "name": "Freewheeling Strike",
+            "description": "<p><strong>Requirements</strong> You are adjacent to at least one prop.</p><hr /><p>Using your environment, you slip past your enemies, attacking each along the way. Stride, but you must remain adjacent to props during your entire movement. Make a melee Strike against each enemy that is within your reach at any point along the way. Each attack counts toward your multiple attack penalty, but you do not increase your penalty until you have made all your attacks. You can Strike a single creature only once during your movement.</p>"
+        },
+        "Gouging Strike": {
+            "name": "Gouging Strike",
+            "description": "<p>You twist your weapon, gouging your prey deeply and making them vulnerable. Make a melee Strike. If this Strike hits, you deal an additional die of persistent bleed damage with the same die size as the Strike's weapon damage dice. The target gains weakness 3 to physical damage until the start of your next turn or until it is no longer taking this persistent bleed damage, whichever comes first.</p><p>@UUID[Compendium.pf2e-playtest-data.rr-playtest-effects.Item.qzPg2gpSvdYpo375]{Effect: Gouging Strike}</p>"
+        },
+        "Headsmash": {
+            "name": "Headsmash",
+            "description": "<p><strong>Requirements</strong> You have adrenaline, you have a creature grabbed or restrained, and you and the grabbed creature are both adjacent to the same prop.</p><hr /><p>Fueled by adrenaline, you drive an enemy's head into a sturdy object. Attempt an @Check[athletics|against:fortitude] check against the Fortitude DC of the @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Grabbed} creature.</p><hr /><p><strong>Critical Success</strong> Your deal @Damage[(ceil(@actor.level/4)d6+@actor.system.abilities.str.mod)[bludgeoning]]{stunt damage} to your target, who must attempt a @Check[fortitude|against:daredevil|options:inflicts:stunned|traits:incapacitation] save against your class DC or become @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 2}; this is an incapacitation effect. Your target remains grabbed or @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Restrained} by you until the end of your next turn or they Escape.</p><p><strong>Success</strong> As critical success, but the target is only @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}. Your target remains grabbed or restrained by you until the end of your next turn or they Escape.</p><p><strong>Failure</strong> You deal half your stunt damage to the target. Your target is then no longer grabbed or restrained by you.</p><p><strong>Critical Failure</strong> Your target is no longer grabbed or restrained by you. Your target can either grab you, as if it succeeded at using the @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Grapple} action against you, or force you to fall and land @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone}.</p>"
+        },
+        "Heightened Awareness": {
+            "name": "Heightened Awareness",
+            "description": "<p>Your senses tingle with the excitement of combat. When you have adrenaline and you attempt a flat check to target @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Concealed} and @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Hidden} creatures, you roll twice and take the higher result; this is a fortune effect. In addition, when you are within 10 feet of an @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Undetected} creature of your level or lower and have adrenaline, that creature is instead only hidden from you.</p>"
+        },
+        "High-Flying Tumble Stunt": {
+            "name": "High-Flying Tumble Stunt",
+            "description": "<p>You jump through an enemy's space, possibly rendering them off balance. You @UUID[Compendium.pf2e.actionspf2e.Item.Leap] horizontally. During this movement, you can try to move through the space of one enemy. Attempt an @Check[athletics|against:reflex] check against the enemy's Reflex DC as soon as you try to enter its space.</p><hr /><p><strong>Critical Success</strong> You move through the enemy's space. If you don't have enough Speed to move all the way through its space, you get the same effect as a failure. The enemy is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} until the end of your turn.</p><p><strong>Success</strong> As critical success, except the enemy isn't off-guard.</p><p><strong>Failure</strong> Your movement ends, and you trigger reaction as if you had moved out of the square you started in.</p><p><strong>Critical Failure</strong> As failure, but you first fall @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone} before triggering reactions.</p>"
+        },
+        "Hit or Miss": {
+            "name": "Hit or Miss",
+            "description": "<p>Sometimes you have to take big risks to take down your enemy. Make a melee Strike. It gains the following critical success, failure, and critical failure effects, replacing any other effects.</p><hr /><p><strong>Critical Success</strong> You make a damage roll according to your weapon or unarmed attack and deal triple damage.</p><p><strong>Failure</strong> Your attack deals half of any damage it would have dealt on a hit, excluding all damage dice. (This removes damage dice from weapon runes, spells, and special abilities, in addition to weapon damage dice.)</p><p><strong>Critical Failure</strong> You miss, and the target of your Strike can make a melee Strike against you as a reaction.</p>"
+        },
+        "Impenetrable Shelter": {
+            "name": "Impenetrable Shelter",
+            "description": "<p>Your armor is covered in so many layers of special materials and treatments that it protects you from almost any harm. When you use @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.7Wyg7Z4HpK5NABep]{Armored Shelter}, you gain a +2 circumstance bonus to all saves against area effects, not just Reflex saves.</p>",
+            "prerequisites": [
+                {
+                    "value": "warded mail signature tool"
+                }
+            ]
+        },
+        "Inferno Vial": {
+            "name": "Inferno Vial",
+            "description": "<p>You have developed a far more volatile mix for your ignition vials, making their energy spread much farther. When you use @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.iCrcpEFp5MJRbgcW]{Ignition Vial}, it damages creatures in a @Template[type:cone|distance:30], rather than 15 feet.</p>",
+            "prerequisites": [
+                {
+                    "value": "chymist’s vials signature tool"
+                }
+            ]
+        },
+        "Instant Enmity": {
+            "name": "Instant Enmity",
+            "description": "<p><strong>Frequency</strong> once per day</p><p><strong>Trigger</strong> You see a creature take a hostile action against you or one of your allies.</p><hr /><p>You focus your hunt on an unexpected but loathsome foe. If the triggering creature's level is equal to or higher than yours, it temporarily becomes your quarry for 1 minute, replacing your previous quarry for the duration. If its level is lower than yours, the reaction is wasted, but you can use Instant Enmity again on the same day once 10 minutes have passed. You can't @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.xCzDScyYpmhxPNTF]{Claim a Trophy} from a quarry you declared using Instant Enmity.</p>"
+        },
+        "Knee to the Nethers": {
+            "name": "Knee to the Nethers",
+            "description": "<p>You grab a foe to better strike at their most sensitive regions. Attempt to [[/act grapple]] a creature within your reach. If you succeed, make an unarmed melee Strike against that creature you have @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Grabbed} or @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Restrained}. You don't need a free hand to make this Strike. If that attack hits and deals damage, the target is also @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}. Both the Grapple and the Strike count toward your multiple attack penalty, but you don't increase the penalty until you've made both attacks.</p>"
+        },
+        "Lucky Spark": {
+            "name": "Lucky Spark",
+            "description": "<p><strong>Trigger</strong> You attempt a saving throw, but haven't rolled yet</p><p><strong>Requirements</strong> You have adrenaline.</p><hr /><p>You tap into your adrenaline when you need it the most. Roll the triggering save twice with a +2 circumstance bonus, and use the better result. You then immediately lose adrenaline.</p>"
+        },
+        "Obliterate": {
+            "name": "Obliterate",
+            "description": "<p>Focusing all your senses on your target, you prepare for a destructive attack. Make a Strike against your quarry. If you hit, the Strike deals maximum damage. After the Strike, your turn ends.</p>"
+        },
+        "Open Wound": {
+            "name": "Open Wound",
+            "description": "<p>Your weapons can always find your prey's wounds, guiding your hands. Creatures that are taking persistent bleed damage are @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} to you.</p>"
+        },
+        "Opening Gambit": {
+            "name": "Opening Gambit",
+            "description": "<p><strong>Requirements</strong> You are about to roll initiative.</p><hr /><p>As combat begins, you perform a minor stunt that might allow you to make the first move. Attempt an @Check[acrobatics] or @Check[athletics] check against a standard DC for the highest-level creature in the encounter, though the GM can assign a different DC based on the circumstances. Regardless of the result, you gain @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.HAjDJbdawcI5TjTG]{Adrenaline} during your first round of the encounter.</p><hr /><p><strong>Success</strong> Your initiative is equal to 19 + your initiative modifier.</p><p><strong>Failure</strong> Your initiative is equal to 1 + your initiative modifier.</p><p>@UUID[Compendium.pf2e-playtest-data.rr-playtest-effects.Item.ntVmBcm7n9SsBPXh]{Effect: Opening Gambit}</p>"
+        },
+        "Opportunistic Maneuver Stunt": {
+            "name": "Opportunistic Maneuver Stunt",
+            "description": "<p><strong>Requirements</strong> The target can’t be more than one size larger than you.</p><hr /><p>You grab a foe and position them into the way of an ally's weapon. You Stride. If this movement ends with a creature in your reach, attempt an @Check[athletics|against:fortitude] check against the Fortitude DC of that target.</p><hr /><p><strong>Critical Success</strong> You move the target up to 10 feet. It must remain within your reach during this movement, and you can't move it into or through obstacles. If the target ends this movement within reach of one of your allies, that ally can attempt a melee Strike against it as a reaction. The target is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} against this attack.</p><p><strong>Success</strong> As critical success, but the target is moved only 5 feet and isn't off-guard.</p><p><strong>Failure</strong> You move the target 5 feet. It must remain within your reach during this movement, and you can't move it into or through obstacles.</p><p><strong>Critical Failure</strong> Your stunt backfires. The target can move you up to 10 feet and then you fall @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone}.</p>"
+        },
+        "Pack Slayer": {
+            "name": "Pack Slayer",
+            "description": "<p>You know that even lesser monsters make for worthy prey in enough numbers. You can @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.pLEBGC3EMeUlFLqq]{Mark as your Quarry} a group of at least three creatures of the exact same type, such as a pack of werewolves, even if their level is lower than yours. You treat any member of the group as your quarry for the purposes of your slayer feats and class features, but you can only ever @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.xCzDScyYpmhxPNTF]{Claim a Trophy} from a single member of the group.</p>"
+        },
+        "Paired Bloodseeker": {
+            "name": "Paired Bloodseeker",
+            "description": "<p>Whether you carry two identical weapons or a useful sidearm, your signature weapon is paired, threatening your quarry with a storm of blows. You gain a paired bloodseeker as a secondary tool, which is a level 0 common one-handed simple or martial weapon of your choice. You can designate a different one-handed weapon as your second blade when you @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.Wagb9XE34NpQQ8yy]{Reinforce your Arsenal}, transferring your special adjustments to it.</p><p>Your paired bloodseeker gains the initial benefit of your @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.Nl1Aqj6JTdMv0qbB]{Bloodseeking Blade} signature tool, except that you roll d4s instead of d6s for the additional damage. It also gains the specialized arsenal benefit when your bloodseeking blade signature tool does. You can use Honed Strike, or any other ability that requires you to wield or Strike with a bloodseeking blade signature tool, with your paired bloodseeker instead.</p><p>@UUID[Compendium.pf2e-playtest-data.rr-playtest-effects.Item.uCzopTPhAXrFEGTD]{Effect: Paired Bloodseeker}</p>",
+            "prerequisites": [
+                {
+                    "value": "bloodseeking blade signature tool"
+                }
+            ]
+        },
+        "Peculiar Weaponry": {
+            "name": "Peculiar Weaponry",
+            "description": "<p>You specialize in an unusual weapon, whether a common soldier's armament or a unique tool few can use. If your bloodseeking blade signature tool is a simple weapon, increase its damage die size by one step. In addition, your bloodseeking blade signature tool can be an advanced weapon, in addition to simple or martial, and you treat any advanced weapon you've designated as your signature tool as if it were a martial weapon for the purposes of proficiency.</p>",
+            "prerequisites": [
+                {
+                    "value": "bloodseeking blade signature tool"
+                }
+            ]
+        },
+        "Personalized Gear": {
+            "name": "Personalized Gear",
+            "description": "<p>Your signature tool is even more closely fit to your specifications than most slayers, enhancing its performance. If you have a @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.Nl1Aqj6JTdMv0qbB]{Bloodseeking Blade} signature tool with the parry trait, the circumstance bonus to AC from positioning it defensively increases to +2, and if you have a bloodseeking blade signature tool with the backstabber trait, the extra precision damage increases by 1. If you have a @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.e2yHoiqZP7PM22Cq]{Warded Mail} signature tool, it gains the comfort trait if it didn't already have it, and you ignore its reduction to your speed.</p>",
+            "rules": {
+                "1": {
+                    "label": "PFPT.Slayer.PersonalizedGear.PairedBloodseekerToggleLabel"
+                }
+            },
+            "prerequisites": [
+                {
+                    "value": "bloodseeking blade or warded mail signature tool"
+                }
+            ]
+        },
+        "Pressing Pummel": {
+            "name": "Pressing Pummel",
+            "description": "<p><strong>Requirements</strong> You have adrenaline.</p><hr /><p>You put all your might behind a follow up attack. Make a melee Strike. If this Strike hits, you deal an extra 1d10 damage of the same type of damage of your Strike. If you're at least 10th level, increase this to 2d10, and if you're at least 18th level, increase it to 3d10.</p>"
+        },
+        "Rebounding Fall Stunt": {
+            "name": "Rebounding Fall Stunt",
+            "description": "<p><strong>Requirements</strong> The target can't be more than one size larger than you.</p><hr /><p>You entangle a foe's lower limbs as you attempt to bring them down with you. You fall @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone} and attempt an @Check[acrobatics|against:fortitude] check against the Fortitude DC of a creature within your reach.</p><hr /><p><strong>Critical Success</strong> The target falls prone and you deal stunt damage to them (@Damage[(ceil(@actor.level/4)d6+@actor.system.abilities.str.mod)[bludgeoning]]). You immediately @UUID[Compendium.pf2e.actionspf2e.Item.OdIUybJ3ddfL7wzj]{Stand}, which doesn't trigger reactions.</p><p><strong>Success</strong> As critical success, but the target takes no damage.</p><p><strong>Failure</strong> Though you don't bring your target down with you, you can immediately @UUID[Compendium.pf2e.actionspf2e.Item.Tj055UcNm6UEgtCg]{Crawl} away from them.</p><p><strong>Critical Failure</strong> Your stunt backfires and you take @Damage[1d6[bludgeoning]] damage from the fall. You can't Stand until your next turn.</p>"
+        },
+        "Reckless Abandon": {
+            "name": "Reckless Abandon",
+            "description": "<p>Your adrenaline allows you to act with preternatural speed. You're @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{Quickened} while you have adrenaline. You can use your extra action only to perform a risky action.</p>"
+        },
+        "Relentless Counterstrike": {
+            "name": "Relentless Counterstrike",
+            "description": "<p><strong>Trigger</strong> You have a circumstance bonus to your AC from using Armored Shelter, @UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{Raising a Shield}, or positioning a weapon with the parry trait defensively, and you are missed by an attack that would have hit without that bonus.</p><hr /><p>You redirect an attack's momentum to throw yourself into the fight. You go @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.O0SU1cAh8ijq7Z4J]{On the Hunt} as a free action.</p>"
+        },
+        "Repelling Shield": {
+            "name": "Repelling Shield",
+            "description": "<p>You gain a repelling shield as a secondary tool, which is a level 0 common shield of your choice. You can designate a different shield as your repelling shield when you @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.Wagb9XE34NpQQ8yy]{Reinforce your Arsenal}, transferring your special adjustments to it. While your repelling shield is raised, you gain a +2 circumstance bonus to Reflex saving throws against area effects created by your quarry. In addition, you gain the @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Shield Block} general feat.</p><p><strong>Reinforced</strong> You can Shield Block with your repelling shield in response to taking any of the trophy's damage types from an attack, in addition to physical damage.</p>",
+            "rules": {
+                "0": {
+                    "label": "PFPT.Slayer.RepellingShield.ToggleLabel"
+                }
+            }
+        },
+        "Risky Overextension": {
+            "name": "Risky Overextension",
+            "description": "<p>You put all your might into a second attack. Make a melee Strike. This counts as two attacks when calculating your multiple attack penalty. If this Strike hits, you get a critical hit. If you roll a critical hit, your weapon or unarmed attack also gains the deadly d10 trait (this replaces any deadly trait it already has). If you critically miss, you become @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Stunned 1}. Whether or not you hit, you are @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} until the start of your next turn.</p>",
+            "rules": {
+                "0": {
+                    "label": "PFPT.Daredevil.RiskyOverextension.Label"
+                }
+            }
+        },
+        "Rushing Stride": {
+            "name": "Rushing Stride",
+            "description": "<p><strong>Requirements</strong> You don’t have adrenaline.</p><hr /><p>You run headlong into danger to stoke the fire of your adrenaline. You Stride. At the end of this movement, if you are within melee reach of an enemy, you can make a melee Strike against that enemy. If you do, you are @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} against all other enemies except the one you attacked until the beginning of your next turn.</p>"
+        },
+        "Salt Stone": {
+            "name": "Salt Stone",
+            "description": "<p>You draw your salt stone, a small block of dried magical compounds, and scrape it along a weapon you're wielding. For the next minute, that weapon can damage incorporeal creatures as if it had a @UUID[Compendium.pf2e.equipment-srd.Item.JQdwHECogcTzdd8R]{Ghost Touch} rune. If your quarry has regeneration, the weapon also deactivates your quarry's regeneration as if it dealt damage of the appropriate type.</p>",
+            "selfEffect": "Effect: Salt Stone"
+        },
+        "Scrambling Retreat": {
+            "name": "Scrambling Retreat",
+            "description": "<p><strong>Trigger</strong> You're targeted by a melee attack.</p><p><strong>Requirements</strong> You have adrenaline and you aren't encumbered.</p><hr /><p>You gain a +2 circumstance bonus to AC against the attack. After the attack, you can Stride up to half your Speed. If you do, the attacker can Stride to follow you as a free action, keeping you in their reach throughout their movement until you stop moving or they have moved their full Speed.</p>"
+        },
+        "Scrambling Roll": {
+            "name": "Scrambling Roll",
+            "description": "<p>With a dive and a tumble, you can avoid dangerous effects. You can use @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.JsY7pHr0HDQt0yLX]{Scrambling Retreat} before attempting a Reflex save, in addition to its original trigger. If you do, the circumstance bonus applies to your Reflex save against the triggering effect. If you Stride after attempting the save, and the source of the effect is a creature, that creature can Stride up to the same distance toward you as a free action.</p>",
+            "rules": {
+                "0": {
+                    "label": "PFPT.Daredevil.ScramblingRetreat.Label"
+                }
+            },
+            "prerequisites": [
+                {
+                    "value": "Scrambling Retreat"
+                },
+                {
+                    "value": "expert in Acrobatics"
+                }
+            ]
+        },
+        "Share Insight": {
+            "name": "Share Insight",
+            "description": "<p>Your understanding of your quarry is so complete that you can easily guide your allies to exploit it. Each day when you @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.Wagb9XE34NpQQ8yy]{Reinforce your Arsenal}, choose one of the following benefits; you can choose only a benefit associated with a signature tool you have. When you Share Insight, your allies gain the chosen benefit for 1 minute.</p><p><strong>@UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.Nl1Aqj6JTdMv0qbB]{Bloodseeking Blade}</strong> Allies within 30 feet of you ignore 3 points of your quarry's resistance to any damage they deal.</p><p><strong>@UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.iihaKfTGSfA3kExA]{Chymist's Vials}</strong> Allies within 30 feet of you gain low-light vision, or darkvision if they already had low-light vision, and can detect your quarry as a precise sense within 30 feet.</p><p><strong>@UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.6Tvz8UCMxDx0nxHa]{Consecrated Panoply}</strong> Allies within 30 feet of you gain a +1 status bonus to saving throws against your quarry.</p><p><strong>@UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.e2yHoiqZP7PM22Cq]{Warded Mail}</strong> Allies within 30 feet of you have resistance 5 to damage dealt by your quarry.</p><p>@UUID[Compendium.pf2e-playtest-data.rr-playtest-effects.Item.Xwo4jfTkwTLW2RHQ]{Effect: Share Insight}</p>"
+        },
+        "Shattering Breakaway": {
+            "name": "Shattering Breakaway",
+            "description": "<p>As you shatter an object against an opponent, its pieces stay lodged in their skin. You can use @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.MW9pnWb4SPbdJIt0]{Breakaway Attack} as a two-action activity to Interact to pick up an object like a glass bottle or something similar and make a melee Strike with it. If this hits and deals damage, your target takes persistent bleed damage equal to double the number of damage dice as the item shatters against its form. The target is also @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 2} for as long as it is taking persistent bleed damage. If the item you pick up is magical, the Strike functions as normal and doesn't deal persistent damage.</p>",
+            "prerequisites": [
+                {
+                    "value": "Breakaway Attack"
+                }
+            ]
+        },
+        "Shifting Combination": {
+            "name": "Shifting Combination",
+            "description": "<p><strong>Requirements</strong> You are wielding a weapon with the combination, modular, or two-hand trait.</p><hr /><p>In a flurry of movement, you Strike with the required weapon, Interact to change its configuration or change your grip on it, then Strike the same target again. If neither Strike is made in a configuration with the agile trait, the second Strike takes a –2 penalty. Both Strikes use your current multiple attack penalty, and if both hit, combine their damage and apply resistances and weaknesses only once.</p>",
+            "rules": {
+                "0": {
+                    "label": "PFPT.Slayer.ShiftingCombination.ToggleLabel"
+                }
+            },
+            "prerequisites": [
+                {
+                    "value": "Shifting Hunt"
+                }
+            ]
+        },
+        "Shifting Hunt": {
+            "name": "Shifting Hunt",
+            "description": "<p>You are always ready to adapt your equipment to the needs of the hunt. Interacting to change the configuration of a combination or modular weapon or to change your grip on a two-hand weapon gains the relentless trait for you.</p><hr /><p><strong>Special</strong> If you have a @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.Nl1Aqj6JTdMv0qbB]{Bloodseeking Blade} signature tool with the combination, modular, or two-hand trait, you can choose different options for each configuration for slayer class features or feats that require you to make a choice when you Reinforce your Arsenal. For example, you can choose different damage types for bloodseeking blade's initial benefit for each of your weapon's configurations.</p>"
+        },
+        "Slayer's Tricks": {
+            "name": "Slayer's Tricks",
+            "description": "<p>You've learned a few simple magical tricks to supplement your tools in a pinch. You gain two common occult cantrips as innate spells. Your spellcasting attribute modifier for these spells and any other spells you gain from slayer feats is Wisdom, rather than Charisma. Casting a Spell gains the relentless trait for you, as long as the spell you cast came from a slayer feat.</p><hr /><p><strong>Special</strong> If you have a @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.6Tvz8UCMxDx0nxHa]{Consecrated Panoply} signature tool, you can choose divine spells rather than occult spells for this feat and for any other slayer feats that allow you to choose innate spells.</p>"
+        },
+        "Spectral Lenses": {
+            "name": "Spectral Lenses",
+            "description": "<p>You gain spectral lenses as a secondary tool, which take the form of either specially treated glasses or a noxious ointment you apply to your eyes. You can apply or remove your spectral lenses as a single Interact action. While applied, you gain the effects of @UUID[Compendium.pf2e.spells-srd.Item.jwK43yKsHTkJQvQ9].</p><p><strong>Reinforced</strong> While applied, you also gain a +1 status bonus to Perception checks to [[/act seek options=spectral-lenses-seek]] or @UUID[Compendium.pf2e.actionspf2e.Item.TiNDYUGlMmxzxBYU] for creatures with any of the trophy's traits, and you reduce the DC for the flat check to target @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Concealed} or @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Hidden} creatures with any of the trophy's traits by 2 (typically to 3 and 9, respectively).</p>"
+        },
+        "Spell Slates": {
+            "name": "Spell Slates",
+            "description": "<p>You've learned how to expand your magical tricks with a set of specially prepared charms or runes, which you gain as a secondary tool. You gain a 1st-rank common occult spell and a 2nd-rank common occult spell as innate spells, each of which you can cast once per day. At 8th level, you also gain a 3rd-rank common occult spell as an innate spell which you can cast once per day.</p><p><strong>Reinforced</strong> You gain an additional common innate spell of a rank equal to or less than the highest-rank innate spell you have from slayer feats, which you can cast once per day. This additional spell must be of the trophy's tradition, and you can swap it for a different spell with the same restrictions when you @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.Wagb9XE34NpQQ8yy]{Reinforce your Arsenal}.</p>",
+            "prerequisites": [
+                {
+                    "value": "Slayer's Tricks"
+                }
+            ]
+        },
+        "Spiked Surcoat": {
+            "name": "Spiked Surcoat",
+            "description": "<p>You wear a set of vicious spikes over your armor, which you gain as a secondary tool. While wearing your spiked surcoat, whenever you are hit by an unarmed Strike, a Strike with a non-reach melee weapon, or @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Grabbed}, the attacker takes @Damage[1[piercing]|options:spiked-surcoat]{piercing damage} equal to 1 + the value of your armor's potency rune.</p><p><strong>Reinforced</strong> The spikes deal an additional 1 damage of one of the trophy's damage types.</p>",
+            "rules": {
+                "0": {
+                    "label": "PFPT.Slayer.SpikedSurcoat.Reinforced.ToggleLabel"
+                },
+                "2": {
+                    "label": "PFPT.Slayer.Reinforced.Label"
+                }
+            },
+            "prerequisites": [
+                {
+                    "value": "warded mail signature tool"
+                }
+            ]
+        },
+        "Storm of Debris": {
+            "name": "Storm of Debris",
+            "description": "<p>You quickly hurl a myriad of different objects at a group of enemies in close proximity to each other. You can use @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.MW9pnWb4SPbdJIt0]{Breakaway Attack} as a three-action activity to make a ranged Strike against each enemy in a @Template[type:burst|distance:15] within 20 feet, Interacting to pick up a new item before you make each attack. This counts as three attacks for your multiple attack penalty, but your multiple attack penalty doesn't increase until after you've made all the attacks.</p>",
+            "prerequisites": [
+                {
+                    "value": "Breakaway Attack"
+                }
+            ]
+        },
+        "Stunt Driver": {
+            "name": "Stunt Driver",
+            "description": "<p>When in control of a vehicle, you feel your adrenaline surging. When you take a reckless action while piloting a vehicle, that action gains the risky trait. You gain a +2 circumstance bonus to the piloting check keep control of the vehicle. In addition, you treat all vehicles as props, regardless of their size, and can use them as props while you are on board the vehicle, even when they are in motion.</p>",
+            "prerequisites": [
+                {
+                    "value": "trained in Driving Lore, Piloting Lore, or Sailing Lore"
+                }
+            ]
+        },
+        "Sudden Pounce": {
+            "name": "Sudden Pounce",
+            "description": "<p>You leap into the fray with abandon. Make a [[/act long-jump]]. If you land within melee reach of at least one enemy, you can make a melee Strike against that enemy. If you leapt at least 15 feet, the enemy is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} to this Strike.</p>"
+        },
+        "Terrifying Bloodlust": {
+            "name": "Terrifying Bloodlust",
+            "description": "<p><strong>Frequency</strong> once per 10 minutes</p><hr /><p>Your will is a terrifying weapon in its own right. You unleash your killing intent, forcing each enemy within 60 feet that can see you to attempt a @Check[will|against:slayer|options:area-effect,inflicts:sickened] save against your class DC.</p><hr /><p><strong>Critical Success</strong> The creature is unaffected.</p><p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1}.</p><p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2}.</p><p><strong>Critical Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 3}.</p>"
+        },
+        "Topple the Dominoes": {
+            "name": "Topple the Dominoes",
+            "description": "<p>In a swift motion, you attempt to push a handful of foes as you move past them. You Stride. Choose up to three enemies within your reach at any point along the way and choose whether to [[/act shove]] or [[/act trip]] each one. Roll a separate Athletics check against each enemy. Each attack counts toward your multiple attack penalty, but you do not increase your penalty until you have made all your attempts.</p>",
+            "prerequisites": [
+                {
+                    "value": "master in Athletics"
+                }
+            ]
+        },
+        "Trip Up": {
+            "name": "Trip Up",
+            "description": "<p>You follow up an attack with a sweeping blow at a target's lower limbs. Make a melee Strike. If you hit and deal damage, the target is @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 1} until the beginning of your next turn (or @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2} on a critical hit).</p>"
+        },
+        "Tumbling Tricks": {
+            "name": "Tumbling Tricks",
+            "description": "<p>You slip through enemies' spaces with minor stunts. Your attempts to [[/act tumble-through traits=risky]] gain the risky trait and gain the following critical success and critical failure outcomes (in addition to the normal Tumble Through outcomes).</p><hr /><p><strong>Critical Success</strong> Your movement doesn't trigger reactions.</p><p><strong>Critical Failure</strong> As failure, and you are @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} until the beginning of your next turn.</p>",
+            "prerequisites": [
+                {
+                    "value": "trained in Acrobatics"
+                }
+            ]
+        },
+        "Ultimate Stunt Flexibility": {
+            "name": "Ultimate Stunt Flexibility",
+            "description": "<p>Your experience allows you to change your strategies to meet any situation. When you gain a daredevil feat using stunt flexibility, you gain three daredevil feats instead of two. While the first feat must still be 8th level or lower, the second feat can be up to 14th level, and the third feat can be up to 18th level.</p><p>You can use the first feat to meet the prerequisites of the second or third feats and the second feat to meet the prerequisites of the third feat. You must meet all three feats' other prerequisites normally, and they must all have the press trait.</p><p>In addition, you can adapt to the challenges of adventuring by spending 1 hour to train. If you do, you can reselect the feats chosen with stunt flexibility as if you had made your daily preparations. You can't trade out limited-use abilities that you've already used, such as @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.UhvvPxTVhkHC0JSs]{Fortify Self}.</p>",
+            "prerequisites": [
+                {
+                    "value": "improved stunt flexibility"
+                }
+            ]
+        },
+        "Unbound Hunt": {
+            "name": "Unbound Hunt",
+            "description": "<p>You've exceeded the limits of your training, and any technique can be part of your hunt. The first action or activity you use on each of your turns gains the relentless trait for you.</p>"
+        },
+        "Unerring Edge": {
+            "name": "Unerring Edge",
+            "description": "<p>You can detect your foe from the slightest movement, letting your blade strike true. When you use @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.Tb9oo0tm4XjudslZ]{Honed Strike}, you ignore the target's @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Hidden} condition as well as its @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Concealed} condition, and the circumstance bonus to your attack roll increases to +3.</p>",
+            "prerequisites": [
+                {
+                    "value": "bloodseeking blade signature tool"
+                }
+            ]
+        },
+        "Vicious Spike": {
+            "name": "Vicious Spike",
+            "description": "<p>The layered blessings on your hunting spikes mean they always draw blood. When you use @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.BR1P3Dy0gjsuKu7V]{Hunting Spike}, the Strike gains the following failure effect.</p><p><strong>Failure</strong> You deal the damage you would have dealt on a hit, treating all damage dice as if they rolled a 1. (This applies to all dice from weapon runes, spells, and special abilities, not just weapon damage dice.)</p>",
+            "rules": {
+                "0": {
+                    "text": "PFPT.Slayer.ViciousSpike.Note"
+                }
+            },
+            "prerequisites": [
+                {
+                    "value": "consecrated panoply signature tool"
+                }
+            ]
+        },
+        "Vigorous Adrenaline": {
+            "name": "Vigorous Adrenaline",
+            "description": "<p><strong>Requirements</strong> You have adrenaline.</p><hr /><p>You pause to take a breath to fortify yourself. You gain temporary Hit Points equal to your level plus your Constitution modifier that last until the start of your next turn. Additionally, you reduce the value by 1 of one of the following conditions you have @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy}, @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled}, or @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened}. You then lose adrenaline.</p>",
+            "selfEffect": "Effect: Vigorous Adrenaline"
+        },
+        "Wall Slam": {
+            "name": "Wall Slam",
+            "description": "<p><strong>Requirements</strong> There are at least two props on opposite sides of you.</p><hr /><p>You scramble up between two props to gain a height advantage on an enemy. [[/act leap]] vertically; you may end your Leap in an unoccupied space that is no more than 10 feet from your original position. If you end your movement within melee reach of at least one enemy, you can attempt an Athletics check to [[/act trip options=wall-slam]] that enemy with a +2 circumstance bonus to the check.</p>"
+        },
+        "Wall Sweep": {
+            "name": "Wall Sweep",
+            "description": "<p><strong>Trigger</strong> You would be moved by a forced movement effect.</p><p><strong>Requirements</strong> You have adrenaline and are adjacent to at least one prop.</p><hr /><p>You use the environment around you to gain momentum from your forced movement. You can increase the amount of forced movement by up to 10 feet. If you do, you decide where your forced movement takes you (instead of the origin of the forced movement), though you can't end this forced movement in your original space.</p>"
+        },
+        "Wall of Will": {
+            "name": "Wall of Will",
+            "description": "<p>When you prepare to defend yourself, your willpower is so fierce that you are difficult to even approach. While you are benefiting from Armored Shelter, the first time each turn your quarry attempts to enter a space adjacent to you as part of a move action it must first attempt a @Check[will|against:slayer] save against your class DC. If it fails, it doesn't enter that space and the action is disrupted.</p>",
+            "prerequisites": [
+                {
+                    "value": "warded mail signature tool"
+                }
+            ]
+        },
+        "Weapon Twist Stunt": {
+            "name": "Weapon Twist Stunt",
+            "description": "<p><strong>Requirements</strong> You have at least one hand free. The target can’t be more than one size larger than you.</p><hr /><p>You grab at an enemy's weapon and attempt to spin it with a turn of your body. Attempt an @Check[acrobatics|against:reflex] check against the Reflex DC of a creature within reach. If you are wielding a weapon with the disarm trait in your other hand, you gain a +1 circumstance bonus to this check.</p><hr /><p><strong>Critical Success</strong> You knock the item out of the target's grasp. It falls to the ground in your choice of the target's space or your space if you are adjacent to the target.</p><p><strong>Success</strong> Your target takes a –2 circumstance penalty to attacks with the item until the end of its next turn.</p><p><strong>Failure</strong> Your target takes a –1 circumstance penalty to attacks with the item until the end of its next turn.</p><p>@UUID[Compendium.pf2e-playtest-data.rr-playtest-effects.Item.KPtuzICWfWFGRHIT]{Effect: Weapon Twist Stunt}</p><p><strong>Critical Failure</strong> Your stunt backfires. Your target can either force you to drop one item you are wielding (it falls to the ground in your space) or immediately make a melee Strike against you as a free action.</p>",
+            "rules": {
+                "0": {
+                    "label": "Weapon Twist Stunt (Disarm Weapon)"
+                }
+            }
+        },
+        "Wheeling Pull Stunt": {
+            "name": "Wheeling Pull Stunt",
+            "description": "<p><strong>Requirements</strong> The target can't be more than one size larger than you.</p><hr /><p>You pull at an enemy's armor or clothes to shift their position. Attempt an @Check[athletics|against:reflex] check against the Reflex DC of a creature within your reach.</p><hr /><p><strong>Critical Success</strong> Your target is @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Grabbed} until the end of your next turn unless you move or your target Escapes. You Step away from the target and you move the target up to 10 feet; it must remain adjacent to you and it remains grabbed by you.</p><p><strong>Success</strong> As critical success, but when you Step, you move the target only 5 feet.</p><p><strong>Failure</strong> If you already had the target grabbed or @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Restrained}, those conditions end. You can Step away from the target.</p><p><strong>Critical Failure</strong> Your stunt backfires. You trigger reactions as if you had moved out of the square you started in.</p>"
+        }
+    }
+}

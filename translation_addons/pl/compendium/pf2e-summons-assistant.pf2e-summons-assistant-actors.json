@@ -1,432 +1,1239 @@
 {
-    "label": "Pf2E Summons Assistant - Aktorzy",
-    "entries": {
-        "Agmazar the Star Titan": {
-            "name": "Agmazar, Gwiezdny Tytan",
-            "publicNotes": "<p>Na krótko wyczarowujesz kaiju, masywnego, szalejącego potwora o wyjątkowej nazwie i legendarnej reputacji. Powstaje on ze swojego zacisznego legowiska, aby unicestwić twoich wrogów. Przywołane kaiju zajmuje przestrzeń Ogromnego stworzenia.</p>",
-            "items": {
-                "action->(Arrive)": {
-                    "name": "(Przybycie)"
+    "label": "PF2e Summons Assistant – Aktorzy",
+    "mapping": {
+        "name": "name",
+        "tokenName": "prototypeToken.name",
+        "publicNotes": "system.details.publicNotes",
+        "items": {
+            "path": "items",
+            "converter": "document",
+            "documentType": "Item",
+            "cardinality": "many",
+            "mapping": {
+                "name": "name",
+                "description": "system.description.value",
+                "rules": {
+                    "path": "system.rules",
+                    "converter": "pf2eText"
                 },
-                "action->(Depart)": {
-                    "name": "(Odejście)"
+                "badges": {
+                    "path": "system.badge.labels",
+                    "converter": "pf2eText"
+                }
+            }
+        }
+    },
+    "folders": {
+        "Deific Herald": "Zwiastun Bóstwa",
+        "Elemental Herald": "Żywiołowy Zwiastun",
+        "Holy Host": "Święty Zastęp",
+        "Incarnate": "Wcielenie",
+        "Kaiju": "Kaiju",
+        "Kineticist": "Kinetyk",
+        "Light": "Światło",
+        "Mundane": "Przyziemne",
+        "Necromancer": "Nekromanta",
+        "Pf2e Summons Assistant": "Pf2e Summons Assistant",
+        "Special": "Specjalne",
+        "Telekinetic Hand": "Telekinetyczna Dłoń",
+        "Walls": "Ściany"
+    },
+    "entries": {
+        "Agathions": {
+            "name": "Agationy",
+            "tokenName": "Agationy"
+        },
+        "Amalgamation": {
+            "name": "Zlepek",
+            "tokenName": "Zlepek",
+            "publicNotes": "<p>Thralls are undead creatures, but they are not minions with the summoned trait. They can’t take actions, but they can be used for various abilities. Unless noted otherwise, a thrall is Small or Medium (chosen by you when you create it) and must be created in an unoccupied space. A thrall can contribute to flanking as though it were able to make melee unarmed Strikes. A thrall has 1 Hit Point, is automatically hit by attacks, and automatically fails all saving throws. A thrall is immune to bleed, death effects, disease, mental, and poison. A thrall is level –1 if an effect needs to refer to its level. Spells or abilities that create thralls have the thrall trait.</p>",
+            "items": {
+                "Thrall - Fails all Saving Throws": {
+                    "name": "Sługa – automatyczne porażki w rzutach obronnych",
+                    "description": "<p>Sługa automatycznie ponosi porażkę we wszystkich rzutach obronnych.</p>"
+                },
+                "Thrall - Automatically Hit": {
+                    "name": "Sługa – automatyczne trafienie",
+                    "description": "<p>Każdy atak automatycznie trafia sługę.</p>"
+                },
+                "Thrall - Moveable": {
+                    "name": "Sługa – możliwość ruchu",
+                    "description": "<p>Thralls can't hold their ground—a creature can move into a thrall's space as though it were unoccupied. The thrall's space is difficult terrain, and the moving creature can automatically push the thrall into an adjacent space that's not in its path.</p>"
                 }
             }
         },
-        "Agyra, the Forever Storm": {
-            "name": "Agyra, Wieczna Burza",
-            "publicNotes": "<p>Na krótko wyczarowujesz kaiju, masywnego, szalejącego potwora o wyjątkowej nazwie i legendarnej reputacji. Powstaje on ze swojego zacisznego legowiska, aby unicestwić twoich wrogów. Przywołane kaiju zajmuje przestrzeń Ogromnego stworzenia.</p>",
+        "Avenging Wildwood": {
+            "name": "Zemsta Dzikiego Lasu",
+            "tokenName": "Zemsta Dzikiego Lasu",
             "items": {
-                "action->(Arrive)": {
-                    "name": "(Przybycie)"
-                },
-                "action->(Depart)": {
-                    "name": "(Odejście)"
+                "Pass Through": {
+                    "name": "Przechodzenie",
+                    "description": "<p>Inne istoty nie mogą zajmować jego pola, ale sojusznicy mogą przez nie przechodzić.</p>"
                 }
             }
         },
         "Bezravnis, the Inferno Below": {
             "name": "Bezravnis, Piekło Poniżej",
+            "tokenName": "Bezravnis, Piekło Poniżej",
             "publicNotes": "<p>Na krótko wyczarowujesz kaiju, masywnego, szalejącego potwora o wyjątkowej nazwie i legendarnej reputacji. Powstaje on ze swojego zacisznego legowiska, aby unicestwić twoich wrogów. Przywołane kaiju zajmuje przestrzeń Ogromnego stworzenia.</p>",
             "items": {
-                "action->(Arrive)": {
+                "(Arrive)": {
                     "name": "(Przybycie)"
                 },
-                "action->(Depart)": {
+                "(Depart)": {
                     "name": "(Odejście)"
                 }
             }
         },
+        "Bloody Tendril": {
+            "name": "Krwawa Macka",
+            "tokenName": "Krwawa Macka",
+            "items": {
+                "Thrall - Automatically Hit": {
+                    "name": "Sługa – automatyczne trafienie",
+                    "description": "<p>Każdy atak automatycznie trafia sługę.</p>"
+                },
+                "Thrall - Fails all Saving Throws": {
+                    "name": "Sługa – automatyczne porażki w rzutach obronnych",
+                    "description": "<p>Sługa automatycznie ponosi porażkę we wszystkich rzutach obronnych.</p>"
+                },
+                "Blood Tendril Lash": {
+                    "name": "Smagnięcie Krwawą Macką",
+                    "description": "<p>Whenever an enemy ends it turn within the reach of one or more tendrils, the tendril lashes out at them, dealing @Damage[(1 + floor((max(@actor.flags.pf2e-summons-assistant.rank, 3) - 3) / 3))d12[bludgeoning]] damage with a @Check[reflex|basic|dc:resolve(@actor.flags.pf2e-summons-assistant.dc)] save.</p><hr><p><strong>Heightened (+3)</strong> The number of thralls this spell can create increases by 1, and the damage increases by [[/r 1d12]].</p>"
+                },
+                "Thrall - Moveable": {
+                    "name": "Sługa – możliwość ruchu",
+                    "description": "<p>Thralls can't hold their ground—a creature can move into a thrall's space as though it were unoccupied. The thrall's space is difficult terrain, and the moving creature can automatically push the thrall into an adjacent space that's not in its path.</p>"
+                }
+            }
+        },
         "Bone Breaker": {
-            "name": "Łamacz Kości"
+            "name": "Łamacz Kości",
+            "tokenName": "Łamacz Kości"
+        },
+        "Candle": {
+            "name": "Świeca",
+            "tokenName": "Świeca",
+            "items": {
+                "Hardness 5": {
+                    "name": "Twardość 5"
+                },
+                "Light": {
+                    "name": "Światło",
+                    "description": "<p>Zapalona świeca rzuca słabe światło w promieniu 10 stóp przez 8 godzin.</p>"
+                }
+            }
+        },
+        "Conglomerate of Limbs": {
+            "name": "Kłębowisko Kończyn",
+            "tokenName": "Kłębowisko Kończyn",
+            "publicNotes": "<p>Thralls are undead creatures, but they are not minions with the summoned trait. They can’t take actions, but they can be used for various abilities. Unless noted otherwise, a thrall is Small or Medium (chosen by you when you create it) and must be created in an unoccupied space. A thrall can contribute to flanking as though it were able to make melee unarmed Strikes. A thrall has 1 Hit Point, is automatically hit by attacks, and automatically fails all saving throws. A thrall is immune to bleed, death effects, disease, mental, and poison. A thrall is level –1 if an effect needs to refer to its level. Spells or abilities that create thralls have the thrall trait.</p>",
+            "items": {
+                "Thrall - Fails all Saving Throws": {
+                    "name": "Sługa – automatyczne porażki w rzutach obronnych",
+                    "description": "<p>Sługa automatycznie ponosi porażkę we wszystkich rzutach obronnych.</p>"
+                },
+                "Thrall - Automatically Hit": {
+                    "name": "Sługa – automatyczne trafienie",
+                    "description": "<p>Każdy atak automatycznie trafia sługę.</p>"
+                },
+                "Thrall - Moveable": {
+                    "name": "Sługa – możliwość ruchu",
+                    "description": "<p>Thralls can't hold their ground—a creature can move into a thrall's space as though it were unoccupied. The thrall's space is difficult terrain, and the moving creature can automatically push the thrall into an adjacent space that's not in its path.</p>"
+                },
+                "Thrall Charge - Multi Attack": {
+                    "name": "Szarża Sługi – wielokrotny atak",
+                    "description": "<p><strong>Trigger </strong>When you use @UUID[Compendium.pf2e.spells-srd.NWDTNTpfPEc821pu]{Thrall Charge} to order this thrall to make a Strike</p><hr><p><strong>Effect </strong>It makes two melee unarmed Strikes instead of one, each against a different creature within 10 feet. Your multiple attack penalty doesn’t increase until after the thrall makes both Strikes. A creature hit by one of these Strikes must also succeed at a @Check[fortitude|dc:resolve(@actor.flags.pf2e-summons-assistant.dc)] throw or become @UUID[Compendium.pf2e.conditionitems.kWc1fhmv9LBiTuei]{Grabbed} by the thrall for 1 round (or @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Restrained} on a critical failure) or until it Escapes.</p><p>Attempts to Escape don’t automatically succeed, and the Escape [[/act escape]] DC is your spell DC.</p>"
+                }
+            }
+        },
+        "Containment": {
+            "name": "Ograniczenie",
+            "tokenName": "Ograniczenie",
+            "items": {
+                "Blocks All": {
+                    "name": "Blokuje wszystko",
+                    "description": "<p>The field blocks attacks, effects, and creatures that would pass through it, including the target.</p>"
+                }
+            }
+        },
+        "Dancing Blade": {
+            "name": "Tańczące Ostrze",
+            "tokenName": "Tańczące Ostrze",
+            "items": {
+                "Change Partners": {
+                    "name": "Zmiana Partnerów",
+                    "description": "<p>Change the weapon's target to a different creature within 30 feet. The weapon flies to its new target</p>"
+                },
+                "Strike": {
+                    "name": "Atak",
+                    "description": "<p>The weapon attacks its target using your spell attack modifier. On a hit, the weapon deals @Damage[floor((@actor.level + 1)/2)d6[@actor.flags.system.dancingBladeDamage]] damage, of a type determined by the weapon (if the weapon has the versatile trait or can otherwise deal multiple types of damage, you choose each time you attack).</p>",
+                    "rules": {
+                        "0": {
+                            "label": "Atak"
+                        }
+                    }
+                }
+            }
         },
         "Deific Herald (Chaotic Evil)": {
             "name": "Zwiastun Bóstwa (Chaotyczny Zły)",
+            "tokenName": "Zwiastun Bóstwa",
             "publicNotes": "<p>Twoja wiara jest wystarczająco silna, aby na krótko przywołać bezpośredniego przedstawiciela twojego bóstwa, takiego jak zwiastun bóstwa. Zwiastun zajmuje przestrzeń Wielkiego stworzenia i ma szybkość 60 stóp. Efekty tego zaklęcia zależą od ustawienia twojego bóstwa.</p>",
             "items": {
-                "action->(Arrive)": {
+                "(Arrive)": {
                     "name": "(Przybycie)"
                 },
-                "action->(Depart)": {
+                "(Depart)": {
                     "name": "(Odejście)"
                 }
             }
         },
         "Deific Herald (Chaotic Good)": {
             "name": "Zwiastun Bóstwa (Chaotyczny Dobry)",
+            "tokenName": "Zwiastun Bóstwa",
             "publicNotes": "<p>Twoja wiara jest wystarczająco silna, aby na krótko przywołać bezpośredniego przedstawiciela twojego bóstwa, takiego jak zwiastun bóstwa. Zwiastun zajmuje przestrzeń Wielkiego stworzenia i ma szybkość 60 stóp. Efekty tego zaklęcia zależą od ustawienia twojego bóstwa.</p>",
             "items": {
-                "action->(Arrive)": {
+                "(Arrive)": {
                     "name": "(Przybycie)"
                 },
-                "action->(Depart)": {
+                "(Depart)": {
                     "name": "(Odejście)"
                 }
             }
         },
         "Deific Herald (Chaotic Neutral)": {
             "name": "Zwiastun Bóstwa (Chaotyczny Neutralny)",
+            "tokenName": "Zwiastun Bóstwa",
             "publicNotes": "<p>Twoja wiara jest wystarczająco silna, aby na krótko przywołać bezpośredniego przedstawiciela twojego bóstwa, takiego jak zwiastun bóstwa. Zwiastun zajmuje przestrzeń Wielkiego stworzenia i ma szybkość 60 stóp. Efekty tego zaklęcia zależą od ustawienia twojego bóstwa.</p>",
             "items": {
-                "action->(Arrive)": {
+                "(Arrive)": {
                     "name": "(Przybycie)"
                 },
-                "action->(Depart)": {
+                "(Depart)": {
                     "name": "(Odejście)"
                 }
             }
         },
         "Deific Herald (Lawful Evil)": {
             "name": "Zwiastun Bóstwa (Praworządny Zły)",
+            "tokenName": "Zwiastun Bóstwa",
             "publicNotes": "<p>Twoja wiara jest wystarczająco silna, aby na krótko przywołać bezpośredniego przedstawiciela twojego bóstwa, takiego jak zwiastun bóstwa. Zwiastun zajmuje przestrzeń Wielkiego stworzenia i ma szybkość 60 stóp. Efekty tego zaklęcia zależą od ustawienia twojego bóstwa.</p>",
             "items": {
-                "action->(Arrive)": {
+                "(Arrive)": {
                     "name": "(Przybycie)"
                 },
-                "action->(Depart)": {
+                "(Depart)": {
                     "name": "(Odejście)"
                 }
             }
         },
         "Deific Herald (Lawful Good)": {
             "name": "Zwiastun Bóstwa (Praworządny Dobry)",
+            "tokenName": "Zwiastun Bóstwa",
             "publicNotes": "<p>Twoja wiara jest wystarczająco silna, aby na krótko przywołać bezpośredniego przedstawiciela twojego bóstwa, takiego jak zwiastun bóstwa. Zwiastun zajmuje przestrzeń Wielkiego stworzenia i ma szybkość 60 stóp. Efekty tego zaklęcia zależą od ustawienia twojego bóstwa.</p>",
             "items": {
-                "action->Aura of Retribution (Arrive)": {
+                "Aura of Retribution (Arrive)": {
                     "name": "Aura Zemsty (Przybycie)",
                     "description": "<p><strong>Przybycie</strong> (uroki, dobro, praworządność) <em>Aura Zemsty</em> W promieniu 100 stóp od herolda ty i twoi sojusznicy zyskujecie reakcję czempiona @UUID[Compendium.pf2e.actionspf2e.Item.EAP98XaChJEbgKcK]</p>"
                 },
-                "action->Holy Smite (Depart)": {
+                "Holy Smite (Depart)": {
                     "name": "Święte Uderzenie (Odejście)",
-                    "description": "<p><strong>Odejście</strong> <em>Święte Uderzenie</em> Herold rzuca zaklęcie 5. rangi @UUID[Compendium.pf2e.spells-srd.Item.hVU9msO9yGkxKZ3J] w @Template[type:emanation|distance:100].</p><hr /><p>Kierujesz gniew boskości przeciwko swoim wrogom. Zadajesz @Damage[5d10[holy,spirit]] obrażeń wrogom w obszarze, w zależności od ich @Check[fortitude|basic:true|dc:resolve(@actor.system.resources.dc.value)|name:Odejście Boskiego Herolda Praworządnie Dobry|traits:holy,spirit] rzutu obronnego.</p><hr /><p><strong>Krytyczny Sukces</strong> Nie ma to wpływu na stworzenie.</p><p><strong>Sukces</strong> Stworzenie otrzymuje połowę obrażeń.</p><p><strong>Porażka</strong> Stworzenie otrzymuje pełne obrażenia oraz @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}.</p><p><strong>Krytyczna Porażka</strong> Stworzenie otrzymuje pełne obrażenia oraz @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2}; kiedy ma mdłości, jest również @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1}.</p>"
+                    "description": "<p><strong>Depart</strong> <em>Holy Smite</em> The herald casts 5th-rank @UUID[Compendium.pf2e.spells-srd.Item.hVU9msO9yGkxKZ3J]{Divine Wrath} (santicified holy) in a @Template[type:emanation|distance:100].</p><hr><p>You channel the fury of divinity against your foes. You deal @Damage[5d10[holy,spirit]] damage to enemies in the area, depending on their @Check[fortitude|basic:true|dc:resolve(@actor.system.resources.dc.value)|name:Deific Herald Lawful Good Depart|traits:holy,spirit] save.</p><hr><p><strong>Critical Success</strong> The creature is unaffected.</p><p><strong>Success</strong> The creature takes half damage.</p><p><strong>Failure</strong> The creature takes full damage and is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}.</p><p><strong>Critical Failure</strong> The creature takes full damage and is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2}; while it's sickened, it's also @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1}.</p>"
                 }
             }
         },
         "Deific Herald (Lawful Neutral)": {
             "name": "Zwiastun Bóstwa (Praworządny Neutralny)",
+            "tokenName": "Zwiastun Bóstwa",
             "publicNotes": "<p>Twoja wiara jest wystarczająco silna, aby na krótko przywołać bezpośredniego przedstawiciela twojego bóstwa, takiego jak zwiastun bóstwa. Zwiastun zajmuje przestrzeń Wielkiego stworzenia i ma szybkość 60 stóp. Efekty tego zaklęcia zależą od ustawienia twojego bóstwa.</p>",
             "items": {
-                "action->(Arrive)": {
+                "(Arrive)": {
                     "name": "(Przybycie)"
                 },
-                "action->(Depart)": {
+                "(Depart)": {
                     "name": "(Odejście)"
                 }
             }
         },
         "Deific Herald (Neutral Evil)": {
             "name": "Zwiastun Bóstwa (Neutralny Zły)",
+            "tokenName": "Zwiastun Bóstwa",
             "publicNotes": "<p>Twoja wiara jest wystarczająco silna, aby na krótko przywołać bezpośredniego przedstawiciela twojego bóstwa, takiego jak zwiastun bóstwa. Zwiastun zajmuje przestrzeń Wielkiego stworzenia i ma szybkość 60 stóp. Efekty tego zaklęcia zależą od ustawienia twojego bóstwa.</p>",
             "items": {
-                "action->(Arrive)": {
+                "(Arrive)": {
                     "name": "(Przybycie)"
                 },
-                "action->(Depart)": {
+                "(Depart)": {
                     "name": "(Odejście)"
                 }
             }
         },
         "Deific Herald (Neutral Good)": {
             "name": "Zwiastun Bóstwa (Neutralny Dobry)",
+            "tokenName": "Zwiastun Bóstwa",
             "publicNotes": "<p>Twoja wiara jest wystarczająco silna, aby na krótko przywołać bezpośredniego przedstawiciela twojego bóstwa, takiego jak zwiastun bóstwa. Zwiastun zajmuje przestrzeń Wielkiego stworzenia i ma szybkość 60 stóp. Efekty tego zaklęcia zależą od ustawienia twojego bóstwa.</p>",
             "items": {
-                "action->Aura of Redemption (Arrive)": {
+                "Aura of Redemption (Arrive)": {
                     "name": "Aura Odkupienia (Przybycie)",
                     "description": "<p><strong>Przybycie</strong> (uroki, dobro) <em>Aura Odkupienia</em> W promieniu 100 stóp od herolda ty i twoi sojusznicy zyskujecie reakcję czempiona @UUID[Compendium.pf2e.actionspf2e.Item.tuZnRWHixLArvaIf]</p>"
                 },
-                "action->Merciful Healing (Depart)": {
+                "Merciful Healing (Depart)": {
                     "name": "Miłosierne Uzdrowienie (Odejście)",
-                    "description": "<p><strong>Odejście</strong> <em>Miłosierne Uzdrowienie</em> Herold rzuca 3-akcyjną wersję 5. rangi zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs] o promieniu @Template[type:emanation|distance:100]. Zaklęcie to działa tylko na ciebie i twoich sojuszników.</p><hr /><p>Kierujesz energię życiową, aby leczyć żywe istoty lub zadawać obrażenia nieumarłym. Jeśli celem jest chętna żywa istota, przywracasz @Damage[5d8[healing,vitality]] Punkt Wytrzymałości. Jeśli celem jest nieumarły, zadajesz mu taką samą ilość obrażeń witalności, a on otrzymuje @Check[fortitude|basic:true|dc:resolve(@actor.system.resources.dc.value)|name:Odejście Boskiego Herolda Neutralny Dobry|traits:holy,spirit,vitality,healing].</p>"
+                    "description": "<p><strong>Depart</strong> <em>Merciful Healing</em> The herald casts the 3-action version of 5th-rank @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{Heal} with a radius of @Template[type:emanation|distance:100]. This spell targets only you and your allies.</p><hr><p>You channel vital energy to heal the living or damage the undead. If the target is a willing living creature, you restore @Damage[5d8[healing,vitality]] Hit Points. If the target is undead, you deal that amount of vitality damage to it, and it gets a @Check[fortitude|basic:true|dc:resolve(@actor.system.resources.dc.value)|name:Deific Herald Neutrall Good Depart|traits:holy,spirit,vitality,healing].</p>"
                 }
             }
         },
         "Deific Herald (Neutral)": {
             "name": "Zwiastun Bóstwa (Prawdziwie Neutralny)",
+            "tokenName": "Zwiastun Bóstwa",
             "publicNotes": "<p>Twoja wiara jest wystarczająco silna, aby na krótko przywołać bezpośredniego przedstawiciela twojego bóstwa, takiego jak zwiastun bóstwa. Zwiastun zajmuje przestrzeń Wielkiego stworzenia i ma szybkość 60 stóp. Efekty tego zaklęcia zależą od ustawienia twojego bóstwa.</p>",
             "items": {
-                "action->(Arrive)": {
+                "(Arrive)": {
                     "name": "(Przybycie)"
                 },
-                "action->(Depart)": {
+                "(Depart)": {
                     "name": "(Odejście)"
                 }
             }
         },
+        "Draconic Essence": {
+            "name": "Smocza Esencja",
+            "tokenName": "Smocza Esencja"
+        },
+        "Dragon Turret": {
+            "name": "Smocza Wieżyczka",
+            "tokenName": "Smocza Wieżyczka",
+            "items": {
+                "Dragon's Breath": {
+                    "name": "Smoczy Oddech",
+                    "description": "<p><strong>Trigger </strong>This spell was cast or sustained.</p><hr><p><strong>Effect </strong>The dragon unleashes its breath in a @Template[type:cone|distance:60], dealing @Damage[13d8[@item.flags.system.rulesSelections.tradition]] damage (@Check[reflex|dc:resolve(@actor.flags.pf2e-summons-assistant.dc)|traits:concentrate,manipulate,@item.flags.system.rulesSelections.tradition|basic:true]). The damage type depends on the tradition used to cast this spell: <strong>arcane</strong> force, <strong>divine</strong> spirit, <strong>occult</strong> mental, <strong>primal</strong> fire.</p>"
+                }
+            }
+        },
         "Duplicated Foe": {
-            "name": "Zduplikowany Wróg"
+            "name": "Zduplikowany Wróg",
+            "tokenName": "Zduplikowany Wróg"
         },
         "Ebeshra, the Winged Razor": {
             "name": "Ebeshra, Skrzydlata Brzytwa",
+            "tokenName": "Ebeshra, Skrzydlata Brzytwa",
             "publicNotes": "<p>Na krótko wyczarowujesz kaiju, masywnego, szalejącego potwora o wyjątkowej nazwie i legendarnej reputacji. Powstaje on ze swojego zacisznego legowiska, aby unicestwić twoich wrogów. Przywołane kaiju zajmuje przestrzeń Ogromnego stworzenia.</p>",
             "items": {
-                "action->(Arrive)": {
+                "(Arrive)": {
                     "name": "(Przybycie)"
                 },
-                "action->(Depart)": {
+                "(Depart)": {
                     "name": "(Odejście)"
                 }
             }
         },
         "Elemental Herald (Air)": {
             "name": "Żywiołowy Zwiastun (Powietrze)",
+            "tokenName": "Żywiołowy Zwiastun",
             "publicNotes": "<p>Twoja medytacja w różnych planach żywiołów łączy cię z nimi głęboko, a to połączenie pozwala ci przywołać zwiastuna władcy żywiołów. Zwiastun przybywa w postaci klęski żywiołowej skoncentrowanej na twoich wrogach. Zwiastun zajmuje przestrzeń Wielkiego stworzenia. Kiedy rzucasz to zaklęcie, wybierz jednego z poniższych heroldów żywiołów do przywołania; jeśli jesteś boskim czarodziejem, który czci władcę żywiołów, musisz wybrać opcję odpowiadającą żywiołowi twojego bóstwa. To zaklęcie zyskuje cechę (powietrze, ziemia, ogień, metal, woda lub drewno) odpowiadającą wybranemu żywiołowi.</p>",
             "items": {
-                "action->Supercell Front (Arrive)": {
+                "Supercell Front (Arrive)": {
                     "name": "Front Wielkiej Burzy (Przybycie)",
-                    "description": "<p><strong>Przybycie</strong>(powietrze) <em>Front Wielkiej Burzy</em> Zwiastun powietrza przybywa w postaci wirującej trąby powietrznej, której wiatry o wysokiej szybkości uderzają w twoich wrogów. Każdy przeciwnik w @Template[emanation|distance:100] otrzymuje @Damage[10d8[bludgeoning]] obrażeń przy @Check[fortitude|basic:true|dc:resolve(@actor.system.resources.dc.value)|name:Przybycie Herolda Żywiołów Powietrza|traits:air].</p>"
+                    "description": "<p><strong>Przybycie</strong>(powietrze) <em>Front Wielkiej Burzy</em> Zwiastun powietrza przybywa w postaci wirującej trąby powietrznej, której wiatry o wysokiej szybkości uderzają w twoich wrogów. Każdy przeciwnik w @Template[emanation|distance:100] otrzymuje @Damage[10d8[bludgeoning]] obrażeń przy @Check[fortitude|basic:true|dc:resolve(@actor.system.resources.dc.value)|name:Elemental Herald Air Arrive|traits:air].</p>"
                 },
-                "action->Twister Downdraft  (Depart)": {
+                "Twister Downdraft  (Depart)": {
                     "name": "Wirujący Podmuch (Odejście)",
-                    "description": "<p><strong>Odejście</strong> (powietrze) <em>Wirujący Podmuch</em> Każdy przeciwnik w @Template[line|distance:60] musi wykonać @Check[fortitude|dc:resolve(@actor.system.resources.dc.value)|name:Odejście Herolda Żywiołów Powietrza|traits:air]. Stworzenie, które nie zda testu, zostaje @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócone}, jeśli znajduje się na ziemi, lub spada o 40 stóp, jeśli znajduje się w powietrzu. Stworzenie, które spada, otrzymuje obrażenia od upadku, jeśli ten mocny ruch doprowadzi je do ziemi.</p>"
+                    "description": "<p><strong>Odejście</strong> (powietrze) <em>Wirujący Podmuch</em> Każdy przeciwnik w @Template[line|distance:60] musi wykonać @Check[fortitude|dc:resolve(@actor.system.resources.dc.value)|name:Elemental Herald Air Depart|traits:air]. Stworzenie, które nie zda testu, zostaje @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócone}, jeśli znajduje się na ziemi, lub spada o 40 stóp, jeśli znajduje się w powietrzu. Stworzenie, które spada, otrzymuje obrażenia od upadku, jeśli ten mocny ruch doprowadzi je do ziemi.</p>"
                 }
             }
         },
         "Elemental Herald (Earth)": {
             "name": "Żywiołowy Zwiastun (Ziemia)",
+            "tokenName": "Żywiołowy Zwiastun",
             "publicNotes": "<p>Twoja medytacja w różnych planach żywiołów łączy cię z nimi głęboko, a to połączenie pozwala ci przywołać zwiastuna władcy żywiołów. Zwiastun przybywa w postaci klęski żywiołowej skoncentrowanej na twoich wrogach. Zwiastun zajmuje przestrzeń Wielkiego stworzenia. Kiedy rzucasz to zaklęcie, wybierz jednego z poniższych heroldów żywiołów do przywołania; jeśli jesteś boskim czarodziejem, który czci władcę żywiołów, musisz wybrać opcję odpowiadającą żywiołowi twojego bóstwa. To zaklęcie zyskuje cechę (powietrze, ziemia, ogień, metal, woda lub drewno) odpowiadającą wybranemu żywiołowi.</p>",
             "items": {
-                "action->Tectonic Rise (Arrive)": {
+                "Tectonic Rise (Arrive)": {
                     "name": "Wzrost Tektoniczny (Przybycie)",
-                    "description": "<p><strong>Przybycie</strong>(ziemia) <em>Wzrost Tektoniczny</em> Herold ziemi wyrywa się z ziemi, rozrywając ją na @Template[emanation|distance:50]. Każdy wróg w zasięgu emanacji otrzymuje @Damage[10d6[slashing]] obrażeń od latających odłamków przy @Check[reflex|basic:true|dc:resolve(@actor.system.resources.dc.value)|name:Przybycie Herolda Żywiołów Ziemi|traits:earth]. Wrogowie, którzy poniosą krytyczną porażkę, spadają 30 stóp w szczelinę, otrzymując obrażenia od upadku (boki szczeliny wymagają pomyślnego wyniku @Check[athletics|dc:15|traits:action:climb] w teście Wspinaczki).</p>"
+                    "description": "<p><strong>Przybycie</strong>(ziemia) <em>Wzrost Tektoniczny</em> Herold ziemi wyrywa się z ziemi, rozrywając ją na @Template[emanation|distance:50]. Każdy wróg w zasięgu emanacji otrzymuje @Damage[10d6[slashing]] obrażeń od latających odłamków przy @Check[reflex|basic:true|dc:resolve(@actor.system.resources.dc.value)|name:Elemental Herald Earth Arrive|traits:earth]. Wrogowie, którzy poniosą krytyczną porażkę, spadają 30 stóp w szczelinę, otrzymując obrażenia od upadku (boki szczeliny wymagają pomyślnego wyniku @Check[athletics|dc:15|traits:action:climb] w teście Wspinaczki).</p>"
                 },
-                "action->Plate Crash (Depart)": {
+                "Plate Crash (Depart)": {
                     "name": "Zderzenie Płyt (Odejście)",
-                    "description": "<p><strong>Odejście</strong> (dźwiękowe) <em>Zderzenie Płyt</em> Herold ziemi zapada się z powrotem w głąb ziemi, a boki szczeliny z hukiem zderzają się ze sobą, zadając @Damage[5d10[sonic]] obrażeń z @Check[fortitude|basic:true|dc:resolve(@actor.system.resources.dc.value)] |name:Odejście Herolda Żywiołów Ziemi|traits:sonic] wszystkim wrogom w @Template[emanation|distance:30]. Wróg, który poniesie krytyczną porażkę, zostanie @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ogłuszony} na 10 minut.</p>"
+                    "description": "<p><strong>Odejście</strong> (dźwiękowe) <em>Zderzenie Płyt</em> Herold ziemi zapada się z powrotem w głąb ziemi, a boki szczeliny z hukiem zderzają się ze sobą, zadając @Damage[5d10[sonic]] obrażeń z @Check[fortitude|basic:true|dc:resolve(@actor.system.resources.dc.value)|name:Elemental Herald Earth Depart|traits:sonic] |name:Odejście Herolda Żywiołów Ziemi|traits:sonic] wszystkim wrogom w @Template[emanation|distance:30]. Wróg, który poniesie krytyczną porażkę, zostanie @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ogłuszony} na 10 minut.</p>"
                 }
             }
         },
         "Elemental Herald (Fire)": {
             "name": "Żywiołowy Zwiastun (Ogień)",
+            "tokenName": "Żywiołowy Zwiastun",
             "publicNotes": "<p>Twoja medytacja w różnych planach żywiołów łączy cię z nimi głęboko, a to połączenie pozwala ci przywołać zwiastuna władcy żywiołów. Zwiastun przybywa w postaci klęski żywiołowej skoncentrowanej na twoich wrogach. Zwiastun zajmuje przestrzeń Wielkiego stworzenia. Kiedy rzucasz to zaklęcie, wybierz jednego z poniższych heroldów żywiołów do przywołania; jeśli jesteś boskim czarodziejem, który czci władcę żywiołów, musisz wybrać opcję odpowiadającą żywiołowi twojego bóstwa. To zaklęcie zyskuje cechę (powietrze, ziemia, ogień, metal, woda lub drewno) odpowiadającą wybranemu żywiołowi.</p>",
             "items": {
-                "action->Magma Flow (Arrive)": {
+                "Magma Flow (Arrive)": {
                     "name": "Przepływ Magmy (Przybycie)",
-                    "description": "<p><strong>Przybycie</strong>(ogień) <em>Przepływ Magmy</em> Herold ognia wpływa na obszar jako żywa magma, zadając @Damage[10d6[fire]] obrażeń i @Damage[3d6[persistent,fire]] obrażeń wszystkim wrogom w @Template[emanation|distance:60] przy @Check[reflex|basic:true|dc:resolve(@actor.system.resources.dc.value)]|name:Przybycie Herolda Żywiołów Ognia|traits:fire]</p>"
+                    "description": "<p><strong>Przybycie</strong>(ogień) <em>Przepływ Magmy</em> Herold ognia wpływa na obszar jako żywa magma, zadając @Damage[10d6[fire]] obrażeń i @Damage[3d6[persistent,fire]] obrażeń wszystkim wrogom w @Template[emanation|distance:60] przy @Check[reflex|basic:true|dc:resolve(@actor.system.resources.dc.value)|name:Elemental Herald Fire Arrive|traits:fire]|name:Przybycie Herolda Żywiołów Ognia|traits:fire]</p>"
                 },
-                "action->Flame Vortex (Depart)": {
+                "Flame Vortex (Depart)": {
                     "name": "Ognisty Wir (Odejście)",
-                    "description": "<p><strong>Odejście</strong>(ogień) <em>Ognisty Wir</em> Każdy przeciwnik w promieniu 60 stóp otrzymuje obrażenia @Damage[6d6[fire]] oraz @Damage[3d6[persistent,fire]] przy teście @Check[reflex|basic:true|dc:resolve(@actor.system.resources.dc.value)|name:Odejście Herolda Żywiołów Ognia|traits:fire], gdy ognisty herold zamienia się w słup ognia, po czym znika.</p>"
+                    "description": "<p><strong>Odejście</strong>(ogień) <em>Ognisty Wir</em> Każdy przeciwnik w promieniu 60 stóp otrzymuje obrażenia @Damage[6d6[fire]] oraz @Damage[3d6[persistent,fire]] przy teście @Check[reflex|basic:true|dc:resolve(@actor.system.resources.dc.value)|name:Elemental Herald Fire Depart|traits:fire], gdy ognisty herold zamienia się w słup ognia, po czym znika.</p>"
                 }
             }
         },
         "Elemental Herald (Metal)": {
             "name": "Żywiołowy Zwiastun (Metal)",
+            "tokenName": "Żywiołowy Zwiastun",
             "publicNotes": "<p>Twoja medytacja w różnych planach żywiołów łączy cię z nimi głęboko, a to połączenie pozwala ci przywołać zwiastuna władcy żywiołów. Zwiastun przybywa w postaci klęski żywiołowej skoncentrowanej na twoich wrogach. Zwiastun zajmuje przestrzeń Wielkiego stworzenia. Kiedy rzucasz to zaklęcie, wybierz jednego z poniższych heroldów żywiołów do przywołania; jeśli jesteś boskim czarodziejem, który czci władcę żywiołów, musisz wybrać opcję odpowiadającą żywiołowi twojego bóstwa. To zaklęcie zyskuje cechę (powietrze, ziemia, ogień, metal, woda lub drewno) odpowiadającą wybranemu żywiołowi.</p>",
             "items": {
-                "action->Shard Cloud (Arrive)": {
+                "Shard Cloud (Arrive)": {
                     "name": "Chmura Odłamków (Przybycie)",
-                    "description": "<p><strong>Przybycie</strong>(metal) <em>Chmura Odłamków</em> Herold metalu pojawia się jako chmura metalowych odłamków i elektryczności statycznej, zadając @Damage[4d8[slashing]] obrażeń i @Damage[4d12[electricity]] obrażeń wszystkim wrogom w @Template[emanation|distance:50] przy @Check[reflex|basic:true|dc:resolve(@actor.system.resources.dc.value)]|name:Przybycie Herolda Żywiołu Metalu|traits:metal]</p>"
+                    "description": "<p><strong>Przybycie</strong>(metal) <em>Chmura Odłamków</em> Herold metalu pojawia się jako chmura metalowych odłamków i elektryczności statycznej, zadając @Damage[4d8[slashing]] obrażeń i @Damage[4d12[electricity]] obrażeń wszystkim wrogom w @Template[emanation|distance:50] przy @Check[reflex|basic:true|dc:resolve(@actor.system.resources.dc.value)|name:Elemental Herald Metal Arrive|traits:metal]|name:Przybycie Herolda Żywiołu Metalu|traits:metal]</p>"
                 },
-                "action->Rust Mist (Depart)": {
+                "Rust Mist (Depart)": {
                     "name": "Rdzawa Mgła (Odejście)",
-                    "description": "<p><strong>Odejście</strong>(metal) <em>Rdzawa Mgła</em> Odłamki w chmurze szybko rdzewieją i przylegają do wrogów w odległości @Template[emanation|distance:50], zadając @Damage[10d6] obrażeń metalowym stworzeniom i przedmiotom w obszarze o @Check[reflex|basic:true|dc:resolve(@actor.system.resources.dc.value)|name:Odejście Herolda Żywiołu Metalu|traits:metal], ignorując twardość. Przedmioty pozostawione bez opieki automatycznie ponoszą krytyczną porażkę w tym rzucie obronnym.</p>"
+                    "description": "<p><strong>Odejście</strong>(metal) <em>Rdzawa Mgła</em> Odłamki w chmurze szybko rdzewieją i przylegają do wrogów w odległości @Template[emanation|distance:50], zadając @Damage[10d6] obrażeń metalowym stworzeniom i przedmiotom w obszarze o @Check[reflex|basic:true|dc:resolve(@actor.system.resources.dc.value)|name:Elemental Herald Metal Depart|traits:metal], ignorując twardość. Przedmioty pozostawione bez opieki automatycznie ponoszą krytyczną porażkę w tym rzucie obronnym.</p>"
                 }
             }
         },
         "Elemental Herald (Water)": {
             "name": "Żywiołowy Zwiastun (Woda)",
+            "tokenName": "Żywiołowy Zwiastun",
             "publicNotes": "<p>Twoja medytacja w różnych planach żywiołów łączy cię z nimi głęboko, a to połączenie pozwala ci przywołać zwiastuna władcy żywiołów. Zwiastun przybywa w postaci klęski żywiołowej skoncentrowanej na twoich wrogach. Zwiastun zajmuje przestrzeń Wielkiego stworzenia. Kiedy rzucasz to zaklęcie, wybierz jednego z poniższych heroldów żywiołów do przywołania; jeśli jesteś boskim czarodziejem, który czci władcę żywiołów, musisz wybrać opcję odpowiadającą żywiołowi twojego bóstwa. To zaklęcie zyskuje cechę (powietrze, ziemia, ogień, metal, woda lub drewno) odpowiadającą wybranemu żywiołowi.</p>",
             "items": {
-                "action->Hurricane Formation (Arrive)": {
+                "Hurricane Formation (Arrive)": {
                     "name": "Formacja Huraganu (Przybycie)",
-                    "description": "<p><strong>Przybycie</strong> (mróz, woda) <em>Formacja Huraganu</em> Herold wody przybiera postać miniaturowego huraganu. Każdy wróg w @Template[emanation|distance:60] otrzymuje @Damage[4d10[bludgeoning]] obrażeń od uderzającego deszczu i @Damage[4d10[cold]] obrażeń od spadającego gradu przy @Check[fortitude|basic:true|dc:resolve(@actor.system.resources.dc.value)|name:Przybycie Herolda Żywiołów Wody|traits:cold,water].</p>"
+                    "description": "<p><strong>Przybycie</strong> (mróz, woda) <em>Formacja Huraganu</em> Herold wody przybiera postać miniaturowego huraganu. Każdy wróg w @Template[emanation|distance:60] otrzymuje @Damage[4d10[bludgeoning]] obrażeń od uderzającego deszczu i @Damage[4d10[cold]] obrażeń od spadającego gradu przy @Check[fortitude|basic:true|dc:resolve(@actor.system.resources.dc.value)|name:Elemental Herald Water Arrive|traits:cold,water].</p>"
                 },
-                "action->Cataclysmic Deluge (Depart)": {
+                "Cataclysmic Deluge (Depart)": {
                     "name": "Potop Kataklizmów (Odejście)",
-                    "description": "<p><strong>Odejście</strong> (mróz, woda) <em>Potop Kataklizmów</em> Huragan zamienia się w rwącą powódź, zadając @Damage[6d8[bludgeoning]] obrażeń wszystkim wrogom w @Template[cone|distance:120] z @Check[fortitude|basic:true|dc:resolve(@actor.system.resources.dc.value)|name:Odejście Herolda Żywiołów Wody|traits:cold,water]. Stworzenie, które poniesie porażkę w rzucie obronnym, zostanie odepchnięte o 20 stóp od herolda (lub o 40 stóp w przypadku krytycznej porażki).</p>"
+                    "description": "<p><strong>Odejście</strong> (mróz, woda) <em>Potop Kataklizmów</em> Huragan zamienia się w rwącą powódź, zadając @Damage[6d8[bludgeoning]] obrażeń wszystkim wrogom w @Template[cone|distance:120] z @Check[fortitude|basic:true|dc:resolve(@actor.system.resources.dc.value)|name:Elemental Herald Water Depart|traits:cold,water]. Stworzenie, które poniesie porażkę w rzucie obronnym, zostanie odepchnięte o 20 stóp od herolda (lub o 40 stóp w przypadku krytycznej porażki).</p>"
                 }
             }
         },
         "Elemental Herald (Wood)": {
             "name": "Żywiołowy Zwiastun (Drewno)",
+            "tokenName": "Żywiołowy Zwiastun",
             "publicNotes": "<p>Twoja medytacja w różnych planach żywiołów łączy cię z nimi głęboko, a to połączenie pozwala ci przywołać zwiastuna władcy żywiołów. Zwiastun przybywa w postaci klęski żywiołowej skoncentrowanej na twoich wrogach. Zwiastun zajmuje przestrzeń Wielkiego stworzenia. Kiedy rzucasz to zaklęcie, wybierz jednego z poniższych heroldów żywiołów do przywołania; jeśli jesteś boskim czarodziejem, który czci władcę żywiołów, musisz wybrać opcję odpowiadającą żywiołowi twojego bóstwa. To zaklęcie zyskuje cechę (powietrze, ziemia, ogień, metal, woda lub drewno) odpowiadającą wybranemu żywiołowi.</p>",
             "items": {
-                "action->Advantageous Roots (Arrive)": {
+                "Advantageous Roots (Arrive)": {
                     "name": "Korzystne Korzenie (Przybycie)",
-                    "description": "<p><strong>Przybycie</strong> (roślina, drewno) <em>Korzystne Korzenie</em> Ziemia wybucha drewnianym heroldem w postaci złożonego systemu korzeniowego. Każdy wróg w @Template[emanation|distance:50] otrzymuje @Damage[6d10[piercing]] obrażeń, a następnie musi wykonać @Check[reflex|basic:true|dc:resolve(@actor.system.resources.dc.value)|name:Przybycie Herolda Żywiołów Drewna|traits:plant,wood], ponieważ korzenie przebijają jego kończyny i ciało. Każdy wróg, który nie zda swojego rzutu obronnego, otrzymuje karę -10 stóp do swojej szybkości, dopóki herold nie odejdzie.</p><p>@UUID[Compendium.pf2e-summons-assistant.pf2e-summons-assistant-items.Item.8Bx6DgJ391LItD98]</p>"
+                    "description": "<p><strong>Przybycie</strong> (roślina, drewno) <em>Korzystne Korzenie</em> Ziemia wybucha drewnianym heroldem w postaci złożonego systemu korzeniowego. Każdy wróg w @Template[emanation|distance:50] otrzymuje @Damage[6d10[piercing]] obrażeń, a następnie musi wykonać @Check[reflex|basic:true|dc:resolve(@actor.system.resources.dc.value)|name:Elemental Herald Wood Arrive|traits:plant,wood], ponieważ korzenie przebijają jego kończyny i ciało. Każdy wróg, który nie zda swojego rzutu obronnego, otrzymuje karę -10 stóp do swojej szybkości, dopóki herold nie odejdzie.</p><p>@UUID[Compendium.pf2e-summons-assistant.pf2e-summons-assistant-items.Item.8Bx6DgJ391LItD98]</p>"
                 },
-                "action->Retreat to Soil (Depart)": {
+                "Retreat to Soil (Depart)": {
                     "name": "Powrót do Gleby (Odejście)",
-                    "description": "<p><strong>Odejście</strong>(roślina, drewno) <em>Powrót do Gleby</em> Korzenie cofają się w głąb ziemi, zadając @Damage[6d10[piercing]] obrażeń każdemu wrogowi w @Template[emanation|distance:50] z @Check[reflex|basic:true|dc:resolve(@actor.system.resources.dc.value)|name:Odejście Herolda Żywiołów Drewna|traits:plant,wood]. Każda istota z karą do szybkości wynikającą z początkowego rzutu obronnego automatycznie otrzymuje obrażenia @Damage[2d6[persistent,bleed]]. Ziemia w obszarze emanacji staje się trudnym terenem po cofnięciu się korzeni.</p>"
+                    "description": "<p><strong>Odejście</strong>(roślina, drewno) <em>Powrót do Gleby</em> Korzenie cofają się w głąb ziemi, zadając @Damage[6d10[piercing]] obrażeń każdemu wrogowi w @Template[emanation|distance:50] z @Check[reflex|basic:true|dc:resolve(@actor.system.resources.dc.value)|name:Elemental Herald Wood Depart|traits:plant,wood]. Każda istota z karą do szybkości wynikającą z początkowego rzutu obronnego automatycznie otrzymuje obrażenia @Damage[2d6[persistent,bleed]]. Ziemia w obszarze emanacji staje się trudnym terenem po cofnięciu się korzeni.</p>"
+                }
+            }
+        },
+        "Ember Doppelgänger": {
+            "name": "Żarzący się Sobowtór",
+            "tokenName": "Żarzący się Sobowtór",
+            "items": {
+                "Fails all Saving Throws and Skill Checks": {
+                    "name": "Automatyczne porażki w rzutach obronnych i testach umiejętności",
+                    "description": "<p>Automatycznie ponosi porażkę we wszystkich rzutach obronnych i testach umiejętności.</p>"
+                },
+                "Ember Stride": {
+                    "name": "Ognisty Krok",
+                    "description": "<p>When you Cast the Spell and the first time you Sustain it each turn on subsequent rounds, the duplicate Strides up to 30 feet and launches a blast of fire in a @Template[burst|distance:10] up to 30 feet away. Each creature in the burst takes @Damage[(@actor.level + 1)d6[fire]] damage with a @Check[reflex|dc:resolve(@actor.flags.pf2e-summons-assistant.dc)|basic] saving throw, using your spell DC.</p>"
                 }
             }
         },
         "Floating Flame": {
-            "name": "Lewitujący Płomień"
+            "name": "Lewitujący Płomień",
+            "tokenName": "Lewitujący Płomień",
+            "items": {
+                "On Sustain": {
+                    "name": "Przy podtrzymaniu",
+                    "description": "<p>When you Sustain this spell, you can levitate the flame up to 10 feet. It then deals @Damage[(@actor.level + 1)d6[fire]] damage to each creature whose space it shared at any point during its flight with a @Check[reflex|dc:resolve(@actor.flags.pf2e-summons-assistant.dc)|traits:concentrate,fire,manipulate]. This uses the same damage and save, and you roll the damage once each time you Sustain. A given creature can take damage from floating flame only once per round.</p>"
+                }
+            }
         },
         "Healing Servitor": {
             "name": "Leczący Sługa",
+            "tokenName": "Leczący Sługa",
             "publicNotes": "<p>Przywołujesz sługę stworzonego z surowej energii witalnej, aby leczył i wzmacniał twoich sojuszników.</p>",
             "items": {
-                "action->Servitor's Protection (Arrive)": {
+                "Servitor's Protection (Arrive)": {
                     "name": "Ochrona Sługi (Przybycie)",
-                    "description": "<p>Sługa pojawia się w błysku światła, przemieszczając się od sojusznika do sojusznika i zapewniając im tymczasowe wytchnienie. Wszyscy sojusznicy w promieniu 20 stóp od Sługi otrzymują 20 tymczasowych Punktów Wytrzymałości, które pozostają aktywne do momentu odejścia Sługi.</p><hr /><p><strong>Wzmocnienie (+2)</strong> Tymczasowe punkty wytrzymałości efektu „Przybycie” wzrastają o 8, a leczenie i obrażenia zadawane nieumarłym przez efekt „Odejście” wzrastają o 1k8.</p>"
+                    "description": "<p>The servitor appears in a flash of light, moving from ally to ally and granting them a temporary reprieve. All allies within @Template[emanation|distance:20]{20 feet} of the Servitor gain [[/r 20 + max(@actor.level - 5, 0)*8]] temporary Hit Points until the servitor departs.</p><p>@UUID[Compendium.pf2e-summons-assistant.pf2e-summons-assistant-items.Item.I58Co0qSpo60m61O]{Effect: Servitor's Protection}</p><hr><p><strong>Heightened (+2)</strong> The Arrive effect's temporary Hit Points increase by 8, and the Depart effect's healing and damage to undead increase by 1d8.</p>"
                 },
-                "action->Servitor's Blessing (Depart)": {
+                "Servitor's Blessing (Depart)": {
                     "name": "Błogosławieństwo Sługi (Odejście)",
-                    "description": "<p>Sługa znika w @Template[emanation|distance:30] energii witalnej. Wszystkie chętne żywe stworzenia w zasięgu leczą @Damage[ceil(@actor.level/2)d8[healing,vitality]] Punkt Wytrzymałości. Wszystkie nieumarłe istoty w zasięgu otrzymują tyle samo punktów obrażeń, z rzutem obronnym @Check[fortitude|basic:true|dc:resolve(@actor.system.resources.dc.value)|name:Odejście uzdrawiającego sługi|traits:healing,vitality].</p><hr /><p><strong>Wzmocnienie (+2)</strong> Tymczasowe punkty wytrzymałości efektu „Przybycie” wzrastają o 8, a leczenie i obrażenia zadawane nieumarłym przez efekt „Odejście” wzrastają o 1k8.</p>"
+                    "description": "<p>The servitor disappears in a @Template[emanation|distance:30] of vitality energy. All willing living creatures within heal @Damage[ceil(@actor.level/2)d8[healing,vitality]] Hit Points. All undead within take that much damage, with a @Check[fortitude|basic:true|dc:resolve(@actor.system.resources.dc.value)|name:Healing Servitor Depart|traits:healing,vitality] save.</p><hr><p><strong>Heightened (+2)</strong> The Arrive effect's temporary Hit Points increase by 8, and the Depart effect's healing and damage to undead increase by 1d8.</p>"
+                }
+            }
+        },
+        "Healing Well": {
+            "name": "Studnia Leczenia",
+            "tokenName": "Studnia Leczenia",
+            "items": {
+                "Healing Well": {
+                    "name": "Studnia Leczenia",
+                    "description": "<p><span class=\"action-glyph\">A </span>@UUID[Compendium.pf2e.actionspf2e.pvQ5rY2zrtPI614F]{Interact}<span class=\"action-glyph\"> </span>@Damage[4d8 + @actor.level[healing]]</p><hr><p>@Embed[Compendium.pf2e.spells-srd.Item.CzjQtkRuRlzRvwzg]</p>"
+                },
+                "Effect: Healing Well Charges": {
+                    "name": "Efekt: Ładunki Studni Leczenia"
+                }
+            }
+        },
+        "Ignite The Sun": {
+            "name": "Rozpalenie Słońca",
+            "tokenName": "Słońce",
+            "items": {
+                "Sun Radius": {
+                    "name": "Promień słońca",
+                    "description": "<p>The sun lasts until the end of your next turn, but you can Sustain it up to 1 minute. The first time you Sustain the impulse each round, you can choose to increase the size of the sun's burst by 5 feet, then make it Fly up to 30 feet. The sun can move through creatures, damaging them as described above.</p>",
+                    "badges": [
+                        "5 ft",
+                        "10 ft",
+                        "15 ft",
+                        "20 ft",
+                        "25 ft",
+                        "30 ft",
+                        "35 ft",
+                        "40 ft",
+                        "45 ft",
+                        "50 ft"
+                    ]
+                },
+                "Ignite the Sun": {
+                    "name": "Zapłon Słońca",
+                    "description": "<p>A creature takes @Damage[(7d6)[fire]|options:area-damage] damage any time it's in the miniature sun, with a @Check[reflex|dc:resolve(@actor.flags.pf2e-summons-assistant.dc)|basic|options:area-effect] save against your class DC. A creature can take this damage no more than once per round.</p>"
+                },
+                "Light": {
+                    "name": "Światło",
+                    "description": "<p>The sun sheds bright light in a @Template[emanation|distance:500] (and dim light for another 500 feet); this is sunlight for creatures with a particular vulnerability to sunlight.</p><p>The sun continually channels fire into you and your allies. You and each of your allies within the sun's light deal an additional @Damage[1d6[fire]] damage with all Strikes, spells that deal fire damage, and impulses that deal fire damage (except for Ignite the Sun itself). These aren't cumulative with multiple suns.</p><p>@UUID[Compendium.pf2e-summons-assistant.pf2e-summons-assistant-items.7DGShEmenLxHiNfa]{Effect: Ignite the Sun}</p>"
+                }
+            }
+        },
+        "Illusory Creature": {
+            "name": "Iluzoryczne Stworzenie",
+            "tokenName": "Iluzoryczne Stworzenie",
+            "items": {
+                "Statistics": {
+                    "name": "Statystyki",
+                    "rules": {
+                        "1": {
+                            "label": "Atak"
+                        }
+                    }
+                }
+            }
+        },
+        "Instant Minefield Mine": {
+            "name": "Mina z Natychmiastowego Pola Minowego",
+            "tokenName": "Mina z Natychmiastowego Pola Minowego",
+            "items": {
+                "Explode": {
+                    "name": "Eksplozja",
+                    "description": "<p><strong>Trigger</strong> A creature enters a square with an invisible mine triggers it</p><hr><p>This causes an explosion that deals @Damage[max(@actor.level - 2, 3)d6[fire],max(@actor.level - 2, 3)d6[piercing]] damage (@Check[reflex|basic:true|dc:@actor.system.attributes.classDC.value]) to the creature and every creature in a @Template[type:emanation|distance:5] from the mine’s square.</p><hr><p><strong>Heightened (+1)</strong> The fire damage and piercing damage dealt by a mine each increase by 1d6.</p>"
+                },
+                "Invisible": {
+                    "name": "Niewidzialny",
+                    "description": "<p>Nie można cię zobaczyć. Jesteś @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryty} dla każdego. Istota może @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szukać} aby cię wykryć; jeśli powiedzie się jej test Percepcji przeciwko twojemu ST Ukrycia, stajesz się @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty} dla tej istoty dopóki nie użyjesz @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Skradania się} aby znów stać się Niewykrytym. Jeśli staniesz się Niewidzialny, kiedy ktoś już cię widzi, zaczynasz od bycia Ukrytym dla niego (zamiast bycia Niewykrytym) dopóki nie uda ci się Skradanie. Nie możesz stać się @UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{Obserwowany} będąc Niewidzialnym, za wyjątkiem specjalnych umiejętności lub magii.</p>"
+                }
+            }
+        },
+        "Jagged Berm": {
+            "name": "Poszarpany Wał",
+            "tokenName": "Poszarpany Wał",
+            "items": {
+                "Hardness 5": {
+                    "name": "Twardość 5"
+                },
+                "Wooden Stakes": {
+                    "name": "Drewniane Pale",
+                    "description": "<p>For each square of wooden stakes a creature enters, that creature takes @Damage[(floor((@actor.level -6)/2)+2)d6[piercing]] damage.</p>"
+                }
+            }
+        },
+        "Lantern (Bull's Eye)": {
+            "name": "Latarnia (Kierunkowa)",
+            "tokenName": "Latarnia (Kierunkowa)",
+            "items": {
+                "Hardness 5": {
+                    "name": "Twardość 5"
+                },
+                "Light": {
+                    "name": "Światło",
+                    "description": "<p>Latarnia kierunkowa oświetla stożek o długości 60 stóp i emituje słabe światło na kolejne 60 stóp.</p>"
+                }
+            }
+        },
+        "Lantern (Hooded)": {
+            "name": "Latarnia (Zakryta)",
+            "tokenName": "Latarnia (Zakryta)",
+            "items": {
+                "Hardness 5": {
+                    "name": "Twardość 5"
+                },
+                "Light": {
+                    "name": "Światło",
+                    "description": "<p>A hooded lantern sheds light in a 30-foot radius (and dim light in the next 30 feet) and is equipped with shutters, which you can close to block the light. Closing or opening the shutters takes an Interact action.</p>"
                 }
             }
         },
         "Light (Blue)": {
             "name": "Światło (Niebieskie)",
+            "tokenName": "Światło",
             "items": {
-                "action->Light": {
+                "Light": {
                     "name": "Światło",
-                    "description": "<p>Tworzysz kulę światła, która rzuca jasne światło w promieniu 20 stóp (i słabe światło w promieniu następnych 20 stóp) w wybranym przez ciebie kolorze. Jeśli stworzysz światło w tym samym miejscu, który zajmuje chętna istota, możesz przymocować światło do tej istoty, powodując, że będzie ono unosić się w jej pobliżu, gdy się porusza. Możesz Podtrzymywać zaklęcie, aby przemieścić światło do 60 stóp; możesz przymocować lub odłączyć je od istoty jako część tego ruchu.</p><p>Możesz Zakończyć Zaklęcie. Jeśli Rzucisz Zaklęcie, podczas gdy masz już aktywne cztery zaklęcia <em>światła</em>, musisz wybrać jedno z istniejących zaklęć, aby je zakończyć.</p><p>@UUID[Compendium.pf2e.spell-effects.Item.cVVZXNbV0nElVOPZ]{Efekt Czaru: Światło}</p><hr /><p><strong>Wzmocnienie (4 ranga)</strong> Kula rzuca światło w promieniu 60 stóp (i słabe światło w promieniu następnych 60 stóp).</p>"
+                    "description": "<p>You create an orb of light that sheds bright light in a 20-foot radius (and dim light for the next 20 feet) in a color you choose. If you create the light in the same space as a willing creature, you can attach the light to the creature, causing it to float near that creature as it moves. You can Sustain the spell to move the light up to 60 feet; you can attach or detach it from a creature as part of this movement.</p><p>You can Dismiss the spell. If you Cast the Spell while you already have four <em>light</em> spells active, you must choose one of the existing spells to end.</p><p>@UUID[Compendium.pf2e.spell-effects.Item.cVVZXNbV0nElVOPZ]{Spell Effect: Light}</p><hr><p><strong>Heightened (4th)</strong> The orb sheds light in a 60-foot radius (and dim light for the next 60 feet).</p>"
                 }
             }
         },
         "Light (Dark Blue)": {
             "name": "Światło (Granatowe)",
+            "tokenName": "Światło",
             "items": {
-                "action->Light": {
+                "Light": {
                     "name": "Światło",
-                    "description": "<p>Tworzysz kulę światła, która rzuca jasne światło w promieniu 20 stóp (i słabe światło w promieniu następnych 20 stóp) w wybranym przez ciebie kolorze. Jeśli stworzysz światło w tym samym miejscu, który zajmuje chętna istota, możesz przymocować światło do tej istoty, powodując, że będzie ono unosić się w jej pobliżu, gdy się porusza. Możesz Podtrzymywać zaklęcie, aby przemieścić światło do 60 stóp; możesz przymocować lub odłączyć je od istoty jako część tego ruchu.</p><p>Możesz Zakończyć Zaklęcie. Jeśli Rzucisz Zaklęcie, podczas gdy masz już aktywne cztery zaklęcia <em>światła</em>, musisz wybrać jedno z istniejących zaklęć, aby je zakończyć.</p><p>@UUID[Compendium.pf2e.spell-effects.Item.cVVZXNbV0nElVOPZ]{Efekt Czaru: Światło}</p><hr /><p><strong>Wzmocnienie (4 ranga)</strong> Kula rzuca światło w promieniu 60 stóp (i słabe światło w promieniu następnych 60 stóp).</p>"
+                    "description": "<p>You create an orb of light that sheds bright light in a 20-foot radius (and dim light for the next 20 feet) in a color you choose. If you create the light in the same space as a willing creature, you can attach the light to the creature, causing it to float near that creature as it moves. You can Sustain the spell to move the light up to 60 feet; you can attach or detach it from a creature as part of this movement.</p><p>You can Dismiss the spell. If you Cast the Spell while you already have four <em>light</em> spells active, you must choose one of the existing spells to end.</p><p>@UUID[Compendium.pf2e.spell-effects.Item.cVVZXNbV0nElVOPZ]{Spell Effect: Light}</p><hr><p><strong>Heightened (4th)</strong> The orb sheds light in a 60-foot radius (and dim light for the next 60 feet).</p>"
                 }
             }
         },
         "Light (Green)": {
             "name": "Światło (Zielone)",
+            "tokenName": "Światło",
             "items": {
-                "action->Light": {
+                "Light": {
                     "name": "Światło",
-                    "description": "<p>Tworzysz kulę światła, która rzuca jasne światło w promieniu 20 stóp (i słabe światło w promieniu następnych 20 stóp) w wybranym przez ciebie kolorze. Jeśli stworzysz światło w tym samym miejscu, który zajmuje chętna istota, możesz przymocować światło do tej istoty, powodując, że będzie ono unosić się w jej pobliżu, gdy się porusza. Możesz Podtrzymywać zaklęcie, aby przemieścić światło do 60 stóp; możesz przymocować lub odłączyć je od istoty jako część tego ruchu.</p><p>Możesz Zakończyć Zaklęcie. Jeśli Rzucisz Zaklęcie, podczas gdy masz już aktywne cztery zaklęcia <em>światła</em>, musisz wybrać jedno z istniejących zaklęć, aby je zakończyć.</p><p>@UUID[Compendium.pf2e.spell-effects.Item.cVVZXNbV0nElVOPZ]{Efekt Czaru: Światło}</p><hr /><p><strong>Wzmocnienie (4 ranga)</strong> Kula rzuca światło w promieniu 60 stóp (i słabe światło w promieniu następnych 60 stóp).</p>"
+                    "description": "<p>You create an orb of light that sheds bright light in a 20-foot radius (and dim light for the next 20 feet) in a color you choose. If you create the light in the same space as a willing creature, you can attach the light to the creature, causing it to float near that creature as it moves. You can Sustain the spell to move the light up to 60 feet; you can attach or detach it from a creature as part of this movement.</p><p>You can Dismiss the spell. If you Cast the Spell while you already have four <em>light</em> spells active, you must choose one of the existing spells to end.</p><p>@UUID[Compendium.pf2e.spell-effects.Item.cVVZXNbV0nElVOPZ]{Spell Effect: Light}</p><hr><p><strong>Heightened (4th)</strong> The orb sheds light in a 60-foot radius (and dim light for the next 60 feet).</p>"
                 }
             }
         },
         "Light (White)": {
             "name": "Światło (Białe)",
+            "tokenName": "Światło",
             "items": {
-                "action->Light": {
+                "Light": {
                     "name": "Światło",
-                    "description": "<p>Tworzysz kulę światła, która rzuca jasne światło w promieniu 20 stóp (i słabe światło w promieniu następnych 20 stóp) w wybranym przez ciebie kolorze. Jeśli stworzysz światło w tym samym miejscu, który zajmuje chętna istota, możesz przymocować światło do tej istoty, powodując, że będzie ono unosić się w jej pobliżu, gdy się porusza. Możesz Podtrzymywać zaklęcie, aby przemieścić światło do 60 stóp; możesz przymocować lub odłączyć je od istoty jako część tego ruchu.</p><p>Możesz Zakończyć Zaklęcie. Jeśli Rzucisz Zaklęcie, podczas gdy masz już aktywne cztery zaklęcia <em>światła</em>, musisz wybrać jedno z istniejących zaklęć, aby je zakończyć.</p><p>@UUID[Compendium.pf2e.spell-effects.Item.cVVZXNbV0nElVOPZ]{Efekt Czaru: Światło}</p><hr /><p><strong>Wzmocnienie (4 ranga)</strong> Kula rzuca światło w promieniu 60 stóp (i słabe światło w promieniu następnych 60 stóp).</p>"
+                    "description": "<p>You create an orb of light that sheds bright light in a 20-foot radius (and dim light for the next 20 feet) in a color you choose. If you create the light in the same space as a willing creature, you can attach the light to the creature, causing it to float near that creature as it moves. You can Sustain the spell to move the light up to 60 feet; you can attach or detach it from a creature as part of this movement.</p><p>You can Dismiss the spell. If you Cast the Spell while you already have four <em>light</em> spells active, you must choose one of the existing spells to end.</p><p>@UUID[Compendium.pf2e.spell-effects.Item.cVVZXNbV0nElVOPZ]{Spell Effect: Light}</p><hr><p><strong>Heightened (4th)</strong> The orb sheds light in a 60-foot radius (and dim light for the next 60 feet).</p>"
                 }
             }
         },
         "Light (Yellow)": {
             "name": "Światło (Żółte)",
+            "tokenName": "Światło",
             "items": {
-                "action->Light": {
+                "Light": {
                     "name": "Światło",
-                    "description": "<p>Tworzysz kulę światła, która rzuca jasne światło w promieniu 20 stóp (i słabe światło w promieniu następnych 20 stóp) w wybranym przez ciebie kolorze. Jeśli stworzysz światło w tym samym miejscu, który zajmuje chętna istota, możesz przymocować światło do tej istoty, powodując, że będzie ono unosić się w jej pobliżu, gdy się porusza. Możesz Podtrzymywać zaklęcie, aby przemieścić światło do 60 stóp; możesz przymocować lub odłączyć je od istoty jako część tego ruchu.</p><p>Możesz Zakończyć Zaklęcie. Jeśli Rzucisz Zaklęcie, podczas gdy masz już aktywne cztery zaklęcia <em>światła</em>, musisz wybrać jedno z istniejących zaklęć, aby je zakończyć.</p><p>@UUID[Compendium.pf2e.spell-effects.Item.cVVZXNbV0nElVOPZ]{Efekt Czaru: Światło}</p><hr /><p><strong>Wzmocnienie (4 ranga)</strong> Kula rzuca światło w promieniu 60 stóp (i słabe światło w promieniu następnych 60 stóp).</p>"
+                    "description": "<p>You create an orb of light that sheds bright light in a 20-foot radius (and dim light for the next 20 feet) in a color you choose. If you create the light in the same space as a willing creature, you can attach the light to the creature, causing it to float near that creature as it moves. You can Sustain the spell to move the light up to 60 feet; you can attach or detach it from a creature as part of this movement.</p><p>You can Dismiss the spell. If you Cast the Spell while you already have four <em>light</em> spells active, you must choose one of the existing spells to end.</p><p>@UUID[Compendium.pf2e.spell-effects.Item.cVVZXNbV0nElVOPZ]{Spell Effect: Light}</p><hr><p><strong>Heightened (4th)</strong> The orb sheds light in a 60-foot radius (and dim light for the next 60 feet).</p>"
+                }
+            }
+        },
+        "Living Graveyard": {
+            "name": "Żywy Cmentarz",
+            "tokenName": "Żywy Cmentarz",
+            "publicNotes": "<p>Thralls are undead creatures, but they are not minions with the summoned trait. They can’t take actions, but they can be used for various abilities. Unless noted otherwise, a thrall is Small or Medium (chosen by you when you create it) and must be created in an unoccupied space. A thrall can contribute to flanking as though it were able to make melee unarmed Strikes. A thrall has 1 Hit Point, is automatically hit by attacks, and automatically fails all saving throws. A thrall is immune to bleed, death effects, disease, mental, and poison. A thrall is level –1 if an effect needs to refer to its level. Spells or abilities that create thralls have the thrall trait.</p>",
+            "items": {
+                "Thrall - Fails all Saving Throws": {
+                    "name": "Sługa – automatyczne porażki w rzutach obronnych",
+                    "description": "<p>Sługa automatycznie ponosi porażkę we wszystkich rzutach obronnych.</p>"
+                },
+                "Thrall - Automatically Hit": {
+                    "name": "Sługa – automatyczne trafienie",
+                    "description": "<p>Każdy atak automatycznie trafia sługę.</p>"
+                },
+                "Thrall - Moveable": {
+                    "name": "Sługa – możliwość ruchu",
+                    "description": "<p>Thralls can't hold their ground—a creature can move into a thrall's space as though it were unoccupied. The thrall's space is difficult terrain, and the moving creature can automatically push the thrall into an adjacent space that's not in its path.</p>"
+                },
+                "Shaking Entrance": {
+                    "name": "Wstrząsające Wejście",
+                    "description": "<p>When the living graveyard appears, it violently shakes. All creatures in a @Template[type:emanation|distance:10] must succeed a @Check[fortitude|dc:resolve(@actor.flags.pf2e-summons-assistant.dc)] throw or fall @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone}.</p><p>Additionally, five thralls (using the base thrall statistics) fall from their graves into empty spaces adjacent to the living graveyard</p>"
+                },
+                "Living Graveyard": {
+                    "name": "Żywy Cmentarz",
+                    "description": "<p>Whenever this thrall Strides, it creates 5 thralls in empty spaces along the path it Strides.</p>"
+                },
+                "Thrall Charge - Boost": {
+                    "name": "Szarża Sługi – wzmocnienie",
+                    "description": "<p><strong>Effect </strong>When you use @UUID[Compendium.pf2e.spells-srd.Item.NWDTNTpfPEc821pu]{thrall charge} to order this thrall to make a Strike</p><p>That Strike deals an additional @Damage[3d6] damage.</p>"
+                }
+            }
+        },
+        "Marvelous Mount": {
+            "name": "Cudowny Wierzchowiec",
+            "tokenName": "Cudowny Wierzchowiec",
+            "items": {
+                "Movement Bonuses": {
+                    "name": "Premie do ruchu",
+                    "description": "<p>Wierzchowiec nie otrzymuje dodatkowych premii do ruchu.</p>"
+                },
+                "Mount Defenses": {
+                    "name": "Obrona wierzchowca",
+                    "description": "<p>The mount uses the target's AC and saves, but it's destroyed if it takes more than 10 damage at one time, ending the spell.</p>"
                 }
             }
         },
         "Mine": {
             "name": "Mina",
+            "tokenName": "Mina",
             "items": {
-                "action->Detonate Mine": {
+                "Detonate Mine": {
                     "name": "Detonacja Miny",
-                    "description": "<p><strong>Wymagania</strong> Mina, którą rozłożyłeś, znajduje się w odległości 100 stóp. Po chwili namysłu uruchamiasz detonację miny, którą rozłożyłeś w odległości 100 stóp, powodując jej wybuch w @Template[type:burst|distance:10]. Mina ta zadaje @Damage[(1+ceil(@actor.level/2))d6[fire]] obrażeń, w zależności od rodzaju obrażeń wybranego podczas rozkładania miny. Stworzenia znajdujące się w tym obszarze mogą wykonać rzut obronny @Check[reflex|dc:resolve(@actor.system.resources.dc.value)|basic] przeciwko twojej klasowej wartości ST.</p><hr /><p>Możesz Detonować Minę jako reakcję, przy użyciu następującego wyzwalacza</p><p><strong>Wyzwalacz</strong> Stworzenie wchodzi lub opuszcza pole w obszarze wybuchu miny, którą rozłożyłeś.</p><hr /><p>Na 3. poziomie i co 2 kolejne poziomy obrażenia wzrastają o [[/r 1d6]].</p>"
+                    "description": "<p><span class=\"action-glyph\">1</span> or <span class=\"action-glyph\">r</span></p><hr><p><strong>Requirements</strong> A mine you deployed is within 150 feet.</p><p>With a moment's thought, you trigger the detonation of a mine you deployed within 150 feet, causing it to explode in a @Template[type:burst|distance:10]. A mine deals your choice of 2d6 fire damage or 2d6 piercing damage (@Damage[(1+ceil(@actor.level/2))d6[fire]]). Creatures in the area can attempt a @Check[reflex|dc:resolve(@actor.system.resources.dc.value)|basic] save against your class DC.</p><hr><p>You can Detonate Mine as a reaction, with the following trigger.</p><p><strong>Trigger</strong> A creature enters or leaves a square within 10 feet of a mine you have deployed. If your mine has a larger radius, increase the distance to that amount</p><hr><p>At 3rd level and every 2 levels thereafter, the damage increases by [[/r 1d6]].<br>At 10th level, the burst radius increases to @Template[type:burst|distance:15] and at 15th level, the burst radius increases to @Template[type:burst|distance:20].</p>",
+                    "rules": {
+                        "0": {
+                            "label": "Modyfikator dostosowania obrażeń",
+                            "suboptions": {
+                                "0": {
+                                    "label": "Wszechstronność energetyczna"
+                                },
+                                "1": {
+                                    "label": "Wszechstronność fizyczna"
+                                }
+                            }
+                        },
+                        "1": {
+                            "suboptions": {
+                                "0": {
+                                    "label": "Ogień"
+                                },
+                                "1": {
+                                    "label": "Kwas"
+                                },
+                                "2": {
+                                    "label": "Zimno"
+                                },
+                                "3": {
+                                    "label": "Elektryczność"
+                                },
+                                "4": {
+                                    "label": "Dźwiękowe"
+                                },
+                                "5": {
+                                    "label": "Kłute"
+                                },
+                                "6": {
+                                    "label": "Obuchowe"
+                                },
+                                "7": {
+                                    "label": "Cięte"
+                                }
+                            }
+                        },
+                        "3": {
+                            "label": "Krytyczna Eksplozja"
+                        },
+                        "4": {
+                            "text": "A creature that critically fails its saving throw against one of your mines is additionally dealt persistent damage equal to your Intelligence modifier @Damage[(@actor.system.abilities.int.mod)[bleed]|options:critical-explosion-persistent-damage].",
+                            "title": "Krytyczna Eksplozja"
+                        },
+                        "5": {
+                            "text": "A creature that critically fails its saving throw against one of your mines is additionally dealt persistent damage equal to your Intelligence modifier @Damage[(@actor.system.abilities.int.mod)[persistent, {item|flags.system.rulesSelections.mineDamageType}]|options:critical-explosion-persistent-damage].",
+                            "title": "Krytyczna Eksplozja"
+                        }
+                    }
                 }
             }
         },
+        "Mislead": {
+            "name": "Zmylenie",
+            "tokenName": "Zmylenie"
+        },
         "Mogaru, the Final King": {
             "name": "Mogaru, Ostateczny Król",
+            "tokenName": "Mogaru, Ostateczny Król",
             "publicNotes": "<p>Na krótko wyczarowujesz kaiju, masywnego, szalejącego potwora o wyjątkowej nazwie i legendarnej reputacji. Powstaje on ze swojego zacisznego legowiska, aby unicestwić twoich wrogów. Przywołane kaiju zajmuje przestrzeń Ogromnego stworzenia.</p>",
             "items": {
-                "action->(Arrive)": {
+                "(Arrive)": {
                     "name": "(Przybycie)"
                 },
-                "action->(Depart)": {
+                "(Depart)": {
                     "name": "(Odejście)"
+                }
+            }
+        },
+        "Necrologist's Horde": {
+            "name": "Horda Nekrologa",
+            "tokenName": "Horda Nekrologa",
+            "publicNotes": "<p>This is a very basic implementation meant only to track the general position of the Swarm.</p>",
+            "items": {
+                "Swarm Mind": {
+                    "name": "Umysł Roju"
+                },
+                "Level Based Physical Resistance & Area Weakness": {
+                    "name": "Odporność fizyczna i słabość na efekty obszarowe zależne od poziomu"
+                },
+                "Skeleton or Zombie": {
+                    "name": "Szkielet lub zombie",
+                    "rules": {
+                        "0": {
+                            "label": "Typ",
+                            "suboptions": {
+                                "0": {
+                                    "label": "Zombie"
+                                },
+                                "1": {
+                                    "label": "Szkielet"
+                                },
+                                "2": {
+                                    "label": "Duch (tylko Pieśń Duchów)"
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        },
+        "Perfected Thrall": {
+            "name": "Doskonały Sługa",
+            "tokenName": "Doskonały Sługa",
+            "publicNotes": "<p>Thralls are undead creatures, but they are not minions with the summoned trait. They can’t take actions, but they can be used for various abilities. Unless noted otherwise, a thrall is Small or Medium (chosen by you when you create it) and must be created in an unoccupied space. A thrall can contribute to flanking as though it were able to make melee unarmed Strikes. A thrall has 1 Hit Point, is automatically hit by attacks, and automatically fails all saving throws. A thrall is immune to bleed, death effects, disease, mental, and poison. A thrall is level –1 if an effect needs to refer to its level. Spells or abilities that create thralls have the thrall trait.</p>",
+            "items": {
+                "Thrall - Fails all Saving Throws": {
+                    "name": "Sługa – automatyczne porażki w rzutach obronnych",
+                    "description": "<p>Sługa automatycznie ponosi porażkę we wszystkich rzutach obronnych.</p>"
+                },
+                "Thrall - Automatically Hit": {
+                    "name": "Sługa – automatyczne trafienie",
+                    "description": "<p>Każdy atak automatycznie trafia sługę.</p>"
+                },
+                "Undestroyable": {
+                    "name": "Niezniszczalny",
+                    "description": "<p>Whenever you use an ability that would destroy this thrall, it instead loses @Damage[20] Hit Points</p>"
+                },
+                "Rally The Spirits": {
+                    "name": "Zwołanie Duchów",
+                    "description": "<p>Whenever the perfected thrall critically hits a creature you create up to 4 thralls, each of which must be adjacent to either the perfected thrall or the Strike’s target.</p>"
+                },
+                "Thrall Charge - Perfected": {
+                    "name": "Szarża Sługi – doskonała",
+                    "description": "<p><strong>Effect </strong>When you use @UUID[Compendium.pf2e.spells-srd.Item.NWDTNTpfPEc821pu]{thrall charge} to order this thrall to make a Strike</p><p>That Strike deals an additional @Damage[6d6] damage.</p>"
                 }
             }
         },
         "Planted Banner": {
             "name": "Umieszczony Sztandar",
+            "tokenName": "Umieszczony Sztandar",
             "items": {
-                "action->Plant Banner": {
+                "Plant Banner": {
                     "name": "Osadzenie Sztandaru",
                     "description": "<p>Przyznany przez @UUID[Compendium.pf2e.feats-srd.xEeCaJsQeDtRAVk1]</p><p>Umieść swój sztandar, aby zainspirować sojuszników do utrzymania linii. Umieść sztandar w rogu swojego kwadratu. Każdy sojusznik w promieniu @Template[type:burst|distance:30] od środka sztandaru natychmiast zyskuje 4 tymczasowe Punkty Wytrzymałości oraz dodatkowe 4 tymczasowe Punkty Wytrzymałości na 4. poziomie i co 4 kolejne poziomy. Te tymczasowe Punkty Wytrzymałości utrzymują się przez 1 rundę; za każdym razem, gdy sojusznik rozpoczyna swoją turę w promieniu działania sztandaru, jego tymczasowe Punkty Wytrzymałości są odnawiane na kolejną rundę.</p><p>@UUID[Compendium.pf2e.feat-effects.Item.KsUQjLQO62BY0lk4]</p><p>Podczas gdy sztandar jest wbity, musisz sygnalizować swoje zdolności taktyczne wyłącznie za pomocą sygnałów dźwiękowych. Jeśli sztandar jest przyłączony do broni, nie możesz jej używać, gdy sztandar jest wbity. Gdy sztandar jest wbity, wszelkie efekty, które normalnie występują w promieniu wokół sztandaru, występują zamiast tego w wybuchu o zasięgu 10 stóp większym (więc @Template[type:emanation|distance:30] staje się @Template[type:burst|distance:40]). Broń lub drzewce, do którego przyłączony jest sztandar, zyskuje dodatkową Twardość równą twojemu poziomowi + modyfikator Inteligencji.</p><p>Możesz użyć tej akcji ponownie, gdy znajdziesz się w sąsiedztwie swojego sztandaru, aby go odzyskać. Wróg znajdujący się w sąsiedztwie pola, na którym umieściłeś sztandar, może usunąć sztandar jako akcję interakcji, kończąc ten efekt i uniemożliwiając tobie i twoim sojusznikom uzyskanie jakichkolwiek innych korzyści ze sztandaru, dopóki nie uda ci się go odzyskać.</p>"
                 },
-                "action->Commander's Banner": {
+                "Commander's Banner": {
                     "name": "Sztandar Dowódcy",
                     "description": "<p>Przyznany przez @UUID[Compendium.pf2e.classfeatures.8NtRuNYGiU2iTwgL]</p><p>Dopóki sztandar jest widoczny i znajduje się w twoim posiadaniu, zapewnia on aurę, która daje tobie i wszystkim sojusznikom w @Template[type:emanation|distance:30] premię +1 do rzutów obronnych na Wolę i ST przeciwko efektom strachu. Możesz wstrzymać lub wznowić ten efekt w ramach dowolnej akcji, której zazwyczaj używasz do schowania lub odzyskania sztandaru. Jeśli sztandar zostanie zniszczony lub skradziony, sojusznicy korzystający obecnie z jego premii otrzymują @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}. Efekt ten ma cechy aury, emocji, umysłu i wizualne.</p>"
                 }
             }
         },
+        "Prismatic Sphere": {
+            "name": "Pryzmatyczna Sfera",
+            "tokenName": "Pryzmatyczna Sfera",
+            "items": {
+                "Touch Wall": {
+                    "name": "Dotknięcie Ściany",
+                    "description": "<p>A creature that tries to pass through the wall must attempt a saving throw against each component wall. The effects take place simultaneously, so a creature turned to stone by the blue wall is still treated as a creature for the indigo and violet walls.</p>"
+                },
+                "Effect: Chromatic Wall (Red)": {
+                    "name": "Efekt: Chromatyczna Ściana (Czerwona)",
+                    "description": "<p>The wall destroys ranged weapon ammunition (such as arrows and crossbow bolts) that would pass through, and it deals @Damage[20[fire]] damage to anyone passing through, with a @Check[reflex|against:spell|basic] save. @UUID[Compendium.pf2e.spells-srd.Item.3puDanGfpEt6jK5k]{Cone of Cold} can counteract a <em>red chromatic wall</em>.</p>"
+                },
+                "Effect: Chromatic Wall (Orange)": {
+                    "name": "Efekt: Chromatyczna Ściana (Pomarańczowa)",
+                    "description": "<p>The wall destroys thrown weapons that would pass through, and it deals @Damage[25[acid]] damage to anyone passing through, with a @Check[reflex|against:spell|basic] save. @UUID[Compendium.pf2e.spells-srd.Item.g8QqHpv2CWDwmIm1]{Gust of Wind} can counteract an <em>orange chromatic wall</em>.</p>"
+                },
+                "Effect: Chromatic Wall (Yellow)": {
+                    "name": "Efekt: Chromatyczna Ściana (Żółta)",
+                    "description": "<p>The wall stops acid, cold, electricity, fire, force, sonic, vitality, and void effects from passing through, and it deals @Damage[30[electricity]] damage to anyone passing through, with a @Check[reflex|against:spell|basic] save. @UUID[Compendium.pf2e.spells-srd.Item.r7ihOgKv19eJQnik]{Disintegrate} can counteract a <em>yellow chromatic wall</em>.</p>"
+                },
+                "Effect: Chromatic Wall (Green)": {
+                    "name": "Efekt: Chromatyczna Ściana (Zielona)",
+                    "description": "<p>The wall stops toxins, gases, and breath weapons from passing through. It deals @Damage[10[poison]] damage to anyone passing through and makes them @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1} for 1 minute. A @Check[fortitude|against:spell|basic] save reduces the damage and negates the Enfeebled condition on a success. @UUID[Compendium.pf2e.spells-srd.Item.115Xp9E38CJENhNS]{Magic Passage} can counteract a <em>green chromatic wall</em>.</p>"
+                },
+                "Effect: Chromatic Wall (Blue)": {
+                    "name": "Efekt: Chromatyczna Ściana (Niebieska)",
+                    "description": "<p>The wall stops auditory, petrification, sonic and visual effects from passing through, and creatures passing through are subject to the effects of @UUID[Compendium.pf2e.spells-srd.Item.znv4ECL7ZtuiagtA]{Petrify}. @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Force Barrage} can counteract a <em>blue chromatic wall</em>.</p>"
+                },
+                "Effect: Chromatic Wall (Indigo)": {
+                    "name": "Efekt: Chromatyczna Ściana (Indygo)",
+                    "description": "<p>The wall stops divination and mental effects from passing through, and those passing through are subject to the effects of @UUID[Compendium.pf2e.spells-srd.Item.8kJbiBEjMWG4VUjs]{Warp Mind}. @UUID[Compendium.pf2e.spells-srd.Item.DyiD239dNS7RIxZE]{Holy Light} can counteract an <em>indigo chromatic wall</em>.</p>"
+                },
+                "Effect: Chromatic Wall (Violet)": {
+                    "name": "Efekt: Chromatyczna Ściana (Fioletowa)",
+                    "description": "<p>The wall prevents spells from targeting the other side (area effects still cross as normal). Creatures passing through must succeed at a @Check[will|against:spell] save or they are @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for 1 minute; on a critical failure, the creature is instead sent to another plane, with the effect of @UUID[Compendium.pf2e.spells-srd.Item.5bTt2CvYHPvaR7QQ]{Interplanar Teleport}. @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Dispel Magic} can counteract a <em>violet chromatic wall</em>.</p>"
+                },
+                "Dazzling Light": {
+                    "name": "Oślepiające Światło",
+                    "description": "<p> The wall sheds bright light out to 20 feet on each side (and dim light to the next 20 feet). Creatures other than you that come into the wall's light must attempt a @Check[will|dc:resolve(@actor.system.resources.dc.value)] save; they're @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Dazzled} for 1 round on a success, @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Blinded} for 1 round on a failure, and Blinded for 1 minute on a critical failure. They are then temporarily immune to the blinding effect for 1 hour.</p>"
+                },
+                "Wall Blocking": {
+                    "name": "Blokowanie przez ścianę",
+                    "description": "<p>W zależności od istniejących warstw sfera blokuje następujące efekty.</p>"
+                }
+            }
+        },
+        "Prismatic Wall": {
+            "name": "Pryzmatyczna Ściana",
+            "tokenName": "Pryzmatyczna Ściana",
+            "items": {
+                "Touch Wall": {
+                    "name": "Dotknięcie Ściany",
+                    "description": "<p>A creature that tries to pass through the wall must attempt a saving throw against each component wall. The effects take place simultaneously, so a creature turned to stone by the blue wall is still treated as a creature for the indigo and violet walls.</p>"
+                },
+                "Effect: Chromatic Wall (Red)": {
+                    "name": "Efekt: Chromatyczna Ściana (Czerwona)",
+                    "description": "<p>The wall destroys ranged weapon ammunition (such as arrows and crossbow bolts) that would pass through, and it deals @Damage[20[fire]] damage to anyone passing through, with a @Check[reflex|against:spell|basic] save. @UUID[Compendium.pf2e.spells-srd.Item.3puDanGfpEt6jK5k]{Cone of Cold} can counteract a <em>red chromatic wall</em>.</p>"
+                },
+                "Effect: Chromatic Wall (Orange)": {
+                    "name": "Efekt: Chromatyczna Ściana (Pomarańczowa)",
+                    "description": "<p>The wall destroys thrown weapons that would pass through, and it deals @Damage[25[acid]] damage to anyone passing through, with a @Check[reflex|against:spell|basic] save. @UUID[Compendium.pf2e.spells-srd.Item.g8QqHpv2CWDwmIm1]{Gust of Wind} can counteract an <em>orange chromatic wall</em>.</p>"
+                },
+                "Effect: Chromatic Wall (Yellow)": {
+                    "name": "Efekt: Chromatyczna Ściana (Żółta)",
+                    "description": "<p>The wall stops acid, cold, electricity, fire, force, sonic, vitality, and void effects from passing through, and it deals @Damage[30[electricity]] damage to anyone passing through, with a @Check[reflex|against:spell|basic] save. @UUID[Compendium.pf2e.spells-srd.Item.r7ihOgKv19eJQnik]{Disintegrate} can counteract a <em>yellow chromatic wall</em>.</p>"
+                },
+                "Effect: Chromatic Wall (Green)": {
+                    "name": "Efekt: Chromatyczna Ściana (Zielona)",
+                    "description": "<p>The wall stops toxins, gases, and breath weapons from passing through. It deals @Damage[10[poison]] damage to anyone passing through and makes them @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 1} for 1 minute. A @Check[fortitude|against:spell|basic] save reduces the damage and negates the Enfeebled condition on a success. @UUID[Compendium.pf2e.spells-srd.Item.115Xp9E38CJENhNS]{Magic Passage} can counteract a <em>green chromatic wall</em>.</p>"
+                },
+                "Effect: Chromatic Wall (Blue)": {
+                    "name": "Efekt: Chromatyczna Ściana (Niebieska)",
+                    "description": "<p>The wall stops auditory, petrification, sonic and visual effects from passing through, and creatures passing through are subject to the effects of @UUID[Compendium.pf2e.spells-srd.Item.znv4ECL7ZtuiagtA]{Petrify}. @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{Force Barrage} can counteract a <em>blue chromatic wall</em>.</p>"
+                },
+                "Effect: Chromatic Wall (Indigo)": {
+                    "name": "Efekt: Chromatyczna Ściana (Indygo)",
+                    "description": "<p>The wall stops divination and mental effects from passing through, and those passing through are subject to the effects of @UUID[Compendium.pf2e.spells-srd.Item.8kJbiBEjMWG4VUjs]{Warp Mind}. @UUID[Compendium.pf2e.spells-srd.Item.DyiD239dNS7RIxZE]{Holy Light} can counteract an <em>indigo chromatic wall</em>.</p>"
+                },
+                "Effect: Chromatic Wall (Violet)": {
+                    "name": "Efekt: Chromatyczna Ściana (Fioletowa)",
+                    "description": "<p>The wall prevents spells from targeting the other side (area effects still cross as normal). Creatures passing through must succeed at a @Check[will|against:spell] save or they are @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for 1 minute; on a critical failure, the creature is instead sent to another plane, with the effect of @UUID[Compendium.pf2e.spells-srd.Item.5bTt2CvYHPvaR7QQ]{Interplanar Teleport}. @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Dispel Magic} can counteract a <em>violet chromatic wall</em>.</p>"
+                },
+                "Dazzling Light": {
+                    "name": "Oślepiające Światło",
+                    "description": "<p> The wall sheds bright light out to 20 feet on each side (and dim light to the next 20 feet). Creatures other than you that come into the wall's light must attempt a @Check[will|dc:resolve(@actor.system.resources.dc.value)] save; they're @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Dazzled} for 1 round on a success, @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Blinded} for 1 round on a failure, and Blinded for 1 minute on a critical failure. They are then temporarily immune to the blinding effect for 1 hour.</p>"
+                },
+                "Wall Blocking": {
+                    "name": "Blokowanie przez ścianę",
+                    "description": "<p>W zależności od istniejących warstw ściana blokuje następujące efekty.</p>"
+                }
+            }
+        },
+        "Project Image": {
+            "name": "Projekcja Obrazu",
+            "tokenName": "Projekcja Obrazu"
+        },
+        "Protector Tree": {
+            "name": "Drzewo Obrońca",
+            "tokenName": "Drzewo Obrońca"
+        },
+        "Recurring Nightmare": {
+            "name": "Powracający Koszmar",
+            "tokenName": "Powracający Koszmar",
+            "publicNotes": "<p>Thralls are undead creatures, but they are not minions with the summoned trait. They can’t take actions, but they can be used for various abilities. Unless noted otherwise, a thrall is Small or Medium (chosen by you when you create it) and must be created in an unoccupied space. A thrall can contribute to flanking as though it were able to make melee unarmed Strikes. A thrall has 1 Hit Point, is automatically hit by attacks, and automatically fails all saving throws. A thrall is immune to bleed, death effects, disease, mental, and poison. A thrall is level –1 if an effect needs to refer to its level. Spells or abilities that create thralls have the thrall trait.</p>",
+            "items": {
+                "Thrall - Fails all Saving Throws": {
+                    "name": "Sługa – automatyczne porażki w rzutach obronnych",
+                    "description": "<p>Sługa automatycznie ponosi porażkę we wszystkich rzutach obronnych.</p>"
+                },
+                "Thrall - Automatically Hit": {
+                    "name": "Sługa – automatyczne trafienie",
+                    "description": "<p>Każdy atak automatycznie trafia sługę.</p>"
+                },
+                "Share Space": {
+                    "name": "Współdzielenie Przestrzeni",
+                    "description": "<p>Unlike other thralls, the nightmare can share space with other creatures, and other creatures can move through its space with ease.</p>"
+                },
+                "Fearsome Spacemate": {
+                    "name": "Przerażający Współlokator",
+                    "description": "<p><strong>Trigger </strong>If this thrall is summoned into or ends its movement in a creature's space</p><hr><p><strong>Effect </strong>the creature must succeed at a @Check[will|dc:resolve(@actor.flags.pf2e-summons-assistant.dc)|traits:emotion,fear,mental] throw or become @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1} (or @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2} on a critical failure); this is an emotion, fear, and mental effect.</p>"
+                },
+                "Phantom Movement": {
+                    "name": "Widmowy Ruch",
+                    "description": "<p>The thrall has a fly Speed of 60 feet and remains airborne at the end of your turn even if it didn’t Fly that turn. Any ability you use that would make the thrall Stride allows it to Fly instead.</p>"
+                },
+                "Thrall Charge - Boost": {
+                    "name": "Szarża Sługi – wzmocnienie",
+                    "description": "<p><strong>Effect </strong>When you use @UUID[Compendium.pf2e.spells-srd.Item.NWDTNTpfPEc821pu]{thrall charge} to order this thrall to make a Strike</p><p>That Strike deals an additional @Damage[2d6] damage.</p><hr><p><strong>Heightened (8th)</strong> The additional damage increases to @Damage[3d6].</p>"
+                },
+                "Undying": {
+                    "name": "Nieśmiertelny",
+                    "description": "<p>If the thrall has been destroyed, you can Sustain this spell to resummon the thrall. You can do this only once per round.</p>"
+                }
+            }
+        },
+        "Shadow Self": {
+            "name": "Cienista Jaźń",
+            "tokenName": "Cienista Jaźń",
+            "items": {
+                "Hidden": {
+                    "name": "Ukryty",
+                    "description": "<p>Kiedy jesteś Ukryty przed jakimś stworzeniem, to wie ono, mniej więcej w jakim obszarze się znajdujesz, ale nie może określić, gdzie dokładnie jesteś. Zazwyczaj stajesz się Ukryty używając @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Ukrycia się}. Kiedy @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szuka się} istoty, używając jedynie niedokładnego zmysłu, pozostaje ona Ukryta, a nie @UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{Obserwowana}. Istota przed którą jesteś Ukryty jest dla ciebie @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięta}, i musi wykonać @Check[flat|showDC:all|dc:11] test kiedy jesteś celem jej ataku, czaru, lub innego efektu. Przy obszarowych efektach nie trzeba wykonywać płaskiego testu.</p>\n<p>Istota może spróbować wykonać akcję Szukania aby cię odnaleźć.</p>"
+                }
+            }
+        },
+        "Skeletal Giant": {
+            "name": "Szkielet Gigant",
+            "tokenName": "Szkielet Gigant",
+            "items": {
+                "Earthshaking Entrance (Arrive)": {
+                    "name": "Wejście Wstrząsające Ziemią (Przybycie)",
+                    "description": "<p>The giant lands on the ground with a resounding crash, shaking the earth with its weight. Creatures on the ground in a @Template[type:emanation|distance:20] must attempt a @Check[fortitude|dc:resolve(@actor.system.resources.dc.value)] save.</p><hr><p><strong>Critical Success</strong> The creature is unaffected.</p><p><strong>Success</strong> The creature is knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone}.</p><p><strong>Failure</strong> The creature is knocked prone and @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 1} for 1 round.</p><p><strong>Critical Failure</strong> The creature is knocked prone and @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Clumsy 2} for 1 round.</p>"
+                },
+                "Terrible Blows (Depart)": {
+                    "name": "Straszliwe Ciosy (Odejście)",
+                    "description": "<p>The skeletal giant reaches out with its great hands and attempts to flatten its master's foes. Up to 2 different targets within 30 feet of the giant take @Damage[(@actor.level*2 - 4)d6[bludgeoning]] damage @Check[reflex|dc:resolve(@actor.system.resources.dc.value)|basic].</p><hr><p><strong>Heightened (+1)</strong> The damage increases by 2d6.</p>"
+                }
+            }
+        },
+        "Skeletal Lancer": {
+            "name": "Szkieletowy Lansjer",
+            "tokenName": "Szkieletowy Lansjer",
+            "publicNotes": "<p>Thralls are undead creatures, but they are not minions with the summoned trait. They can’t take actions, but they can be used for various abilities. Unless noted otherwise, a thrall is Small or Medium (chosen by you when you create it) and must be created in an unoccupied space. A thrall can contribute to flanking as though it were able to make melee unarmed Strikes. A thrall has 1 Hit Point, is automatically hit by attacks, and automatically fails all saving throws. A thrall is immune to bleed, death effects, disease, mental, and poison. A thrall is level –1 if an effect needs to refer to its level. Spells or abilities that create thralls have the thrall trait.</p>",
+            "items": {
+                "Thrall - Fails all Saving Throws": {
+                    "name": "Sługa – automatyczne porażki w rzutach obronnych",
+                    "description": "<p>Sługa automatycznie ponosi porażkę we wszystkich rzutach obronnych.</p>"
+                },
+                "Thrall - Automatically Hit": {
+                    "name": "Sługa – automatyczne trafienie",
+                    "description": "<p>Każdy atak automatycznie trafia sługę.</p>"
+                },
+                "Thrall - Moveable": {
+                    "name": "Sługa – możliwość ruchu",
+                    "description": "<p>Thralls can't hold their ground—a creature can move into a thrall's space as though it were unoccupied. The thrall's space is difficult terrain, and the moving creature can automatically push the thrall into an adjacent space that's not in its path.</p>"
+                },
+                "Lancer's Reprise": {
+                    "name": "Powtórka Lansjera",
+                    "description": "<p>When an enemy makes a Strike while within 10 feet of a skeletal lancer, the lancer deals @Damage[5[piercing]] damage to it. The enemy takes this damage only once per Strike, even if it’s in the reach of multiple skeletal lancers.</p>"
+                },
+                "Thrall Charge - Pierce": {
+                    "name": "Szarża Sługi – przebicie",
+                    "description": "<p><strong>Effect </strong>When you use @UUID[Compendium.pf2e.spells-srd.Item.NWDTNTpfPEc821pu]{thrall charge} to order a skeletal lancer to make a Strike</p><p>That Strike deals an additional @Damage[2d6] damage.</p><hr><p><strong>Heightened (8th)</strong> The additional damage increases to @Damage[3d6].</p>"
+                },
+                "We Move As One": {
+                    "name": "Poruszamy się jak Jeden",
+                    "description": "<p>When you command a skeletal lancer to Stride, you can have any number of your skeletal lancers Stride instead of just one.</p>"
+                }
+            }
+        },
+        "Spiritual Guardian": {
+            "name": "Duchowy Strażnik",
+            "tokenName": "Duchowy Strażnik",
+            "items": {
+                "Protect": {
+                    "name": "Ochrona",
+                    "description": "<p>The guardian protects a creature of your choice. Each time the chosen creature would take damage and the guardian is adjacent to it, the guardian takes the first @Damage[10[Protect Damage]] damage instead of the ally. This protection lasts until you command the guardian to attack or to protect a different creature, or the guardian is destroyed.</p>"
+                },
+                "Guardian Interactions": {
+                    "name": "Interakcje ze strażnikiem",
+                    "description": "<p>Creatures can move through the guardian's space but can't end their movement in it. You and your allies can flank with the guardian. The guardian doesn't have any other attributes a creature would normally have, aside from 50 Hit Points that it can't recover by any means and that it can lose only when protecting a creature.</p>"
+                }
+            }
+        },
+        "Swarmkeeper's Swarm": {
+            "name": "Rój Opiekuna Roju",
+            "tokenName": "Rój Opiekuna Roju",
+            "publicNotes": "<p>This is a very basic implementation meant only to track the general position of the Swarm.</p>",
+            "items": {
+                "Swarm Mind": {
+                    "name": "Umysł Roju"
+                },
+                "Level Based Physical Resistance & Area Weakness": {
+                    "name": "Odporność fizyczna i słabość na efekty obszarowe zależne od poziomu"
+                }
+            }
+        },
         "Telekinetic Hand": {
-            "name": "Telekinetyczna Dłoń"
+            "name": "Telekinetyczna Dłoń",
+            "tokenName": "Telekinetyczna Dłoń"
         },
         "Tempest of Shades": {
             "name": "Nawałnica Cieni",
+            "tokenName": "Nawałnica Cieni",
             "publicNotes": "<p>Kanalizujesz moce nieśmiertelności, aby na krótko przywołać amalgamat mściwych zmarłych zabitych zarówno przez twoich wrogów, jak i sojuszników. Ten amalgamat manifestuje się jako wielkie tornado nieistotnych, wyjących twarzy.</p>",
             "items": {
-                "action->Vortex of Death (Arrive)": {
+                "Vortex of Death (Arrive)": {
                     "name": "Wir Śmierci (Przybycie)",
-                    "description": "<p><strong>Przybycie</strong> (negatywne) <em>Wir Śmierci</em> Każda wroga istota w zasięgu @Template[type:emanation|distance:60] musi wykonać test @Check[fortitude|dc:resolve(@actor.system.resources.dc.value)|name:Przybycie Burzy Cieni|traits:void] z następującymi efektami.</p><hr /><p><strong>Krytyczny Sukces</strong> Nie ma to wpływu na stworzenie.</p><p><strong>Sukces</strong> Stworzenie jest @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączone 1}.</p><p><strong>Porażka</strong> Stworzenie jest @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączone 2}.</p><p><strong>Krytyczna Porażka</strong> Stworzenie jest @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączone 3}.</p>"
+                    "description": "<p><strong>Arrive</strong> (negative) <em>Vortex of Death</em> Each enemy creature within a @Template[type:emanation|distance:60] must attempt a @Check[fortitude|dc:resolve(@actor.system.resources.dc.value)|name:Tempest of Shades Arrive|traits:void] with the following effects.</p><hr><p><strong>Critical Success</strong> The creature is unaffected</p><p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 1}.</p><p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 2}.</p><p><strong>Critical Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Drained 3}.</p>"
                 },
-                "action->Howl of Eternity (Depart)": {
+                "Howl of Eternity (Depart)": {
                     "name": "Skowyt Wieczności (Odejście)",
-                    "description": "<p><strong>Odejście</strong> (emocja, strach, mentalny) <em>Skowyt Wieczności</em> Mściwy zmarły wydaje z siebie pełen udręki krzyk. Wszyscy twoi wrogowie w promieniu @Template[type:emanation|distance:100] muszą wykonać test @Check[will|dc:resolve(@actor.system.resources.dc.value)|name:Odejście Burzy Cieni|traits:necromancy,emotion,fear,mental] z następującymi efektami.</p><hr /><p><strong>Krytyczny Sukces</strong> Nie ma to wpływu na stworzenie.</p><p><strong>Sukces</strong> Stworzenie to jest @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszone 1}.</p><p><strong>Porażka</strong> Stworzenie to jest @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszone 3}.</p><p><strong>Krytyczna Porażka</strong> Stworzenie jest przestraszone 3. Jest również @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{Uciekające} przez 1 rundę lub do momentu, aż przestanie być przestraszone, w zależności od tego, co nastąpi wcześniej.</p>"
+                    "description": "<p><strong>Depart</strong> (emotion, fear, mental) <em>Howl of Eternity</em> The vengeful dead lets out an anguished scream. All your enemies within a @Template[type:emanation|distance:100] must attempt @Check[will|dc:resolve(@actor.system.resources.dc.value)|name:Tempest of Shades Depart|traits:necromancy,emotion,fear,mental] saves with the following effects.</p><hr><p><strong>Critical Success</strong> The creature is unaffected.</p><p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1}.</p><p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 3}.</p><p><strong>Critical Failure</strong> The creature is frightened 3. It's also @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{Fleeing} for 1 round or until it's no longer frightened, whichever comes first.</p>"
                 }
             }
         },
         "The Fluxwraith": {
             "name": "Fluksupiór",
+            "tokenName": "Fluksupiór",
             "publicNotes": "<p>Rozbijasz lustro i wyrzucasz jego odłamki w powietrze. Pomiędzy ich tysiącem pękniętych odbić pojawia się fluksupiór - rzecz z rozbitego szkła, złamanego czasu i złamanego życia.</p>",
             "items": {
-                "action->Interrupted Lives (Arrive)": {
+                "Interrupted Lives (Arrive)": {
                     "name": "Przerwane Życia (Przybycie)",
-                    "description": "<p><strong>Przybycie</strong> (transmutacja) <em>Przerwanie Życia</em></p><p>Każdy przeciwnik znajdujący się w odległości @Template[emanation|distance:10] musi wykonać test @Check[will|dc:resolve(@actor.system.resources.dc.value)|name:Przybycie Fluksopióra]. Jeśli stworzenie nie zda rzutu obronnego, zostaje przeniesione w przyszłość, znikając teraz, ale automatycznie pojawiając się ponownie w tym samym miejscu po [[/gmr 1d4 #Rundy]]{1k4 rundom}. Stworzenie może podjąć dodatkową próbę rzutu obronnego pod koniec każdej swojej tury, aby zakończyć czas trwania. Jeśli jego pierwotne miejsce jest zajęte po powrocie, stworzenie pojawia się w najbliższym wolnym miejscu. Ponieważ istota zostaje przeniesiona w przyszłość, nie doświadcza żadnego czasu, który upłynął w międzyczasie. Podobnie, wszelkie efekty działające na istotę nie tracą na czasie trwania i wracają, gdy istota pojawia się ponownie.</p>"
+                    "description": "<p><strong>Przybycie</strong> (transmutacja) <em>Przerwanie Życia</em></p><p>Każdy przeciwnik znajdujący się w odległości @Template[emanation|distance:10] musi wykonać test @Check[will|dc:resolve(@actor.system.resources.dc.value)|name:Fluxwraith Arrive]. Jeśli stworzenie nie zda rzutu obronnego, zostaje przeniesione w przyszłość, znikając teraz, ale automatycznie pojawiając się ponownie w tym samym miejscu po [[/gmr 1d4 #rounds]]{1k4 rundom}. Stworzenie może podjąć dodatkową próbę rzutu obronnego pod koniec każdej swojej tury, aby zakończyć czas trwania. Jeśli jego pierwotne miejsce jest zajęte po powrocie, stworzenie pojawia się w najbliższym wolnym miejscu. Ponieważ istota zostaje przeniesiona w przyszłość, nie doświadcza żadnego czasu, który upłynął w międzyczasie. Podobnie, wszelkie efekty działające na istotę nie tracą na czasie trwania i wracają, gdy istota pojawia się ponownie.</p>"
                 },
-                "action->Dire Foresight (Depart)": {
+                "Dire Foresight (Depart)": {
                     "name": "Mroczna Dalekowzroczność (Odejście)",
-                    "description": "<p><strong>Odejście</strong> (wieszczenie, strach, mentalny, przewidywanie) <em>Mroczna Dalekowzroczność</em></p><p>Każdy wróg znajdujący się w odległości @Template[emanation|distance:60] musi wykonać test @Check[will|dc:resolve(@actor.system.resources.dc.value)|name:Odejście Fluksopióra|traits:fear,mental,prediction]. W przypadku niepowodzenia rzutu obronnego, stworzenie otrzymuje krótką wizję głęboko traumatycznego wydarzenia, które czai się wśród wielu możliwości jego przyszłości. Stworzenie jest @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszone 2} (@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszone 4} w przypadku krytycznej porażki) i @UUID[Compendium.pf2e.conditionitems. Item.xYTAsEpcJE1Ccni3]{Spowolnione 1}, gdy jest przestraszone.</p>"
+                    "description": "<p><strong>Odejście</strong> (wieszczenie, strach, mentalny, przewidywanie) <em>Mroczna Dalekowzroczność</em></p><p>Każdy wróg znajdujący się w odległości @Template[emanation|distance:60] musi wykonać test @Check[will|dc:resolve(@actor.system.resources.dc.value)|name:Fluxwraith Depart|traits:fear,mental,prediction]. W przypadku niepowodzenia rzutu obronnego, stworzenie otrzymuje krótką wizję głęboko traumatycznego wydarzenia, które czai się wśród wielu możliwości jego przyszłości. Stworzenie jest @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszone 2} (@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszone 4} w przypadku krytycznej porażki) i @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolnione 1}, gdy jest przestraszone.</p>"
                 }
             }
         },
         "The Thousand": {
-            "name": "Tysiące"
+            "name": "Tysiące",
+            "tokenName": "Tysiące"
+        },
+        "Thrall": {
+            "name": "Sługa",
+            "tokenName": "Sługa",
+            "publicNotes": "<p>Thralls are undead creatures, but they are not minions with the summoned trait. They can’t take actions, but they can be used for various abilities. Unless noted otherwise, a thrall is Small or Medium (chosen by you when you create it) and must be created in an unoccupied space. A thrall can contribute to flanking as though it were able to make melee unarmed Strikes. A thrall has 1 Hit Point, is automatically hit by attacks, and automatically fails all saving throws. A thrall is immune to bleed, death effects, disease, mental, and poison. A thrall is level –1 if an effect needs to refer to its level. Spells or abilities that create thralls have the thrall trait.</p>",
+            "items": {
+                "Thrall - Fails all Saving Throws": {
+                    "name": "Sługa – automatyczne porażki w rzutach obronnych",
+                    "description": "<p>Sługa automatycznie ponosi porażkę we wszystkich rzutach obronnych.</p>"
+                },
+                "Thrall - Automatically Hit": {
+                    "name": "Sługa – automatyczne trafienie",
+                    "description": "<p>Każdy atak automatycznie trafia sługę.</p>"
+                },
+                "Thrall - Moveable": {
+                    "name": "Sługa – możliwość ruchu",
+                    "description": "<p>Thralls can't hold their ground—a creature can move into a thrall's space as though it were unoccupied. The thrall's space is difficult terrain, and the moving creature can automatically push the thrall into an adjacent space that's not in its path.</p>"
+                }
+            }
+        },
+        "Torch": {
+            "name": "Pochodnia",
+            "tokenName": "Pochodnia",
+            "items": {
+                "Hardness 5": {
+                    "name": "Twardość 5"
+                },
+                "Light": {
+                    "name": "Światło",
+                    "description": "<p>A torch sheds bright light in a 20-foot radius (and dim light to the next 20 feet) for 1 hour.</p>"
+                }
+            }
+        },
+        "Underling": {
+            "name": "Podwładny",
+            "tokenName": "Podwładny",
+            "items": {
+                "Fails all Saving Throws": {
+                    "name": "Automatyczne porażki we wszystkich rzutach obronnych",
+                    "description": "<p>Podwładny automatycznie ponosi porażkę we wszystkich rzutach obronnych.</p>"
+                },
+                "Weak Blocker": {
+                    "name": "Słaba blokada",
+                    "description": "<p>The underlings don’t block movement, but they are difficult terrain for creatures other than their summoner.</p>"
+                }
+            }
         },
         "Vorgozen, the Shapeless Feeder": {
             "name": "Vorgozen, Bezkształtny Karmiciel",
+            "tokenName": "Vorgozen, Bezkształtny Karmiciel",
             "publicNotes": "<p>Na krótko wyczarowujesz kaiju, masywnego, szalejącego potwora o wyjątkowej nazwie i legendarnej reputacji. Powstaje on ze swojego zacisznego legowiska, aby unicestwić twoich wrogów. Przywołane kaiju zajmuje przestrzeń Ogromnego stworzenia.</p>",
             "items": {
-                "action->(Arrive)": {
+                "(Arrive)": {
                     "name": "(Przybycie)"
                 },
-                "action->(Depart)": {
+                "(Depart)": {
                     "name": "(Odejście)"
+                }
+            }
+        },
+        "Wall of Fire": {
+            "name": "Ściana Ognia",
+            "tokenName": "Ściana Ognia",
+            "items": {
+                "Wall of Fire Damage": {
+                    "name": "Obrażenia od Ściany Ognia",
+                    "description": "<p>Any creature that crosses the wall or is occupying the wall's area at the start of its turn takes @Damage[(@actor.level)d6[fire]] damage.<br></p>"
+                }
+            }
+        },
+        "Wall of Flesh": {
+            "name": "Ściana Mięsa",
+            "tokenName": "Ściana Mięsa",
+            "items": {
+                "Wall Type": {
+                    "name": "Typ ściany",
+                    "description": "<ul><li><p><strong>Mouths</strong> The wall has countless toothy mouths along its surface. The mouths Strike any creature that ends its turn within 5 feet of the wall, using your spell attack modifier for these Strikes and dealing @Damage[(1+(ceil((@item.level - 4) / 2)))d6[piercing]] damage. The mouths are capable of consuming potions; since the wall is alive, it can recover Hit Points from a @UUID[Compendium.pf2e.equipment-srd.Item.2RuepCemJhrpKKao]{Healing Potion}, but it can't benefit from any effect that would give it the ability to move. Otherwise, the GM determines which potions can affect the wall.</p></li><li><p><strong>Eyes</strong> The wall sprouts hundreds of unblinking eyes. You can see through these eyes, gaining a +2 circumstance bonus to visual Perception checks within the wall's line of sight. You can also use the eyes for determining line of sight for ranged attacks and spells, but you don't have line of effect through the wall.</p></li><li><p><strong>Arms</strong> The wall is a mass of grasping arms. Any creature that ends its turn within 5 feet of the wall must attempt a Reflex save.</p><ul><li><p><strong>Success</strong> The creature is unaffected.</p></li><li><p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Grabbed} by the wall for 1 round or until it Escapes against your spell DC, whichever comes first.</p></li><li><p><strong>Critical Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Restrained} by the wall for 1 round or until it Escapes against your spell DC, whichever comes first.</p></li></ul></li></ul>"
+                },
+                "Defenses": {
+                    "name": "Obrona",
+                    "description": "<p>Ściany nie można Naprawić, ale można ją leczyć energią witalną oraz zaklęciami i zdolnościami leczącymi.</p>"
+                }
+            }
+        },
+        "Wall of Force": {
+            "name": "Ściana Mocy",
+            "tokenName": "Ściana Mocy",
+            "items": {
+                "Defenses": {
+                    "name": "Obrona",
+                    "description": "<p>Teleportation effects can pass through the barrier, as can visual effects (since the wall is invisible). Wall of force is immune to counteracting effects of its level or lower, but the wall is automatically destroyed by a @UUID[Compendium.pf2e.spells-srd.r7ihOgKv19eJQnik]{Disintegrate} spell of any rank.</p>"
+                },
+                "Invisible": {
+                    "name": "Niewidzialny",
+                    "description": "<p>Nie można cię zobaczyć. Jesteś @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryty} dla każdego. Istota może @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szukać} aby cię wykryć; jeśli powiedzie się jej test Percepcji przeciwko twojemu ST Ukrycia, stajesz się @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty} dla tej istoty dopóki nie użyjesz @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Skradania się} aby znów stać się Niewykrytym. Jeśli staniesz się Niewidzialny, kiedy ktoś już cię widzi, zaczynasz od bycia Ukrytym dla niego (zamiast bycia Niewykrytym) dopóki nie uda ci się Skradanie. Nie możesz stać się @UUID[Compendium.pf2e.conditionitems.Item.1wQY3JYyhMYeeV2G]{Obserwowany} będąc Niewidzialnym, za wyjątkiem specjalnych umiejętności lub magii.</p>"
+                }
+            }
+        },
+        "Wall of Ice": {
+            "name": "Ściana Lodu",
+            "tokenName": "Ściana Lodu",
+            "items": {
+                "Hardness 10": {
+                    "name": "Twardość 10"
+                },
+                "Destroying A Section": {
+                    "name": "Zniszczenie sekcji",
+                    "description": "<p>Each 10-foot-by-10-foot section of the wall has AC 10, Hardness 10, and 40 Hit Points, and it's immune to critical hits, cold damage, and precision damage. A section also has weakness 15 to fire;</p><ul><li><p><strong>Melting. </strong>A section of the wall destroyed by fire melts, evaporating into water and steam.</p></li><li><p><strong>Breaking.</strong> A section destroyed by means other than fire leaves behind a chilling mass of ice that is difficult terrain and deals @Damage[floor( (@actor.level - 1) / 2 )d6[cold]] damage to any creature passing through it.</p></li></ul>"
+                }
+            }
+        },
+        "Wall of Shadow": {
+            "name": "Ściana Cieni",
+            "tokenName": "Ściana Cieni"
+        },
+        "Wall of Stone": {
+            "name": "Ściana Kamieni",
+            "tokenName": "Ściana Kamieni",
+            "items": {
+                "Hardness 14": {
+                    "name": "Twardość 14"
+                },
+                "Note: Implement Oddities": {
+                    "name": "Uwaga: osobliwości implementów",
+                    "description": "<p>This wall has the stats of 10ft x 10ft section despite only being 5ft x 10ft, so treat it being destroyed as one other next to it being destroyed</p>"
+                }
+            }
+        },
+        "Wall of Thorns": {
+            "name": "Ściana Cierni",
+            "tokenName": "Ściana Cierni",
+            "items": {
+                "Hardness 10": {
+                    "name": "Twardość 10"
+                },
+                "Destroying A Section": {
+                    "name": "Zniszczenie sekcji",
+                    "description": "<p>Each 10-foot-by-10-foot section of the wall has AC 10, Hardness 10, and 20 Hit Points, and it's immune to critical hits and precision damage. Everything on each side of the wall has cover from creatures on the opposite side.</p>"
+                },
+                "Thorns": {
+                    "name": "Ciernie",
+                    "description": "<p>For every move action a creature uses to enter at least one of the wall's spaces, that creature takes @Damage[(@actor.level)d4[piercing]] damage.</p>"
                 }
             }
         },
         "Wooden Double": {
             "name": "Drewniany Duplikat",
+            "tokenName": "Drewniany Duplikat",
             "items": {
-                "action->5 Hardness": {
-                    "name": "5 Twardość"
+                "Hardness 5": {
+                    "name": "Twardość 5"
                 }
             }
         },
         "Yarthoon, the Moon Grub": {
             "name": "Yarthoon, Księżycowa Larwa",
+            "tokenName": "Yarthoon, Księżycowa Larwa",
             "publicNotes": "<p>Na krótko wyczarowujesz kaiju, masywnego, szalejącego potwora o wyjątkowej nazwie i legendarnej reputacji. Powstaje on ze swojego zacisznego legowiska, aby unicestwić twoich wrogów. Przywołane kaiju zajmuje przestrzeń Ogromnego stworzenia.</p>",
             "items": {
-                "action->(Arrive)": {
+                "(Arrive)": {
                     "name": "(Przybycie)"
                 },
-                "action->(Depart)": {
+                "(Depart)": {
                     "name": "(Odejście)"
                 }
             }
-        }
-    },
-    "mapping": {
-        "publicNotes": "system.details.publicNotes",
-        "privateNotes": "system.details.privateNotes",
-        "acDetails": "system.attributes.ac.details",
-        "blurb": "system.details.blurb",
-        "hpDetails": "system.attributes.hp.details",
-        "allSavesBonus": "system.attributes.allSaves.value",
-        "speedsDetails": "system.attributes.speed.details",
-        "sensesDetails": "system.perception.details",
-        "languagesDetails": "system.details.languages.details",
-        "items": {
-            "converter": "translateActorItems",
-            "path": "items"
         }
     }
 }

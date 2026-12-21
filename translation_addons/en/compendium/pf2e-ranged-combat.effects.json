@@ -1,9 +1,17 @@
 {
-    "label": "Effects",
+    "label": "Ranged Combat Effects",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        }
+    },
     "folders": {
-        "Hunt Prey": "Hunt Prey",
         "Ammunition": "Ammunition",
-        "Feats": "Feats"
+        "Feats": "Feats",
+        "Hunt Prey": "Hunt Prey"
     },
     "entries": {
         "Alchemical Shot": {
@@ -67,7 +75,8 @@
                     }
                 },
                 "5": {
-                    "text": "<p class='compact-text'>You take [[/r 1d6[{item|flags.pf2e.rulesSelections.damageType}]]]{1d6 {item|flags.pf2e.rulesSelections.damageType} damage} and your weapon misfires.</p>"
+                    "text": "<p class='compact-text'>You take [[/r 1d6[{item|flags.pf2e.rulesSelections.damageType}]]]{1d6 {item|flags.pf2e.rulesSelections.damageType} damage} and your weapon misfires.</p>",
+                    "title": "Alchemical Shot (Failure)"
                 }
             }
         },
@@ -105,7 +114,8 @@
                     "label": "Risky Reload"
                 },
                 "2": {
-                    "text": "If your Strike fails, the firearm misfires and becomes @UUID[Compendium.pf2e-ranged-combat.effects.Item.gWyiBrwEyHTvua6t]."
+                    "text": "If your Strike fails, the firearm misfires and becomes @UUID[Compendium.pf2e-ranged-combat.effects.Item.gWyiBrwEyHTvua6t].",
+                    "title": "Risky Reload"
                 }
             }
         },
@@ -159,19 +169,14 @@
             "description": "<p>Your next ranged Strike against the same enemy with a one-handed firearm or one-handed crossbow doesn't trigger reactions that would trigger on a ranged attack but not a melee attack, such as @UUID[Compendium.pf2e.actionspf2e.KAVf7AmRnbCAHrkT]{Reactive Strike}.</p>",
             "rules": {
                 "1": {
-                    "text": "This Strike does not trigger reactions that would trigger on a ranged attack but not a melee attack."
+                    "text": "This Strike does not trigger reactions that would trigger on a ranged attack but not a melee attack.",
+                    "title": "Sword and Pistol"
                 }
             }
         },
         "Sword and Pistol (Ranged)": {
             "name": "Sword and Pistol (Ranged)",
             "description": "<p>The enemy is @UUID[Compendium.pf2e.conditionitems.AJh5ex99aV6VTggg]{Off-Guard} against your next melee attack with a one-handed melee weapon.</p>"
-        }
-    },
-    "mapping": {
-        "rules": {
-            "converter": "translateRules",
-            "path": "system.rules"
         }
     }
 }

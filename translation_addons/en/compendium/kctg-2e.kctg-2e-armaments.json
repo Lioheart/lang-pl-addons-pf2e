@@ -1,14 +1,76 @@
 {
-    "label": "Kctg-2E-Armaments",
+    "label": "Armaments",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value"
+    },
     "folders": {
+        "Apparel": "Apparel",
+        "Corsair's Arsenal": "Corsair's Arsenal",
         "Far North": "Far North",
         "Green Druid Grove": "Green Druid Grove",
-        "Apparel": "Apparel"
+        "Infantry Kit": "Infantry Kit"
     },
     "entries": {
+        "Arming Sword": {
+            "name": "Arming Sword",
+            "description": "<p>Straight, double edge blade made out of steel with a simple crossguard and a leather-wrapped grip over a wooden base. It is the standard sidearm issued to line infantry, cheap enough to produce in batches yet good enough that a soldier can learn it in a season.</p><section class=\"secret\" id=\"secret-BmXEzsUrrVX1reJN\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Arrow Quiver": {
+            "name": "Arrow Quiver",
+            "description": "<p>Stiffened leather cylinder with a shoulder strap, with a wide mouth so arrows can be drawn without fumbling. Fletchers stuff the base with wool or straw to keep the points from working through the bottom on a long march and to keep the arrows not clumping.</p><section class=\"secret\" id=\"secret-dYqEAR4YgrQoJlkT\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Backsword": {
+            "name": "Backsword",
+            "description": "<p>Straight, single-edged blade with a thick spine and a curved crossguard, forged heavier than a rapier and simpler than a two-edged sword. Marines and boarding crews use it for close fighting on crowded decks as mobility always takes priority.</p><section class=\"secret\" id=\"secret-U6bluCkLFrnAohED\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Barred Helm": {
+            "name": "Barred Helm",
+            "description": "<p>An enclosed steel helm with a barred face, limiting the vision but providing the certainty that nothing will find its way to the eyes. It is hot, heavy and deafening, as the connected pieces move constantly, and every man who wears one complains about it until the first arrow ricoches off its edges.</p><section class=\"secret\" id=\"secret-HhSySim01DWt0hpG\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Belt Serrated Knife": {
+            "name": "Belt Serrated Knife",
+            "description": "<p>Small serrated blade connected through a wooden handle, sold in market stalls by the crate. It cuts bread and rope far more often than flesh, being a standard issue provided knife, and losing one is a misfortune so much that most soldiers carry a spare in a boot or belt.</p><section class=\"secret\" id=\"secret-jeDHuzQ37PB62Rpk\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Blunderbuss": {
+            "name": "Blunderbuss",
+            "description": "<p>Large trumpet shaped musket barrel that when fired is dealing damage within a short broad area, and corsairs often carry one to deal with swarms of vermin. It is easy to load on a moving deck, but of little use past a few paces.</p><section class=\"secret\" id=\"secret-6b3FZe5JekjFIrQn\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Boarding Pike": {
+            "name": "Boarding Pike",
+            "description": "<p>Long ash shaft tipped with a narrow iron blade, usually kept in racks along the deck within reach of the whole crew. It is used to keep boarders away from the rail, or throwing it short distances, and as it is cheap to make, broken ones are simply replaced.</p><section class=\"secret\" id=\"secret-I58szZ1JYNDsMNs6\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Boarding Poleaxe": {
+            "name": "Boarding Poleaxe",
+            "description": "<p>Heavy axe head with a long spike on top, mounted on a pole long enough to reach over the rail of another ship. It is used to cut lines and pull enemies off their feet, and as it needs two hands, it is usually carried by the strongest sailors aboard.</p><section class=\"secret\" id=\"secret-hadAIEiRjyUf8m0M\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Bolt Case": {
+            "name": "Bolt Case",
+            "description": "<p>Short leather tube capped at both ends, holding crossbow bolts upright so the fletching, or the bolt's ends, are not crushed or damaged. Bolts while stubby and are not heavy enough that a case slung at the hip carries more bolts than a quiver.</p><section class=\"secret\" id=\"secret-ch0cIX4eoQypnyhe\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Buccaneer Musket": {
+            "name": "Buccaneer Musket",
+            "description": "<p>Long flintlock musket with a heavy stock, more accurate than most other muskets due to the length of its barrel. Corsair sharpshooters use it from the rigging to pick off officers and helmsmen, though it is far too long to use once the fight gets close.</p><section class=\"secret\" id=\"secret-sKUGiM2BD9SpwLEP\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
         "Bycocket Hat": {
             "name": "Bycocket Hat",
             "description": "<p>Stiff leather shaped wet over a form and left to cure, giving a wide brim that is turned up in the back and pointed in the front like a bird's beak. The hat is worn by nobles and royalty, but also can be see worn by the merchant class.</p>"
+        },
+        "Campaign Cloak": {
+            "name": "Campaign Cloak",
+            "description": "<p>Coarse heavy wool, made in such a way so the fibres close against rain or heavy snow, cut square and pinned at the shoulder. During the day it is a cloak, while by night a blanket, and in a downpour it is stretched over stakes as a roof. Has a tendency to wear out faster than anything else in the army men's kit.</p><section class=\"secret\" id=\"secret-22IdHHqRRWL9v1KI\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Cargo Hook": {
+            "name": "Cargo Hook",
+            "description": "<p>Heavy curved iron hook with a grip wrapped in rope, used by dockworkers to drag sacks, bales, and crates out of the hold. It is always at hand around the docks, which is why it shows up in so many harbor tavern fights.</p><section class=\"secret\" id=\"secret-6iV8wiaUEvv12U8F\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Carronade": {
+            "name": "Carronade",
+            "description": "<p>Short iron cannon with a wide mouth, mounted on a wooden carriage, much lighter than a long gun. Merchant ships and corsairs carry it for the heavy damage it deals at close range, but its poor range forces any ship to get close first.</p><section class=\"secret\" id=\"secret-ZIFb7v3hsljcaE13\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Coat of Plates": {
+            "name": "Coat of Plates",
+            "description": "<p>Broad steel plates connected in rows on a padded fabric coat, usually made out of steel, but situations exist where the blacksmiths cheap out and make it out of copper. It sits between mail and a solid cuirass in both cost and protection, which tends to be the piece of armor a soldier is offered once he has survived his first season of training.</p><section class=\"secret\" id=\"secret-1SZCPkaZdWOqMdfg\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
         },
         "Common Robes": {
             "name": "Common Robes",
@@ -26,6 +88,10 @@
             "name": "Common Shoes",
             "description": "<p>Basic footwear made from a single piece of hide or cheap leather, stitched together with sinew or hemp. Shoemakers produce them quickly and in large batches, as they are easy to do in bulk. Experienced cobblers can tell how far a traveler has walked by the state of the soles alone.</p>"
         },
+        "Conical Helm": {
+            "name": "Conical Helm",
+            "description": "<p>Made with the idea in mind that a point at the top of the helm will protect the owner, so a downward stroke slides off rather than connecting, this is the simplest helm an blacksmith can make that works. Its shape has changed so little over the eras, even a helm pulled from an old barrow is quite often still useable.</p><section class=\"secret\" id=\"secret-m4a9snpPTkl6Hgth\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
         "Corset": {
             "name": "Corset",
             "description": "<p>Structured piece of clothing made from layered linen reinforced with thin strips of wood or iron, or in wealthier households, steel, laced tightly to shape the torso. While most commonly associated with noble attire, many working women also wear cheaper versions for back support during long hours of work.</p>"
@@ -34,13 +100,29 @@
             "name": "Crakows",
             "description": "<p>Long, pointed shoes made from soft leather, with tips extending well beyond the toes, sometimes requiring stuffing or wire attached to the knee to prevent dragging. Fully impractical for physical work or travel, which is precisely the point, as wearing them tells that one has no need for either.</p>"
         },
+        "Cutlass": {
+            "name": "Cutlass",
+            "description": "<p>Short, broad sword with a slightly curved blade and a brass guard that protects the hand. It is the standard sidearm of corsairs and sailors alike, short enough to swing below decks, and also good for cutting rope, sails and canvas.</p><section class=\"secret\" id=\"secret-O29xjudTRPLgp5jY\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
         "Decorative Corset": {
             "name": "Decorative Corset",
             "description": "<p>Made from materials such as silk or dyed linen, with added embroidery, lacework, or metal accents, while skilled tailors spending weeks, if not more, on a single piece. Nobles and wealthy merchants commission them for formal occasions, where comfort is secondary to appearance, and most wearers tolerate the restriction at the price of presentation.</p>"
         },
+        "Dragon Pistol": {
+            "name": "Dragon Pistol",
+            "description": "<p>Short pistol with a flared brass muzzle, basically a blunderbuss small enough to fire with one hand. It is loaded with small shot that deals damage in a short cone, and the burst of flame from its mouth is what gives it its name.</p><section class=\"secret\" id=\"secret-lNxZpDp4hlP936I6\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Dueling Pistol": {
+            "name": "Dueling Pistol",
+            "description": "<p>Slender pistol with a long barrel and a balanced grip, usually sold in matched pairs inside a detailed and embossed wooden case. Captains and officers use them to settle matters of honor, and they are rarely carried into an actual fight.</p><section class=\"secret\" id=\"secret-HatGHiGLUV5073S2\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
         "Evening Gloves": {
             "name": "Evening Gloves",
             "description": "<p>Long gloves made from thin leather or silk, dyed in visible colors, such as reds or greens, extending past the wrist and reaching the elbow. Owning a pair in good condition is a statement of wealth, as bare hands are frowned upon at formal gatherings by certain social circles.</p>"
+        },
+        "Falconet": {
+            "name": "Falconet",
+            "description": "<p>Light bronze cannon on a small wheeled carriage, firing balls about the size of an apple. Being one of the most common cannons, merchant ships, river boats, and trading posts use them where a larger cannon would be too heavy, as two sailors can move one with ease.</p><section class=\"secret\" id=\"secret-2qIxEfy5EJS0bTQC\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
         },
         "Far North Bear Claws": {
             "name": "Far North Bear Claws",
@@ -114,13 +196,25 @@
             "name": "Fez",
             "description": "<p>Flat topped hat made from stiffened felt, usually in a red, finished with a silk tassel at the base. It has become something of a recognizable symbol of trade culture in the realms, and in many port cities, spotting one in a crowd usually means a merchant is nearby looking to do business, under the hand or otherwise.</p>"
         },
+        "Flanged Mace": {
+            "name": "Flanged Mace",
+            "description": "<p>Raised steel are raised from its head, concentrating a blow into a narrow line so it caves in plate rather than sliding off it. Because it needs no edge and no sharpening, it stays serviceable through a long campaign where a sword would be ground down to nothing.</p><section class=\"secret\" id=\"secret-3cZzksv3RYCA8qOz\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
         "Forest Sickle": {
             "name": "Forest Sickle",
             "description": "<p>Primarily made out of bone or flint and either cattails, tree vines or thatch for the handle. It is usually used by the forest inhabitants, that helps them primarily with harvesting any sustenance from the forest, or for clearing paths for safe traveling for all.</p><section class=\"secret\" id=\"secret-s9kxVPJGn10GoDBJ\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
         },
+        "Gambeson": {
+            "name": "Gambeson",
+            "description": "<p>Layers of linen sewn together and stitched into narrow channels, worn alone by the not so well off soldiers. It smothers the blunt shock that chain rings alone cannot stop, and its greatest enemy is not necessarely a blade but the sweat that rots the stitching from within.</p><section class=\"secret\" id=\"secret-movZK5jlfXkNwAAp\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
         "Ghoonghat": {
             "name": "Ghoonghat",
             "description": "<p>Veil made from a long section of fabric that goes over the head and across the face, with material varying from simple cotton among commoners to richly embroidered silk among the wealthy. It is traditionally worn as a sign of modesty or respect in certain cultures across the realms, particularly in the presence of elders or during ceremonies.</p>"
+        },
+        "Gilded Flintlock": {
+            "name": "Gilded Flintlock",
+            "description": "<p>Ornate flintlock pistol with a gilded lock and engraved brass fittings, made by master gunsmiths for wealthy clients. Captains and pirate leaders wear them as a sign of rank more than as a weapon, and they are a prized trophy when a ship is taken.</p><section class=\"secret\" id=\"secret-CmM0JAwacqXapqeM\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
         },
         "Golden Moon Dagger": {
             "name": "Golden Moon Dagger",
@@ -129,6 +223,10 @@
         "Golden Moon Sickle": {
             "name": "Golden Moon Sickle",
             "description": "<p>Made primarily from gathered metals, usually electrum, it does shine in a very specific way that matches the rays of the moonglow between the trees. Being made of a better strength than the regular flint, it tends to last for many generation, and is more seen as a status symbol of sorts as it can be passed from father to son, and this has been done for many moon cycles.</p><section class=\"secret\" id=\"secret-s9kxVPJGn10GoDBJ\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Grappling Hook": {
+            "name": "Grappling Hook",
+            "description": "<p>Iron hook with three or four curved prongs and a ring for a rope, thrown across the gap between ships or up a wall. Corsairs throw them by the dozen to pull two ships together before boarding, while the defenders try to cut the lines.</p><section class=\"secret\" id=\"secret-sJq7GJ265vMCME5T\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
         },
         "Green Druid Armor": {
             "name": "Green Druid Armor",
@@ -178,6 +276,22 @@
             "name": "Green Druid Vambraces",
             "description": "<p>Forearm guards made from leather and thin wood plates, or hardened tannin leather. The gear is aimed to protect protect against scratches and minor blows while allowing full arm movement. If the vambrances are gemmed usually tends to provide a signal of status, or leadership.</p><section class=\"secret\" id=\"secret-yPjap40jvmkhvuQj\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
         },
+        "Grenado": {
+            "name": "Grenado",
+            "description": "<p>Hollow iron ball filled with black powder and sealed with a short fuse, lit and thrown by hand. Corsairs and marines throw them onto enemy decks and down hatches right before boarding, to scatter the defenders.</p><section class=\"secret\" id=\"secret-skhitNsIknLkn8K6\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Halberd": {
+            "name": "Halberd",
+            "description": "<p>An axe, a blade, a thrusting spike and a rear hook mounted on a long shaft, all bundled into one, capped with steel that run down the wood to stop a blade from shearing it. Town watches use it most, as a single weapon lets one soldier cut, stab, or drag a rider from his saddle.</p><section class=\"secret\" id=\"secret-7ZERARdc2f1vMTNt\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Hand Mortar": {
+            "name": "Hand Mortar",
+            "description": "<p>Short firearm with a wide cup at the muzzle, built to launch a lit grenado farther than anyone could throw it. It is fired from the shoulder or braced against the rail, and the recoil is strong enough to hurt whoever fires it.</p><section class=\"secret\" id=\"secret-pPM1HFqc33LtwHNY\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Hook Hand": {
+            "name": "Hook Hand",
+            "description": "<p>Curved iron hook fixed to a padded leather cuff, strapped onto the stump of a lost hand. Sailors who lose a hand in battle or to the rigging usually have one made by the ship's smith, and many learn to fight with it quite well.</p><section class=\"secret\" id=\"secret-bUv9QAHR4FU9HJDr\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
         "Hoop Skirt": {
             "name": "Hoop Skirt",
             "description": "<p>An wide, bell shaped skirt held in its exaggerated form by a framework of rings made from thin steel wire sewn into the fabric. Exclusively a piece of clothing for the wealthy, as the amount of material required to cover the frame alone makes it expensive to produce.</p>"
@@ -185,6 +299,14 @@
         "Hunter's Claws": {
             "name": "Hunter's Claws",
             "description": "<p>Pair of curved sharpened blades worn over the fingers, mimicking the talons of beasts, usually in sets of three or for. Used by hunters for close combat or climbing difficult terrains or trees, however, the appearance of the silhouette of the users can be really intimidating.</p><section class=\"secret\" id=\"secret-s9kxVPJGn10GoDBJ\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Infantry Spear": {
+            "name": "Infantry Spear",
+            "description": "<p>Sharpened leaf-shaped head socketed onto an ash or any strong wood shaft. It is the cheapest weapon a levy can be handed and still be the deadliest in a formation without any extensive training, which is why most armies use spears as their primary weapons opposed to everything else.</p><section class=\"secret\" id=\"secret-OU7GuROwagwRaiex\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Kettle Helm": {
+            "name": "Kettle Helm",
+            "description": "<p>Shallow steel bowl shaped helm with a wide brim, raised from one piece of steel and hung on a leather liner. The brim turns aside blows and arrows falling from above, main reason why sappers, crossbowmen and anyone who works on or beneath a wall tend to use it it over anything else.</p><section class=\"secret\" id=\"secret-tPkg1IpoACQkBNgE\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
         },
         "Lapel Trim Hat": {
             "name": "Lapel Trim Hat",
@@ -194,9 +316,41 @@
             "name": "Leather Boots",
             "description": "<p>Sturdy footwear made from thick cowhide, treated with animal fat or beeswax to resist water. Soldiers, couriers, and seasoned travelers consider a good pair an investment worth more than weapons, as blistered feet on the road can be as dangerous as any bandit.</p>"
         },
+        "Leather Gloves": {
+            "name": "Leather Gloves",
+            "description": "<p>Supple hide cut and stitched by hand, with a reinforced palm to avoid a hilt filling the palm with blisters. A pair that fits well is guarded jealously, but also can fetch a pretty coin if sold, adding to the soldier's pouch.</p><section class=\"secret\" id=\"secret-8zdrGwjI8447O8zY\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Leather Jerkin": {
+            "name": "Leather Jerkin",
+            "description": "<p>Thick hide, shaped over a form and left to harden, then fitted with buckled straps. It stops a glancing cut but little else, it costs a fraction of mail and can be made by any competent leatherworker in any small village town.</p><section class=\"secret\" id=\"secret-ZQZ5sCxkafIOXSnE\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Leather Pauldrons": {
+            "name": "Leather Pauldrons",
+            "description": "<p>Small single shaped piece of hardened hide strapped over the shoulder, connected with the armor at the edges and lined with felt. It is what a militia man wears when steel is beyond his budget, or what small village can supply, it does protect some of the blows off the collarbone.</p><section class=\"secret\" id=\"secret-YhEFlHDaVuMe5NHN\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Leather Trousers": {
+            "name": "Leather Trousers",
+            "description": "<p>Heavy hide trousers reinforced with steel strings, stiff when new and only comfortable after months of wear. They shrug off the spiky brambles, and protect against the wear of a horse saddle, reason why scouts and riders prefer them to cloth.</p><section class=\"secret\" id=\"secret-pLKdKqJEVdnHU4H6\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Leather Vambraces": {
+            "name": "Leather Vambraces",
+            "description": "<p>Piece of hide wrapped around the forearm and laced on the inside. Archers use them primarely above all others types, firstly that they are really light, but also, as an unguarded forearm is cut raw by the bowstring within a dozen shots, or at an unfortunate string snap.</p><section class=\"secret\" id=\"secret-oluWmekkQfb0XSkF\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
         "Legacy of the Moon Belt": {
             "name": "Legacy of the Moon Belt",
             "description": "<p>Flowing cape made from treated moss fibers and light pelts, dyed in deep greens and browns, after a lengthy tannin process. It aids in camouflage and is sometimes enchanted by the more arcane inclined forest folk or treated to repel water and morning dew, to keep the user dry.</p><section class=\"secret\" id=\"secret-ILFhVhYlCexF5mgs\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Linen Undershirt": {
+            "name": "Linen Undershirt",
+            "description": "<p>Loose undyed linen cut loosely through the shoulders, worn beneath everything else. It is the layer that keeps mail from damaging the skin, and soldiers judge each other's fortunes by how many spares they carry or by their quality.</p><section class=\"secret\" id=\"secret-vjJmLFfs4y8axS3I\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Mail Hauberk": {
+            "name": "Mail Hauberk",
+            "description": "<p>Thousands of riveted iron rings interlocked, hanging to the thigh with a split for walking. A blacksmith spends months, if not years, on a single garment, the main reason why hauberks are inherited, looted or repaired for generations that come rather than made anew.</p><section class=\"secret\" id=\"secret-tEPPA576uxUdGbiR\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Marching Boots": {
+            "name": "Marching Boots",
+            "description": "<p>Heavy leather strapped across the top of the foot and stitched onto a thick sole, built for distance than appearance. Merchants know that a soldier not wearing a pair sent to a distant battle, most likely will not survive the trip there.</p><section class=\"secret\" id=\"secret-rywMrNPKBatwYzBF\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
         },
         "Miner Padded Clothes": {
             "name": "Miner Padded Clothes",
@@ -205,6 +359,50 @@
         "Miner's Hat": {
             "name": "Miner's Hat",
             "description": "<p>Hardened cap reinforced with strips of iron or thick stitching, fitted with a small bracket at the front for mounting a candle or oil wick, or support for specialized mining glasses. It is one of the few pieces of equipment a miner is never without, as working in the dark without one is considered not brave but foolish by anyone who has spent any time underground.</p>"
+        },
+        "Nasal Helm": {
+            "name": "Nasal Helm",
+            "description": "<p>Made out of steel plates connected to a frame, with a bar descending over the nose to guard the face without blinding the wearer. Commonly found as gear for guardsmen in large cities. The weird construction allows a blacksmith build a helm from remains from other pieces of gear, rather than a single large sheet of iron or steel, keeping price low to be owned by a common soldier.</p><section class=\"secret\" id=\"secret-dpFFYzPWwPprTgey\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Officer's Saber": {
+            "name": "Officer's Saber",
+            "description": "<p>Curved blade with a gilded cup guard and a grip wrapped in fine wire, made to order for naval and merchant officers. It is worn as a sign of rank in the navy, as much as a weapon, and a captured officer is expected to hand it over.</p><section class=\"secret\" id=\"secret-XcAgjiXf61ibamDg\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Plated Greaves": {
+            "name": "Plated Greaves",
+            "description": "<p>Steel plates strapped over a leather boot to shield the shin and the top of the foot, left open at the back so the leg can easily flex and the soldier to do complex manoeuvres. They are the piece most often discarded during a long march towards a battle, as their weight is felt with every step but, unfortunately, their protection only the last few.</p><section class=\"secret\" id=\"secret-AxGfpC4e2rAtss11\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Powder Keg": {
+            "name": "Powder Keg",
+            "description": "<p>Small oak barrel packed with black powder for cannons and muskets, bound with copper hoops instead of iron so it makes no sparks when handled. Ships store them deep in the magazine below the waterline, far from any open flame.</p><section class=\"secret\" id=\"secret-5mIkY6EkV93gkHUR\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Sawback Cutlass": {
+            "name": "Sawback Cutlass",
+            "description": "<p>Curved cutlass with a row of jagged teeth along its spine and a brass knuckle guard. The teeth catch an opponent's blade and saw through rope and netting, and many corsairs carry it simply because it looks intimidating in combat.</p><section class=\"secret\" id=\"secret-J1JzfjoudJrZNrlz\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Scale Coat": {
+            "name": "Scale Coat",
+            "description": "<p>Small iron plates laced in overlapping rows onto a leather or heavy linen piece, each one individually replaceable. It is heavier than a normal mail for the protection it gives, but any soldier with a needle and spare scales can repair it in camp by the campfire.</p><section class=\"secret\" id=\"secret-OCDy0gumiqSkBjNy\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Sea Service Pistol": {
+            "name": "Sea Service Pistol",
+            "description": "<p>Plain, sturdy pistol with a steel barrel and a belt hook on its side, made in large batches for navies and merchant companies. Sailors hook it to their belt to keep both hands free for climbing, and once fired, its heavy grip works as a club.</p><section class=\"secret\" id=\"secret-K9h59qwPUKDypOhQ\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Soldier's Belt": {
+            "name": "Soldier's Belt",
+            "description": "<p>Wide strip of oiled heavy leather with a plain buckle, punched with more holes than a man needs so it can be let out or taken in as a campaign wears on. Everything a soldier carries hangs from it, and it is the last thing sold when times are difficult from the soldier's kit.</p><section class=\"secret\" id=\"secret-ecr4XUiTVLGUxfZO\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Steel Cuirass": {
+            "name": "Steel Cuirass",
+            "description": "<p>Chest and back plate made of steel joined at the shoulders and buckled at the sides, made to simulate the wearer's body. It is the most expensive thing that most soldiers will ever wear, and companies that own them list them by number in the master book. Scavengers consider them a very nice find on the battlefield.</p><section class=\"secret\" id=\"secret-SRbLt0L6OEqkArSh\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Steel Spaulders": {
+            "name": "Steel Spaulders",
+            "description": "<p>Overlapping steel pieces connected with heavy leather straps, covering the shoulder and most of the top of the arm while still allowing the arm to be flexible. Fitting them is tedious work, as a lame set a finger's width incorrectly will block the moment the wearer lifts a shield.</p><section class=\"secret\" id=\"secret-HKwLL9q0H937lzp5\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Steel Vambraces": {
+            "name": "Steel Vambraces",
+            "description": "<p>Two shaped steel plates hinged along one edge and buckled with leather, closing around the forearm. They are among the first pieces of plate a soldier puts on after a helm, as large armor and paulders makes it way more difficult to equip.</p><section class=\"secret\" id=\"secret-pzTcFnP6NEoHO900\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
         },
         "Stone Dagger": {
             "name": "Stone Dagger",
@@ -217,6 +415,10 @@
         "Stylized Girdle": {
             "name": "Stylized Girdle",
             "description": "<p>An ornamental belt crafted from tooled leather or woven fabric, set with polished gemstones or metal studs, worn low on the hips over robes or dresses. In many noble houses, the craftsmanship of one's girdle is scrutinized as closely as the clothing beneath it.</p>"
+        },
+        "Throwing Knives": {
+            "name": "Throwing Knives",
+            "description": "<p>Small, balanced daggers with heavy blades and slim grips, made to fly straight when thrown. Sailors practice with them on long voyages using the mast as a target, and they are usually sold and carried in pairs. A preferred alternative for situations where you want to be silent.</p><section class=\"secret\" id=\"secret-TnXGTEV9YEAUlgQ9\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
         },
         "Tiered Dress": {
             "name": "Tiered Dress",
@@ -240,7 +442,11 @@
         },
         "Witch Staff": {
             "name": "Witch Staff",
-            "description": "<p>Slender, twisted staff made from aged wood, that resembles a hook, sometimes capped with bone, crystal, carved wood, or metal. It is used as a channeling tool for the arcane casters, often personalized to its wielder’s craft.</p><section class=\"secret\" id=\"secret-s9kxVPJGn10GoDBJ\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+            "description": "<p>Slender, twisted staff made from aged wood, that resembles a hook, sometimes capped with bone, crystal, carved wood, or metal. It is used as a channeling tool for the arcane casters, often personalized to its wielder's craft.</p><section class=\"secret\" id=\"secret-s9kxVPJGn10GoDBJ\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
+        },
+        "Woolen Hose": {
+            "name": "Woolen Hose",
+            "description": "<p>Undyed wool cut close to the leg and tied at the waist with a drawstring, warm even when soaked through. They are patched rather than replaced, and a pair that has seen a full campaign carries more thread than original cloth.</p><section class=\"secret\" id=\"secret-su3KL5nb8HnBN0fs\"><p><strong>Note for DMs</strong></p><p>This item possesses no fixed stats, this is by design. The GM/DM is advised to modify the stats to best fit their world, setting and story. Due to those factors, all stats can vary wildly.</p></section>"
         }
     }
 }

@@ -1,0 +1,74 @@
+{
+    "label": "Testy PF2e – Akcje",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "selfEffect": "system.selfEffect.name",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        }
+    },
+    "folders": {
+        "Daredevil": "Śmiałek",
+        "Slayer": "Pogromca"
+    },
+    "entries": {
+        "Armored Shelter": {
+            "name": "Pancerna Osłona",
+            "description": "<p><strong>Wymagania</strong> Masz na sobie swoje charakterystyczne narzędzie, którym jest @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.e2yHoiqZP7PM22Cq]{Chroniona Kolczuga}.</p><hr /><p><strong>Efekt</strong> Ustawiasz się tak, by pancerz lepiej cię chronił. Zyskujesz premię okoliczności +2 do KP i rzutów obronnych na Refleks przeciwko efektom obszarowym. Premia trwa do końca twojej następnej tury, do chwili opuszczenia obecnego pola lub wykonania akcji z cechą atak, zależnie od tego, co nastąpi wcześniej.</p>",
+            "selfEffect": "Efekt: Pancerna Osłona"
+        },
+        "Chymist's Eye": {
+            "name": "Oko Chemika",
+            "description": "<p><strong>Częstotliwość</strong> raz na godzinę</p><hr /><p><strong>Efekt</strong> Wypijasz zawartość fiolki oka chemika. Przez następne 10 minut możesz wykrywać swoją zdobycz w promieniu 30 stóp za pomocą precyzyjnego zmysłu.</p><p><strong>Wzmocnienie</strong> Na ten czas zyskujesz też jedną szczególną zdolność wzrokową istoty, z której pochodzi trofeum, taką jak widzenie w ciemności czy widzenie przez chmury chmurnego olbrzyma.</p><p>@UUID[Compendium.pf2e-playtest-data.rr-playtest-effects.Item.o7YVfZi0c84Ds4sY]{Efekt: Oko Chemika (Wzmocnione)}</p>"
+        },
+        "Claim Trophy": {
+            "name": "Zdobycie Trofeum",
+            "description": "<p><strong>Wymagania</strong> Masz dostęp do szczątków istoty, która w chwili śmierci była twoją zdobyczą.</p><hr /><p>Poświęcasz 1 minutę na pozyskanie trofeum z pokonanej zdobyczy i umieszczenie go w futerale na trofea, przygotowując je do wzmocnienia swojego arsenału pogromcy. Rodzaj trofeum zależy od zdobyczy. Może to być kieł lub skóra smoka, pusta klatka duszy lisza albo fragmenty zbroi tyrana. Jeśli używasz Zdobycia Trofeum, gdy futerał jest pełny, wybierasz, które trofeum odrzucisz.</p><p>W ramach Zdobycia Trofeum możesz też natychmiast wykorzystać je do akcji @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.Wagb9XE34NpQQ8yy]{Wzmocnienie Arsenału}. Pozwala ci to wzmocnić nowym trofeum jedno narzędzie łowieckie i wybrać jego właściwości, które zwykle określasz przy Wzmocnieniu Arsenału podczas codziennych przygotowań. Gdy w ten sposób korzystasz ze Wzmocnienia Arsenału, nie możesz wzmacniać innych narzędzi łowieckich ani wybierać ich właściwości.</p>"
+        },
+        "Daring Stunt": {
+            "name": "Śmiała Sztuczka",
+            "description": "<p><strong>Częstotliwość</strong> raz na rundę</p><hr /><p>Rzucasz się w wir walki i próbujesz wykonać manewr przeciwko wrogowi. Wykonujesz Bieg lub @UUID[Compendium.pf2e.actionspf2e.Item.Leap]. Zamiast Biegu możesz w ramach Śmiałej Sztuczki wykonać Przekopywanie, Wspinaczkę, Lot lub Pływanie, jeśli dysponujesz odpowiednim rodzajem ruchu. Musisz przemieścić się o co najmniej 10 stóp i zakończyć ruch obok przynajmniej jednego wroga. Na koniec ruchu możesz podjąć próbę wykonania jednej z akcji [[/act grapple]], [[/act reposition]], [[/act shove]] lub [[/act trip]] przeciwko jednemu wrogowi w twoim zasięgu. Musisz spełniać wszystkie wymagania wybranej akcji.</p>"
+        },
+        "Fated Foe": {
+            "name": "Przeznaczony Wróg",
+            "description": "<p><strong>Częstotliwość</strong> raz na 10 minut</p><p><strong>Wyzwalacz</strong> Istota miałaby zmniejszyć twoje Punkty Wytrzymałości do 0.</p><hr /><p>Nie dajesz się zabić i obracasz się przeciwko temu, kto próbował cię powalić. Zachowujesz przytomność i 1 Punkt Wytrzymałości, wartość twojego stanu @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{Ranny} rośnie o 1, a ty zyskujesz na 1 minutę tymczasowe Punkty Wytrzymałości w liczbie równej dwukrotności twojego poziomu. Jeśli wyzwalająca istota ma wyższy poziom niż ty, natychmiast ogłaszasz ją swoją zdobyczą w miejsce dotychczasowej. Możesz ponownie wybrać te właściwości swoich narzędzi łowieckich, które wolno ci zmieniać w ramach akcji @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.Wagb9XE34NpQQ8yy]{Wzmocnienie Arsenału} (np. rodzaj obrażeń wynikający z początkowej korzyści Ostrza Łaknącego Krwi jako narzędzia charakterystycznego).</p>",
+            "selfEffect": "Efekt: Przeznaczony Wróg"
+        },
+        "Honed Strike": {
+            "name": "Wyćwiczony Atak",
+            "description": "<p>Skupiasz się, uspokajasz oddech i uderzasz. Wykonaj Atak swoim charakterystycznym narzędziem, Ostrzem Łaknącym Krwi. Zyskujesz premię okoliczności +2 do rzutu na atak i ignorujesz stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} celu.</p>"
+        },
+        "Hunting Spike": {
+            "name": "Kolec Łowiecki",
+            "description": "<p><strong>Wymagania</strong> Masz wolną rękę i nosisz swoje charakterystyczne narzędzie, którym jest @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.6Tvz8UCMxDx0nxHa]{Poświęcony Rynsztunek}.</p><hr /><p><strong>Efekt</strong> Dobywasz jednego z kolców łowieckich i wykonujesz nim Atak. Te specjalnie poświęcone narzędzia działają jak sztylety. Twoje kolce łowieckie mają cechę święty lub nieświęty, którą wybierasz w ramach akcji @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.Wagb9XE34NpQQ8yy]{Wzmocnienie Arsenału}. W rynsztunku zawsze znajdziesz kolejne kolce, ale dla innych są one bezwartościowe. Nie można na nich ryć run ani w inny sposób ich modyfikować.</p>",
+            "rules": {
+                "1": {
+                    "label": "PFPT.Slayer.ConsecratedPanoply.HuntingSpike.TraitLabel"
+                }
+            }
+        },
+        "Ignition Vial": {
+            "name": "Fiolka Zapalająca",
+            "description": "<p><strong>Częstotliwość</strong> raz na minutę</p><hr /><p><strong>Efekt</strong> Wypijasz zawartość fiolki zapalającej, po czym wydmuchujesz z ust chmurę zabójczej energii. Istoty na obszarze @Template[cone|distance:15] otrzymują @Damage[(1+ceil(@actor.level / 2))d4[fire]|options:area-damage] obrażeń (rzut obronny @Check[reflex|against:slayer|basic|options:area-effect] przeciwko twojemu ST klasy). Na 3. poziomie, a następnie co 2 poziomy, obrażenia wzrastają o 1k4.</p><p><strong>Wzmocnienie</strong> Jeśli trofeum ma choć jeden niefizyczny rodzaj obrażeń, Fiolka Zapalająca zadaje obrażenia jednego z tych rodzajów zamiast obrażeń od ognia, a cechę ogień zastępuje odpowiednia cecha.</p>",
+            "rules": {
+                "0": {
+                    "label": "PFPT.Slayer.ChymistsVials.IgnitionVial.Reinforced.ToggleLabel"
+                }
+            }
+        },
+        "Mark Quarry": {
+            "name": "Oznaczenie Zdobyczy",
+            "description": "<p>Wybierasz jedną istotę i poświęcasz 10 minut na słuchanie plotek o niej, szukanie informacji w bibliotece lub badanie jej śladów. Gdy skończysz zbierać informacje, MG powie ci, czy poziom istoty jest równy twojemu lub wyższy. Jeśli tak, możesz oznaczyć ją jako swoją zdobycz, przygotowując narzędzia do polowania na nią.</p><p>Zyskujesz premię okoliczności +2 do testów Przetrwania w ramach akcji [[/act track options=target:mark:quarry]] dotyczącej twojej zdobyczy oraz do testów Wiedzy o Potworach w ramach akcji [[/act recall-knowledge skill=monster-lore options=target:mark:quarry]] na jej temat. Zyskujesz też dodatkowe korzyści zależne od twojego arsenału pogromcy. W danej chwili możesz mieć tylko jedną oznaczoną zdobycz. Oznaczenie trwa, dopóki ponownie nie użyjesz Oznaczenia Zdobyczy lub twój poziom nie przewyższy poziomu zdobyczy. Jeśli w chwili użycia Oznaczenia Zdobyczy miałeś już oznaczoną istotę, przez 24 godziny nie może ona ponownie zostać twoją zdobyczą.</p><p>@UUID[Compendium.pf2e-playtest-data.rr-playtest-effects.Item.tAFw2ybe6aI9Sxe2]{Efekt: Oznaczenie Zdobyczy}</p>"
+        },
+        "On the Hunt": {
+            "name": "Na Polowaniu",
+            "description": "<p><strong>Wyzwalacz</strong> Widzisz, jak twoja zdobycz otrzymuje trafienie krytyczne lub jak dowolnej istocie w odległości do 60 stóp Punkty Wytrzymałości spadają do 0.</p><hr /><p>Rzucasz się do walki ze zdwojonym zapałem. Do końca swojej następnej tury zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{Przyspieszony}, ale dodatkową akcję możesz wykorzystać tylko na Krok, Bieg lub akcję z cechą nieustępliwy.</p>"
+        },
+        "Reinforce Arsenal": {
+            "name": "Wzmocnienie Arsenału",
+            "description": "<p><strong>Wymagania</strong> Odbywasz codzienne przygotowania.</p><hr /><p>Możesz wzmocnić dowolną liczbę narzędzi łowieckich niewykorzystanymi trofeami z futerału, zapewniając im dodatkowe korzyści wymienione w części „Wzmocnienie” każdego narzędzia. Narzędzie łowieckie może być wzmocnione tylko jednym trofeum naraz. Jeśli wzmacniasz je ponownie, poprzednie trofeum wraca do futerału. Nawet jeśli nie wzmacniasz żadnego narzędzia łowieckiego, niektóre z nich pozwalają ci wybrać pewne właściwości w ramach Wzmocnienia Arsenału, np. rodzaj obrażeń wynikający z początkowej korzyści Ostrza Łaknącego Krwi jako narzędzia charakterystycznego.</p>"
+        }
+    }
+}

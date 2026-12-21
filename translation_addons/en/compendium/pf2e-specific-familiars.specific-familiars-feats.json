@@ -1,5 +1,9 @@
 {
-    "label": "Specific-Familiars-Feats",
+    "label": "Specific Familiars Feats",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value"
+    },
     "entries": {
         "Specific Familiar Required Abilities": {
             "name": "Specific Familiar Required Abilities",

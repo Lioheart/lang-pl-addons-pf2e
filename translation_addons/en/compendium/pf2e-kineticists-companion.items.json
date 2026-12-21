@@ -1,16 +1,24 @@
 {
     "label": "Items",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        }
+    },
     "folders": {
-        "Thermal Nimbus": "Thermal Nimbus",
-        "Fresh Produce": "Fresh Produce",
-        "Protector Tree": "Protector Tree",
-        "Hardwood Armor": "Hardwood Armor",
-        "Ocean's Balm": "Ocean's Balm",
+        "Armor in Earth": "Armor in Earth",
         "Dash of Herbs": "Dash of Herbs",
-        "Metal Carapace": "Metal Carapace",
-        "Torrent in the Blood": "Torrent in the Blood",
+        "Fresh Produce": "Fresh Produce",
+        "Hardwood Armor": "Hardwood Armor",
         "Ignite the Sun": "Ignite the Sun",
-        "Armor in Earth": "Armor in Earth"
+        "Metal Carapace": "Metal Carapace",
+        "Ocean's Balm": "Ocean's Balm",
+        "Protector Tree": "Protector Tree",
+        "Thermal Nimbus": "Thermal Nimbus",
+        "Torrent in the Blood": "Torrent in the Blood"
     },
     "entries": {
         "Armor in Earth": {
@@ -61,6 +69,15 @@
                 },
                 "2": {
                     "label": "Sun's Light"
+                },
+                "3": {
+                    "label": "Sun's Light"
+                },
+                "4": {
+                    "label": "Sun's Light"
+                },
+                "5": {
+                    "label": "Sun's Light"
                 }
             }
         },
@@ -91,12 +108,6 @@
         "Metal Carapace Shield": {
             "name": "Metal Carapace Shield",
             "description": "<p>This shield was created by the @UUID[Compendium.pf2e.feats-srd.HbdOZ8YTtu8ykASc]{Metal Carapace} impulse.</p><p>You can @UUID[Compendium.pf2e.feats-srd.jM72TjJ965jocBV8]{Shield Block} with this shield even if you don't have that feat. The hand wielding this shield counts as a free hand for using impulses. The shield crumbles to flakes of rust if it becomes @UUID[Compendium.pf2e.conditionitems.6dNUvdb1dhToNDj3]{Broken} or leaves your grasp.</p><table class=\"pf2e\"><thead><tr><th>Hardness</th><th>HP</th><th>BT</th></tr></thead><tbody><tr><td>5</td><td>20</td><td>10</td></tr></tbody></table>"
-        }
-    },
-    "mapping": {
-        "rules": {
-            "converter": "translateRules",
-            "path": "system.rules"
         }
     }
 }

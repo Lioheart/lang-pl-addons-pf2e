@@ -1,5 +1,13 @@
 {
     "label": "Kingmaker Tools - Efekty obozowe",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        }
+    },
     "entries": {
         "Bolster Confidence": {
             "name": "Zwiększenie Pewności Siebie",
@@ -34,8 +42,7 @@
             "description": "<p>Każdy na straży zyskuje  <strong>+2 premii okoliczności</strong>  do rzutów <strong>Percepcji</strong> i <strong>Inicjatywy</strong></p>"
         },
         "Healer's Blessing": {
-            "name": "Błogosławieństwo Uzdrowiciela",
-            "description": ""
+            "name": "Błogosławieństwo Uzdrowiciela"
         },
         "Maintain Armor": {
             "name": "Konserwacja Pancerza",
@@ -54,16 +61,14 @@
             "description": "<p>Wszystkie testy związane z aktywnościami podczas biwakowania otrzymują karę okolicznościową -2 do końca trwania tego biwaku.</p> "
         },
         "Provisions": {
-            "name": "Zaprowiantowanie",
-            "description": ""
+            "name": "Zaprowiantowanie"
         },
         "Relaxed": {
             "name": "Zrelaksowany",
             "description": "<p>Zyskujesz +1 premii okoliczności do następnego testu, który wykonasz w celu rozstrzygnięcia aktywności Obozowanie, pod warunkiem, że ten test odbędzie się podczas tej sesji obozowania.</p>"
         },
         "Relaxed (+1 to next campig check)": {
-            "name": "Zrelaksowany (+1 do następnego testu obozowania)",
-            "description": ""
+            "name": "Zrelaksowany (+1 do następnego testu obozowania)"
         },
         "Set Alarms": {
             "name": "Ustawianie Alarmów",
@@ -90,12 +95,10 @@
             }
         },
         "Undead Guardians - Aided": {
-            "name": "Nieumarli Strażnicy - Wspomagani",
-            "description": ""
+            "name": "Nieumarli Strażnicy - Wspomagani"
         },
         "Undead Guardians - Defended": {
-            "name": "Nieumarli Guardians - Obronieni",
-            "description": ""
+            "name": "Nieumarli Guardians - Obronieni"
         },
         "Water Hazards": {
             "name": "Wodne Zagrożenia",
@@ -116,12 +119,6 @@
         "Wilderness Survival": {
             "name": "Przetrwanie w Dziczy",
             "description": "<p data-pm-slice=\"1 1 []\">Wszelkie próby ugotowania posiłku lub wyleczenia choroby zyskują +1 premii przedmiotu podczas tej sesji biwakowej. Jeśli poziom drużyny wynosi 11 lub więcej, premia wzrasta do +2</p>"
-        }
-    },
-    "mapping": {
-        "rules": {
-            "converter": "translateRules",
-            "path": "system.rules"
         }
     }
 }

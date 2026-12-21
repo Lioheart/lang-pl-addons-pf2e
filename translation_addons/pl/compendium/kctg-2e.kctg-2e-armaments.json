@@ -1,14 +1,76 @@
 {
     "label": "PF2e - Uzbrojenie od Krisa",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value"
+    },
     "folders": {
+        "Apparel": "Odzież",
+        "Corsair's Arsenal": "Arsenał korsarza",
         "Far North": "Daleka Północ",
         "Green Druid Grove": "Zielony Gaj Druidów",
-        "Apparel": "Odzież"
+        "Infantry Kit": "Wyposażenie piechoty"
     },
     "entries": {
+        "Arming Sword": {
+            "name": "Miecz jednoręczny",
+            "description": "<p>Prosta, obosieczna głownia ze stali, zwykły jelec i drewniana rękojeść owinięta skórą. Miecz stanowi podstawowe uzbrojenie boczne piechoty liniowej. Jest dość tani, by zamawiać go całymi partiami, a żołnierzowi na naukę fechtunku wystarczy jeden sezon.</p><section class=\"secret\" id=\"secret-BmXEzsUrrVX1reJN\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Arrow Quiver": {
+            "name": "Kołczan na strzały",
+            "description": "<p>Usztywniony skórzany kołczan z pasem na ramię ma kształt walca i szeroki otwór. Na dnie widać wełnę albo słomę. Dzięki niej nawet po długim marszu groty nie wystają przez skórę, a strzały leżą osobno.</p><section class=\"secret\" id=\"secret-dYqEAR4YgrQoJlkT\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Backsword": {
+            "name": "Pałasz",
+            "description": "<p>Prosta, jednosieczna głownia z grubym grzbietem i wygiętym jelcem. Pałasz jest cięższy od rapiera i prostszy w budowie od obosiecznego miecza. Cieszy się uznaniem piechoty morskiej i oddziałów abordażowych, dla których na zatłoczonych pokładach liczy się przede wszystkim swoboda ruchów.</p><section class=\"secret\" id=\"secret-U6bluCkLFrnAohED\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Barred Helm": {
+            "name": "Hełm z kratą",
+            "description": "<p>Zamknięty stalowy hełm z kratą na twarzy ogranicza pole widzenia, ale daje pewność, że nic nie dosięgnie oczu. Jest gorący, ciężki, a ruchome części hałasują tak, że można ogłuchnąć. Każdy, kto go nosi, narzeka, dopóki od jego krawędzi nie odbije się pierwsza strzała.</p><section class=\"secret\" id=\"secret-HhSySim01DWt0hpG\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Belt Serrated Knife": {
+            "name": "Ząbkowany nóż do pasa",
+            "description": "<p>Mały nóż z ząbkowanym ostrzem i drewnianą rękojeścią. Na targu sprzedaje się takie noże całymi skrzynkami. Ten element żołnierskiego ekwipunku znacznie częściej styka się z chlebem i liną niż z ludzkim ciałem. Zgubienie go jest taką niedogodnością, że większość żołnierzy nosi w bucie lub za pasem zapasowy.</p><section class=\"secret\" id=\"secret-jeDHuzQ37PB62Rpk\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Blunderbuss": {
+            "name": "Garłacz",
+            "description": "<p>Duży garłacz o charakterystycznym trąbkowatym kształcie, popularny wśród korsarzy. W marynarskich opowieściach nieraz ratował załogę przed chmarami szkodników na kołyszącym się pokładzie. Słynie z szerokiego pola rażenia i bardzo małego zasięgu.</p><section class=\"secret\" id=\"secret-6b3FZe5JekjFIrQn\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Boarding Pike": {
+            "name": "Pika Abordażowa",
+            "description": "<p>Wąski żelazny grot wieńczy długie jesionowe drzewce. Stojaki z pikami ciągną się zwykle wzdłuż pokładu. Ta niedroga broń kojarzy się przede wszystkim z obroną okrętu przed abordażem. Złamane piki po prostu zastępuje się nowymi.</p><section class=\"secret\" id=\"secret-I58szZ1JYNDsMNs6\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Boarding Poleaxe": {
+            "name": "Topór abordażowy",
+            "description": "<p>Ciężki topór z długim kolcem i drzewcem górującym nad burtą okrętu. W pieśniach o abordażach często przewijają się zerwane liny i powaleni przeciwnicy. Ten dwuręczny oręż noszą zwykle najsilniejsi marynarze na pokładzie.</p><section class=\"secret\" id=\"secret-hadAIEiRjyUf8m0M\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Bolt Case": {
+            "name": "Futerał na bełty",
+            "description": "<p>Krótki, zamykany z obu stron skórzany futerał. Bełty do kuszy stoją w nim pionowo, dzięki czemu lotki i końcówki są chronione przed zgnieceniem. Bełty są krótkie i stosunkowo lekkie, więc taki futerał przy biodrze mieści ich więcej niż kołczan.</p><section class=\"secret\" id=\"secret-ch0cIX4eoQypnyhe\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Buccaneer Musket": {
+            "name": "Muszkiet bukaniera",
+            "description": "<p>Długi muszkiet skałkowy z ciężką kolbą, słynący z celności większej niż u większości muszkietów. Korsarscy strzelcy wyborowi z taką bronią budzą lęk wśród oficerów i sterników. W pokładowym ścisku znaczna długość muszkietu okazuje się jednak zawadą.</p><section class=\"secret\" id=\"secret-sKUGiM2BD9SpwLEP\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
         "Bycocket Hat": {
             "name": "Bycocket",
             "description": "<p>Sztywna skóra została uformowana na kalapie i pozostawiona do utwardzenia, dzięki czemu powstał kapelusz o szerokim rondzie, podwiniętym z tyłu i spiczastym z przodu niczym ptasie dzioby. Kapelusz ten noszą szlachta i członkowie rodziny królewskiej, ale można go również spotkać wśród kupców.</p>"
+        },
+        "Campaign Cloak": {
+            "name": "Płaszcz polowy",
+            "description": "<p>Gruba, szorstka wełna o splocie, który zaciska się pod wpływem deszczu lub obfitego śniegu. Kwadratowy płaszcz spina się na ramieniu. Za dnia służy za okrycie, nocą za koc, a w czasie ulewy rozpięty na palikach zastępuje dach. Zwykle zużywa się szybciej niż cokolwiek innego w żołnierskim rynsztunku.</p><section class=\"secret\" id=\"secret-22IdHHqRRWL9v1KI\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Cargo Hook": {
+            "name": "Hak ładunkowy",
+            "description": "<p>Ciężki, zakrzywiony hak z żelaza z uchwytem owiniętym liną. Tragarze portowi wyciągają nim z ładowni worki, bele i skrzynie. W dokach zawsze jest pod ręką, co tłumaczy jego częsty udział w burdach w portowych tawernach.</p><section class=\"secret\" id=\"secret-6iV8wiaUEvv12U8F\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Carronade": {
+            "name": "Karonada",
+            "description": "<p>Krótkie żelazne działo o szerokim wylocie, osadzone na drewnianej lawecie. Jest znacznie lżejsze od długiej armaty. Załogi statków kupieckich i korsarze cenią karonadę za niszczycielską siłę, choć jej zasięg jest niewielki.</p><section class=\"secret\" id=\"secret-ZIFb7v3hsljcaE13\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Coat of Plates": {
+            "name": "Płaty",
+            "description": "<p>Na podwatowanym kaftanie z tkaniny ułożono rzędami szerokie płyty. Zazwyczaj są stalowe, choć oszczędniejsi kowale zastępują stal miedzią. Zarówno pod względem ceny, jak i ochrony płaty plasują się między kolczugą a jednolitym kirysem. Żołnierz zwykle dostaje je, gdy przetrwa pierwszy sezon szkolenia.</p><section class=\"secret\" id=\"secret-1SZCPkaZdWOqMdfg\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
         },
         "Common Robes": {
             "name": "Zwykłe szaty",
@@ -26,6 +88,10 @@
             "name": "Zwykłe buty",
             "description": "<p>Proste obuwie wykonane z jednego kawałka skóry lub taniej skóry, zszyte ścięgnami lub konopiami. Szewcy produkują je szybko i w dużych partiach, ponieważ łatwo je wytwarzać na skalę masową. Doświadczeni szewcy potrafią na podstawie samego stanu podeszew ocenić, jaką odległość pokonał podróżny.</p>"
         },
+        "Conical Helm": {
+            "name": "Hełm stożkowy",
+            "description": "<p>Spiczasty szczyt hełmu sprawia, że padające z góry ciosy ześlizgują się po nim. To najprostszy z hełmów, które skutecznie chronią głowę. Jego kształt tak niewiele zmienił się przez wieki, że nawet okaz wydobyty ze starego kurhanu często nadal nadaje się do noszenia.</p><section class=\"secret\" id=\"secret-m4a9snpPTkl6Hgth\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
         "Corset": {
             "name": "Gorset",
             "description": "<p>Konstrukcyjny element odzieży wykonany z warstwowego lnu, wzmocniony cienkimi paskami z drewna lub żelaza, a w zamożniejszych gospodarstwach domowych – ze stali, ciasno sznurowany w celu ukształtowania tułowia. Chociaż najczęściej kojarzony jest ze strojami szlacheckimi, wiele kobiet pracujących nosi również tańsze wersje tego ubioru, aby zapewnić wsparcie dla pleców podczas długich godzin pracy.</p>"
@@ -34,13 +100,29 @@
             "name": "Ciżemka",
             "description": "<p>Długie, spiczaste buty wykonane z miękkiej skóry, z czubkami wystającymi znacznie poza palce, wymagające czasem wypełnienia lub drutu przymocowanego do kolana, aby zapobiec ich wleczeniu po ziemi. Zupełnie niepraktyczne do pracy fizycznej czy podróży, co jest właśnie ich sensem, ponieważ noszenie ich świadczy o tym, że nie ma się potrzeby ani jednego, ani drugiego.</p>"
         },
+        "Cutlass": {
+            "name": "Kordelas",
+            "description": "<p>Krótki, szeroki miecz o lekko zakrzywionej głowni i mosiężnej osłonie dłoni. To nieodłączny towarzysz zarówno korsarzy, jak i marynarzy. Mieści się nawet w ciasnych przejściach pod pokładem i bywa równie przydatny przy linach, żaglach i płótnie.</p><section class=\"secret\" id=\"secret-O29xjudTRPLgp5jY\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
         "Decorative Corset": {
             "name": "Gorset ozdobny",
             "description": "<p>Wykonane z materiałów takich jak jedwab czy barwiony len, z dodatkiem haftów, koronek lub metalowych elementów, a wykwalifikowani krawcy poświęcali na wykonanie pojedynczego egzemplarza tygodnie, jeśli nie więcej. Szlachta i zamożni kupcy zamawiali je na uroczyste okazje, gdzie wygoda schodziła na drugi plan w stosunku do wyglądu, a większość osób noszących te stroje godziła się z ograniczeniami ruchów w imię efektownego wyglądu.</p>"
         },
+        "Dragon Pistol": {
+            "name": "Smoczy pistolet",
+            "description": "<p>Krótki pistolet z rozszerzonym mosiężnym wylotem przypomina miniaturowy garłacz. W grze jego śrut zadaje obrażenia na obszarze krótkiego stożka. Broń zawdzięcza nazwę buchającemu z niej jęzorowi ognia.</p><section class=\"secret\" id=\"secret-lNxZpDp4hlP936I6\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Dueling Pistol": {
+            "name": "Pistolet Pojedynkowy",
+            "description": "<p>Smukły pistolet o długiej lufie i wyważonej rękojeści. Zazwyczaj sprzedaje się go w dobranej parze, w misternie zdobionym drewnianym futerale. Kapitanowie i oficerowie rozstrzygają przy ich pomocy spory honorowe. W prawdziwych bitwach widuje się je rzadko.</p><section class=\"secret\" id=\"secret-HatGHiGLUV5073S2\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
         "Evening Gloves": {
             "name": "Rękawiczki wieczorowe",
             "description": "<p>Długie rękawiczki wykonane z cienkiej skóry lub jedwabiu, barwione na jaskrawe kolory, takie jak czerwony lub zielony, sięgające poza nadgarstek aż do łokcia. Posiadanie pary w dobrym stanie jest oznaką zamożności, ponieważ w niektórych kręgach towarzyskich pokazywanie gołych rąk podczas uroczystych spotkań jest źle widziane.</p>"
+        },
+        "Falconet": {
+            "name": "Falkonet",
+            "description": "<p>Lekkie działo z brązu na niewielkiej kołowej lawecie. Jego kule mają rozmiar jabłka. To jedno z najpowszechniejszych dział na statkach kupieckich, łodziach rzecznych i w faktoriach handlowych, gdzie większe armaty byłyby zbyt ciężkie. Do przemieszczenia falkonetu wystarcza dwóch marynarzy.</p><section class=\"secret\" id=\"secret-2qIxEfy5EJS0bTQC\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
         },
         "Far North Bear Claws": {
             "name": "Pazury Niedźwiedzia z Dalekiej Północy",
@@ -114,13 +196,25 @@
             "name": "Fez",
             "description": "<p>Kapelusz z płaskim daszkiem, wykonany ze sztywnego filcu, zazwyczaj w kolorze czerwonym, zakończony jedwabnym frędzlem u podstawy. Stał się on swego rodzaju rozpoznawalnym symbolem kultury handlowej w królestwach, a w wielu miastach portowych dostrzeżenie go w tłumie zazwyczaj oznacza, że w pobliżu znajduje się kupiec pragnący zawrzeć interesy, czy to oficjalnie, czy też nieoficjalnie.</p>"
         },
+        "Flanged Mace": {
+            "name": "Buzdygan",
+            "description": "<p>Z głowicy wystają stalowe pióra. Po ciosie takiej broni na pancernej płycie często zostaje głębokie wgniecenie. Buzdygan nie ma ostrza i zachowuje użyteczność nawet po kampanii tak długiej, że z niejednego miecza niewiele by zostało.</p><section class=\"secret\" id=\"secret-3cZzksv3RYCA8qOz\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
         "Forest Sickle": {
             "name": "Leśny Sierp",
             "description": "<p>Wykonane głównie z kości lub krzemienia, z uchwytem z pałki, pnączy drzewnych lub strzechy. Zazwyczaj używają go mieszkańcy lasu, którym służy przede wszystkim do zbierania pożywienia z lasu lub do wytyczania ścieżek zapewniających wszystkim bezpieczną wędrówkę.</p><section class=\"secret\" id=\"secret-s9kxVPJGn10GoDBJ\"><p><strong>Uwaga dla Mistrzów Gry</strong></p><p>Ten przedmiot nie ma stałych parametrów – jest to zamierzone. Zaleca się, aby Mistrz Gry dostosował parametry tak, aby jak najlepiej pasowały do jego świata, otoczenia i fabuły. Z tych powodów wszystkie parametry mogą się znacznie różnić.</p></section>"
         },
+        "Gambeson": {
+            "name": "Przeszywanica",
+            "description": "<p>Warstwy lnu zszyte w wąskie kanały. Mniej zamożnym żołnierzom przeszywanica służy za jedyny pancerz. Tłumi siłę uderzeń, których same ogniwa kolczugi nie zatrzymają. Jej największym wrogiem bywa pot, od którego szwy gniją od środka.</p><section class=\"secret\" id=\"secret-movZK5jlfXkNwAAp\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
         "Ghoonghat": {
             "name": "Hidżab",
             "description": "<p>Welon wykonany z długiego kawałka materiału, który zakrywa głowę i twarz; materiał, z którego jest wykonany, waha się od zwykłej bawełny wśród zwykłych ludzi po bogato haftowany jedwab wśród zamożnych. W niektórych kulturach w różnych krainach noszony jest tradycyjnie jako znak skromności lub szacunku, zwłaszcza w obecności starszych osób lub podczas uroczystości.</p>"
+        },
+        "Gilded Flintlock": {
+            "name": "Złocony pistolet skałkowy",
+            "description": "<p>Ozdobny pistolet skałkowy ze złoconym zamkiem i grawerowanymi mosiężnymi okuciami. To dzieło mistrzów rusznikarstwa przeznaczone dla bogatej klienteli. Kapitanowie i przywódcy piratów noszą takie pistolety przede wszystkim jako oznakę rangi. Po zdobyciu statku są cennym trofeum.</p><section class=\"secret\" id=\"secret-CmM0JAwacqXapqeM\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
         },
         "Golden Moon Dagger": {
             "name": "Sztylet Złotego Księżyca",
@@ -129,6 +223,10 @@
         "Golden Moon Sickle": {
             "name": "Sierp Złotego Księżyca",
             "description": "<p>Wykonany głównie ze zbieranych metali, zazwyczaj z elektrumu, lśni w bardzo charakterystyczny sposób, który doskonale komponuje się z promieniami księżyca prześwitującymi między drzewami. Dzięki większej wytrzymałości niż zwykły krzemień, służy przez wiele pokoleń i jest postrzegany jako swego rodzaju symbol statusu, ponieważ może być przekazywany z ojca na syna – tak dzieje się już od wielu cykli księżycowych.</p><section class=\"secret\" id=\"secret-s9kxVPJGn10GoDBJ\"><p><strong>Uwaga dla Mistrzów Gry</strong></p><p>Ten przedmiot nie ma stałych parametrów – jest to zamierzone. Zaleca się, aby Mistrz Gry dostosował parametry tak, aby jak najlepiej pasowały do jego świata, otoczenia i fabuły. Z tych powodów wszystkie parametry mogą się znacznie różnić.</p></section>"
+        },
+        "Grappling Hook": {
+            "name": "Kotwiczka",
+            "description": "<p>Żelazna kotwiczka o trzech lub czterech wygiętych ramionach, z pierścieniem na linę. Widuje się ją zarówno na okrętach, jak i pod murami. W opowieściach o korsarskich abordażach nad wodą latają dziesiątki kotwiczek, a obrońcy zmagają się z plątaniną lin.</p><section class=\"secret\" id=\"secret-sJq7GJ265vMCME5T\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
         },
         "Green Druid Armor": {
             "name": "Pancerz Zielonego Druida",
@@ -178,6 +276,22 @@
             "name": "Wambrasy Zielonego Druida",
             "description": "<p>Ochraniacze przedramion wykonane ze skóry i cienkich płyt drewnianych lub z utwardzonej skóry garbowanej taniną. Sprzęt ten ma na celu ochronę przed zadrapaniami i niewielkimi uderzeniami, zapewniając jednocześnie pełną swobodę ruchów ramion. Jeśli ochraniacze są wysadzane kamieniami szlachetnymi, zazwyczaj stanowi to oznakę statusu lub przywództwa.</p><section class=\"secret\" id=\"secret-yPjap40jvmkhvuQj\"><p><strong>Uwaga dla Mistrzów Gry</strong></p><p>Ten przedmiot nie ma stałych parametrów – jest to zamierzone. Zaleca się, aby Mistrz Gry dostosował parametry tak, aby jak najlepiej pasowały do jego świata, otoczenia i fabuły. Z tych powodów wszystkie parametry mogą się znacznie różnić.</p></section>"
         },
+        "Grenado": {
+            "name": "Granat",
+            "description": "<p>Żelazna kula z prochem i krótkim lontem. Granaty pojawiają się w relacjach z korsarskich abordażów i potyczek piechoty morskiej. Ich wybuchy na pokładzie i w ładowniach budzą popłoch wśród obrońców.</p><section class=\"secret\" id=\"secret-skhitNsIknLkn8K6\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Halberd": {
+            "name": "Halabarda",
+            "description": "<p>Na długim drzewcu zakończonym stalowymi okuciami widać topór, ostrze, szpic i hak. Halabarda to ulubiony oręż straży miejskiej. Strażnicy chwalą jej wszechstronność, zwłaszcza gdy na ulice miasta zapędzą się konni.</p><section class=\"secret\" id=\"secret-7ZERARdc2f1vMTNt\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Hand Mortar": {
+            "name": "Ręczny moździerz",
+            "description": "<p>Krótka broń palna z szeroką czaszą u wylotu. Ręczne moździerze miotają granaty znacznie dalej, niż sięgnąłby rzut ręką. Wśród marynarzy cieszą się złą sławą ze względu na odrzut tak silny, że nieraz rani samego strzelca.</p><section class=\"secret\" id=\"secret-pPM1HFqc33LtwHNY\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Hook Hand": {
+            "name": "Hak zamiast dłoni",
+            "description": "<p>Wygięty żelazny hak przymocowany do wyściełanego skórzanego mankietu zastępuje utraconą dłoń. Marynarze, którzy stracili rękę w bitwie lub przy pracy na takielunku, zwykle zamawiają taki hak u okrętowego kowala. Wielu z nich z czasem nabiera sporej wprawy w walce.</p><section class=\"secret\" id=\"secret-bUv9QAHR4FU9HJDr\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
         "Hoop Skirt": {
             "name": "Spódnica z koszem",
             "description": "<p>Szeroka spódnica w kształcie dzwonu, której wyrazisty krój utrzymuje szkielet z pierścieni wykonanych z cienkiego drutu stalowego wszytego w materiał. Jest to ubranie przeznaczone wyłącznie dla zamożnych osób, ponieważ już sama ilość materiału potrzebna do pokrycia szkieletu sprawia, że jego produkcja jest kosztowna.</p>"
@@ -185,6 +299,14 @@
         "Hunter's Claws": {
             "name": "Szpony Łowcy",
             "description": "<p>Para zakrzywionych, zaostrzonych ostrzy zakładanych na palce, przypominających szpony dzikich zwierząt, zazwyczaj w zestawach po trzy lub cztery sztuki. Używane przez myśliwych do walki wręcz lub poruszania się po trudnym terenie lub drzewach; jednak sylwetka osoby je noszącej może budzić naprawdę przerażający widok.</p><section class=\"secret\" id=\"secret-s9kxVPJGn10GoDBJ\"><p><strong>Uwaga dla Mistrzów Gry</strong></p><p>Ten przedmiot nie ma stałych parametrów – jest to zamierzone. Zaleca się, aby Mistrz Gry dostosował parametry tak, aby jak najlepiej pasowały do jego świata, otoczenia i fabuły. Z tych powodów wszystkie parametry mogą się znacznie różnić.</p></section>"
+        },
+        "Infantry Spear": {
+            "name": "Włócznia piechoty",
+            "description": "<p>Ostry grot w kształcie liścia wieńczy drzewce z jesionu lub innego twardego drewna. Włócznia jest najtańszym orężem dostępnym dla pospolitego ruszenia. Nawet krótko szkolony oddział włóczników budzi respekt, więc w większości armii włócznia pozostaje podstawą uzbrojenia.</p><section class=\"secret\" id=\"secret-OU7GuROwagwRaiex\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Kettle Helm": {
+            "name": "Kapalin",
+            "description": "<p>Płytki hełm w kształcie misy z szerokim rondem, wykuty z jednego kawałka stali i wyłożony skórą. Rondo chroni przed ciosami i strzałami z góry, dlatego kapalin cenią szczególnie saperzy, kusznicy i wszyscy, którym przychodzi pracować na murach lub u ich stóp.</p><section class=\"secret\" id=\"secret-tPkg1IpoACQkBNgE\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
         },
         "Lapel Trim Hat": {
             "name": "Czapka z wykończeniem przy daszku",
@@ -194,9 +316,41 @@
             "name": "Skórzane buty",
             "description": "<p>Solidne obuwie wykonane z grubej skóry bydlęcej, impregnowane tłuszczem zwierzęcym lub woskiem pszczelim, aby było wodoodporne. Żołnierze, kurierzy i doświadczeni podróżnicy uważają dobrą parę butów za inwestycję cenniejszą niż broń, ponieważ pęcherze na stopach w drodze mogą być równie niebezpieczne jak każdy bandyta.</p>"
         },
+        "Leather Gloves": {
+            "name": "Skórzane rękawice",
+            "description": "<p>Ręcznie skrojone i zszyte z miękkiej skóry rękawice o wzmocnionym wnętrzu dłoni chronią przed pęcherzami od rękojeści. Żołnierz zazdrośnie strzeże dobrze dopasowanej pary, choć jej sprzedaż mogłaby nieźle zasilić jego sakiewkę.</p><section class=\"secret\" id=\"secret-8zdrGwjI8447O8zY\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Leather Jerkin": {
+            "name": "Skórzany kaftan",
+            "description": "<p>Grubą skórę rozpięto na formie, pozostawiono do stwardnienia i opatrzono pasami ze sprzączkami. Kaftan chroni przed powierzchownymi cięciami i niewiele ponadto. Kosztuje ułamek ceny kolczugi, a uszyć go potrafi każdy porządny rymarz nawet w małej wiosce.</p><section class=\"secret\" id=\"secret-ZQZ5sCxkafIOXSnE\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Leather Pauldrons": {
+            "name": "Skórzane naramienniki",
+            "description": "<p>Naramiennik z jednego niewielkiego kawałka usztywnionej skóry, podszyty filcem, przypięty paskiem na ramieniu i połączony brzegami z pancerzem. Nosi go milicjant, którego nie stać na stal lub którego wioska nie może zapewnić nic lepszego. Przynajmniej część ciosów omija dzięki niemu obojczyk.</p><section class=\"secret\" id=\"secret-YhEFlHDaVuMe5NHN\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Leather Trousers": {
+            "name": "Skórzane spodnie",
+            "description": "<p>Spodnie z grubej skóry wzmocnione stalowymi nićmi. Nowe są sztywne i dopiero po kilku miesiącach noszenia robią się wygodne. Niestraszne im cierniste jeżyny ani przetarcia od siodła, dlatego zwiadowcy i jeźdźcy wolą je od spodni z tkaniny.</p><section class=\"secret\" id=\"secret-pLKdKqJEVdnHU4H6\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Leather Vambraces": {
+            "name": "Skórzane karwasze",
+            "description": "<p>Pas skóry otulający przedramię, sznurowany po wewnętrznej stronie. Łucznicy cenią takie karwasze za lekkość. Wiedzą też, jak boleśnie cięciwa potrafi poranić nieosłonięte przedramię już po kilkunastu strzałach albo gdy pechowo pęknie.</p><section class=\"secret\" id=\"secret-oluWmekkQfb0XSkF\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
         "Legacy of the Moon Belt": {
             "name": "Dziedzictwo Księżycowego Pasa",
             "description": "<p>Płynąca peleryna wykonana z impregnowanych włókien mchu i lekkich skórek, barwiona na głębokie odcienie zieleni i brązu po długim procesie garbowania. Pomaga w kamuflażu i bywa zaklinana przez bardziej skłonnych do magii leśnych mieszkańców lub impregnowana tak, by odpychać wodę i poranną rosę, zapewniając użytkownikowi suchość.</p><section class=\"secret\" id=\"secret-ILFhVhYlCexF5mgs\"><p><strong>Uwaga dla Mistrzów Gry</strong></p><p>Ten przedmiot nie ma stałych parametrów – jest to zamierzone. Zaleca się, aby Mistrz Gry dostosował parametry tak, aby jak najlepiej pasowały do jego świata, otoczenia i fabuły. Z tych powodów wszystkie parametry mogą się znacznie różnić.</p></section>"
+        },
+        "Linen Undershirt": {
+            "name": "Lniana koszula spodnia",
+            "description": "<p>Obszerna koszula z niebarwionego lnu, luźna w ramionach, noszona pod resztą odzieży. To ona chroni skórę przed otarciami od kolczugi. Żołnierze oceniają nawzajem swój majątek po jakości tych koszul i po liczbie zapasowych sztuk w plecaku.</p><section class=\"secret\" id=\"secret-vjJmLFfs4y8axS3I\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Mail Hauberk": {
+            "name": "Długa kolczuga",
+            "description": "<p>Tysiące połączonych ze sobą nitowanych żelaznych ogniw tworzą koszulę sięgającą ud, z rozcięciem ułatwiającym chodzenie. Wykonanie jednej zajmuje kowalowi całe miesiące, a nawet lata. Dlatego długie kolczugi przechodzą z pokolenia na pokolenie jako spadki lub łupy i wielokrotnie trafiają do naprawy.</p><section class=\"secret\" id=\"secret-tEPPA576uxUdGbiR\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Marching Boots": {
+            "name": "Buty marszowe",
+            "description": "<p>Gruba skóra spięta paskami na podbiciu i przyszyta do solidnej podeszwy. Przy projektowaniu tych butów liczono mile, wygląd miał drugorzędne znaczenie. Kupcy wiedzą, że żołnierz wysłany bez takich butów na odległe pole bitwy zapewne nie przetrwa samej drogi.</p><section class=\"secret\" id=\"secret-rywMrNPKBatwYzBF\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
         },
         "Miner Padded Clothes": {
             "name": "Odzież ochronna dla górników",
@@ -205,6 +359,50 @@
         "Miner's Hat": {
             "name": "Kask górniczy",
             "description": "<p>Wzmocniona czapka, usztywniona paskami żelaza lub grubymi szwami, wyposażona z przodu w niewielki uchwyt do zamocowania świecy lub knota olejowego albo w uchwyt do specjalistycznych okularów górniczych. Jest to jeden z niewielu elementów wyposażenia, bez którego górnik nigdy się nie obejdzie, ponieważ praca w ciemności bez niego jest uważana nie za akt odwagi, lecz za głupotę przez każdego, kto choćby przez chwilę przebywał pod ziemią.</p>"
+        },
+        "Nasal Helm": {
+            "name": "Hełm z nosalem",
+            "description": "<p>Stalowe płytki osadzone na szkielecie i pasek metalu schodzący na nos chronią twarz bez zasłaniania widoku. Hełmy z nosalem są powszechne wśród strażników wielkich miast. Ich nietypowa konstrukcja pozwala wykorzystać kowalowi skrawki metalu pozostałe z innych prac, dzięki czemu na taki hełm stać zwykłego żołnierza.</p><section class=\"secret\" id=\"secret-dpFFYzPWwPprTgey\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Officer's Saber": {
+            "name": "Szabla oficerska",
+            "description": "<p>Zakrzywiona głownia, złocony kosz i rękojeść opleciona cienkim drutem. Takie szable powstają na zamówienie oficerów marynarki wojennej i floty handlowej. Na morzu szabla jest zarazem bronią i oznaką rangi. Od oficera wziętego do niewoli oczekuje się jej oddania.</p><section class=\"secret\" id=\"secret-XcAgjiXf61ibamDg\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Plated Greaves": {
+            "name": "Płytowe nagolenniki",
+            "description": "<p>Stalowe płyty przypięte do skórzanego buta chronią goleń i podbicie. Otwarty tył zapewnia nodze swobodę przy skomplikowanych manewrach. W długim marszu na pole bitwy żołnierze najczęściej pozbywają się właśnie nagolenników. Ich ciężar czuć przy każdym kroku, a ochronę, niestety, dopiero przy kilku ostatnich.</p><section class=\"secret\" id=\"secret-AxGfpC4e2rAtss11\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Powder Keg": {
+            "name": "Beczka prochu",
+            "description": "<p>Niewielka dębowa beczka z miedzianymi obręczami, pełna czarnego prochu do armat i muszkietów. Na pokładzie okrętu takie beczki trafiają do prochowni głęboko pod linią wodną.</p><section class=\"secret\" id=\"secret-5mIkY6EkV93gkHUR\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Sawback Cutlass": {
+            "name": "Kordelas z ząbkowanym grzbietem",
+            "description": "<p>Zakrzywiony kordelas z rzędem nierównych zębów na grzbiecie i mosiężną osłoną kostek dłoni. Ząbki kojarzą się z poszarpanymi linami, sieciami i wyszczerbionymi ostrzami wrogów. Wielu korsarzy nosi tę broń po prostu dlatego, że wygląda groźnie.</p><section class=\"secret\" id=\"secret-J1JzfjoudJrZNrlz\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Scale Coat": {
+            "name": "Pancerz łuskowy",
+            "description": "<p>Drobne żelazne płytki przymocowano zachodzącymi na siebie rzędami do skóry lub grubego lnu. Każdą można wymienić osobno. Przy podobnym poziomie ochrony pancerz łuskowy waży więcej od zwykłej kolczugi, ale naprawia się go nawet przy obozowym ognisku.</p><section class=\"secret\" id=\"secret-OCDy0gumiqSkBjNy\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Sea Service Pistol": {
+            "name": "Pistolet marynarski",
+            "description": "<p>Prosty, solidny pistolet ze stalową lufą i bocznym zaczepem do pasa, zamawiany całymi partiami przez floty wojenne i kompanie handlowe. Marynarze cenią sobie wolne ręce podczas wspinaczki na maszt, a ciężka rękojeść pistoletu niejednemu kojarzy się z maczugą.</p><section class=\"secret\" id=\"secret-K9h59qwPUKDypOhQ\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Soldier's Belt": {
+            "name": "Pas żołnierski",
+            "description": "<p>Szeroki pas grubej, natłuszczonej skóry z prostą klamrą. Dziurek ma znacznie więcej, niż potrzeba jednemu człowiekowi, bo w trakcie kampanii obwód w talii nieraz się zmienia. Na pasie wisi cały dobytek żołnierza. Kiedy nadchodzą ciężkie czasy, to ostatnia część ekwipunku, jaką sprzedaje.</p><section class=\"secret\" id=\"secret-ecr4XUiTVLGUxfZO\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Steel Cuirass": {
+            "name": "Stalowy kirys",
+            "description": "<p>Stalowy napierśnik i naplecznik połączone na ramionach, spięte klamrami po bokach i wymodelowane na kształt ciała właściciela. Dla większości żołnierzy to najdroższa rzecz, jaką kiedykolwiek włożą. Kompanie posiadające kirysy wpisują je do głównej księgi pod osobnymi numerami. Dla szabrowników na polu bitwy to nie lada gratka.</p><section class=\"secret\" id=\"secret-SRbLt0L6OEqkArSh\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Steel Spaulders": {
+            "name": "Stalowe naramienniki",
+            "description": "<p>Zachodzące na siebie stalowe płytki połączone pasami grubej skóry osłaniają bark i większość ramienia, pozwalając nim swobodnie poruszać. Ich dopasowanie to żmudna praca. Wystarczy, że jedna płytka przesunie się o szerokość palca, a naramiennik zakleszczy się przy podnoszeniu tarczy.</p><section class=\"secret\" id=\"secret-HKwLL9q0H937lzp5\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
+        },
+        "Steel Vambraces": {
+            "name": "Stalowe karwasze",
+            "description": "<p>Dwie wyprofilowane stalowe płyty połączone z jednej strony zawiasem i spięte skórzanymi paskami okalają przedramię. Wśród części zbroi płytowej karwasze zwykle trafiają na żołnierza zaraz po hełmie. W ciężkim pancerzu i naramiennikach założenie ich jest o wiele trudniejsze.</p><section class=\"secret\" id=\"secret-pzTcFnP6NEoHO900\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
         },
         "Stone Dagger": {
             "name": "Kamienny Sztylet",
@@ -217,6 +415,10 @@
         "Stylized Girdle": {
             "name": "Stylizowany pas",
             "description": "<p>Ozdobny pas wykonany ze tłoczonej skóry lub tkaniny, wysadzany wypolerowanymi kamieniami szlachetnymi lub metalowymi ćwiekami, noszony nisko na biodrach, na szatach lub sukienkach. W wielu rodach szlacheckich kunszt wykonania pasa poddaje się równie wnikliwej ocenie, jak ubranie, które się pod nim kryje.</p>"
+        },
+        "Throwing Knives": {
+            "name": "Noże do rzucania",
+            "description": "<p>Małe, wyważone sztylety o ciężkich ostrzach i smukłych rękojeściach. Słyną z prostego toru lotu. Na długich rejsach o marynarskich ćwiczeniach przypominają ślady na maszcie. Noże zwykle sprzedaje się i nosi parami. Cieszą się szczególnym uznaniem wśród miłośników dyskrecji.</p><section class=\"secret\" id=\"secret-TnXGTEV9YEAUlgQ9\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
         },
         "Tiered Dress": {
             "name": "Sukienka warstwowa",
@@ -241,6 +443,10 @@
         "Witch Staff": {
             "name": "Kostur Wiedźmy",
             "description": "<p>Smukły, poskręcany kostur wykonany ze starego drewna, przypominający haczyk, czasem zakończony nasadką z kości, kryształu, rzeźbionego drewna lub metalu. Służy jako narzędzie do kierowania magią dla czarodziejów, często dostosowane do specjalizacji użytkownika.</p><section class=\"secret\" id=\"secret-s9kxVPJGn10GoDBJ\"><p><strong>Uwaga dla Mistrzów Gry</strong></p><p>Ten przedmiot nie ma stałych parametrów – jest to zamierzone. Zaleca się, aby Mistrz Gry dostosował parametry tak, aby jak najlepiej pasowały do jego świata, otoczenia i fabuły. Z tych powodów wszystkie parametry mogą się znacznie różnić.</p></section>"
+        },
+        "Woolen Hose": {
+            "name": "Wełniane nogawice",
+            "description": "<p>Nogawice z niebarwionej wełny, dopasowane do nóg i ściągane sznurkiem w pasie. Grzeją nawet przemoczone na wskroś. Zwykle się je łata, a po całej kampanii w jednej parze bywa więcej nici niż pierwotnej tkaniny.</p><section class=\"secret\" id=\"secret-su3KL5nb8HnBN0fs\"><p><strong>Uwagi dla MG</strong></p><p>Ten przedmiot celowo nie ma ustalonych statystyk. MG może je dowolnie zmieniać, aby dopasować je do świata gry, realiów kampanii i opowiadanej historii.</p></section>"
         }
     }
 }

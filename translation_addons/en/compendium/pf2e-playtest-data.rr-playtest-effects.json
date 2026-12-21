@@ -1,0 +1,114 @@
+{
+    "label": "Effects",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        }
+    },
+    "entries": {
+        "Effect: Adrenaline": {
+            "name": "Effect: Adrenaline",
+            "description": "<p>Granted by @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.HAjDJbdawcI5TjTG]{Adrenaline}</p><p>You gain adrenaline.</p>"
+        },
+        "Effect: Apply Spirit Oil": {
+            "name": "Effect: Apply Spirit Oil",
+            "description": "<p>Granted by @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.HqeK2CH6iKjBaPuL]{Apply Spirit Oil}</p><p>Your selected weapon gains the deadly d8 trait, or increases the die size of its deadly trait by one step if it already had it. If your oil is reinforced, the selected weapon also deals an additional 1d4 persistent damage type of a selected damage type.</p>",
+            "rules": {
+                "1": {
+                    "prompt": "PFPT.Slayer.ApplySpiritOil.ReinforcedPrompt"
+                }
+            }
+        },
+        "Effect: Armored Shelter": {
+            "name": "Effect: Armored Shelter",
+            "description": "<p>Granted by @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.7Wyg7Z4HpK5NABep]{Armored Shelter}</p><p>You gain a +2 circumstance bonus to your AC and to Reflex saves against area effects.</p>"
+        },
+        "Effect: Blood for Blood (Half Level)": {
+            "name": "Effect: Blood for Blood (Half Level)",
+            "description": "<p>Granted by @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.A3F3XKjkZVrwefU1]{Blood for Blood}</p><p>You gain temporary Hit Points equal to half your level.</p>"
+        },
+        "Effect: Catalyzing Flask (Reinforced)": {
+            "name": "Effect: Catalyzing Flask (Reinforced)",
+            "description": "<p>Granted by @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.x32HdwKV2RiGEPCw]{Catalyzing Flask}</p><p>You gain a +1 status bonus to Fortitude, Reflex, or Will saves.</p>"
+        },
+        "Effect: Chymist's Eye (Reinforced)": {
+            "name": "Effect: Chymist's Eye (Reinforced)",
+            "description": "<p>Granted by @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.yDiXffIZxAGHQMAv]{Chymist's Eye}</p><p>You gain a vision sense.</p>"
+        },
+        "Effect: Fated Foe": {
+            "name": "Effect: Fated Foe",
+            "description": "<p>Granted by @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.Cf48dHaL719aeQ9B]{Fated Foe}</p><p>You gain temporary Hit Points equal to twice your level.</p>"
+        },
+        "Effect: Final Flourish": {
+            "name": "Effect: Final Flourish",
+            "description": "<p>Granted by @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.CdZfI7HreCVZ1TtO]{Final Flourish}</p><p>You gain temporary Hit Points equal to half your level.</p>"
+        },
+        "Effect: Flying Hurdle Stunt": {
+            "name": "Effect: Flying Hurdle Stunt",
+            "description": "<p>Granted by @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.fokv6TmlUPqWFCzA]{Flying Hurdle Stunt}</p><p>You gain a +1 circumstance bonus to melee Strikes against the marked creature.</p>"
+        },
+        "Effect: Fortify Self": {
+            "name": "Effect: Fortify Self",
+            "description": "<p>Granted by @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.UhvvPxTVhkHC0JSs]{Fortify Self}</p><p>You gain resistance to all physical damage equal to your level.</p>"
+        },
+        "Effect: Gouging Strike": {
+            "name": "Effect: Gouging Strike",
+            "description": "<p>Granted by @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.e60Af3Ej0FY4Unq3]{Gouging Strike}</p><p>You gain weakness 3 to physical damage.</p>"
+        },
+        "Effect: Mark Quarry": {
+            "name": "Effect: Mark Quarry",
+            "description": "<p>Granted by @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.pLEBGC3EMeUlFLqq]{Mark Quarry}</p><p>You mark a creature as your quarry.</p>"
+        },
+        "Effect: Opening Gambit": {
+            "name": "Effect: Opening Gambit",
+            "description": "<p>Granted by @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.sdtF7tkMlBSDw5rN]{Opening Gambit}</p><p>Your initiative is equal to 19 + your initiative modifier on a success, or 1 + your initiative modifier on a failure.</p>"
+        },
+        "Effect: Paired Bloodseeker": {
+            "name": "Effect: Paired Bloodseeker",
+            "description": "<p>Granted by @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.KoAStTpjmvRMyS6x]{Paired Bloodseeker}</p><p>You designate a one-handed simple or martial weapon of your choice as a bloodseeker blade.</p>"
+        },
+        "Effect: Salt Stone": {
+            "name": "Effect: Salt Stone",
+            "description": "<p>Granted by @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.F5Ou81lhzj5hR8FC]{Salt Stone}</p><p>You choose a weapon you're wielding, and that weapon gains the effects of a <em>ghost touch</em> rune.</p>"
+        },
+        "Effect: Share Insight": {
+            "name": "Effect: Share Insight",
+            "description": "<p>Granted by @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.QaPE8FIbbuVxcQCx]{Share Insight}</p><p>You gain a benefit based on your chosen signature tool.</p><p><strong>@UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.Nl1Aqj6JTdMv0qbB]{Bloodseeking Blade}</strong> Allies within 30 feet of you ignore 3 points of your quarry's resistance to any damage they deal.</p><p><strong>@UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.iihaKfTGSfA3kExA]{Chymist's Vials}</strong> Allies within 30 feet of you gain low-light vision, or darkvision if they already had low-light vision, and can detect your quarry as a precise sense within 30 feet.</p><p><strong>@UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.6Tvz8UCMxDx0nxHa]{Consecrated Panoply}</strong> Allies within 30 feet of you gain a +1 status bonus to saving throws against your quarry.</p><p><strong>@UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.e2yHoiqZP7PM22Cq]{Warded Mail}</strong> Allies within 30 feet of you have resistance 5 to damage dealt by your quarry.</p>",
+            "rules": {
+                "0": {
+                    "choices": {
+                        "0": {
+                            "label": "PFPT.Slayer.BloodseekingBlade.Label"
+                        },
+                        "1": {
+                            "label": "PFPT.Slayer.ChymistsVials.Label"
+                        },
+                        "2": {
+                            "label": "PFPT.Slayer.ConsecratedPanoply.Label"
+                        },
+                        "3": {
+                            "label": "PFPT.Slayer.WardedMail.Label"
+                        }
+                    }
+                },
+                "1": {
+                    "label": "PFPT.Slayer.ShareInsight.ToggleLabel"
+                },
+                "2": {
+                    "text": "PFPT.Slayer.ShareInsight.BloodseekingBlade.Note"
+                }
+            }
+        },
+        "Effect: Vigorous Adrenaline": {
+            "name": "Effect: Vigorous Adrenaline",
+            "description": "<p>Granted by @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.VBuu68KGe9xoTj4K]{Vigorous Adrenaline}</p><p>You gain temporary Hit Points equal to your level plus your Constitution modifier.</p>"
+        },
+        "Effect: Weapon Twist Stunt": {
+            "name": "Effect: Weapon Twist Stunt",
+            "description": "<p>Granted by @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.q7NLvMt4M4a6ikTZ]{Weapon Twist Stunt}</p><p>You take a circumstance penalty to the selected attack.</p>"
+        }
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "label": "xdy-internal-utility-macros, nie importuj",
+    "entries": {
+        "macroEffectAid": {
+            "name": "macroEffectAid"
+        },
+        "macroEffectCover": {
+            "name": "macroEffectCover"
+        }
+    }
+}

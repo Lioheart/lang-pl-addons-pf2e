@@ -1,9 +1,16 @@
 {
-    "label": "Effects",
+    "label": "Animist - Effects",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        }
+    },
     "entries": {
         "Effect: Avatar Form (Devourer of Lost Time)": {
             "name": "Effect: Avatar Form (Devourer of Lost Time)",
-            "description": "",
             "rules": {
                 "0": {
                     "overrides": {
@@ -21,7 +28,6 @@
         },
         "Effect: Avatar Form (Incarnate Dungeon)": {
             "name": "Effect: Avatar Form (Incarnate Dungeon)",
-            "description": "",
             "rules": {
                 "3": {
                     "overrides": {
@@ -39,7 +45,6 @@
         },
         "Effect: Avatar Form (Peaceful Reaches)": {
             "name": "Effect: Avatar Form (Peaceful Reaches)",
-            "description": "",
             "rules": {
                 "0": {
                     "overrides": {
@@ -57,7 +62,6 @@
         },
         "Effect: Avatar Form (Queen of the Winter Court)": {
             "name": "Effect: Avatar Form (Queen of the Winter Court)",
-            "description": "",
             "rules": {
                 "0": {
                     "overrides": {
@@ -75,7 +79,6 @@
         },
         "Effect: Avatar Form (Ringmaster of the Dark Celebration)": {
             "name": "Effect: Avatar Form (Ringmaster of the Dark Celebration)",
-            "description": "",
             "rules": {
                 "0": {
                     "overrides": {
@@ -93,7 +96,6 @@
         },
         "Effect: Avatar Form (Tentacles from the Dark)": {
             "name": "Effect: Avatar Form (Tentacles from the Dark)",
-            "description": "",
             "rules": {
                 "1": {
                     "overrides": {
@@ -108,7 +110,6 @@
         },
         "Effect: Avatar Form (Whisper Hiding in Shadows)": {
             "name": "Effect: Avatar Form (Whisper Hiding in Shadows)",
-            "description": "",
             "rules": {
                 "0": {
                     "overrides": {
@@ -134,19 +135,10 @@
             }
         },
         "Effect: Tentacle Attack": {
-            "name": "Effect: Tentacle Attack",
-            "description": ""
+            "name": "Effect: Tentacle Attack"
         },
         "Spell Effect: Elemental Form (Water)": {
-            "name": "Spell Effect: Elemental Form (Water)",
-            "description": "",
-            "rules": {}
-        }
-    },
-    "mapping": {
-        "rules": {
-            "converter": "translateRules",
-            "path": "system.rules"
+            "name": "Spell Effect: Elemental Form (Water)"
         }
     }
 }

@@ -1,0 +1,14 @@
+{
+    "label": "PF2e Summons Assistant – Makra",
+    "entries": {
+        "Configure Enabled Summons Dialog": {
+            "name": "Wybierz dostępne przywołania"
+        },
+        "Delete all your Thralls on Scene": {
+            "name": "Usuń wszystkie swoje sługi ze sceny"
+        },
+        "Summon API - Example A": {
+            "name": "API przywoływania – przykład A"
+        }
+    }
+}

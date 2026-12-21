@@ -1,5 +1,9 @@
 {
     "label": "Equipment",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value"
+    },
     "entries": {
         "Hardwood Armor": {
             "name": "Hardwood Armor",
@@ -10,16 +14,14 @@
             "description": "<p>Armor created with @UUID[Compendium.pf2e.feats-srd.Item.HbdOZ8YTtu8ykASc]</p>"
         },
         "Rusty Steel Shield": {
-            "name": "Rusty Steel Shield",
-            "description": ""
+            "name": "Rusty Steel Shield"
         },
         "Stone Armor": {
             "name": "Stone Armor",
             "description": "<p>Armor created with @UUID[Compendium.pf2e.feats-srd.Item.plEZoAyPwjAOdY4e]</p>"
         },
         "Wooden Shield": {
-            "name": "Wooden Shield",
-            "description": ""
+            "name": "Wooden Shield"
         }
     }
 }

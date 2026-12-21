@@ -1,5 +1,13 @@
 {
-    "label": "Atuty",
+    "label": "Walka dystansowa – Atuty",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        }
+    },
     "entries": {
         "Masterful Animal Comanion": {
             "name": "Mistrzowski Zwierzęcy Towarzysz",
@@ -42,15 +50,23 @@
                     "label": "pf2e-ranged-combat.huntPrey.huntersEdge.outwit"
                 },
                 "10": {
-                    "label": "pf2e-ranged-combat.huntPrey.precision.attackNumber"
+                    "label": "pf2e-ranged-combat.huntPrey.precision.attackNumber",
+                    "suboptions": {
+                        "0": {
+                            "label": "pf2e-ranged-combat.huntPrey.precision.first"
+                        },
+                        "1": {
+                            "label": "pf2e-ranged-combat.huntPrey.precision.second"
+                        },
+                        "2": {
+                            "label": "pf2e-ranged-combat.huntPrey.precision.third"
+                        },
+                        "3": {
+                            "label": "pf2e-ranged-combat.huntPrey.precision.subsequent"
+                        }
+                    }
                 }
             }
-        }
-    },
-    "mapping": {
-        "rules": {
-            "converter": "translateRules",
-            "path": "system.rules"
         }
     }
 }

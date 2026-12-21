@@ -1,27 +1,23 @@
 {
     "label": "Postacie",
+    "mapping": {
+        "name": "name",
+        "tokenName": "prototypeToken.name",
+        "publicNotes": "system.details.publicNotes"
+    },
     "folders": {
-        "Protector Tree": "Drzewo Obrońca",
-        "Ignite the Sun": "Zapłon Słońca"
+        "Ignite the Sun": "Zapłon Słońca",
+        "Protector Tree": "Drzewo Obrońca"
     },
     "entries": {
         "Protector Tree": {
-            "name": "Drzewo Obrońca"
+            "name": "Drzewo Obrońca",
+            "tokenName": "Drzewo Obrońca"
         },
         "Sun": {
             "name": "Słońce",
+            "tokenName": "Słońce",
             "publicNotes": "<p>Miniaturowe słońce stworzone przez @UUID[Compendium.pf2e.feats-srd.uKeUPPqV1cNnIy0h]{Zapłon Słońca}.</p>"
         }
-    },
-    "mapping": {
-        "publicNotes": "system.details.publicNotes",
-        "privateNotes": "system.details.privateNotes",
-        "acDetails": "system.attributes.ac.details",
-        "blurb": "system.details.blurb",
-        "hpDetails": "system.attributes.hp.details",
-        "allSavesBonus": "system.attributes.allSaves.value",
-        "speedsDetails": "system.attributes.speed.details",
-        "sensesDetails": "system.perception.details",
-        "languagesDetails": "system.details.languages.details"
     }
 }

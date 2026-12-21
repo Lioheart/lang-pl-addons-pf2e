@@ -1,0 +1,17 @@
+{
+    "label": "PF2e Workbench Macros (xdy-pf2e-workbench-macros)",
+    "entries": {
+        "Basic Action Macros": {
+            "name": "Basic Action Macros"
+        },
+        "Build Npc Spellbook Journal": {
+            "name": "Build Npc Spellbook Journal"
+        },
+        "NPC Scaler": {
+            "name": "NPC Scaler"
+        },
+        "Refocus": {
+            "name": "Refocus"
+        }
+    }
+}

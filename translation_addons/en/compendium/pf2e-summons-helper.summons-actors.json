@@ -1,0 +1,13 @@
+{
+    "label": "Summons Actors",
+    "mapping": {
+        "name": "name",
+        "tokenName": "prototypeToken.name"
+    },
+    "entries": {
+        "Protector Tree": {
+            "name": "Protector Tree",
+            "tokenName": "Protector Tree"
+        }
+    }
+}

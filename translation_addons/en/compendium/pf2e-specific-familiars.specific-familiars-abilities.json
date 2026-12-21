@@ -1,5 +1,13 @@
 {
-    "label": "Specific-Familiars-Abilities",
+    "label": "Specific Familiars Abilities",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        }
+    },
     "entries": {
         "Aeon Stone Reservoir": {
             "name": "Aeon Stone Reservoir",
@@ -18,6 +26,7 @@
             "description": "<p>Your familiar gains unique benefits from its bond to you. <br />Your familiar gains an additional 10 Hit Points and can make an either a jaws or claws unarmed attack using your normal melee attack bonus. You choose whether it has a jaws or claws unarmed attack when you first gain the spirit guide as your familiar. <br />If it has a jaws unarmed attack, the attack deals @Damage[1d6[piercing]] damage and is in the brawling group. <br />If you choose the claws unarmed attack, it deals @Damage[1d4[slashing]] damage, has the agile trait, and is in the brawling group</p>",
             "rules": {
                 "1": {
+                    "label": "Bound to mortal Strike",
                     "choices": {
                         "0": {
                             "label": "Jaws"
@@ -80,6 +89,14 @@
             "name": "Elemental Familiar (Wood)",
             "description": "<p>If your familiar remains in bright light for 1 round, it gains fast healing equal to half your level. Once it is out of bright light, this effect ends. (not automated)</p>"
         },
+        "Fruity Ambrosia": {
+            "name": "Fruity Ambrosia",
+            "description": "<p><strong>Effect</strong> The peach growing from a wildtwig’s horn is magical, tasting like the favorite fruit of the one who consumes it, providing them some temporary rejuvenation. A single fruit lasts for 8 hours after picked. When consumed as an Interact action, the peach provides temporary Hit Points equal to the creature’s level for 1 hour. Eating a second fruit within an hour provides no benefits, instead making the creature @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{sickened 1} for 10 minutes. It takes 10 minutes for the wildtwig to grown another, and during this time, they must remain calm and focused on producing the fruit; they are unable to perform any other actions.</p><p>@UUID[Compendium.pf2e-specific-familiars.specific-familiars-equipments.Item.8Y2TA4svwTyc7EPi]{Fruity Ambrosia}</p>"
+        },
+        "Gold Scent": {
+            "name": "Gold Scent",
+            "description": "<p>Your golden stoat familiar gains an imprecise sense with a range of 30 feet that enables it to smell objects made of gold.</p>"
+        },
         "Heads Will Roll": {
             "name": "Heads Will Roll",
             "description": "<p>Unless its master gives the talking head the flier ability, a talking head is able to move only by rolling along the ground, reducing its speed to 15 feet. Alternatively, a creature can, as a single action, kick or throw the head 30 feet. This can't be used as an attack; the head bounces harmlessly off anything it hits.</p>"
@@ -95,6 +112,15 @@
         "Lend a Hand": {
             "name": "Lend a Hand",
             "description": "<p>The crawling hand assists an ally in the same space to attack a foe, crawling over the enemy and grabbing to distract them. Despite being a minion, it gains 1 reaction at the start of its turns, which it can use only to @UUID[Compendium.pf2e.actionspf2e.HCl3pzVefiv9ZKQW]{Aid} an attack roll by an ally that shares the hand's space (it still has to prepare to help as normal for the Aid reaction). This attempt automatically succeeds. If the crawling hand has a similar ability, like partner in crime, it still gains only 1 reaction and can choose how to spend it.</p>"
+        },
+        "Luminous Fire": {
+            "name": "Luminous Fire",
+            "description": "<p>A sprite naturally sheds light like a torch. The sprite can extinguish, rekindle, or change the color of this light as a single action, which has the concentrate trait.</p>",
+            "rules": {
+                "0": {
+                    "label": "Luminous Fire"
+                }
+            }
         },
         "Magic Scent": {
             "name": "Magic Scent",
@@ -136,15 +162,6 @@
             "name": "Resistance (poison)",
             "description": "<p>Your familiar gains resistance equal to half your level (minimum resistance 1) against poison.</p>"
         },
-        "Resonance": {
-            "name": "Resonance",
-            "description": "<p><strong>Aura, Range</strong> 30 feet.</p><hr /><p>Your wisp vibrates at a frequency attuned to their element, resonating with and empowering all effects sharing that trait. Creatures in the area gain a +1 status bonus to damage rolls for effects with the same elemental trait as your wisp (air, earth, fire, or water).</p>",
-            "rules": {
-                "0": {
-                    "label": "Resonance"
-                }
-            }
-        },
         "Scholarly Linguist": {
             "name": "Scholarly Linguist",
             "description": "<p>Thanks to its innate erudition, your pipefox speaks and understands all languages you know (instead of just one) as well as one common language you don't know.</p>"
@@ -172,12 +189,24 @@
         "Stylus Claws": {
             "name": "Stylus Claws",
             "description": "<p>Your calligraphy wyrm has stylus-shaped claws that it can fill with its natural ink, using its claw as a pen without having to purchase ink.</p>"
-        }
-    },
-    "mapping": {
-        "rules": {
-            "converter": "translateRules",
-            "path": "system.rules"
+        },
+        "co7ukp3X71Nk220E": {
+            "name": "Resonance",
+            "description": "<p><strong>Aura, Range</strong> 30 feet. </p><hr /><p>Your wisp vibrates at a frequency attuned to their element, resonating with and empowering all effects sharing that trait. Creatures in the area gain a +1 status bonus to damage rolls for alchemical and magical effects with the same elemental trait as your wisp. If your wisp is a wood wisp, the status bonus also applies to damage rolls for effects with the plant trait.</p>",
+            "rules": {
+                "0": {
+                    "label": "Resonance"
+                }
+            }
+        },
+        "g9DW4uKh4HbjF2BE": {
+            "name": "Resonance",
+            "description": "<p><strong>Aura, Range</strong> 30 feet.</p><hr /><p>Your wisp vibrates at a frequency attuned to their element, resonating with and empowering all effects sharing that trait. Creatures in the area gain a +1 status bonus to damage rolls for effects with the same elemental trait as your wisp (air, earth, fire, or water).</p>",
+            "rules": {
+                "0": {
+                    "label": "Resonance"
+                }
+            }
         }
     }
 }

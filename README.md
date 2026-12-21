@@ -20,7 +20,7 @@ Wyświetla opisy run na broni oraz pancerzu.
 
 ### Tłumaczenie modułów
 
-Możliwość użycia tłumaczenia modułów z poniższej listy. Tłumaczenie można wyłączyć, aby cieszyć się samymi dodatkowymi opcjami.
+Tłumaczenie kompendiów można wyłączyć w ustawieniach modułu. Pozostałe funkcje działają niezależnie.
 
 ### Efekt "Przed turą"
 
@@ -88,37 +88,12 @@ Dodaje szybki podgląd na średnie obrażenia danej broni. Wliczone są tylko ru
 
 ## Tłumaczenia
 
-- [PF2e Action Support](https://foundryvtt.com/packages/pf2e-action-support/) - Foundry v11
-- [PF2e Ranged Combat](https://foundryvtt.com/packages/pf2e-ranged-combat/) - Foundry v13
-- [PF2e Reaction Checker](https://foundryvtt.com/packages/pf2e-reaction/) - Foundry v13
-- [PF2e Exploit Vulnerability](https://foundryvtt.com/packages/pf2e-thaum-vuln/) - Foundry v13
-- [PF2E Exploration Effects](https://foundryvtt.com/packages/pf2e-exploration-effects/) - Foundry v11
-- [PF2e Item Activations](https://foundryvtt.com/packages/pf2e-item-activations/) - Foundry v13
-- [Elemental Ammunition for Pf2e](https://foundryvtt.com/packages/elemental-ammunition-for-pf2e/) - Foundry v12
-- [PF2e - Kris's Compendium of Trade Goods](https://foundryvtt.com/packages/kctg-2e/) - Foundry v13
-- [PF2e Companion Compendia](https://foundryvtt.com/packages/pf2e-animal-companions/) - Foundry v13
-- [PF2e Macros](https://foundryvtt.com/packages/pf2e-macros/) - Foundry v13
-- [PF2e Kineticist's Companion](https://foundryvtt.com/packages/pf2e-kineticists-companion/) - Foundry v13
-- [PF2e Specific Familiars](https://foundryvtt.com/packages/pf2e-specific-familiars/) - Foundry v13
-- [PF2e Assistant](https://foundryvtt.com/packages/pf2e-assistant/) - Foundry v13
-- [PF2e Summons Helper](https://foundryvtt.com/packages/pf2e-summons-helper/) - Foundry v13
-- [PF2e Initiative Effect](https://foundryvtt.com/packages/pf2e-initiative-effect/) - Foundry v13
-- [Pf2e Variant Cantrips](https://foundryvtt.com/packages/pf2e-variant-cantrips/) - Foundry v12
-- [PF2e Relics](https://foundryvtt.com/packages/pf2e-relics/) - Foundry v13
-- [PF2e Alchemist Remaster Duct Tape](https://foundryvtt.com/packages/pf2e-alchemist-remaster-ducttape/) - Foundry v13
-- [PF2e Summons Assistant](https://foundryvtt.com/packages/pf2e-summons-assistant/) - Foundry v13
-- [Hopefinder for Pathfinder 2e](https://foundryvtt.com/packages/hopefinder/) - Foundry v13
-- [PF2e Prisha's Precious Projectiles](https://foundryvtt.com/packages/prishas-precious-projectiles) - Foundry v13
-- [PF2e Animist](https://foundryvtt.com/packages/pf2e-animist) - Foundry v13
-- [PF2e Automations](https://foundryvtt.com/packages/pf2e-automations) - Foundry v13
-- [PF2e Utility Buttons](https://foundryvtt.com/packages/pf2e-flatcheck-helper/) - Foundry v13
-- [PF2e Animation Macros](https://foundryvtt.com/packages/pf2e-jb2a-macros/) - Foundry v13
+[Lista plików i postęp korekty](POSTEP.md)
 
-### W trakcie opracowywania
+[Wykaz kompendiów, wersje źródeł i instrukcja aktualizacji](translation_addons/README.md) obejmują 78 kompendiów z 23 modułów. Babele wczytuje ich polskie wersje z `translation_addons/pl/compendium`. Odpowiedniki EN służą do kontroli zmian i przełączania języka. Moduł może działać bez zainstalowanego [tłumaczenia systemu](https://github.com/Lioheart/lang-pl-pf2e).
 
-- [PF2e - Kingdom Building, Camping & Weather](https://foundryvtt.com/packages/pf2e-kingmaker-tools/) - Foundry v13
+Foundry wczytuje osobno słowniki z `lang/pl/modules` po włączeniu odpowiednich dodatków. Tłumaczenia obejmują interfejsy Animist, Award XP, Harrow Deck, Kingmaker, Tokens Characters i Wayfinder. Ustawienie tłumaczeń Babele dotyczy tylko kompendiów.
 
----
 # Additional PF2e Features
 You can disable the translation to use the features included in this module.
 

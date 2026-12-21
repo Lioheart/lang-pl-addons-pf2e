@@ -1,0 +1,16 @@
+{
+  "wayfinder": {
+    "controls": {
+      "pathfinding": {
+        "title": "Wyszukiwanie ścieżek",
+        "paragraph": "Podczas przeciągania żetonu Wayfinder spróbuje znaleźć najkrótszą trasę."
+      }
+    },
+    "settings": {
+      "fogExploration": {
+        "name": "Ograniczenie eksploracji we mgle",
+        "hint": "Wayfinder wyznacza trasy tylko przez odkryte części mapy."
+      }
+    }
+  }
+}

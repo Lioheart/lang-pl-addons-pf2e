@@ -1,0 +1,13 @@
+{
+    "label": "Przywołane istoty",
+    "mapping": {
+        "name": "name",
+        "tokenName": "prototypeToken.name"
+    },
+    "entries": {
+        "Protector Tree": {
+            "name": "Drzewo Obrońca",
+            "tokenName": "Drzewo Obrońca"
+        }
+    }
+}

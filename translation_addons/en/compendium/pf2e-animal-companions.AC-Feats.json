@@ -1,5 +1,17 @@
 {
-    "label": "Ac-Feats",
+    "label": "Animal Companion Feats",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "rules": {
+            "path": "system.rules",
+            "converter": "pf2eText"
+        },
+        "prerequisites": {
+            "path": "system.prerequisites.value",
+            "converter": "pf2eText"
+        }
+    },
     "entries": {
         "Ambusher": {
             "name": "Ambusher",
@@ -17,6 +29,11 @@
         "Auspicious Mount": {
             "name": "Auspicious Mount",
             "description": "<p>Guided by your ongoing care, your steed has developed incredible intelligence and skill. The mount you gained with Faithful Steed is now a specialized animal companion. You can select one of the usual specializations or the auspice specialization. A faithful steed with the auspice specialization gains the following benefits.</p><ul><li>It gains the celestial, fiend, or monitor trait—whichever best matches your deity's servitors, and its appearance shifts to look more like those servitors. It also gains the holy trait if it's a celestial or the unholy trait if it's a fiend.</li><li>Its Intelligence modifier increases by 2 and its Wisdom modifier by 1.</li><li>Its proficiency rank in Religion increases to expert.</li><li>It can speak the language associated with your deity's servitors (such as Empyrean for celestials, Chthonian for demons, or Requian for psychopomps).</li><li>Its maximum Hit Points increase by 20, increasing to 25 at 18th level and 30 at 20th level. If the mount has the celestial trait, the extra HP increase by 5, and the mount gains weakness 5 to unholy. If it has the fiend trait, the extra HP increase by 5, and the mount gains weakness 5 to holy.</li><li>It gains wings that grant it a fly Speed equal to its land Speed.</li></ul>",
+            "rules": {
+                "4": {
+                    "prompt": "COMP.Prompt.Specialized"
+                }
+            },
             "prerequisites": [
                 {
                     "value": "Imposing Destrier"
@@ -28,7 +45,8 @@
             "description": "<p>You've trained your winged companions to gather air in their wings, whipping up a concentrated gust of wind at opponents, potentially staggering them.</p><p>Your companions with wings gain a gust ranged unarmed attack, which deals 1d4 bludgeoning damage with a range of 30 feet and has the air and propulsive traits. On a critical hit, the target is pushed back 5 feet. This is forced movement.</p>",
             "rules": {
                 "1": {
-                    "text": "On a critical hit, the target is pushed back 5 feet. This is forced movement."
+                    "text": "On a critical hit, the target is pushed back 5 feet. This is forced movement.",
+                    "title": "Gust"
                 }
             }
         },
@@ -137,7 +155,12 @@
         },
         "Specialized Animal Companion": {
             "name": "Specialized Animal Companion",
-            "description": "<p>Specialized animal companions are more intelligent and engage in more complex behaviors. Most animal companions can have only one specialization. The first time an animal gains a specialization, it also gains the following.</p><ul><li>Its proficiency rank for unarmed attacks increases to expert.</li><li>Its proficiency ranks for saving throws and Perception increase to master.</li><li>Increase its Dexterity modifier by 1 and its Intelligence modifier by 2.</li><li>Its unarmed attack damage increases from two dice to three dice, and it increases its additional damage with unarmed attacks from 2 to 4 or from 3 to 6.</li></ul>"
+            "description": "<p>Specialized animal companions are more intelligent and engage in more complex behaviors. Most animal companions can have only one specialization. The first time an animal gains a specialization, it also gains the following.</p><ul><li>Its proficiency rank for unarmed attacks increases to expert.</li><li>Its proficiency ranks for saving throws and Perception increase to master.</li><li>Increase its Dexterity modifier by 1 and its Intelligence modifier by 2.</li><li>Its unarmed attack damage increases from two dice to three dice, and it increases its additional damage with unarmed attacks from 2 to 4 or from 3 to 6.</li></ul>",
+            "rules": {
+                "4": {
+                    "prompt": "COMP.Prompt.Specialized"
+                }
+            }
         },
         "Steadfast Strider": {
             "name": "Steadfast Strider",
@@ -176,12 +199,5 @@
             "name": "Wrecker",
             "description": "<p>Your companion smashes things. Its unarmed attacks ignore half an object's Hardness. Its Athletics proficiency increases to master, and its Strength modifier increases by 1.</p>"
         }
-    },
-    "mapping": {
-        "rules": {
-            "converter": "translateRules",
-            "path": "system.rules"
-        },
-        "prerequisites": "system.prerequisites.value"
     }
 }

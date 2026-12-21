@@ -1,13 +1,19 @@
 {
-    "label": "Specific-Familiars-Actions",
+    "label": "Specific Familiars Actions",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value",
+        "selfEffect": "system.selfEffect.name"
+    },
     "entries": {
         "Alter Dweomer": {
             "name": "Alter Dweomer",
-            "description": "<p><strong>Frequency</strong> once per 10 minutes</p><p><strong>Requirements</strong> The dweomercat cub was targeted by a spell or was within the area of a spell as it was cast since its last turn;</p><hr /><p><strong>Effect </strong>The dweomercat cub gains an effect related to the school of the triggering spell. Other than the damage, the effect lasts for [[/r 1d4]] rounds or until the dweomercat cub Dismisses the effect, whichever comes first.</p><ul><li><strong>Abjuration</strong> The cub gains a +1 status bonus to AC.</li><li><strong>Conjuration</strong> A cloud of fog appears in a 5-foot burst centered on a corner of the cub's space. Anything in the cloud is concealed.</li><li><strong>Divination</strong> The cub gains a +1 status bonus to skill checks.</li><li><strong>Enchantment</strong> The cub gains a +1 status bonus to saves.</li><li><strong>Evocation</strong> Magical feedback deals 1d6 force damage for every 2 levels you have to the triggering spellcaster (basic Reflex save using your class DC or spell DC, whichever is higher).</li><li><strong>Illusion</strong> The cub becomes invisible. This effect ends if the cub uses a hostile action, in addition to the normal end conditions.</li><li><strong>Necromancy</strong> The cub gains temporary HP equal to your level.</li><li><strong>Transmutation</strong> The cub gains a +1 status bonus to attack rolls.</li></ul>"
+            "description": "<p><strong>Frequency</strong> once per 10 minutes</p><p><strong>Requirements</strong> The dweomercat cub was targeted by a spell or was within the area of a spell as it was cast since its last turn;</p><hr><p><strong>Effect </strong>The dweomercat cub gains an effect related to the school of the triggering spell. Other than the damage, the effect lasts for [[/r 1d4]] rounds or until the dweomercat cub Dismisses the effect, whichever comes first.</p><ul><li><p><strong>Abjuration</strong> The cub gains a +1 status bonus to AC.</p></li><li><p><strong>Conjuration</strong> A cloud of fog appears in a 5-foot burst centered on a corner of the cub's space. Anything in the cloud is concealed.</p></li><li><p><strong>Divination</strong> The cub gains a +1 status bonus to skill checks.</p></li><li><p><strong>Enchantment</strong> The cub gains a +1 status bonus to saves.</p></li><li><p><strong>Evocation</strong> Magical feedback deals 1d6 force damage for every 2 levels you have to the triggering spellcaster (basic Reflex save using your class DC or spell DC, whichever is higher).</p></li><li><p><strong>Illusion</strong> The cub becomes invisible. This effect ends if the cub uses a hostile action, in addition to the normal end conditions.</p></li><li><p><strong>Necromancy</strong> The cub gains temporary HP equal to your level.</p></li><li><p><strong>Transmutation</strong> The cub gains a +1 status bonus to attack rolls.</p></li></ul>"
         },
         "Become Shadow": {
             "name": "Become Shadow",
-            "description": "<p>The shadow familiar transforms its body into barely tangible shadow. It gains resistance to all damage (except force) equal to half your level but can't use any actions requiring a physical form. The familiar can also slip through gaps at least 2 inches wide, or 1 inch wide if it @UUID[Compendium.pf2e.actionspf2e.kMcV8e5EZUxa6evt]{Squeezes}. It can use this action again to return to its normal form.</p>\n<p>This action has the trait matching your tradition of magic, or occult if you aren't a spellcaster.</p>"
+            "description": "<p>The shadow familiar transforms its body into barely tangible shadow. It gains resistance to all damage (except force) equal to half your level but can't use any actions requiring a physical form. The familiar can also slip through gaps at least 2 inches wide, or 1 inch wide if it @UUID[Compendium.pf2e.actionspf2e.kMcV8e5EZUxa6evt]{Squeezes}. It can use this action again to return to its normal form.</p>\n<p>This action has the trait matching your tradition of magic, or occult if you aren't a spellcaster.</p>",
+            "selfEffect": "Effect: Become Shadow"
         },
         "Breath Weapon (House Drake)": {
             "name": "Breath Weapon (House Drake)",
@@ -23,7 +29,11 @@
         },
         "Euphoric Breath": {
             "name": "Euphoric Breath",
-            "description": "<p><strong>Frequency</strong> Once per hour</p><hr /><p><strong>Effect</strong> The fey dragonet breathes euphoric gas in a @Template[type:cone|distance:10]. Each creature in the area must attempt a @Check[type:fortitude|dc:resolve(@actor.master.attributes.classOrSpellDC.value)] save against your class DC or spell DC, whichever is higher. A creature that fails its save is @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 2} and @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for [[/r 1d4]] rounds; on a critical failure, the duration is 1 minute.</p>"
+            "description": "<p><strong>Frequency</strong> Once per hour</p><hr><p><strong>Effect</strong> The fey dragonet breathes euphoric gas in a @Template[type:cone|distance:10]. Each creature in the area must attempt a @Check[type:fortitude|dc:resolve(@actor.master.attributes.classOrSpellDC.value)] save against your class DC or spell DC, whichever is higher. A creature that fails its save is @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 2} and @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} for [[/r 1d4]] rounds; on a critical failure, the duration is 1 minute.</p>"
+        },
+        "Fascinating Fluttering": {
+            "name": "Fascinating Fluttering",
+            "description": "<p><strong>Frequency</strong> once per hour;</p><hr><p><strong>Effect</strong> The royal gull flaps its wings releasing iridescent dust in a @Template[type:cone|distance:10]. Each creature in the area must attempt a @Check[type:will|dc:resolve(@actor.master.attributes.classOrSpellDC.value)] save against your class DC or spell DC, whichever is higher. A creature that fails its save is @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{dazzled} for 1 round; on a critical failure, the duration is 1 minute.</p>"
         },
         "Ferocious Will": {
             "name": "Ferocious Will",
@@ -43,7 +53,11 @@
         },
         "Haunting Melody": {
             "name": "Haunting Melody",
-            "description": "<p><strong>Frequency</strong> once per hour</p><hr /><p><strong>Effect</strong> The nosoi croons an entrancing song. <br />Each living or undead creature within a 60-foot emanation must attempt a @Check[type:will|dc:resolve(@actor.master.attributes.classOrSpellDC.value)] save against your class DC or spell DC, whichever is higher, or be @UUID[Compendium.pf2e.conditionitems.AdPVz7rbaVSRxHFg]{Fascinated} for 1 round. <br />A nosoi can use a 2-action activity, which has the auditory, concentrate, divine, enchantment, and mental traits, to force affected creatures to attempt another @Check[type:will|dc:resolve(@actor.master.attributes.classOrSpellDC.value)] save; on a failure, they are @UUID[Compendium.pf2e.conditionitems.AdPVz7rbaVSRxHFg]{Fascinated} for an additional round. <br />A creature that succeeds at any save or has its fascination broken is temporarily immune for 24 hours. <br />Despite being a mental effect, this ability affects mindless undead. <br />Psychopomps are immune to this ability.</p>"
+            "description": "<p><strong>Frequency</strong> once per hour</p><hr><p><strong>Effect</strong> The nosoi croons an entrancing song. <br>Each living or undead creature within a @Template[type:emanation|distance:60] must attempt a @Check[type:will|dc:resolve(@actor.master.attributes.classOrSpellDC.value)] save against your class DC or spell DC, whichever is higher, or be @UUID[Compendium.pf2e.conditionitems.AdPVz7rbaVSRxHFg]{Fascinated} for 1 round. <br>A nosoi can use a 2-action activity, which has the auditory, concentrate, divine, enchantment, and mental traits, to force affected creatures to attempt another @Check[type:will|dc:resolve(@actor.master.attributes.classOrSpellDC.value)] save; on a failure, they are @UUID[Compendium.pf2e.conditionitems.AdPVz7rbaVSRxHFg]{Fascinated} for an additional round. <br>A creature that succeeds at any save or has its fascination broken is temporarily immune for 24 hours. <br>Despite being a mental effect, this ability affects mindless undead. <br>Psychopomps are immune to this ability.</p>"
+        },
+        "Helping Hand": {
+            "name": "Helping Hand",
+            "description": "<p><strong>Frequency</strong> once per round</p><hr><p><strong>Effect</strong> The house spirit prepares to Aid you on a Crafting, Medicine, or Society skill check. They gain a reaction this round, which they can use only to Aid you in this way. They automatically succeed at their check to Aid you with the skill, or automatically critically succeed if you’re a master of the skill in question.</p>"
         },
         "Ink Spray": {
             "name": "Ink Spray",
@@ -71,7 +85,8 @@
         },
         "Spiritual Recall": {
             "name": "Spiritual Recall",
-            "description": "<p><strong>Frequency</strong> once per day</p><p><strong>Trigger</strong> An attack would reduce your familiar to 0 Hit Points</p><hr /><p><strong>Effect</strong> You use your bond to rescue your familiar. The familiar survives the attack with 1 Hit Point remaining and becomes incorporeal until the end of your next turn.</p>"
+            "description": "<p><strong>Frequency</strong> once per day</p><p><strong>Trigger</strong> An attack would reduce your familiar to 0 Hit Points</p><hr /><p><strong>Effect</strong> You use your bond to rescue your familiar. The familiar survives the attack with 1 Hit Point remaining and becomes incorporeal until the end of your next turn.</p>",
+            "selfEffect": "Effect: Spiritual Recall"
         },
         "Steal Shadow": {
             "name": "Steal Shadow",
@@ -79,7 +94,8 @@
         },
         "Steam Screen": {
             "name": "Steam Screen",
-            "description": "<p><strong>Frequency</strong> once per minute;</p><hr /><p><strong>Effect</strong> Your clockwork familiar blows a billowing plume of steam into its square around itself. It gains a +1 circumstance bonus to its Intimidation checks, and any creature in the familiar's square has concealment, though creatures in the square can't use this concealment to Hide or Sneak.</p><p>The steam and its effects remain for 1 round.</p><p>To use this ability, your clockwork familiar must spend 1 hour of operational time.</p>"
+            "description": "<p><strong>Frequency</strong> once per minute;</p><hr /><p><strong>Effect</strong> Your clockwork familiar blows a billowing plume of steam into its square around itself. It gains a +1 circumstance bonus to its Intimidation checks, and any creature in the familiar's square has concealment, though creatures in the square can't use this concealment to Hide or Sneak.</p><p>The steam and its effects remain for 1 round.</p><p>To use this ability, your clockwork familiar must spend 1 hour of operational time.</p>",
+            "selfEffect": "Effect: Steam Screen"
         },
         "Sure and Steady": {
             "name": "Sure and Steady",
@@ -89,9 +105,17 @@
             "name": "Toggle Standby Mode",
             "description": "<p>Your clockwork familiar enters standby mode. Its operational time doesn't decrease in standby, but it can sense its surroundings (with a –2 penalty to Perception). It can't act, with one exception: when you Command it to exit standby mode, it does so, by using this action again.</p>"
         },
+        "Tooth Tug": {
+            "name": "Tooth Tug",
+            "description": "<p><strong>Frequency</strong> once per 10 minutes</p><hr><p><strong>Effect</strong> The tooth fairy attempts to pull out a tooth from a creature sharing a space with it. The target attempts a Fortitude save against the spell DC or class DC of the familiar’s master (whichever is higher).</p><p><strong>Success</strong> The creature is unaffected.</p><p><strong>Failure</strong> The creature takes @Damage[1d4[bleed]] persistent bleed damage. The damage increases to @Damage[2d4[bleed]] at 12th level and @Damage[3d4[bleed]] at 18th level.</p><p><strong>Critical Failure</strong> As failure, plus the tooth fairy pulls out one of the target’s teeth. If the creature loses a tooth, it takes a –1 status penalty to Charisma-based skill checks and must succeed at a @Check[flat|dc:5] to Cast a Spell or the spell is disrupted. Spells with the subtle trait automatically succeed at this flat check. These effects last for 1 day, or until the stolen tooth is returned and the target regains at least 1 Hit Point.</p><p>@UUID[Compendium.pf2e-specific-familiars.specific-familiars-effects.Item.Mn37IMiXLRMrb6Hp]{Effect: Tooth Tug}</p>"
+        },
         "Turn of Fate": {
             "name": "Turn of Fate",
             "description": "<p><strong>Frequency </strong>once per day;</p><p><strong>Range </strong>30 feet</p><hr /><p><strong>Effect</strong></p><p>Your ceru shifts the scales of fortune for one target's next attempt at an attack roll, saving throw, or skill check.</p><p>If targeted with bad fortune, the target attempts a @Check[type:will|dc:resolve(@actor.master.attributes.classOrSpellDC.value)] save against your class DC or spell DC, whichever is higher, with effects depending on the result of their save; this is a misfortune effect.</p><p>If targeted with good fortune, the target rolls twice and uses the better result; this is a fortune effect.</p><p>Regardless of outcome, targets are immune to Turn of Fate for one day.</p><p><strong>Success</strong> The target is unaffected. </p><p><strong>Failure</strong> The target rolls twice and uses the worse result.</p><p><strong>Critical Failure</strong> As failure, except the target is affected for the next three attempts.</p>"
+        },
+        "Twinkle Tail": {
+            "name": "Twinkle Tail",
+            "description": "<p><strong>Frequency</strong> once per day;</p><hr><p><strong>Effect</strong> The golden stoat shakes its tail and grants a good fortune boon to a willing target within 30 feet of it. The boon allows the target to roll an attack roll or saving throw twice and use the higher result. The target chooses which roll to use the boon on before rolling. Once the target uses the boon, or after 1 minute, it fades away.</p><p>@UUID[Compendium.pf2e-specific-familiars.specific-familiars-effects.Item.hoRLM3NKBv8S3njJ]{Effect: Twinkle Tail}</p>"
         }
     }
 }

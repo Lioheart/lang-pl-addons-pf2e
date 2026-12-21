@@ -1,0 +1,128 @@
+{
+  "KINGMAKER": {
+    "ZONES": {
+      "NA": "Brak",
+      "BV": "Brevoy",
+      "RL": "Rostlandzkie Rubieże",
+      "GB": "Pas Zieleni",
+      "TW": "Kłowodzie",
+      "KL": "Kamelandy",
+      "NM": "Narlmarchie",
+      "SH": "Wzgórza Sellenu",
+      "DS": "Bure Pole",
+      "NH": "Wzgórza Nomen",
+      "LV": "Wierchy Levenii",
+      "HT": "Hakozór",
+      "DR": "Drelev",
+      "TL": "Władcy Tygrysów",
+      "RU": "Trzcinoblask",
+      "GL": "Niziny Glenebon",
+      "PX": "Pitax",
+      "GU": "Wyżyny Glenebon",
+      "NU": "Numeria",
+      "TV": "Tysiąc Głosów",
+      "BR": "Branthland"
+    },
+    "TERRAIN": {
+      "PLAINS": "Równiny",
+      "FOREST": "Las",
+      "HILLS": "Wzgórza",
+      "MOUNTAINS": "Góry",
+      "WETLANDS": "Mokradła",
+      "SWAMP": "Bagna",
+      "LAKE": "Jezioro"
+    },
+    "TRAVEL": {
+      "OPEN": "Otwarty teren",
+      "DIFFICULT": "Trudny teren",
+      "GREATER": "Trudniejszy teren",
+      "WATER": "Woda",
+      "IMPASSABLE": "Nieprzejezdny"
+    },
+    "DISCOVERY_TRAITS": {
+      "LANDMARK": "Punkt orientacyjny",
+      "STANDARD": "Standardowy",
+      "SECRET": "Sekretny"
+    },
+    "EXPLORATION_STATES": {
+      "NONE": "Brak",
+      "RECON": "Rekonesans",
+      "MAP": "Zmapowany"
+    },
+    "FEATURES": {
+      "LANDMARK": "Punkt orientacyjny",
+      "REFUGE": "Schronienie",
+      "RUIN": "Ruina",
+      "STRUCTURE": "Struktura",
+      "FARMLAND": "Tereny rolne",
+      "ROAD": "Droga",
+      "BRIDGE": "Most",
+      "FORD": "Bród",
+      "WATERFALL": "Wodospad",
+      "HAZARD": "Zagrożenie",
+      "BLOOM": "Łąka",
+      "FREEHOLD": "Własność",
+      "VILLAGE": "Wioska",
+      "TOWN": "Miasteczko",
+      "CITY": "Miasto",
+      "METROPOLIS": "Metropolia"
+    },
+    "COMMODITIES": {
+      "NONE": "Brak",
+      "FOOD": "Żywność",
+      "ORE": "Ruda",
+      "LUMBER": "Drewno",
+      "LUXURIES": "Towary luksusowe",
+      "STONE": "Kamień"
+    },
+    "CAMPS": {
+      "QUARRY": "Kamieniołom",
+      "MINE": "Kopalnia",
+      "LUMBER": "Obóz drwali"
+    },
+    "ToggleHexTool": "Przełącznik Sterowania Heksami",
+    "ToggleZoneBoundaries": "Przełącznik Granic Stref",
+    "HEXTOOL": {
+      "Visibility": "Widoczność",
+      "Exploration": "Eksploracja",
+      "Hex": "Heks",
+      "Zone": "Strefa",
+      "Terrain": "Teren",
+      "Travel": "Podróż",
+      "Explored": "Odkryty",
+      "Claimed": "Przejęto",
+      "ClaimedTooltip": "Czy heks został przejęty przez Królestwo?",
+      "Cleared": "Wyczyszczono",
+      "ClearedTooltip": "Czy heks został wyczyszczony przez Królestwo?",
+      "Discovered": "Pokaż graczom",
+      "ShowEncounter": "Wyświetl spotkanie graczom",
+      "ShowEncounterTooltip": "Pozwala graczom zobaczyć nazwę strony dziennika, która opisuje zawartość tego heksa.",
+      "ShowResources": "Pokaż graczom obozy i towary",
+      "ShowResourcesTooltip": "Pozwala graczom zobaczyć towary i obozy obecne na tym heksie.",
+      "ExplorationStatus": "Status eksploracji",
+      "ExplorationStatusTooltip": "Czy drużyna przeprowadziła rekonesans lub sporządziła mapę tego heksu?",
+      "Commodity": "Towar",
+      "Commodities": "Towary",
+      "Camp": "Obóz",
+      "Features": "Cechy",
+      "Resources": "Zasoby",
+      "Resource": "Zasób",
+      "Add": "Dodaj",
+      "Save": "Zapisz"
+    },
+    "IMPORTER": {
+      "ResetState": "Zresetuj stan gry",
+      "ResetStateTooltip": "Resetuje wszystkie zapisane dane dla sceny Skradzione Ziemie (Stolen Lands), w tym postęp eksploracji drużyny, niestandardowe interesujące miejsca lub zbudowane struktury.",
+      "ActivateScene": "Aktywuj scenę początkową",
+      "ActivateSceneTooltip": "Aktywuje scenę Skradzione Ziemie (Stolen Lands) po zakończeniu importu.",
+      "DisplayJournal": "Wyświetlenie wprowadzenia",
+      "DisplayJournalTooltip": "Otwiera dziennik wprowadzający dla MG",
+      "CustomizeWorld": "Personalizacja szczegółów świata",
+      "CustomizeWorldTooltip": "Zmienia opis świata i obraz banera na ekranie ustawień.",
+      "OpenChangelog": "Otwórz dziennik zmian",
+      "OpenChangelogTooltip": "Otwiera dziennik zmian dla modułu jako okno w Foundry.",
+      "IssueTracker": "Zgłoś problem",
+      "IssueTrackerTooltip": "Zewnętrzny link do narzędzia do śledzenia błędów dla modułu."
+    }
+  }
+}

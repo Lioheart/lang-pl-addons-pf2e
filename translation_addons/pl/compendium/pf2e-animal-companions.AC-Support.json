@@ -1,5 +1,9 @@
 {
-    "label": "AC-Korzyści Wsparcia",
+    "label": "AC – Korzyści ze wsparcia",
+    "mapping": {
+        "name": "name",
+        "description": "system.description.value"
+    },
     "entries": {
         "Air Elemental Support Benefit": {
             "name": "Korzyść Wsparcia Żywiołaka Powietrza",
@@ -11,7 +15,7 @@
         },
         "Ape Support Benefit": {
             "name": "Korzyść Wsparcia Małpy",
-            "description": "<p>Twoja małpa grozi wrogom groźnymi warknięciami. Do początku twojej następnej tury, jeśli trafisz i zadasz obrażenia istocie w zasięgu twojej małpy, ta istota staje się @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszona 1}.</p>\n<p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.DXhqZ1oa1LxPH0fG]</p>"
+            "description": "<p>Twoja małpa grozi wrogom groźnymi warknięciami. Do początku twojej następnej tury, jeśli trafisz i zadasz obrażenia istocie w zasięgu twojej małpy, ta istota staje się @Compendium[pf2e.conditionitems.Frightened]{Przestraszona 1}.</p>\n<p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.DXhqZ1oa1LxPH0fG]</p>"
         },
         "Arboreal Sapling Support Benefit": {
             "name": "Korzyść Wsparcia Drzewiak",
@@ -39,7 +43,7 @@
         },
         "Beetle Support Benefit": {
             "name": "Korzyść Wsparcia Chrząszcza",
-            "description": "<p>Twój chrząszcz tupie i uderza we wrogów, wytrącając ich z równowagi lub spychając na bok, gdy stworzysz okazję. Do początku twojej następnej tury, gdy dosiadasz swojego chrząszcza, twoje Ataki zadające obrażenia albo powodują, że cel jest @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Odsłonięty} do końca twojej następnej tury, albo przesuwają cel o 5 stóp od chrząszcza (jest to ruch wymuszony). Cel wybiera, który efekt zostanie wywołany.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.Jvh1ciiT9JWXILxo]</p>"
+            "description": "<p>Twój chrząszcz tupie i wpada na wrogów, wytrącając ich z równowagi lub odpychając na bok, gdy stworzysz ku temu okazję. Do początku twojej następnej tury, gdy dosiadasz chrząszcza, twoje Ataki zadające obrażenia sprawiają, że cel staje się @Compendium[pf2e.conditionitems.Off-Guard]{Odsłonięty} do końca twojej następnej tury albo oddala się o 5 stóp od chrząszcza (jest to ruch wymuszony). Cel wybiera jeden z tych efektów.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.Jvh1ciiT9JWXILxo]{Efekt: Korzyść Wsparcia Chrząszcza}</p>"
         },
         "Bird Support Benefit": {
             "name": "Korzyść Wsparcia Ptaka",
@@ -59,7 +63,7 @@
         },
         "Cat Support Benefit": {
             "name": "Korzyść Wsparcia Kota",
-            "description": "<p>Twój kot wytrąca wrogów z równowagi, gdy stworzysz okazję. Do początku następnej tury twoje Ataki, które zadają obrażenia stworzeniu w zasięgu twojego kota, sprawiają, że cel jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} do końca twojej następnej tury.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.aG27NngIvWo6gFBG]</p>"
+            "description": "<p>Twój kot wytrąca wrogów z równowagi, gdy stworzysz okazję. Do początku następnej tury twoje Ataki, które zadają obrażenia stworzeniu w zasięgu twojego kota, sprawiają, że cel jest @Compendium[pf2e.conditionitems.Off-Guard]{Odsłonięty} do końca twojej następnej tury.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.aG27NngIvWo6gFBG]</p>"
         },
         "Cave Gecko Support Benefit": {
             "name": "Korzyść Wsparcia Gekona Jaskiniowego",
@@ -68,6 +72,10 @@
         "Cave Pterosaur Support Benefit": {
             "name": "Korzyść Wsparcia Jaskiniowego Pterozaura",
             "description": "<p>Twój pterozaur rozwija skrzydła i wykonuje rozpraszające ruchy. Każda istota, która zyskałaby mniejszą osłonę przed pterozaurem, zyskuje zamiast tego standardową osłonę.</p>"
+        },
+        "Cephalopod Support Benefit": {
+            "name": "Korzyść ze wsparcia – Głowonóg",
+            "description": "<p>Twój głowonóg tryska atramentem w twarz wroga. Jeśli przed początkiem swojej następnej tury trafisz istotę w zasięgu głowonoga i zadasz jej obrażenia, otrzymuje ona karę okoliczności –1 do ataków do początku twojej następnej tury.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.QbgJovIIHRlFyY2n]{Efekt: Korzyść ze wsparcia – Głowonóg}</p>"
         },
         "Chetamog Support Benefit": {
             "name": "Korzyść Wsparcia Chetamoga",
@@ -84,6 +92,10 @@
         "Crocodile Support Benefit": {
             "name": "Korzyść Wsparcia Krokodyla",
             "description": "<p>Krokodyl zaciska szczęki na przeciwniku, nie chcąc go puścić. Do początku twojej następnej tury, jeśli twój Atak zada obrażenia stworzeniu w zasięgu krokodyla, krokodyl może przyczepić się do tego stworzenia. Przyłączony w ten sposób krokodyl może poruszać się wraz z celem za każdym razem, gdy ten się poruszy, aż do końca twojej następnej tury. Krokodyl może przyczepić się w ten sposób tylko do jednego stworzenia i musi je puścić, aby wykonać Atak szczękami. Jeśli cel jest mniejszy od krokodyla, otrzymuje karę okolicznościową 10 stóp do swojej Szybkości i nie może latać, gdy krokodyl jest przyczepiony.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.FnJH9CPDngavuhwc]</p>"
+        },
+        "Cu Sith Support Benefit": {
+            "name": "Korzyść ze wsparcia – Cu Sith",
+            "description": "<p>Twój cu sith przeraźliwie ujada, pozbawiając wroga jasności umysłu. Do początku twojej następnej tury, gdy trafisz istotę w zasięgu cu sitha i zadasz jej obrażenia, cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1}.</p>"
         },
         "Draft Lizard Support Benefit": {
             "name": "Korzyść Wsparcia Jaszczurki Jeździeckiej",
@@ -121,6 +133,10 @@
             "name": "Korzyść Wsparcia Ducha",
             "description": "<p>Twój duch straszy i przeraża wrogów, gdy ich atakujesz. Do początku twojej następnej tury, jeśli trafisz i zadasz obrażenia istocie w zasięgu twojego ducha, ta istota staje się @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszona 1}.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.KfTDGMtgkg8QQd17]</p>"
         },
+        "Giant Dragonfly Support Benefit": {
+            "name": "Korzyść ze wsparcia – Olbrzymia Ważka",
+            "description": "<p>Twoja olbrzymia ważka wzlatuje, czasem porywając ze sobą wroga. Do początku twojej następnej tury, gdy trafisz istotę w zasięgu ważki i zadasz jej obrażenia, ważka może wykonać Lot jako akcję darmową. Jeśli trzyma istotę w stanie @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}, może ją przenieść ze sobą, traktując wszystkie pola jako trudny teren.</p>"
+        },
         "Giant Eel Support Benefit": {
             "name": "Korzyść Wsparcia Olbrzymiego Węgorza",
             "description": "<p>Twój gigantyczny węgorz pływa w dezorientujących zrywach. Do początku twojej następnej tury liczy się jako znajdujący się w swojej przestrzeni lub pustej przestrzeni wybranej przez ciebie w promieniu 10 stóp podczas określania, czy ty i twój towarzysz flankujecie; możesz wybrać inną przestrzeń dla każdego ze swoich ataków.</p>"
@@ -144,6 +160,10 @@
         "Goat Support Benefit": {
             "name": "Korzyść Wsparcia Kozy",
             "description": "<p>Twoja koza wspiera cię na ścianie, pozwalając ci wspiąć się na większą wysokość. Wspinasz się po powierzchni, jakbyś uzyskał sukces w akcji @Compendium[pf2e.actionspf2e.pprgrYQ1QnIDGZiy]{Wspinanie}.</p>"
+        },
+        "Goblin Dog Support Benefit": {
+            "name": "Korzyść ze wsparcia – Gobliński Pies",
+            "description": "<p>Twój gobliński pies drapie się, rozsiewając swędzący łupież. Jeśli przed początkiem swojej następnej tury trafisz istotę w zasięgu psa i zadasz jej obrażenia, odczuwa ona @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1} do początku twojej następnej tury lub do chwili, gdy strzepnie łupież za pomocą akcji Interakcja.</p>"
         },
         "Gray Bladeling Support Benefit": {
             "name": "Korzyść Wsparcia Szarego Ostrzaka",
@@ -173,9 +193,17 @@
             "name": "Korzyść Wsparcia Hieny",
             "description": "<p>Hiena szyderczo warczy na twoich wrogów i gryzie ich, gdy stworzysz okazję. Do początku twojej następnej tury, za każdym razem gdy trafisz Atakiem istotę w zasięgu hieny, staje się ona @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszona 1}.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.zrI6j7mFhkbSFdf0]</p>"
         },
+        "Iridescent Salamander Support Benefit": {
+            "name": "Korzyść ze wsparcia – Opalizująca Salamandra",
+            "description": "<p>Łuski twojej salamandry odbijają światło i rozbłyskują. Jeśli przed początkiem swojej następnej tury trafisz istotę sąsiadującą z salamandrą i zadasz jej obrażenia, zyskuje ona stan @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} do początku twojej następnej tury, chyba że jest na wyższym poziomie niż ty.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.N61xXQczvAV2Xrnj]{Efekt: Korzyść ze wsparcia – Opalizująca Salamandra}</p>"
+        },
         "Isgeri Boarhound Support Benefit": {
             "name": "Korzyść Wsparcia Psa Myśliwskiego Isgeri",
             "description": "<p>Twój pies myśliwski jest wiernym towarzyszem polowań. Otrzymujesz premię okolicznościową +1 do następnego rzutu ataku, aby zadać cios przeciwnikowi znajdującemu się w zasięgu twojego psa. Premia ta obowiązuje do momentu jej pierwszego wykorzystania lub do początku twojej następnej tury, w zależności od tego, co nastąpi wcześniej. Jeśli tym atakiem zadasz obrażenia stworzeniu o cechie odpowiadającej wyznaczonemu wrogowi twojego psa myśliwskiego, stworzenie to otrzymuje dodatkowe 1k6 obrażeń kłutych od psa. Jeśli twój pies myśliwski jest zwinny lub dziki, obrażenia wzrastają do 2k6.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.otgQvXBTGIEGbJJP]{Efekt: Korzyść Wsparcia Psa Myśliwskiego Isgeri}</p>"
+        },
+        "Jimothy Support Benefit": {
+            "name": "Korzyść ze wsparcia – Jimothy",
+            "description": "<p>Już sam widok Jimothy’ego podnosi twoich sojuszników na duchu. Wybierz siebie lub jednego sojusznika w odległości do 30 stóp od Jimothy’ego, który go widzi. Wybrana postać zyskuje do początku twojej następnej tury premię okoliczności +2 do rzutów obronnych przeciwko efektom z cechą emocje.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.MyPo7PKZfyv5hMQX]{Efekt: Korzyść ze wsparcia – Jimothy}</p>"
         },
         "Kangaroo Support Benefit": {
             "name": "Korzyść Wsparcia Kangura",
@@ -184,6 +212,10 @@
         "Keulia Support Benefit": {
             "name": "Korzyść Wsparcia Keulii",
             "description": "<p>Dzięki twardej skorupie z przedmiotów twoja keulia taranuje wrogów, gdy stworzysz jej okazję. Do początku twojej następnej tury, za każdym razem, gdy trafisz stworzenie w zasięgu keulii atakiem i zadajesz mu obrażenia fizyczne, stworzenie otrzymuje 1k8 obrażeń obuchowych od keulii. Jeśli twoja keulia jest zwinna lub dzika, obrażenia obuchowe wzrastają do 2k8.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.rscC2NYGHUs3PQUV]{Efekt: Korzyść Wsparcia Keulii}</p>"
+        },
+        "Knurled Worm Support Benefit": {
+            "name": "Korzyść ze wsparcia – Guzowaty Robak",
+            "description": "<p>Twój guzowaty robak wydziela śliski śluz. Jeśli przed początkiem swojej następnej tury trafisz istotę w zasięgu robaka i zadasz jej obrażenia, pierwsze pole, na które wejdzie po otrzymaniu tych obrażeń, jest dla niej trudnym terenem.</p>"
         },
         "Legchair Support Benefit": {
             "name": "Korzyść Wsparcia Nożnego Krzesła",
@@ -219,15 +251,23 @@
         },
         "Pangolin Support Benefit": {
             "name": "Korzyść Wsparcia Łuskowca",
-            "description": "<p>Twój łuskowiec rozszarpuje wrogów swoimi ząbkowanymi płytkami. Do początku twojej następnej tury twoje Ataki zadające obrażenia istotom w zasięgu łuskowca zadają również @Damage[1d6[persistent,bleed]] obrażeń. Jeśli twój łuskowiec jest zwinny lub dziki, trwałe obrażenia od krwawienia wzrastają do Damage[1d6[persistent,bleed]|shortLabel].</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.HWOSRHmd8RLeGyY5]</p>"
+            "description": "<p>Twój łuskowiec rozdziera wrogów ząbkowanymi łuskami. Do początku twojej następnej tury twoje Ataki zadające obrażenia istocie w zasięgu łuskowca zadają również @Damage[1d6[persistent,bleed]] obrażeń. Jeśli łuskowiec jest zwinny lub dziki, trwałe obrażenia od krwawienia wzrastają do @Damage[2d6[persistent,bleed]|shortLabel].</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.HWOSRHmd8RLeGyY5]{Efekt: Korzyść Wsparcia Łuskowca}</p>"
+        },
+        "Pufferfish Support Benefit": {
+            "name": "Korzyść ze wsparcia – Rozdymka",
+            "description": "<p>Twoja rozdymka nadyma się i wbija kolce w przeciwników. Do początku twojej następnej tury twoje Ataki zadające obrażenia istocie w zasięgu rozdymki zadają również 1k6 trwałych obrażeń od trucizny. Jeśli rozdymka jest zwinna lub dzika, trwałe obrażenia od trucizny wzrastają do 2k6.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.rpuddyWEACHx6p5m]{Efekt: Korzyść ze wsparcia – Rozdymka}</p>"
         },
         "Ravenous Drake Support Benefit": {
             "name": "Korzyść Wsparcia Żarłocznego Smoczydła",
             "description": "<p>Twoje żarłoczne smoczydło nieustannie próbuje wciągnąć przeciwnika lub jego przedmioty do swoich wyczekujących szczęk. Otrzymujesz premię okolicznościową +1 do wszystkich testów Atletyki, aby [[/act disarm]], [[/act reposition]], [[/act shove]], lub [[/act trip]] przeciwnika znajdującego się w sąsiedztwie twojego żarłocznego smoczydła.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.vZarTalIYKxQ0Pgr]</p>"
         },
+        "Regal Toad Support Benefit": {
+            "name": "Korzyść ze wsparcia – Królewska Ropucha",
+            "description": "<p>Twoja królewska ropucha nadyma się jak balon. Do początku twojej następnej tury zapewnia osłonę tak, jakby była Ogromna (zwykle jest to standardowa osłona dla Średnich istot). Nadal zajmuje tyle samo miejsca.</p>"
+        },
         "Rhinoceros Support Benefit": {
             "name": "Korzyść Wsparcia Nosorożca",
-            "description": "<p>Nosorożec wymachuje ciężką głową, aby wytrącić przeciwnika z równowagi. Pierwsza istota w zasięgu twojego nosorożca, którą trafisz i zadasz jej obrażenia przed rozpoczęciem twojej następnej tury, staje się @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarna 1} do końca twojej następnej tury.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.LqhSjyZbMN1wKPss]</p><p></p>"
+            "description": "<p>Nosorożec wymachuje ciężką głową, aby wytrącić przeciwnika z równowagi. Pierwsza istota w zasięgu twojego nosorożca, którą trafisz i zadasz jej obrażenia przed rozpoczęciem twojej następnej tury, staje się @Compendium[pf2e.conditionitems.Clumsy]{Niezdarna 1} do końca twojej następnej tury.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.LqhSjyZbMN1wKPss]</p><p></p>"
         },
         "Riding Dragonet Support Benefit": {
             "name": "Korzyść Wsparcia Smoczątka Wierzchowego",
@@ -273,6 +313,10 @@
             "name": "Korzyść Wsparcia Shotalashu",
             "description": "<p>Shotalashu atakuje telepatycznie twoich wrogów, gdy tylko stworzysz dla niego okazję. Do początku twojej następnej tury, za każdym razem gdy trafisz Atakiem istotę w zasięgu shotalashu, otrzyma ona @Damage[1d6[mental]] obrażeń od shotalashu. Jeśli shotalashu jest zwinny lub dziki, obrażenia psychiczne wzrastają do @Damage[2d6[mental]|shortLabel].</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.TNnBontVMih3LYaC]</p>"
         },
+        "Silt Frog Support Benefit": {
+            "name": "Korzyść ze wsparcia – Mułowa Żaba",
+            "description": "<p>Gdy stworzysz ku temu okazję, twoja mułowa żaba wydaje rechot, od którego drżą bębenki w uszach. Jeśli przed początkiem swojej następnej tury trafisz istotę w zasięgu żaby i zadasz jej obrażenia, zyskuje ona stan @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ogłuchły} do początku twojej następnej tury.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.zqSaMniK2XF0W4e6]{Efekt: Korzyść ze wsparcia – Mułowa Żaba}</p><p></p>"
+        },
         "Skeletal Bird of Prey Support Benefit": {
             "name": "Korzyść Wsparcia Szkieletowego Drapieżnego Ptaka",
             "description": "<p>Ptak podrywa się do lotu i wytrąca przeciwnika z równowagi. Do początku twojej następnej tury, gdy zadasz obrażenia Atakiem istocie w zasięgu ptaka, ta istota staje się @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarna 1} do końca twojej następnej tury.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.tyTTl3B8OWtWYhcX]</p>"
@@ -301,6 +345,14 @@
             "name": "Korzyść Wsparcia Ptaka Terroru",
             "description": "<p>Twój ptak terroru skrzeczy na wrogów, gdy stwarzasz okazję do ataku. Do początku twojej następnej tury twoje Ataki zadające obrażenia stworzeniu w zasięgu ptaka terroru sprawiają, że cel ten staje się @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} do początku twojej następnej tury.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.Vbi6XlP86bndpHs1]</p>"
         },
+        "Thorngrip Shuffler Support Benefit": {
+            "name": "Korzyść ze wsparcia – Cierniołap",
+            "description": "<p>Twój cierniołap wzdryga się, gotów zaczepić ofiarę kolcami. Do początku twojej następnej tury twoje Ataki zadające obrażenia istocie w zasięgu cierniołapa sprawiają też, że zaczepia się ona o kolce aż do początku twojej następnej tury. Jeśli zaczepiona istota w zasięgu cierniołapa wykonuje akcję z cechą ruch inną niż Krok, otrzymuje @Damage[1d6[piercing]] obrażeń kłutych. Jeśli cierniołap jest zwinny lub dziki, obrażenia wzrastają do @Damage[2d6[piercing]]. Istota otrzymuje te obrażenia tylko raz na rundę.</p><p></p>"
+        },
+        "Thruneosaurus Rex Support Benefit": {
+            "name": "Korzyść ze wsparcia – Thruneozaur Rex",
+            "description": "<p>Rogi twojego thruneozaura promieniują gorącem, podpalając rozproszonych wrogów. Do początku twojej następnej tury twoje Ataki zadające obrażenia istocie w zasięgu thruneozaura zadają również 1k6 trwałych obrażeń od ognia. Jeśli thruneozaur jest zwinny lub dziki, trwałe obrażenia wzrastają do 2k6.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.8pMY2c7j9wz61dOo]{Efekt: Korzyść ze wsparcia – Thruneozaur Rex}</p>"
+        },
         "Tikar Urchinpad Support Benefit": {
             "name": "Korzyść Wsparcia Meduzy Tikar",
             "description": "<p>Twoja Meduza tikar próbuje owinąć swoje wąsy wokół kończyn przeciwnika, wytrącając go z równowagi. Do końca twojej następnej tury, dopóki sąsiadujesz z meduzą tikar, jeśli spróbujesz @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Pchnąć} lub @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Przewrócić} przeciwnika i wyrzucisz krytyczną porażkę, zamiast tego otrzymasz porażkę.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.ciyeCV7RsTtFcYKw]</p>"
@@ -311,7 +363,7 @@
         },
         "Tyrannosaurus Support Benefit": {
             "name": "Korzyść Wsparcia Tyranozaura",
-            "description": "<p>Twój tyranozaur ryczy i daje przerażający pokaz podczas ataku, zaskakując wrogów. Do początku twojej następnej tury, jeśli trafisz i zadasz obrażenia istocie znajdującej się w zasięgu twojego tyranozaura, ta istota staje się @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszona 1}.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.UJYz572LoOw3LH8u]</p>"
+            "description": "<p>Twój tyranozaur ryczy i daje przerażający pokaz podczas ataku, zaskakując wrogów. Do początku twojej następnej tury, jeśli trafisz i zadasz obrażenia istocie znajdującej się w zasięgu twojego tyranozaura, ta istota staje się @Compendium[pf2e.conditionitems.Frightened]{Przestraszona 1}.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.UJYz572LoOw3LH8u]</p>"
         },
         "Ulgrem-Lurann Support Benefit": {
             "name": "Korzyść Wsparcia Ulgrem-Lurann",
@@ -324,6 +376,10 @@
         "Undead Hand Support Benefit": {
             "name": "Korzyść Wsparcia Nieumarłej Ręki",
             "description": "<p>Ręka zaciekle uderza w atakowanych wrogów. Do początku twojej następnej tury, za każdym razem gdy trafisz Atakiem istotę znajdującą się w zasięgu ręki, otrzymuje ona @Damage[1d6[bludgeoning]] obrażeń od ręki. Jeśli twoja ręka jest zwinna lub dzika, obrażenia obuchowe wzrastają do @Damage[2d6[bludgeoning]|shortLabel].</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.TbsMurFpA6ZkZIfF]</p>"
+        },
+        "Unicorn Support Benefit": {
+            "name": "Korzyść ze wsparcia – Jednorożec",
+            "description": "<p>Róg twojego jednorożca lśni perłowym, świętym światłem, które rozprasza ciemność. Do początku twojej następnej tury jednorożec roztacza jasne światło w promieniu 10 stóp. W tym świetle ty i twoje Ataki zyskujecie cechę święty oraz korzyści z runy niematerialnego dotyku.</p>"
         },
         "Vampiric Animal Support Benefit": {
             "name": "Korzyść Wsparcia Wampirycznego Zwierza",
@@ -361,13 +417,17 @@
             "name": "Korzyść Wsparcia Yzobu",
             "description": "<p>Następna istota, która wykona atak w walce wręcz przeciwko yzobu lub jego jeźdźcowi przed rozpoczęciem twojej następnej tury, zostaje przytłoczona straszliwym smrodem tego stworzenia i musi wykonać rzut obronny na @Check[fortitude]. Ten ST jest równy twojemu klasowemu ST lub ST zaklęcia, w zależności od tego, który z nich jest wyższy. W przypadku porażki atakujący otrzymuje karę -2 do rzutu ataku. Zdolność ta posiada cechę węchu.</p>"
         },
+        "Yzobu Support Benefit (Infernal Inheritance)": {
+            "name": "Korzyść ze wsparcia – Yzobu (Piekielne Dziedzictwo)",
+            "description": "<p>Twój yzobu wydziela odrażającą woń. Do początku twojej następnej tury, gdy trafisz istotę w zasięgu yzobu i zadasz jej obrażenia, odczuwa ona @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}. Stan ten ustępuje samoczynnie po 1 rundzie. Istota nie musi wywoływać odruchu wymiotnego.</p>"
+        },
         "Zombie Carrion Bird Support Benefit": {
             "name": "Korzyść Wsparcia Ptaka Padlinożercy Zombie",
             "description": "<p>Zombie emituje aurę zgnilizny, powodując ropienie ran. Do początku twojej następnej tury, za każdym razem, gdy trafisz i zadasz obrażenia istocie znajdującej się w promieniu 10 stóp od padlinożernego ptaka zombie, istota ta otrzyma dodatkowe @Damage[1d6[untyped]] obrażeń w miarę gnicia rany. Jeśli padlinożerca jest zwinny lub dziki, obrażenia wzrastają do @Damage[2d6[untyped]]. Jest to efekt choroby i nekromancji.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.FoDGPqWjs8QRR3qv]</p>"
         },
         "Zombie Mount Support Benefit": {
             "name": "Korzyść Wsparcia Rumaka Zombie",
-            "description": "<p>Twój wierzchowiec zombie podgryza wrogów. Do początku twojej następnej tury, za każdym razem gdy Atakujesz podczas jazdy na wierzchowcu zombie i trafisz istotę w zasięgu wierzchowca zombie, istota ta otrzymuje @Damage[1d4[bludgeoning]] od wierzchowca zombie. Jeśli twój wierzchowiec zombie jest zwinny lub dziki, obrażenia obuchowe wzrastają do @Damage[2d4[bludgeoning]|shortLabel]. Ta korzyść jest oparta na koniu lub wielbłądzie zombie, ale może zadawać obrażenia kłute, jeśli twój wierzchowiec ma ostre zęby.</p><p>UUID[Compendium.pf2e-animal-companions.AC-effects.Item.3sRHNnPMUY2f4SF3]</p>"
+            "description": "<p>Twój rumak zombie gryzie twoich wrogów. Do początku twojej następnej tury za każdym razem, gdy wykonujesz Atak z grzbietu rumaka zombie i trafiasz istotę w jego zasięgu, rumak zadaje jej @Damage[1d4[bludgeoning]] obrażeń. Jeśli twój rumak zombie jest zwinny lub dziki, obrażenia obuchowe wzrastają do @Damage[2d4[bludgeoning]|shortLabel]. Opis tej korzyści dotyczy konia lub wielbłąda zombie. Jeśli twój wierzchowiec ma ostre zęby, może zamiast tego zadawać obrażenia kłute.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.3sRHNnPMUY2f4SF3]{Efekt: Korzyść Wsparcia Rumaka Zombie}</p>"
         },
         "Zombie Support Benefit": {
             "name": "Korzyść Wsparcia Zombie",

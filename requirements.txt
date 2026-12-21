@@ -1,0 +1,2 @@
+# Odczyt archiwów dodatków z LevelDB
+plyvel>=1.5,<2
