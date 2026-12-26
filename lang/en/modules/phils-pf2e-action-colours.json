@@ -1,0 +1,62 @@
+{
+  "phils-pf2e-action-colours": {
+    "settings": {
+      "speedAttribute": {
+        "name": "Speed Attribute Path",
+        "hint": "Path to the speed value OR the parent object containing speeds (e.g. system.movement.speeds). Token HUD allows toggling between them."
+      },
+      "dashMultiplier": {
+        "name": "Action Rings / Multiplier",
+        "hint": "2 = Two-Action Ring (Yellow), 3 = Three-Action Ring (Orange). 0 disables the secondary ring."
+      },
+      "walkColor": {
+        "name": "Walk Color (1 Action)"
+      },
+      "dashColor": {
+        "name": "Dash Color (2 Actions)"
+      },
+      "dashColor2": {
+        "name": "Dash Color (3 Actions)"
+      },
+      "unreachableColor": {
+        "name": "Unreachable Color"
+      },
+      "smartRouting": {
+        "name": "Smart Routing (Beta)",
+        "hint": "If enabled, dragging a token will automatically route around walls (A* Pathfinding)."
+      },
+      "routingMode": {
+        "name": "Routing Mode",
+        "hint": "When should Smart Routing be active?",
+        "choices": {
+          "always": "Always",
+          "combat": "Only in Combat"
+        }
+      },
+      "ghostTrail": {
+        "name": "Show Ghost Trail",
+        "hint": "Shows the path a token has taken this round when hovering over it."
+      },
+      "ghostTrailMode": {
+        "name": "Ghost Trail Mode",
+        "hint": "When should trails be recorded?",
+        "choices": {
+          "always": "Always",
+          "combat": "Only in Combat"
+        }
+      },
+      "ghostTrailTimeout": {
+        "name": "Trail Timeout (Seconds)",
+        "hint": "If > 0, the trail clears automatically X seconds after movement stops. Useful if 'Always' is enabled."
+      },
+      "ghostTrailShare": {
+        "name": "Share Ghost Trails",
+        "hint": "If enabled, your movement trails are sent to other players."
+      },
+      "fallbackSpeed": {
+        "name": "Fallback Speed",
+        "hint": "Used when measuring distance with no token (e.g. Measure Tool)."
+      }
+    }
+  }
+}

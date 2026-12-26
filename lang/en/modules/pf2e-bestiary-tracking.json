@@ -1,0 +1,753 @@
+{
+  "PF2EBestiary": {
+    "Name": "Bestiary Tracker",
+    "BestiaryName": "Bestiary",
+    "Dependencies": {
+      "Errors": {
+        "PF2ESubsystemThemingTitle": "PF2E Bestiary Tracking - Missing Dependency",
+        "PF2ESubsystemThemingText": "PF2E Bestiary Tracking now requires the module PF2e Subsystem Theming for it's visual themes. You will have to enable it!"
+      }
+    },
+    "KeyBindings": {
+      "OpenBestiary": {
+        "Name": "Open Bestiary",
+        "Hint": "Opens the bestiary"
+      },
+      "OpenBestiaryCombat": {
+        "Name": "Open Bestiary Combat Section",
+        "Hint": "Takes you directly to all creatures involved in combat"
+      },
+      "ShowMonster": {
+        "Name": "Show Monster",
+        "Hint": "Opens the bestiary on the currently selected or targeted creature"
+      },
+      "AddMonster": {
+        "Name": "Add Monster",
+        "Hint": "Adds the currently selected or targeted creature to the bestiary"
+      }
+    },
+    "Themes": {
+      "Default": "Default",
+      "CoreLight": "Core Light",
+      "CoreDark": "Core Dark",
+      "Nebula": "Nebula",
+      "Viscera": "Viscera",
+      "Water": "Water"
+    },
+    "DegreeOfSuccess": {
+      "CriticalSuccess": "Critical Success",
+      "Success": "Success",
+      "Failure": "Failure",
+      "CriticalFailure": "Critical Failure"
+    },
+    "Migration": {
+      "MigrateInfluenceTitle": "NPC Influence Events Migration",
+      "MigrateInfluenceText": "Influence events are now handled by the module PF2e Subsystems. Enable this module to automatically migrate your existing influence events.",
+      "MigrateInfluenceDontRemind": "Don't Remind Me"
+    },
+    "ImportDialog": {
+      "JournalTitle": "Bestiary Import",
+      "EntryTitle": "Bestiary Entry Import",
+      "FaultyImport": "The selected JSON file is not a valid Bestiary Entry.",
+      "UnusedBestiaryType": "You are not using this type of Bestiary Entry. Check your module settings.",
+      "MissingName": "You must provide a name for the imported Bestiary Entry!"
+    },
+    "ClipboardDialog": {
+      "Title": "Bestiary Macro Copy Dialog"
+    },
+    "BestiarySelection": {
+      "Name": "Bestiary Management",
+      "AddBestiary": "Add New Bestiary",
+      "MissingFolderError": "You have deleted the Bestiary folder. Cannot create new bestiary.",
+      "EditDialogTitle": "Edit Bestiary",
+      "BestiaryNameText": "Bestiary Name",
+      "BestiaryImageText": "Bestiary Image",
+      "EditBestiaryTitle": "Settings",
+      "ImportBestiaryTitle": "Import",
+      "ExportBestiaryTitle": "Export",
+      "DeleteBestiaryTitle": "Delete Bestiary",
+      "DeleteBestiaryText": "Are you sure you want to delete this bestiary?",
+      "ImportOldSaves": "Import Old Save States",
+      "OldSaveStateImported": "Old Save State successfully imported. Feel free to delete it.",
+      "OldSaveInvalid": "The file is invalid."
+    },
+    "LinkMenu": {
+      "Title": "Actor Link Menu",
+      "DuplicatesLinkedInfo": "{nr} duplicate actors linked",
+      "NewLink": "New Link",
+      "NewLinkTip": "Drag In Actor To Link",
+      "Notifications": {
+        "DuplicatesImported": "{nr} duplicate actors found.",
+        "MissmatchedType": "Entity type missmatch. Dragged actor is {new} and not {current}.",
+        "ActorAlreadyLinked": "The Actor is already linked"
+      }
+    },
+    "ActorLinkSettingsMenu": {
+      "Title": "New Actor Link Settings",
+      "ImportSettings": "Sections To Copy",
+      "General": "General Section",
+      "Influence": "Influence Section",
+      "Notes": "Notes Section",
+      "GM": "GM Sections",
+      "Import": "Import"
+    },
+    "TextDialog": {
+      "Title": "{name} - Text Editor"
+    },
+    "Miscellaneous": {
+      "Name": "Name",
+      "Blurb": "Name Info",
+      "Title": "Title",
+      "Level": "Level",
+      "AC": "AC",
+      "HP": "HP",
+      "Defenses": "Defenses",
+      "Initiative": "Initiative",
+      "Immunities": "Immunities",
+      "None": "None",
+      "Weaknesses": "Weaknesses",
+      "Weakness": "Weakness",
+      "Resistances": "Resistances",
+      "Resistance": "Resistance",
+      "Saves": {
+        "Title": "Saves",
+        "Fortitude": {
+          "Short": "Fort"
+        },
+        "Reflex": {
+          "Short": "Reflex"
+        },
+        "Will": {
+          "Short": "Will"
+        }
+      },
+      "Speeds": "Speeds",
+      "Attributes": "Attribute Modifiers",
+      "Perception": "Perception",
+      "Senses": "Senses",
+      "Attacks": "Attacks",
+      "Languages": "Languages",
+      "Skills": "Skills",
+      "Actions": "Actions",
+      "Passives": "Passives",
+      "Save": "Save",
+      "Close": "Close",
+      "Except": "except",
+      "Double": "double",
+      "Or": "or",
+      "NPC": "NPC",
+      "Add": "Add",
+      "Confirm": "Confirm",
+      "Cancel": "Cancel",
+      "AttackLabel": "Attack",
+      "DCLabel": "DC",
+      "BrowseFiles": "Browse Files",
+      "ClearFile": "Clear File",
+      "Randomise": "Randomise",
+      "Higher": "Higher",
+      "Similar": "Similar",
+      "Lower": "Lower"
+    },
+    "Bestiary": {
+      "Title": "Bestiary",
+      "PreviewTitle": "Preview Bestiary",
+      "ViewAsPlayer": "View As Player",
+      "ToggleActorSheet": "Toggle Actor Sheet",
+      "DeleteMonsterTitle": "Delete Monster",
+      "DeleteMonsterText": "Are you sure you want to remove the creature from the Bestiary?",
+      "GlobalSearch": {
+        "Placeholder": "Search for something in the Bestiary",
+        "NameMode": "Search by name",
+        "TraitMode": "Search by trait"
+      },
+      "WindowControls": {
+        "RefreshBestiary": "Refresh Bestiary",
+        "BestiarySelection": "Bestiary Management",
+        "ResetBestiary": "Reset Bestiary",
+        "RevealAll": "Reveal Creature",
+        "HideAll": "Hide Creature",
+        "OpenActorSheet": "OpenActorSheet",
+        "ExportEntity": "Export Entity",
+        "ImportEntity": "Import Entity",
+        "ExportBestiary": "Export Bestiary",
+        "TransformCreature": "Transform To NPC",
+        "TransformNPC": "Transform To Creature",
+        "GetOpenMacro": "Get Open Macro"
+      },
+      "Category": {
+        "Creatures": "Creatures",
+        "NPC": "NPC Gallery",
+        "Hazards": "Hazards"
+      },
+      "Welcome": {
+        "Greeting": "Welcome to the Bestiary!",
+        "PlayersSection": {
+          "Title": "For Players",
+          "ThemingTip": "Select your favorite visual theme for the Bestiary in the module settings",
+          "NavigationTip": "Navigate between different creature types using the bookmarks on the left.",
+          "MacroTip": "Check the module's compendium and add useful macros to your hotbar."
+        },
+        "GMsSection": {
+          "Title": "For GMs",
+          "AddCreaturesTip": "Add new creatures the players have encountered by dragging them into the bestiary.",
+          "ModuleSettingsTip": "Customize module behavior and the way monster information is shown in the module settings.",
+          "ToggleInformationTip": "Toggle known information on individual monsters as the players learn information.",
+          "ToggleMisinformationTip": "Toggle misinformation on a field. Enter false information and remove it the same way.",
+          "RecallKnowledgeRulesTitle": "Recall Rules",
+          "RecallKnowledgeJournalMissing": "Drag a journal here to give players a link to your recall knowledge rules.",
+          "RecallKnowledgeAttachedNotification": "You've added a link to your recall knowledge rules."
+        }
+      },
+      "ReturnMessages": {
+        "ReturnToCategory": "Return to the {type} category",
+        "ReturnToWelcome": "Return to main page"
+      },
+      "CategoryView": {
+        "EmptyText": "No {category} creature encountered yet. Enjoy it while you can.",
+        "UnknownText": "Unknown dangers are always lurking..",
+        "EmptyCategoryText": "You haven't met anyone under the {category} classification",
+        "EmptyHazardText": "You haven't run into any {category} hazards. Yet.",
+        "UnaffiliatedText": "You don't know any unaffiliated characters.."
+      },
+      "AvatarMenu": {
+        "Title": "Avatar Menu",
+        "HideState": "Image Filter",
+        "HideImage": "Hide Image",
+        "Save": "Apply Changes"
+      },
+      "Miscellaneous": {
+        "UnknownCreature": "Unknown Creature",
+        "UnknownNPC": "Unknown NPC",
+        "UnknownHazard": "Unknown Hazard",
+        "Unknown": "Unknown",
+        "Unaffiliated": "Unaffiliated",
+        "InCombat": "In Combat",
+        "CategoryPlaceholder": "Add categories the NPC is affiliated with",
+        "LeftClick": "Left Click",
+        "RightClick": "Right Click",
+        "RecallKnowledgeAttempts": "RK Attempts"
+      },
+      "Tabs": {
+        "Statistics": "Stats",
+        "Spells": "Spells",
+        "Lore": "Lore",
+        "Notes": "Notes"
+      },
+      "NPCTabs": {
+        "General": "General",
+        "Influence": "Influence",
+        "GM": "GM"
+      },
+      "Tips": {
+        "ToggleHideTabs": "Rightclick to toggle a hidden tab"
+      },
+      "NPC": {
+        "NPCCategoryDescription": "NPCs are sorted into categories created by the GM. Remove categories by rightclicking their bookmarks.",
+        "NewCategoryTitle": "Add Category",
+        "NewCategory": "Category Name",
+        "NewCategoryDescription": "Optional Description",
+        "NPCViewText": "NPC View Toggle",
+        "EditModeText": "Edit Mode Toggle",
+        "NPCSimpleText": "Simple NPC Toggle",
+        "Dispositions": "Dispositions",
+        "Height": "Height",
+        "Weight": "Weight",
+        "Personality": "Personality",
+        "Appearance": "Appearance",
+        "Background": "Background",
+        "Disposition": {
+          "Helpful": "Helpful",
+          "Friendly": "Friendly",
+          "Indifferent": "Indifferent",
+          "Unfriendly": "Unfriendly",
+          "Hostile": "Hostile"
+        },
+        "Discovery": "Discovery",
+        "InfluenceSkills": "Influence Skills",
+        "Influence": "Influence",
+        "Weaknesses": "Weaknesses",
+        "Resistances": "Resistances",
+        "Penalties": "Penalties",
+        "SkillLabel": "Skill",
+        "DCLabel": "DC",
+        "LoreLabel": "Lore",
+        "DescriptionLabel": "Description",
+        "InfluencePointsLabel": "Influence Points",
+        "IWRModifierLabel": "Modifier",
+        "Active": "Active",
+        "Inactive": "Inactive",
+        "ToggleModifier": "Toggle Modifier",
+        "PremiseLabel": "Premise",
+        "TransformCreatureTitle": "Transform To NPC",
+        "TransformNPCTitle": "Transform To Creature",
+        "TransformNPCText": " Are you sure you want to transform this NPC into a creature? Any NPC data you've added will be lost.",
+        "GMNotesImportTitle": "Import GM Notes from journal",
+        "GMNotesImportText": "Select a page to import text from. This will overwrite any existing text in the GM Notes.",
+        "GMNotesPageTitle": "Page",
+        "GMPlayersContainerTitle": "Players",
+        "GMPlayersContainerTip": "Dropping anything on a player's image acts the same as dropping them on the player token.",
+        "GMTextZoneTip": "Drag and drop a journal onto the text area to import text from it.",
+        "SortAlphabetical": "Sort Alphabetically",
+        "CategoryHandlingTitle": "NPC Category Handling",
+        "CategorySortingTitle": "Category Sorting",
+        "CategorySorting": "Sorting Type",
+        "CategorySortOptions": {
+          "Manual": "Manual Order",
+          "AscAlpha": "Alphabetical (Ascending)",
+          "DescAlpha": "Alphabetical (Descending)"
+        },
+        "InfluenceEvents": "Influence Events",
+        "InfluenceEvent": "Influence Event",
+        "CreateInfluenceEvent": "New Event",
+        "AddExistingInfluenceEvent": "Link Existing Event",
+        "UnlinkInfluenceEvent": "Unlink Influence Event"
+      },
+      "Hazards": {
+        "Simple": "Simple",
+        "Complex": "Complex",
+        "StealthTitle": "Stealth",
+        "DescriptionTitle": "Description",
+        "DisableTitle": "Disable",
+        "ResetTitle": "Reset",
+        "RoutineTitle": "Routine",
+        "Hardness": "HRD"
+      },
+      "Lore": {
+        "Public": "Description",
+        "Private": "Private Notes"
+      },
+      "PlayerNotes": {
+        "Title": "Player Notes"
+      },
+      "GMNotes": {
+        "Title": "GM Notes"
+      },
+      "Misinformation": {
+        "AddMisinformation": "Add Misinformation",
+        "Dialog": {
+          "Title": "Missinformation Select",
+          "SelectLabel": "Fake {property}",
+          "Traitlabel": "Traits",
+          "Attack": {
+            "Range": "Range",
+            "Actions": "Actions",
+            "Damage": "Damage"
+          },
+          "Ability": {
+            "Description": "Description"
+          },
+          "Errors": {
+            "RequiredFields": "Required fields not filled: {fields}"
+          }
+        }
+      },
+      "UnlinkedDialog": {
+        "Title": "Unlinked Create Handling",
+        "Content": "The current creature lacks an actor in the world. Would you like to create one for it?"
+      },
+      "Errors": {
+        "UnsupportedType": "Not a supported actor type!",
+        "DataMissing": "Some data is missing. You'll have to reimport the creature. Sorry about that!",
+        "ActorMissing": "There is no linked Actor for the entity in the world."
+      },
+      "Info": {
+        "GMOnly": "This is a GM only function.",
+        "AddedToBestiary": "[{creatures}] were added to the Bestiary",
+        "AlreadyExistsInBestiary": "[{creatures}] already exists in the Bestiary.",
+        "BestiaryEntryLinkTip": "Copy link (+Alt to send to chat)",
+        "BestiaryEntryLink": "Bestiary Entry {entity} copied to clipboard.",
+        "BestiaryOpenMacro": "Bestiary Open Macro copied to clipboard.",
+        "RefreshStarted": "Bestiary refresh started",
+        "RefreshFinished": "Bestiary refresh finished",
+        "RefreshFinishedPartial": "Bestiary refresh finished. Some entities did not have linked actors and were not refreshed [{entities}]"
+      },
+      "Sheet": {
+        "BestiaryAddTitle": "Add To Bestiary",
+        "BestiaryAddText": "This actor is not currently in the Bestiary. Do you want to add it?",
+        "BestiaryOptions": {
+          "No": "No",
+          "Icon": "Icon",
+          "IconAndText": "IconAndText"
+        }
+      },
+      "RemoveBookmarkTitle": "Remove Category",
+      "RemoveBookmarkText": "Are you sure you want to remove the {category} category?",
+      "ResetRecallAttemptsTitle": "Reset Recall Attempts",
+      "ResetRecallAttemptsText": "Are you sure you want to reset the recall attempt history of {character}?"
+    },
+    "Menus": {
+      "Title": "Bestiary Tracking",
+      "Data": {
+        "Name": "Bestiary data",
+        "Hint": "Monster data for the Bestiary."
+      },
+      "VagueDescriptions": {
+        "Name": "Vague Descriptions",
+        "Hint": "Toggle which monster qualities should be displayed using High/Medium/Low instead of exact values.",
+        "Menu": {
+          "Name": "Vague Descriptions",
+          "Label": "Vague Description Settings",
+          "Hint": "Toggle monster properties where values should be vague",
+          "Options": {
+            "AC": "AC",
+            "HP": "HP",
+            "Hardness": "Hardness",
+            "Immunities": "Immunities",
+            "Resistances": "Resistances",
+            "Weaknesses": "Weaknesses",
+            "Saves": "Saves",
+            "Perception": "Perception",
+            "Speed": "Speed",
+            "Attributes": "Attributes",
+            "Skills": "Skills",
+            "Spells": "Spells",
+            "Attacks": "Attacks",
+            "Damage": "Damage",
+            "Initiative": "Initiative/Stealth (Hazards)",
+            "PlayerBased": "Base Descriptions On Player Level",
+            "MisinformationOptions": "Vague Misinformation Categories",
+            "GMNumeric": "GM Sees Exact Values",
+            "SimpleSaves": "Comparative Save Descriptions",
+            "Level": "Level"
+          },
+          "Sections": {
+            "Properties": {
+              "Title": "Vague Properties"
+            },
+            "Settings": {
+              "Title": "Settings"
+            }
+          }
+        }
+      },
+      "BestiaryLabels": {
+        "Name": "Bestiary Labels",
+        "Hint": "Exchange labels used in the bestiary for custom ones",
+        "Menu": {
+          "Name": "Bestiary Labels",
+          "Label": "Bestiary Label Settings",
+          "Hint": "Customize labels and used in the Bestiary"
+        },
+        "VagueDescriptions": {
+          "Name": "Vague Descriptions",
+          "FullOptions": {
+            "Extreme": "Extreme",
+            "High": "High",
+            "Moderate": "Moderate",
+            "Low": "Low",
+            "Terrible": "Terrible"
+          },
+          "ShortOptions": {
+            "Extreme": "Ex",
+            "High": "High",
+            "Moderate": "Mod",
+            "Low": "Low",
+            "Terrible": "Ter"
+          }
+        }
+      },
+      "BestiaryDisplay": {
+        "Name": "Bestiary Contents",
+        "Menu": {
+          "Name": "Bestiary Contents",
+          "Label": "Bestiary Content Settings",
+          "Hint": "Customize what is displayed, and how it's displayed within the Bestiary"
+        },
+        "PositionOptions": {
+          "Top": "Top",
+          "Center": "Center",
+          "Bottom": "Bottom"
+        },
+        "UsedSections": {
+          "Name": "Used Sections Of The Bestiary",
+          "Creature": "Creatures",
+          "NPC": "NPC Gallery",
+          "Hazard": "Hazards",
+          "Position": "Sections Position"
+        },
+        "UsedCreatureTypes": {
+          "Name": "Bestiary Creature Types",
+          "SubText": "You can add more available creature traits to choose from in the PF2E System Settings for Homebrew.",
+          "ResetTitle": "Reset Bestiary Creature Types",
+          "ResetText": "Are you sure you want to reset the used Bestiary Creature Types to default?"
+        },
+        "OptionalFields": {
+          "Name": "Optional Fields",
+          "Level": "Creature Level",
+          "Languages": "Languages Known",
+          "Height": "Height",
+          "Weight": "Weight",
+          "Birthplace": "Birthplace"
+        },
+        "DetailedInformation": {
+          "Name": "Detailed Information Toggles",
+          "ExceptionsDoubleVs": "(IWR) Exceptions And Double",
+          "AttackTraits": "Attack Traits",
+          "DamageTypes": "Damage Types",
+          "AbilityTraits": "Ability Traits",
+          "IWR": "IWR"
+        },
+        "JournalSettings": {
+          "Title": "Accompanying Journal",
+          "Enabled": "Enabled",
+          "Name": "Name",
+          "Image": "Image"
+        },
+        "SheetSettings": {
+          "AddButton": "Bestiary Button In Actor Sheet"
+        },
+        "DispositionIcons": {
+          "Title": "Disposition Icons",
+          "Use": "Use Disposition Icons",
+          "IconSize": "Icon Size",
+          "TextOnly": "Text Only",
+          "TextAndIcons": "Text And Icons",
+          "IconsOnly": "Icons Only",
+          "IconInput": "{attitude} Icon",
+          "SizeNormal": "Normal",
+          "SizeLarge": "Large",
+          "SizeHuge": "Huge"
+        },
+        "DefeatedModes": {
+          "None": "None",
+          "StrikeThrough": "Strike Through",
+          "CrossedOut": "Crossed Out"
+        },
+        "HideAbilityDescriptions": "Hide Ability Descriptions",
+        "HideTips": "Hide Bestiary Welcome Tips",
+        "HideWelcome": "Hide Welcome Message",
+        "DefeatedSetting": "NPC Defeated Marking"
+      },
+      "BestiaryAppearance": {
+        "Name": "Bestiary Appearance",
+        "Hint": "Customize the appearance of the Bestiary",
+        "Menu": {
+          "Name": "Bestiary Appearance",
+          "Label": "Bestiary Appearance Settings",
+          "Hint": "Customize the appearance of the Bestiary"
+        },
+        "UseTokenArt": "Use Token Art",
+        "ContrastRevealedState": {
+          "Name": "Contrast Revealed State",
+          "Enabled": "Enabled",
+          "Revealed": "Revealed",
+          "Hidden": "Hidden"
+        },
+        "ImageSettings": {
+          "Title": "Avatar Settings",
+          "HideState": "Default Filter",
+          "HiddenImage": "Hidden Image"
+        },
+        "CategorySettings": {
+          "Title": "Bestiary Category Customization",
+          "Image": "Image"
+        }
+      },
+      "BestiaryIntegration": {
+        "Name": "Bestiary Integration",
+        "Menu": {
+          "Name": "Bestiary Integration",
+          "Label": "Bestiary Integration Settings",
+          "Hint": "Customize the way you can interact with the Bestiary"
+        },
+        "CreatureRegistration": {
+          "Name": "Bestiary Registration"
+        },
+        "AutomaticRevealing": {
+          "Name": "Auto Reveal When Used",
+          "Saves": "Saving Throws",
+          "Skills": "Skills",
+          "Attacks": "Attacks",
+          "Actions": "Actions",
+          "Spells": "Spells",
+          "IWR": "IWR On Damage"
+        },
+        "HiddenSettings": {
+          "Name": "Default Hidden From Players",
+          "Monster": "Monster",
+          "NPC": "NPC",
+          "Hazard": "Hazard",
+          "NPCCategories": "NPC Categories",
+          "ImageHideState": {
+            "Title": "Image Initial Hidden State",
+            "Revealed": "Revealed",
+            "Outline": "Outline",
+            "Hidden": "Hidden",
+            "Sepia": "Sepia"
+          }
+        },
+        "DefaultRevealed": {
+          "Title": "Default Revealed Properties",
+          "Creature": "Creature",
+          "NPC": "NPC",
+          "Hazard": "Hazard",
+          "Name": "Name",
+          "NameInfo": "Name Info",
+          "Traits": "Traits",
+          "Attributes": "Attributes",
+          "Description": "Description",
+          "AC": "AC",
+          "HP": "HP",
+          "Saves": "Saves",
+          "IWR": "IWR",
+          "Speeds": "Speeds",
+          "Senses": "Senses",
+          "Skills": "Skills",
+          "Attacks": "Attacks",
+          "DamageStats": "Attack Score & Damage",
+          "Abilities": "Abilities",
+          "Spells": "Spells",
+          "Perception": "Perception",
+          "Level": "Level",
+          "Languages": "Languages",
+          "Appearance": "Appearance",
+          "Personality": "Personality",
+          "Background": "Background",
+          "Height": "Height",
+          "Weight": "Weight",
+          "Premise": "Premise (Influence)",
+          "Hardness": "Hardness",
+          "Disable": "Disable",
+          "Routine": "Routine",
+          "Reset": "Reset",
+          "Initiative": "Initiative",
+          "Stealth": "Stealth"
+        }
+      },
+      "BestiaryThemes": {
+        "Name": "Bestiary Custom Themes",
+        "Menu": {
+          "Name": "Bestiary Custom Themes",
+          "Label": "Custom Themes",
+          "Hint": "Add and edit custom visual themes for the bestiary"
+        },
+        "Import": {
+          "Title": "Import Bestiary Theme",
+          "FaultyImport": "JSON file is not a bestiary theme!"
+        },
+        "CustomThemes": {
+          "Title": "Custom Themes",
+          "TemplateButton": "Copy Template Theme",
+          "BackgroundColors": "Background Properties",
+          "HeaderColors": "Header Properties",
+          "MainColors": "Main Colors",
+          "IconColors": "Icon Colors",
+          "AccentColors": "Accent Colors",
+          "TextColors": "Text Colors",
+          "Borders": "Border Colors",
+          "Primary": "Primary",
+          "Secondary": "Secondary",
+          "Tertiary": "Tertiary",
+          "Shadow": "Shadow",
+          "Faded": "Faded",
+          "Hover": "Hover",
+          "Application": "Bestiary",
+          "BackgroundSize": "Background Size",
+          "BackgroundRepeat": "Background Repeat",
+          "BackgroundPosition": "Background Position",
+          "PreviewTheme": "Preview Theme"
+        },
+        "Miscellaneous": {
+          "AddTheme": "Add New Theme",
+          "DeleteTheme": "Delete Theme",
+          "ImportTheme": "Import Theme",
+          "ExportTheme": "Export Theme"
+        }
+      }
+    },
+    "Settings": {
+      "Version": {
+        "Name": "Version",
+        "Hint": "The Module Version"
+      },
+      "AutomaticCombatRegistration": {
+        "Name": "Combat Registration",
+        "Hint": "Automtically add new enemies to the Bestiary during a selected stage of combat.",
+        "Choices": {
+          "Never": "Never",
+          "StartOfCombat": "Start Of Combat",
+          "CreatureDefeated": "On Creature Defeated"
+        }
+      },
+      "NPCRegistation": {
+        "Name": "NPC Registration",
+        "Hint": "Select the way NPCs will be recognised by the bestiary",
+        "Choices": {
+          "Unique": "By Unique Rarity",
+          "Tag": "By NPC Tag",
+          "UniqueTag": "Either Unique Rarity or NPC Tag"
+        }
+      },
+      "HideTokenNames": {
+        "Name": "Mystify Token Names",
+        "Hint": "Set token names based on their bestiary status so as to not reveal information."
+      },
+      "AutomaticallyOpenMonster": {
+        "Name": "Auto Open Bestiary Entry",
+        "Hint": "Automatically open the bestiary entry for monsters you drop into it."
+      },
+      "SameNameDuplicates": {
+        "Name": "Same Name Actors Are Duplicates"
+      },
+      "DoubleClickOpen": {
+        "Name": "Double Click Open",
+        "Hint": "Opens a creature's Bestiary entry when their token is doubleclicked(+ ALT for GM). With this setting active, all creatures in the Bestiary get their Ownership level set to 'Limited' for the players."
+      },
+      "ContrastRevealState": {
+        "Name": "Contrast Reveal State",
+        "Hint": "Option for GMs to see hidden/revealed fields in contrast colors"
+      },
+      "BestiaryDefaultTheme": {
+        "Name": "Bestiary Default Theme",
+        "Hint": "Select the default visual theme for the Bestiary"
+      },
+      "BestiaryTheme": {
+        "Name": "Bestiary Theme",
+        "Hint": "Select the visual theme for the Bestiary"
+      }
+    },
+    "Macros": {
+      "ShowMonster": {
+        "NoTarget": "No monster selected or targeted.",
+        "NoActor": "The creature has no actor in the world and is unlinked in the Bestiary.",
+        "InvalidTarget": "Target must be an NPC creature!",
+        "TargetNotInBestiary": "That monster hasn't been added to the bestiary yet!"
+      },
+      "OpenBestiaryCombat": {
+        "NoActiveCombat": "There is no current active combat"
+      },
+      "AddMonster": {
+        "GMOnly": "This macro can only be used by the GM.",
+        "TargetAlreadyInBestiary": "That creature is already in the bestiary!"
+      },
+      "ResetBestiary": {
+        "Title": "Reset Bestiary",
+        "Text": "This will remove all current data from your bestiary. Are you sure you want to do this?"
+      },
+      "DeactivateModule": {
+        "GMOnly": "This macro can only be used by the GM.",
+        "Title": "PF2E Bestiary Tracking Deactivation",
+        "Name": "Deactivate Bestiary Tracking Module",
+        "Text": {
+          "FirstPart": "This will deactivate the module and safely store the Bestiary data in the journal folder BestiaryTracking Bestiares.",
+          "SecondPart": "If you delete this folder's contents and active the module again, the Bestiary data will be gone.",
+          "Link": "https://github.com/WBHarry/pf2e-bestiary-tracking/wiki/Module-Deactivation"
+        },
+        "DependencyResolutionWarning": "Use the {name} macro instead to avoid console errors after deactivation."
+      }
+    },
+    "Interactivity": {
+      "RevealAbility": "Reveal Ability In Bestiary",
+      "RegisterInBestiary": "Add To Bestiary"
+    }
+  },
+  "TYPES": {
+    "JournalEntryPage": {
+      "pf2e-bestiary-tracking": {
+        "creature": "Creature",
+        "npc": "NPC",
+        "hazard": "Hazard"
+      }
+    }
+  }
+}

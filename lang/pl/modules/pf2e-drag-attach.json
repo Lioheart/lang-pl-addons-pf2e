@@ -1,0 +1,17 @@
+{
+  "pf2e-drag-attach": {
+    "drop": "<p>Upuść tutaj, aby przymocować</p>",
+    "drop-unchecked": "<p>Upuść tutaj, aby przymocować</p><p>Nie sprawdzono sposobu użycia</p>",
+    "no-drop": "<p>Nie można przymocować</p><p>Niezgodny sposób użycia</p>",
+    "same-item": "<p>Nie można przymocować</p><p>To ten sam przedmiot</p>",
+    "settings": {
+      "is-equipped": {
+        "name": "Kiedy przymocowany przedmiot jest wyposażony",
+        "hint": "Wybierz, które przedmioty uznać za wyposażone, gdy postać korzysta ze sprzętu, do którego je przymocowano. Elementy reguł niewyposażonych przedmiotów są pomijane. Domyślnie dotyczy to tylko zainstalowanego wyposażenia. Pozostałe opcje obejmują całe wyposażenie albo wszystkie przymocowane przedmioty.",
+        "default": "Domyślnie",
+        "equipment": "Wyposażenie",
+        "any": "Dowolny przedmiot"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+    "label": "PF2e RPG Numbers Macros",
+    "folders": {
+        "From Software Popups": "From Software Popups"
+    },
+    "entries": {
+        "Elden Ring - Noun Verbed": {
+            "name": "Elden Ring - Noun Verbed"
+        },
+        "Elden Ring - You Died": {
+            "name": "Elden Ring - You Died"
+        },
+        "Finishing Move Dialog": {
+            "name": "Finishing Move Dialog"
+        },
+        "Trigger Crit Animation": {
+            "name": "Trigger Crit Animation"
+        },
+        "Turn To Target": {
+            "name": "Turn To Target"
+        },
+        "VS Animation": {
+            "name": "VS Animation"
+        }
+    }
+}

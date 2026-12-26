@@ -3,7 +3,3615 @@
     "entries": {
         "Workbench Adjectives": {
             "name": "Workbench Adjectives",
-            "description": "Źródło: https://github.com/andreasonny83/unique-names-generator/blob/main/src/dictionaries/adjectives.ts\nLicencja: https://github.com/andreasonny83/unique-names-generator/blob/main/LICENSE"
+            "description": "Źródło: https://github.com/andreasonny83/unique-names-generator/blob/main/src/dictionaries/adjectives.ts\nLicencja: https://github.com/andreasonny83/unique-names-generator/blob/main/LICENSE",
+            "results": {
+                "1-1": {
+                    "description": "Zdolny"
+                },
+                "2-2": {
+                    "description": "Powyższy"
+                },
+                "3-3": {
+                    "description": "Nieobecny"
+                },
+                "4-4": {
+                    "description": "Bezwzględny"
+                },
+                "5-5": {
+                    "description": "Abstrakcyjny"
+                },
+                "6-6": {
+                    "description": "Obfity"
+                },
+                "7-7": {
+                    "description": "Akademicki"
+                },
+                "8-8": {
+                    "description": "Dopuszczalny"
+                },
+                "9-9": {
+                    "description": "Zaakceptowany"
+                },
+                "10-10": {
+                    "description": "Dostępny"
+                },
+                "11-11": {
+                    "description": "Dokładny"
+                },
+                "12-12": {
+                    "description": "Oskarżony"
+                },
+                "13-13": {
+                    "description": "Aktywny"
+                },
+                "14-14": {
+                    "description": "Rzeczywisty"
+                },
+                "15-15": {
+                    "description": "Ostry"
+                },
+                "16-16": {
+                    "description": "Dodany"
+                },
+                "17-17": {
+                    "description": "Dodatkowy"
+                },
+                "18-18": {
+                    "description": "Odpowiedni"
+                },
+                "19-19": {
+                    "description": "Przyległy"
+                },
+                "20-20": {
+                    "description": "Administracyjny"
+                },
+                "21-21": {
+                    "description": "Uroczy"
+                },
+                "22-22": {
+                    "description": "Zaawansowany"
+                },
+                "23-23": {
+                    "description": "Niekorzystny"
+                },
+                "24-24": {
+                    "description": "Doradczy"
+                },
+                "25-25": {
+                    "description": "Estetyczny"
+                },
+                "26-26": {
+                    "description": "Zalękniony"
+                },
+                "27-27": {
+                    "description": "Zbiorczy"
+                },
+                "28-28": {
+                    "description": "Agresywny"
+                },
+                "29-29": {
+                    "description": "Miły"
+                },
+                "30-30": {
+                    "description": "Uzgodniony"
+                },
+                "31-31": {
+                    "description": "Rolniczy"
+                },
+                "32-32": {
+                    "description": "Czujny"
+                },
+                "33-33": {
+                    "description": "Żywy"
+                },
+                "34-34": {
+                    "description": "Rzekomy"
+                },
+                "35-35": {
+                    "description": "Sprzymierzony"
+                },
+                "36-36": {
+                    "description": "Samotny"
+                },
+                "37-37": {
+                    "description": "Przyzwoity"
+                },
+                "38-38": {
+                    "description": "Alternatywny"
+                },
+                "39-39": {
+                    "description": "Amatorski"
+                },
+                "40-40": {
+                    "description": "Zdumiewający"
+                },
+                "41-41": {
+                    "description": "Ambitny"
+                },
+                "42-42": {
+                    "description": "Rozbawiony"
+                },
+                "43-43": {
+                    "description": "Starożytny"
+                },
+                "44-44": {
+                    "description": "Rozgniewany"
+                },
+                "45-45": {
+                    "description": "Zirytowany"
+                },
+                "46-46": {
+                    "description": "Coroczny"
+                },
+                "47-47": {
+                    "description": "Anonimowy"
+                },
+                "48-48": {
+                    "description": "Niespokojny"
+                },
+                "49-49": {
+                    "description": "Zatrważający"
+                },
+                "50-50": {
+                    "description": "Pozorny"
+                },
+                "51-51": {
+                    "description": "Przydatny"
+                },
+                "52-52": {
+                    "description": "Stosowny"
+                },
+                "53-53": {
+                    "description": "Samowolny"
+                },
+                "54-54": {
+                    "description": "Architektoniczny"
+                },
+                "55-55": {
+                    "description": "Uzbrojony"
+                },
+                "56-56": {
+                    "description": "Arogancki"
+                },
+                "57-57": {
+                    "description": "Sztuczny"
+                },
+                "58-58": {
+                    "description": "Artystyczny"
+                },
+                "59-59": {
+                    "description": "Zawstydzony"
+                },
+                "60-60": {
+                    "description": "Śpiący"
+                },
+                "61-61": {
+                    "description": "Pomocniczy"
+                },
+                "62-62": {
+                    "description": "Powiązany"
+                },
+                "63-63": {
+                    "description": "Atomowy"
+                },
+                "64-64": {
+                    "description": "Atrakcyjny"
+                },
+                "65-65": {
+                    "description": "Automatyczny"
+                },
+                "66-66": {
+                    "description": "Samodzielny"
+                },
+                "67-67": {
+                    "description": "Osiągalny"
+                },
+                "68-68": {
+                    "description": "Przeciętny"
+                },
+                "69-69": {
+                    "description": "Przebudzony"
+                },
+                "70-70": {
+                    "description": "Świadomy"
+                },
+                "71-71": {
+                    "description": "Okropny"
+                },
+                "72-72": {
+                    "description": "Niezręczny"
+                },
+                "73-73": {
+                    "description": "Tylny"
+                },
+                "74-74": {
+                    "description": "Zły"
+                },
+                "75-75": {
+                    "description": "Zrównoważony"
+                },
+                "76-76": {
+                    "description": "Nagi"
+                },
+                "77-77": {
+                    "description": "Podstawowy"
+                },
+                "78-78": {
+                    "description": "Piękny"
+                },
+                "79-79": {
+                    "description": "Dobroczynny"
+                },
+                "80-80": {
+                    "description": "Lepszy"
+                },
+                "81-81": {
+                    "description": "Oszołomiony"
+                },
+                "82-82": {
+                    "description": "Duży"
+                },
+                "83-83": {
+                    "description": "Wiążący"
+                },
+                "84-84": {
+                    "description": "Biologiczny"
+                },
+                "85-85": {
+                    "description": "Gorzki"
+                },
+                "86-86": {
+                    "description": "Dziwaczny"
+                },
+                "87-87": {
+                    "description": "Pusty"
+                },
+                "88-88": {
+                    "description": "Ślepy"
+                },
+                "89-89": {
+                    "description": "Jasnowłosy"
+                },
+                "90-90": {
+                    "description": "Krwawy"
+                },
+                "91-91": {
+                    "description": "Zarumieniony"
+                },
+                "92-92": {
+                    "description": "Wrzący"
+                },
+                "93-93": {
+                    "description": "Śmiały"
+                },
+                "94-94": {
+                    "description": "Znudzony"
+                },
+                "95-95": {
+                    "description": "Nudny"
+                },
+                "96-96": {
+                    "description": "Dolny"
+                },
+                "97-97": {
+                    "description": "Bystry"
+                },
+                "98-98": {
+                    "description": "Odważny"
+                },
+                "99-99": {
+                    "description": "Kruchy"
+                },
+                "100-100": {
+                    "description": "Wietrzny"
+                },
+                "101-101": {
+                    "description": "Krótki"
+                },
+                "102-102": {
+                    "description": "Jasny"
+                },
+                "103-103": {
+                    "description": "Błyskotliwy"
+                },
+                "104-104": {
+                    "description": "Szeroki"
+                },
+                "105-105": {
+                    "description": "Złamany"
+                },
+                "106-106": {
+                    "description": "Wyboisty"
+                },
+                "107-107": {
+                    "description": "Płonący"
+                },
+                "108-108": {
+                    "description": "Zajęty"
+                },
+                "109-109": {
+                    "description": "Spokojny"
+                },
+                "110-110": {
+                    "description": "Utalentowany"
+                },
+                "111-111": {
+                    "description": "Kapitalistyczny"
+                },
+                "112-112": {
+                    "description": "Uważny"
+                },
+                "113-113": {
+                    "description": "Swobodny"
+                },
+                "114-114": {
+                    "description": "Przyczynowy"
+                },
+                "115-115": {
+                    "description": "Ostrożny"
+                },
+                "116-116": {
+                    "description": "Centralny"
+                },
+                "117-117": {
+                    "description": "Pewny"
+                },
+                "118-118": {
+                    "description": "Zmienny"
+                },
+                "119-119": {
+                    "description": "Charakterystyczny"
+                },
+                "120-120": {
+                    "description": "Czarujący"
+                },
+                "121-121": {
+                    "description": "Tani"
+                },
+                "122-122": {
+                    "description": "Pogodny"
+                },
+                "123-123": {
+                    "description": "Chemiczny"
+                },
+                "124-124": {
+                    "description": "Naczelny"
+                },
+                "125-125": {
+                    "description": "Chłodny"
+                },
+                "126-126": {
+                    "description": "Wybrany"
+                },
+                "127-127": {
+                    "description": "Chrześcijański"
+                },
+                "128-128": {
+                    "description": "Przewlekły"
+                },
+                "129-129": {
+                    "description": "Pulchny"
+                },
+                "130-130": {
+                    "description": "Okrągły"
+                },
+                "131-131": {
+                    "description": "Obywatelski"
+                },
+                "132-132": {
+                    "description": "Cywilny"
+                },
+                "133-133": {
+                    "description": "Niewojskowy"
+                },
+                "134-134": {
+                    "description": "Klasyczny"
+                },
+                "135-135": {
+                    "description": "Antyczny"
+                },
+                "136-136": {
+                    "description": "Czysty"
+                },
+                "137-137": {
+                    "description": "Przejrzysty"
+                },
+                "138-138": {
+                    "description": "Sprytny"
+                },
+                "139-139": {
+                    "description": "Kliniczny"
+                },
+                "140-140": {
+                    "description": "Bliski"
+                },
+                "141-141": {
+                    "description": "Zamknięty"
+                },
+                "142-142": {
+                    "description": "Pochmurny"
+                },
+                "143-143": {
+                    "description": "Niezdarny"
+                },
+                "144-144": {
+                    "description": "Nadmorski"
+                },
+                "145-145": {
+                    "description": "Poznawczy"
+                },
+                "146-146": {
+                    "description": "Spójny"
+                },
+                "147-147": {
+                    "description": "Zimny"
+                },
+                "148-148": {
+                    "description": "Zbiorowy"
+                },
+                "149-149": {
+                    "description": "Kolonialny"
+                },
+                "150-150": {
+                    "description": "Kolorowy"
+                },
+                "151-151": {
+                    "description": "Kolosalny"
+                },
+                "152-152": {
+                    "description": "Barwiony"
+                },
+                "153-153": {
+                    "description": "Barwny"
+                },
+                "154-154": {
+                    "description": "Wojowniczy"
+                },
+                "155-155": {
+                    "description": "Połączony"
+                },
+                "156-156": {
+                    "description": "Wygodny"
+                },
+                "157-157": {
+                    "description": "Nadchodzący"
+                },
+                "158-158": {
+                    "description": "Handlowy"
+                },
+                "159-159": {
+                    "description": "Pospolity"
+                },
+                "160-160": {
+                    "description": "Komunistyczny"
+                },
+                "161-161": {
+                    "description": "Zwarty"
+                },
+                "162-162": {
+                    "description": "Porównywalny"
+                },
+                "163-163": {
+                    "description": "Porównawczy"
+                },
+                "164-164": {
+                    "description": "Zgodny"
+                },
+                "165-165": {
+                    "description": "Kompetentny"
+                },
+                "166-166": {
+                    "description": "Konkurencyjny"
+                },
+                "167-167": {
+                    "description": "Kompletny"
+                },
+                "168-168": {
+                    "description": "Złożony"
+                },
+                "169-169": {
+                    "description": "Skomplikowany"
+                },
+                "170-170": {
+                    "description": "Wszechstronny"
+                },
+                "171-171": {
+                    "description": "Obowiązkowy"
+                },
+                "172-172": {
+                    "description": "Pojęciowy"
+                },
+                "173-173": {
+                    "description": "Zaniepokojony"
+                },
+                "174-174": {
+                    "description": "Konkretny"
+                },
+                "175-175": {
+                    "description": "Potępiony"
+                },
+                "176-176": {
+                    "description": "Pewny siebie"
+                },
+                "177-177": {
+                    "description": "Poufny"
+                },
+                "178-178": {
+                    "description": "Zdezorientowany"
+                },
+                "179-179": {
+                    "description": "Przytomny"
+                },
+                "180-180": {
+                    "description": "Ochronny"
+                },
+                "181-181": {
+                    "description": "Konserwatywny"
+                },
+                "182-182": {
+                    "description": "Znaczny"
+                },
+                "183-183": {
+                    "description": "Konsekwentny"
+                },
+                "184-184": {
+                    "description": "Stały"
+                },
+                "185-185": {
+                    "description": "Konstytucyjny"
+                },
+                "186-186": {
+                    "description": "Współczesny"
+                },
+                "187-187": {
+                    "description": "Zadowolony"
+                },
+                "188-188": {
+                    "description": "Kontynentalny"
+                },
+                "189-189": {
+                    "description": "Wznowiony"
+                },
+                "190-190": {
+                    "description": "Trwający"
+                },
+                "191-191": {
+                    "description": "Ciągły"
+                },
+                "192-192": {
+                    "description": "Kontrolowany"
+                },
+                "193-193": {
+                    "description": "Kontrowersyjny"
+                },
+                "194-194": {
+                    "description": "Dogodny"
+                },
+                "195-195": {
+                    "description": "Konwencjonalny"
+                },
+                "196-196": {
+                    "description": "Przekonany"
+                },
+                "197-197": {
+                    "description": "Przekonujący"
+                },
+                "198-198": {
+                    "description": "Gruchający"
+                },
+                "199-199": {
+                    "description": "Chłodny"
+                },
+                "200-200": {
+                    "description": "Skory do współpracy"
+                },
+                "201-201": {
+                    "description": "Korporacyjny"
+                },
+                "202-202": {
+                    "description": "Poprawny"
+                },
+                "203-203": {
+                    "description": "Odpowiadający"
+                },
+                "204-204": {
+                    "description": "Kosztowny"
+                },
+                "205-205": {
+                    "description": "Dzielny"
+                },
+                "206-206": {
+                    "description": "Szalony"
+                },
+                "207-207": {
+                    "description": "Twórczy"
+                },
+                "208-208": {
+                    "description": "Upiorny"
+                },
+                "209-209": {
+                    "description": "Przestępczy"
+                },
+                "210-210": {
+                    "description": "Krytyczny"
+                },
+                "211-211": {
+                    "description": "Krzywy"
+                },
+                "212-212": {
+                    "description": "Zatłoczony"
+                },
+                "213-213": {
+                    "description": "Kluczowy"
+                },
+                "214-214": {
+                    "description": "Surowy"
+                },
+                "215-215": {
+                    "description": "Okrutny"
+                },
+                "216-216": {
+                    "description": "Przytulny"
+                },
+                "217-217": {
+                    "description": "Kulturalny"
+                },
+                "218-218": {
+                    "description": "Ciekawski"
+                },
+                "219-219": {
+                    "description": "Kędzierzawy"
+                },
+                "220-220": {
+                    "description": "Obecny"
+                },
+                "221-221": {
+                    "description": "Zakrzywiony"
+                },
+                "222-222": {
+                    "description": "Słodki"
+                },
+                "223-223": {
+                    "description": "Codzienny"
+                },
+                "224-224": {
+                    "description": "Uszkodzony"
+                },
+                "225-225": {
+                    "description": "Wilgotny"
+                },
+                "226-226": {
+                    "description": "Niebezpieczny"
+                },
+                "227-227": {
+                    "description": "Mroczny"
+                },
+                "228-228": {
+                    "description": "Martwy"
+                },
+                "229-229": {
+                    "description": "Głuchy"
+                },
+                "230-230": {
+                    "description": "Ogłuszający"
+                },
+                "231-231": {
+                    "description": "Drogi"
+                },
+                "232-232": {
+                    "description": "Porządny"
+                },
+                "233-233": {
+                    "description": "Zdecydowany"
+                },
+                "234-234": {
+                    "description": "Głęboki"
+                },
+                "235-235": {
+                    "description": "Pokonany"
+                },
+                "236-236": {
+                    "description": "Obronny"
+                },
+                "237-237": {
+                    "description": "Buntowniczy"
+                },
+                "238-238": {
+                    "description": "Określony"
+                },
+                "239-239": {
+                    "description": "Rozmyślny"
+                },
+                "240-240": {
+                    "description": "Delikatny"
+                },
+                "241-241": {
+                    "description": "Pyszny"
+                },
+                "242-242": {
+                    "description": "Zachwycony"
+                },
+                "243-243": {
+                    "description": "Zachwycający"
+                },
+                "244-244": {
+                    "description": "Demokratyczny"
+                },
+                "245-245": {
+                    "description": "Zależny"
+                },
+                "246-246": {
+                    "description": "Przygnębiony"
+                },
+                "247-247": {
+                    "description": "Pożądany"
+                },
+                "248-248": {
+                    "description": "Zdesperowany"
+                },
+                "249-249": {
+                    "description": "Szczegółowy"
+                },
+                "250-250": {
+                    "description": "Zdeterminowany"
+                },
+                "251-251": {
+                    "description": "Rozwinięty"
+                },
+                "252-252": {
+                    "description": "Rozwijający się"
+                },
+                "253-253": {
+                    "description": "Oddany"
+                },
+                "254-254": {
+                    "description": "Odmienny"
+                },
+                "255-255": {
+                    "description": "Trudny"
+                },
+                "256-256": {
+                    "description": "Cyfrowy"
+                },
+                "257-257": {
+                    "description": "Dyplomatyczny"
+                },
+                "258-258": {
+                    "description": "Bezpośredni"
+                },
+                "259-259": {
+                    "description": "Brudny"
+                },
+                "260-260": {
+                    "description": "Niepełnosprawny"
+                },
+                "261-261": {
+                    "description": "Rozczarowany"
+                },
+                "262-262": {
+                    "description": "Katastrofalny"
+                },
+                "263-263": {
+                    "description": "Dyscyplinarny"
+                },
+                "264-264": {
+                    "description": "Zniesmaczony"
+                },
+                "265-265": {
+                    "description": "Odległy"
+                },
+                "266-266": {
+                    "description": "Wyraźny"
+                },
+                "267-267": {
+                    "description": "Wyróżniający się"
+                },
+                "268-268": {
+                    "description": "Znakomity"
+                },
+                "269-269": {
+                    "description": "Zaniepokojony"
+                },
+                "270-270": {
+                    "description": "Niepokojący"
+                },
+                "271-271": {
+                    "description": "Różnorodny"
+                },
+                "272-272": {
+                    "description": "Boski"
+                },
+                "273-273": {
+                    "description": "Oszołomiony"
+                },
+                "274-274": {
+                    "description": "Domowy"
+                },
+                "275-275": {
+                    "description": "Dominujący"
+                },
+                "276-276": {
+                    "description": "Podwójny"
+                },
+                "277-277": {
+                    "description": "Wątpliwy"
+                },
+                "278-278": {
+                    "description": "Szarobury"
+                },
+                "279-279": {
+                    "description": "Dramatyczny"
+                },
+                "280-280": {
+                    "description": "Straszliwy"
+                },
+                "281-281": {
+                    "description": "Napędzający"
+                },
+                "282-282": {
+                    "description": "Pijany"
+                },
+                "283-283": {
+                    "description": "Suchy"
+                },
+                "284-284": {
+                    "description": "Dwoisty"
+                },
+                "285-285": {
+                    "description": "Należny"
+                },
+                "286-286": {
+                    "description": "Tępy"
+                },
+                "287-287": {
+                    "description": "Zakurzony"
+                },
+                "288-288": {
+                    "description": "Holenderski"
+                },
+                "289-289": {
+                    "description": "Umierający"
+                },
+                "290-290": {
+                    "description": "Dynamiczny"
+                },
+                "291-291": {
+                    "description": "Chętny"
+                },
+                "292-292": {
+                    "description": "Wczesny"
+                },
+                "293-293": {
+                    "description": "Wschodni"
+                },
+                "294-294": {
+                    "description": "Łatwy"
+                },
+                "295-295": {
+                    "description": "Gospodarczy"
+                },
+                "296-296": {
+                    "description": "Edukacyjny"
+                },
+                "297-297": {
+                    "description": "Niesamowity"
+                },
+                "298-298": {
+                    "description": "Skuteczny"
+                },
+                "299-299": {
+                    "description": "Wydajny"
+                },
+                "300-300": {
+                    "description": "Misterny"
+                },
+                "301-301": {
+                    "description": "Rozradowany"
+                },
+                "302-302": {
+                    "description": "Sędziwy"
+                },
+                "303-303": {
+                    "description": "Najstarszy"
+                },
+                "304-304": {
+                    "description": "Wyborczy"
+                },
+                "305-305": {
+                    "description": "Elektryczny"
+                },
+                "306-306": {
+                    "description": "Elektryczny"
+                },
+                "307-307": {
+                    "description": "Elektroniczny"
+                },
+                "308-308": {
+                    "description": "Elegancki"
+                },
+                "309-309": {
+                    "description": "Uprawniony"
+                },
+                "310-310": {
+                    "description": "Zakłopotany"
+                },
+                "311-311": {
+                    "description": "Krępujący"
+                },
+                "312-312": {
+                    "description": "Emocjonalny"
+                },
+                "313-313": {
+                    "description": "Doświadczalny"
+                },
+                "314-314": {
+                    "description": "Pusty"
+                },
+                "315-315": {
+                    "description": "Urzekający"
+                },
+                "316-316": {
+                    "description": "Zachęcający"
+                },
+                "317-317": {
+                    "description": "Niekończący się"
+                },
+                "318-318": {
+                    "description": "Energiczny"
+                },
+                "319-319": {
+                    "description": "Ogromny"
+                },
+                "320-320": {
+                    "description": "Entuzjastyczny"
+                },
+                "321-321": {
+                    "description": "Cały"
+                },
+                "322-322": {
+                    "description": "Upoważniony"
+                },
+                "323-323": {
+                    "description": "Zawistny"
+                },
+                "324-324": {
+                    "description": "Środowiskowy"
+                },
+                "325-325": {
+                    "description": "Równy"
+                },
+                "326-326": {
+                    "description": "Równoważny"
+                },
+                "327-327": {
+                    "description": "Niezbędny"
+                },
+                "328-328": {
+                    "description": "Uznany"
+                },
+                "329-329": {
+                    "description": "Szacowany"
+                },
+                "330-330": {
+                    "description": "Etyczny"
+                },
+                "331-331": {
+                    "description": "Etniczny"
+                },
+                "332-332": {
+                    "description": "Ostateczny"
+                },
+                "333-333": {
+                    "description": "Powszedni"
+                },
+                "334-334": {
+                    "description": "Oczywisty"
+                },
+                "335-335": {
+                    "description": "Nikczemny"
+                },
+                "336-336": {
+                    "description": "Ewolucyjny"
+                },
+                "337-337": {
+                    "description": "Dokładny"
+                },
+                "338-338": {
+                    "description": "Doskonały"
+                },
+                "339-339": {
+                    "description": "Wyjątkowy"
+                },
+                "340-340": {
+                    "description": "Nadmiarowy"
+                },
+                "341-341": {
+                    "description": "Nadmierny"
+                },
+                "342-342": {
+                    "description": "Podekscytowany"
+                },
+                "343-343": {
+                    "description": "Ekscytujący"
+                },
+                "344-344": {
+                    "description": "Ekskluzywny"
+                },
+                "345-345": {
+                    "description": "Istniejący"
+                },
+                "346-346": {
+                    "description": "Egzotyczny"
+                },
+                "347-347": {
+                    "description": "Oczekiwany"
+                },
+                "348-348": {
+                    "description": "Kosztowny"
+                },
+                "349-349": {
+                    "description": "Doświadczony"
+                },
+                "350-350": {
+                    "description": "Eksperymentalny"
+                },
+                "351-351": {
+                    "description": "Jednoznaczny"
+                },
+                "352-352": {
+                    "description": "Rozszerzony"
+                },
+                "353-353": {
+                    "description": "Rozległy"
+                },
+                "354-354": {
+                    "description": "Zewnętrzny"
+                },
+                "355-355": {
+                    "description": "Dodatkowy"
+                },
+                "356-356": {
+                    "description": "Nadzwyczajny"
+                },
+                "357-357": {
+                    "description": "Skrajny"
+                },
+                "358-358": {
+                    "description": "Żywiołowy"
+                },
+                "359-359": {
+                    "description": "Nikły"
+                },
+                "360-360": {
+                    "description": "Sprawiedliwy"
+                },
+                "361-361": {
+                    "description": "Wierny"
+                },
+                "362-362": {
+                    "description": "Znajomy"
+                },
+                "363-363": {
+                    "description": "Sławny"
+                },
+                "364-364": {
+                    "description": "Wymyślny"
+                },
+                "365-365": {
+                    "description": "Fantastyczny"
+                },
+                "366-366": {
+                    "description": "Daleki"
+                },
+                "367-367": {
+                    "description": "Fascynujący"
+                },
+                "368-368": {
+                    "description": "Modny"
+                },
+                "369-369": {
+                    "description": "Szybki"
+                },
+                "370-370": {
+                    "description": "Gruby"
+                },
+                "371-371": {
+                    "description": "Śmiertelny"
+                },
+                "372-372": {
+                    "description": "Sprzyjający"
+                },
+                "373-373": {
+                    "description": "Ulubiony"
+                },
+                "374-374": {
+                    "description": "Federalny"
+                },
+                "375-375": {
+                    "description": "Bratni"
+                },
+                "376-376": {
+                    "description": "Żeński"
+                },
+                "377-377": {
+                    "description": "Feministyczny"
+                },
+                "378-378": {
+                    "description": "Nieliczny"
+                },
+                "379-379": {
+                    "description": "Zaciekły"
+                },
+                "380-380": {
+                    "description": "Plugawy"
+                },
+                "381-381": {
+                    "description": "Końcowy"
+                },
+                "382-382": {
+                    "description": "Finansowy"
+                },
+                "383-383": {
+                    "description": "Wyśmienity"
+                },
+                "384-384": {
+                    "description": "Stanowczy"
+                },
+                "385-385": {
+                    "description": "Skarbowy"
+                },
+                "386-386": {
+                    "description": "Sprawny"
+                },
+                "387-387": {
+                    "description": "Unieruchomiony"
+                },
+                "388-388": {
+                    "description": "Łuszczący się"
+                },
+                "389-389": {
+                    "description": "Płaski"
+                },
+                "390-390": {
+                    "description": "Elastyczny"
+                },
+                "391-391": {
+                    "description": "Puszysty"
+                },
+                "392-392": {
+                    "description": "Trzepoczący"
+                },
+                "393-393": {
+                    "description": "Latający"
+                },
+                "394-394": {
+                    "description": "Następny"
+                },
+                "395-395": {
+                    "description": "Czuły"
+                },
+                "396-396": {
+                    "description": "Niemądry"
+                },
+                "397-397": {
+                    "description": "Obcy"
+                },
+                "398-398": {
+                    "description": "Formalny"
+                },
+                "399-399": {
+                    "description": "Groźny"
+                },
+                "400-400": {
+                    "description": "Nadchodzący"
+                },
+                "401-401": {
+                    "description": "Szczęśliwy"
+                },
+                "402-402": {
+                    "description": "Śmiały"
+                },
+                "403-403": {
+                    "description": "Łamliwy"
+                },
+                "404-404": {
+                    "description": "Wątły"
+                },
+                "405-405": {
+                    "description": "Rozgorączkowany"
+                },
+                "406-406": {
+                    "description": "Wolny"
+                },
+                "407-407": {
+                    "description": "Częsty"
+                },
+                "408-408": {
+                    "description": "Świeży"
+                },
+                "409-409": {
+                    "description": "Przyjazny"
+                },
+                "410-410": {
+                    "description": "Przestraszony"
+                },
+                "411-411": {
+                    "description": "Przedni"
+                },
+                "412-412": {
+                    "description": "Zamarznięty"
+                },
+                "413-413": {
+                    "description": "Pełny"
+                },
+                "414-414": {
+                    "description": "Zabawny"
+                },
+                "415-415": {
+                    "description": "Funkcjonalny"
+                },
+                "416-416": {
+                    "description": "Fundamentalny"
+                },
+                "417-417": {
+                    "description": "Śmieszny"
+                },
+                "418-418": {
+                    "description": "Wściekły"
+                },
+                "419-419": {
+                    "description": "Przyszły"
+                },
+                "420-420": {
+                    "description": "Puchaty"
+                },
+                "421-421": {
+                    "description": "Żołądkowy"
+                },
+                "422-422": {
+                    "description": "Wesoły"
+                },
+                "423-423": {
+                    "description": "Ogólny"
+                },
+                "424-424": {
+                    "description": "Hojny"
+                },
+                "425-425": {
+                    "description": "Genetyczny"
+                },
+                "426-426": {
+                    "description": "Łagodny"
+                },
+                "427-427": {
+                    "description": "Autentyczny"
+                },
+                "428-428": {
+                    "description": "Geograficzny"
+                },
+                "429-429": {
+                    "description": "Olbrzymi"
+                },
+                "430-430": {
+                    "description": "Gigantyczny"
+                },
+                "431-431": {
+                    "description": "Dany"
+                },
+                "432-432": {
+                    "description": "Uradowany"
+                },
+                "433-433": {
+                    "description": "Olśniewający"
+                },
+                "434-434": {
+                    "description": "Lśniący"
+                },
+                "435-435": {
+                    "description": "Światowy"
+                },
+                "436-436": {
+                    "description": "Chwalebny"
+                },
+                "437-437": {
+                    "description": "Złoty"
+                },
+                "438-438": {
+                    "description": "Dobry"
+                },
+                "439-439": {
+                    "description": "Przepiękny"
+                },
+                "440-440": {
+                    "description": "Gotycki"
+                },
+                "441-441": {
+                    "description": "Rządzący"
+                },
+                "442-442": {
+                    "description": "Pełen wdzięku"
+                },
+                "443-443": {
+                    "description": "Stopniowy"
+                },
+                "444-444": {
+                    "description": "Wspaniały"
+                },
+                "445-445": {
+                    "description": "Wdzięczny"
+                },
+                "446-446": {
+                    "description": "Tłusty"
+                },
+                "447-447": {
+                    "description": "Wielki"
+                },
+                "448-448": {
+                    "description": "Pogrążony w żałobie"
+                },
+                "449-449": {
+                    "description": "Ponury"
+                },
+                "450-450": {
+                    "description": "Odrażający"
+                },
+                "451-451": {
+                    "description": "Groteskowy"
+                },
+                "452-452": {
+                    "description": "Rosnący"
+                },
+                "453-453": {
+                    "description": "Umorusany"
+                },
+                "454-454": {
+                    "description": "Zrzędliwy"
+                },
+                "455-455": {
+                    "description": "Winny"
+                },
+                "456-456": {
+                    "description": "Pokrzywdzony"
+                },
+                "457-457": {
+                    "description": "Przystojny"
+                },
+                "458-458": {
+                    "description": "Szczęśliwy"
+                },
+                "459-459": {
+                    "description": "Twardy"
+                },
+                "460-460": {
+                    "description": "Surowy"
+                },
+                "461-461": {
+                    "description": "Główny"
+                },
+                "462-462": {
+                    "description": "Zdrowy"
+                },
+                "463-463": {
+                    "description": "Ciężki"
+                },
+                "464-464": {
+                    "description": "Pomocny"
+                },
+                "465-465": {
+                    "description": "Bezradny"
+                },
+                "466-466": {
+                    "description": "Ukryty"
+                },
+                "467-467": {
+                    "description": "Wysoki"
+                },
+                "468-468": {
+                    "description": "Przezabawny"
+                },
+                "469-469": {
+                    "description": "Syczący"
+                },
+                "470-470": {
+                    "description": "Dziejowy"
+                },
+                "471-471": {
+                    "description": "Historyczny"
+                },
+                "472-472": {
+                    "description": "Wydrążony"
+                },
+                "473-473": {
+                    "description": "Święty"
+                },
+                "474-474": {
+                    "description": "Bezdomny"
+                },
+                "475-475": {
+                    "description": "Swojski"
+                },
+                "476-476": {
+                    "description": "Czcigodny"
+                },
+                "477-477": {
+                    "description": "Uczciwy"
+                },
+                "478-478": {
+                    "description": "Poziomy"
+                },
+                "479-479": {
+                    "description": "Straszny"
+                },
+                "480-480": {
+                    "description": "Wrogi"
+                },
+                "481-481": {
+                    "description": "Gorący"
+                },
+                "482-482": {
+                    "description": "Olbrzymi"
+                },
+                "483-483": {
+                    "description": "Ludzki"
+                },
+                "484-484": {
+                    "description": "Głodny"
+                },
+                "485-485": {
+                    "description": "Zraniony"
+                },
+                "486-486": {
+                    "description": "Wyciszony"
+                },
+                "487-487": {
+                    "description": "Ochrypły"
+                },
+                "488-488": {
+                    "description": "Lodowaty"
+                },
+                "489-489": {
+                    "description": "Idealny"
+                },
+                "490-490": {
+                    "description": "Identyczny"
+                },
+                "491-491": {
+                    "description": "Ideologiczny"
+                },
+                "492-492": {
+                    "description": "Chory"
+                },
+                "493-493": {
+                    "description": "Nielegalny"
+                },
+                "494-494": {
+                    "description": "Pomysłowy"
+                },
+                "495-495": {
+                    "description": "Natychmiastowy"
+                },
+                "496-496": {
+                    "description": "Bezkresny"
+                },
+                "497-497": {
+                    "description": "Cesarski"
+                },
+                "498-498": {
+                    "description": "Domyślny"
+                },
+                "499-499": {
+                    "description": "Ważny"
+                },
+                "500-500": {
+                    "description": "Niemożliwy"
+                },
+                "501-501": {
+                    "description": "Zachwycony"
+                },
+                "502-502": {
+                    "description": "Imponujący"
+                },
+                "503-503": {
+                    "description": "Ulepszony"
+                },
+                "504-504": {
+                    "description": "Niewystarczający"
+                },
+                "505-505": {
+                    "description": "Niestosowny"
+                },
+                "506-506": {
+                    "description": "Zrzeszony"
+                },
+                "507-507": {
+                    "description": "Skłonny"
+                },
+                "508-508": {
+                    "description": "Zwiększony"
+                },
+                "509-509": {
+                    "description": "Narastający"
+                },
+                "510-510": {
+                    "description": "Niewiarygodny"
+                },
+                "511-511": {
+                    "description": "Niezależny"
+                },
+                "512-512": {
+                    "description": "Pośredni"
+                },
+                "513-513": {
+                    "description": "Indywidualny"
+                },
+                "514-514": {
+                    "description": "Przemysłowy"
+                },
+                "515-515": {
+                    "description": "Nieunikniony"
+                },
+                "516-516": {
+                    "description": "Wpływowy"
+                },
+                "517-517": {
+                    "description": "Nieformalny"
+                },
+                "518-518": {
+                    "description": "Wrodzony"
+                },
+                "519-519": {
+                    "description": "Początkowy"
+                },
+                "520-520": {
+                    "description": "Ranny"
+                },
+                "521-521": {
+                    "description": "Śródlądowy"
+                },
+                "522-522": {
+                    "description": "Wewnętrzny"
+                },
+                "523-523": {
+                    "description": "Niewinny"
+                },
+                "524-524": {
+                    "description": "Nowatorski"
+                },
+                "525-525": {
+                    "description": "Dociekliwy"
+                },
+                "526-526": {
+                    "description": "Błyskawiczny"
+                },
+                "527-527": {
+                    "description": "Instytucjonalny"
+                },
+                "528-528": {
+                    "description": "Niedostateczny"
+                },
+                "529-529": {
+                    "description": "Nienaruszony"
+                },
+                "530-530": {
+                    "description": "Nieodłączny"
+                },
+                "531-531": {
+                    "description": "Zintegrowany"
+                },
+                "532-532": {
+                    "description": "Intelektualny"
+                },
+                "533-533": {
+                    "description": "Inteligentny"
+                },
+                "534-534": {
+                    "description": "Silny"
+                },
+                "535-535": {
+                    "description": "Intensywny"
+                },
+                "536-536": {
+                    "description": "Zainteresowany"
+                },
+                "537-537": {
+                    "description": "Interesujący"
+                },
+                "538-538": {
+                    "description": "Przejściowy"
+                },
+                "539-539": {
+                    "description": "Wewnętrzny"
+                },
+                "540-540": {
+                    "description": "Pośredni"
+                },
+                "541-541": {
+                    "description": "Wewnętrzny"
+                },
+                "542-542": {
+                    "description": "Międzynarodowy"
+                },
+                "543-543": {
+                    "description": "Intymny"
+                },
+                "544-544": {
+                    "description": "Niewidzialny"
+                },
+                "545-545": {
+                    "description": "Zaangażowany"
+                },
+                "546-546": {
+                    "description": "Nieistotny"
+                },
+                "547-547": {
+                    "description": "Odizolowany"
+                },
+                "548-548": {
+                    "description": "Swędzący"
+                },
+                "549-549": {
+                    "description": "Zazdrosny"
+                },
+                "550-550": {
+                    "description": "Roztrzęsiony"
+                },
+                "551-551": {
+                    "description": "Wspólny"
+                },
+                "552-552": {
+                    "description": "Wesoły"
+                },
+                "553-553": {
+                    "description": "Radosny"
+                },
+                "554-554": {
+                    "description": "Sądowy"
+                },
+                "555-555": {
+                    "description": "Soczysty"
+                },
+                "556-556": {
+                    "description": "Młodszy"
+                },
+                "557-557": {
+                    "description": "Sprawiedliwy"
+                },
+                "558-558": {
+                    "description": "Zapalony"
+                },
+                "559-559": {
+                    "description": "Kluczowy"
+                },
+                "560-560": {
+                    "description": "Życzliwy"
+                },
+                "561-561": {
+                    "description": "Znany"
+                },
+                "562-562": {
+                    "description": "Robotniczy"
+                },
+                "563-563": {
+                    "description": "Duży"
+                },
+                "564-564": {
+                    "description": "Spóźniony"
+                },
+                "565-565": {
+                    "description": "Łaciński"
+                },
+                "566-566": {
+                    "description": "Leniwy"
+                },
+                "567-567": {
+                    "description": "Wiodący"
+                },
+                "568-568": {
+                    "description": "Lewy"
+                },
+                "569-569": {
+                    "description": "Prawny"
+                },
+                "570-570": {
+                    "description": "Ustawodawczy"
+                },
+                "571-571": {
+                    "description": "Prawowity"
+                },
+                "572-572": {
+                    "description": "Długotrwały"
+                },
+                "573-573": {
+                    "description": "Mniejszy"
+                },
+                "574-574": {
+                    "description": "Równy"
+                },
+                "575-575": {
+                    "description": "Leksykalny"
+                },
+                "576-576": {
+                    "description": "Odpowiedzialny"
+                },
+                "577-577": {
+                    "description": "Liberalny"
+                },
+                "578-578": {
+                    "description": "Lekki"
+                },
+                "579-579": {
+                    "description": "Podobny"
+                },
+                "580-580": {
+                    "description": "Prawdopodobny"
+                },
+                "581-581": {
+                    "description": "Ograniczony"
+                },
+                "582-582": {
+                    "description": "Liniowy"
+                },
+                "583-583": {
+                    "description": "Językowy"
+                },
+                "584-584": {
+                    "description": "Płynny"
+                },
+                "585-585": {
+                    "description": "Literacki"
+                },
+                "586-586": {
+                    "description": "Mały"
+                },
+                "587-587": {
+                    "description": "Żywy"
+                },
+                "588-588": {
+                    "description": "Żwawy"
+                },
+                "589-589": {
+                    "description": "Żyjący"
+                },
+                "590-590": {
+                    "description": "Miejscowy"
+                },
+                "591-591": {
+                    "description": "Logiczny"
+                },
+                "592-592": {
+                    "description": "Samotny"
+                },
+                "593-593": {
+                    "description": "Długi"
+                },
+                "594-594": {
+                    "description": "Luźny"
+                },
+                "595-595": {
+                    "description": "Zagubiony"
+                },
+                "596-596": {
+                    "description": "Głośny"
+                },
+                "597-597": {
+                    "description": "Uroczy"
+                },
+                "598-598": {
+                    "description": "Niski"
+                },
+                "599-599": {
+                    "description": "Lojalny"
+                },
+                "600-600": {
+                    "description": "Ograniczony"
+                },
+                "601-601": {
+                    "description": "Szczęśliwy"
+                },
+                "602-602": {
+                    "description": "Szalony"
+                },
+                "603-603": {
+                    "description": "Magiczny"
+                },
+                "604-604": {
+                    "description": "Magnetyczny"
+                },
+                "605-605": {
+                    "description": "Wspaniały"
+                },
+                "606-606": {
+                    "description": "Główny"
+                },
+                "607-607": {
+                    "description": "Poważny"
+                },
+                "608-608": {
+                    "description": "Męski"
+                },
+                "609-609": {
+                    "description": "Olbrzymi"
+                },
+                "610-610": {
+                    "description": "Kierowniczy"
+                },
+                "611-611": {
+                    "description": "Zarządzający"
+                },
+                "612-612": {
+                    "description": "Ręczny"
+                },
+                "613-613": {
+                    "description": "Liczny"
+                },
+                "614-614": {
+                    "description": "Marginalny"
+                },
+                "615-615": {
+                    "description": "Morski"
+                },
+                "616-616": {
+                    "description": "Naznaczony"
+                },
+                "617-617": {
+                    "description": "Żonaty"
+                },
+                "618-618": {
+                    "description": "Cudowny"
+                },
+                "619-619": {
+                    "description": "Marksistowski"
+                },
+                "620-620": {
+                    "description": "Masowy"
+                },
+                "621-621": {
+                    "description": "Masywny"
+                },
+                "622-622": {
+                    "description": "Matematyczny"
+                },
+                "623-623": {
+                    "description": "Dojrzały"
+                },
+                "624-624": {
+                    "description": "Maksymalny"
+                },
+                "625-625": {
+                    "description": "Podły"
+                },
+                "626-626": {
+                    "description": "Znaczący"
+                },
+                "627-627": {
+                    "description": "Mechaniczny"
+                },
+                "628-628": {
+                    "description": "Medyczny"
+                },
+                "629-629": {
+                    "description": "Średniowieczny"
+                },
+                "630-630": {
+                    "description": "Melodyjny"
+                },
+                "631-631": {
+                    "description": "Roztopiony"
+                },
+                "632-632": {
+                    "description": "Umysłowy"
+                },
+                "633-633": {
+                    "description": "Zwykły"
+                },
+                "634-634": {
+                    "description": "Wielkomiejski"
+                },
+                "635-635": {
+                    "description": "Środkowy"
+                },
+                "636-636": {
+                    "description": "Pośredni"
+                },
+                "637-637": {
+                    "description": "Potężny"
+                },
+                "638-638": {
+                    "description": "Łagodny"
+                },
+                "639-639": {
+                    "description": "Wojskowy"
+                },
+                "640-640": {
+                    "description": "Miniaturowy"
+                },
+                "641-641": {
+                    "description": "Znikomy"
+                },
+                "642-642": {
+                    "description": "Minimalny"
+                },
+                "643-643": {
+                    "description": "Ministerialny"
+                },
+                "644-644": {
+                    "description": "Pomniejszy"
+                },
+                "645-645": {
+                    "description": "Nieszczęsny"
+                },
+                "646-646": {
+                    "description": "Mylący"
+                },
+                "647-647": {
+                    "description": "Zaginiony"
+                },
+                "648-648": {
+                    "description": "Mglisty"
+                },
+                "649-649": {
+                    "description": "Mieszany"
+                },
+                "650-650": {
+                    "description": "Jęczący"
+                },
+                "651-651": {
+                    "description": "Ruchliwy"
+                },
+                "652-652": {
+                    "description": "Umiarkowany"
+                },
+                "653-653": {
+                    "description": "Nowoczesny"
+                },
+                "654-654": {
+                    "description": "Skromny"
+                },
+                "655-655": {
+                    "description": "Cząsteczkowy"
+                },
+                "656-656": {
+                    "description": "Pieniężny"
+                },
+                "657-657": {
+                    "description": "Miesięczny"
+                },
+                "658-658": {
+                    "description": "Moralny"
+                },
+                "659-659": {
+                    "description": "Nieruchomy"
+                },
+                "660-660": {
+                    "description": "Błotnisty"
+                },
+                "661-661": {
+                    "description": "Wielokrotny"
+                },
+                "662-662": {
+                    "description": "Papkowaty"
+                },
+                "663-663": {
+                    "description": "Muzykalny"
+                },
+                "664-664": {
+                    "description": "Niemy"
+                },
+                "665-665": {
+                    "description": "Wzajemny"
+                },
+                "666-666": {
+                    "description": "Tajemniczy"
+                },
+                "667-667": {
+                    "description": "Nagi"
+                },
+                "668-668": {
+                    "description": "Wąski"
+                },
+                "669-669": {
+                    "description": "Paskudny"
+                },
+                "670-670": {
+                    "description": "Narodowy"
+                },
+                "671-671": {
+                    "description": "Rodzimy"
+                },
+                "672-672": {
+                    "description": "Naturalny"
+                },
+                "673-673": {
+                    "description": "Niegrzeczny"
+                },
+                "674-674": {
+                    "description": "Morski"
+                },
+                "675-675": {
+                    "description": "Bliski"
+                },
+                "676-676": {
+                    "description": "Pobliski"
+                },
+                "677-677": {
+                    "description": "Schludny"
+                },
+                "678-678": {
+                    "description": "Konieczny"
+                },
+                "679-679": {
+                    "description": "Negatywny"
+                },
+                "680-680": {
+                    "description": "Sąsiedni"
+                },
+                "681-681": {
+                    "description": "Nerwowy"
+                },
+                "682-682": {
+                    "description": "Netto"
+                },
+                "683-683": {
+                    "description": "Neutralny"
+                },
+                "684-684": {
+                    "description": "Nowy"
+                },
+                "685-685": {
+                    "description": "Sympatyczny"
+                },
+                "686-686": {
+                    "description": "Szlachetny"
+                },
+                "687-687": {
+                    "description": "Hałaśliwy"
+                },
+                "688-688": {
+                    "description": "Zwyczajny"
+                },
+                "689-689": {
+                    "description": "Północny"
+                },
+                "690-690": {
+                    "description": "Wścibski"
+                },
+                "691-691": {
+                    "description": "Godny uwagi"
+                },
+                "692-692": {
+                    "description": "Nowatorski"
+                },
+                "693-693": {
+                    "description": "Jądrowy"
+                },
+                "694-694": {
+                    "description": "Liczny"
+                },
+                "695-695": {
+                    "description": "Opiekuńczy"
+                },
+                "696-696": {
+                    "description": "Pożywny"
+                },
+                "697-697": {
+                    "description": "Postrzelony"
+                },
+                "698-698": {
+                    "description": "Posłuszny"
+                },
+                "699-699": {
+                    "description": "Obiektywny"
+                },
+                "700-700": {
+                    "description": "Zobowiązany"
+                },
+                "701-701": {
+                    "description": "Nieznośny"
+                },
+                "702-702": {
+                    "description": "Oczywisty"
+                },
+                "703-703": {
+                    "description": "Sporadyczny"
+                },
+                "704-704": {
+                    "description": "Zawodowy"
+                },
+                "705-705": {
+                    "description": "Dziwny"
+                },
+                "706-706": {
+                    "description": "Oficjalny"
+                },
+                "707-707": {
+                    "description": "W porządku"
+                },
+                "708-708": {
+                    "description": "Niezły"
+                },
+                "709-709": {
+                    "description": "Stary"
+                },
+                "710-710": {
+                    "description": "Olimpijski"
+                },
+                "711-711": {
+                    "description": "Jedyny"
+                },
+                "712-712": {
+                    "description": "Otwarty"
+                },
+                "713-713": {
+                    "description": "Operacyjny"
+                },
+                "714-714": {
+                    "description": "Przeciwny"
+                },
+                "715-715": {
+                    "description": "Optymistyczny"
+                },
+                "716-716": {
+                    "description": "Ustny"
+                },
+                "717-717": {
+                    "description": "Zwyczajny"
+                },
+                "718-718": {
+                    "description": "Organiczny"
+                },
+                "719-719": {
+                    "description": "Organizacyjny"
+                },
+                "720-720": {
+                    "description": "Oryginalny"
+                },
+                "721-721": {
+                    "description": "Ortodoksyjny"
+                },
+                "722-722": {
+                    "description": "Inny"
+                },
+                "723-723": {
+                    "description": "Plenerowy"
+                },
+                "724-724": {
+                    "description": "Zewnętrzny"
+                },
+                "725-725": {
+                    "description": "Oburzający"
+                },
+                "726-726": {
+                    "description": "Zewnętrzny"
+                },
+                "727-727": {
+                    "description": "Wybitny"
+                },
+                "728-728": {
+                    "description": "Ogólny"
+                },
+                "729-729": {
+                    "description": "Zamorski"
+                },
+                "730-730": {
+                    "description": "Przytłaczający"
+                },
+                "731-731": {
+                    "description": "Bolesny"
+                },
+                "732-732": {
+                    "description": "Blady"
+                },
+                "733-733": {
+                    "description": "Spanikowany"
+                },
+                "734-734": {
+                    "description": "Równoległy"
+                },
+                "735-735": {
+                    "description": "Rodzicielski"
+                },
+                "736-736": {
+                    "description": "Parlamentarny"
+                },
+                "737-737": {
+                    "description": "Częściowy"
+                },
+                "738-738": {
+                    "description": "Szczególny"
+                },
+                "739-739": {
+                    "description": "Przemijający"
+                },
+                "740-740": {
+                    "description": "Bierny"
+                },
+                "741-741": {
+                    "description": "Miniony"
+                },
+                "742-742": {
+                    "description": "Cierpliwy"
+                },
+                "743-743": {
+                    "description": "Płatny"
+                },
+                "744-744": {
+                    "description": "Pokojowy"
+                },
+                "745-745": {
+                    "description": "Osobliwy"
+                },
+                "746-746": {
+                    "description": "Doskonały"
+                },
+                "747-747": {
+                    "description": "Trwały"
+                },
+                "748-748": {
+                    "description": "Wytrwały"
+                },
+                "749-749": {
+                    "description": "Osobisty"
+                },
+                "750-750": {
+                    "description": "Drobny"
+                },
+                "751-751": {
+                    "description": "Filozoficzny"
+                },
+                "752-752": {
+                    "description": "Fizyczny"
+                },
+                "753-753": {
+                    "description": "Prosty"
+                },
+                "754-754": {
+                    "description": "Zaplanowany"
+                },
+                "755-755": {
+                    "description": "Plastikowy"
+                },
+                "756-756": {
+                    "description": "Przyjemny"
+                },
+                "757-757": {
+                    "description": "Zadowolony"
+                },
+                "758-758": {
+                    "description": "Opanowany"
+                },
+                "759-759": {
+                    "description": "Uprzejmy"
+                },
+                "760-760": {
+                    "description": "Polityczny"
+                },
+                "761-761": {
+                    "description": "Biedny"
+                },
+                "762-762": {
+                    "description": "Popularny"
+                },
+                "763-763": {
+                    "description": "Pozytywny"
+                },
+                "764-764": {
+                    "description": "Możliwy"
+                },
+                "765-765": {
+                    "description": "Potencjalny"
+                },
+                "766-766": {
+                    "description": "Potężny"
+                },
+                "767-767": {
+                    "description": "Praktyczny"
+                },
+                "768-768": {
+                    "description": "Cenny"
+                },
+                "769-769": {
+                    "description": "Precyzyjny"
+                },
+                "770-770": {
+                    "description": "Preferowany"
+                },
+                "771-771": {
+                    "description": "Ciężarny"
+                },
+                "772-772": {
+                    "description": "Wstępny"
+                },
+                "773-773": {
+                    "description": "Czołowy"
+                },
+                "774-774": {
+                    "description": "Przygotowany"
+                },
+                "775-775": {
+                    "description": "Obecny"
+                },
+                "776-776": {
+                    "description": "Prezydencki"
+                },
+                "777-777": {
+                    "description": "Ładny"
+                },
+                "778-778": {
+                    "description": "Poprzedni"
+                },
+                "779-779": {
+                    "description": "Kolczasty"
+                },
+                "780-780": {
+                    "description": "Podstawowy"
+                },
+                "781-781": {
+                    "description": "Pierwszorzędny"
+                },
+                "782-782": {
+                    "description": "Prymitywny"
+                },
+                "783-783": {
+                    "description": "Główny"
+                },
+                "784-784": {
+                    "description": "Drukowany"
+                },
+                "785-785": {
+                    "description": "Wcześniejszy"
+                },
+                "786-786": {
+                    "description": "Prywatny"
+                },
+                "787-787": {
+                    "description": "Prawdopodobny"
+                },
+                "788-788": {
+                    "description": "Produktywny"
+                },
+                "789-789": {
+                    "description": "Profesjonalny"
+                },
+                "790-790": {
+                    "description": "Dochodowy"
+                },
+                "791-791": {
+                    "description": "Głęboki"
+                },
+                "792-792": {
+                    "description": "Postępowy"
+                },
+                "793-793": {
+                    "description": "Wybitny"
+                },
+                "794-794": {
+                    "description": "Obiecujący"
+                },
+                "795-795": {
+                    "description": "Właściwy"
+                },
+                "796-796": {
+                    "description": "Proponowany"
+                },
+                "797-797": {
+                    "description": "Przyszły"
+                },
+                "798-798": {
+                    "description": "Ochronny"
+                },
+                "799-799": {
+                    "description": "Protestancki"
+                },
+                "800-800": {
+                    "description": "Dumny"
+                },
+                "801-801": {
+                    "description": "Prowincjonalny"
+                },
+                "802-802": {
+                    "description": "Psychiatryczny"
+                },
+                "803-803": {
+                    "description": "Psychologiczny"
+                },
+                "804-804": {
+                    "description": "Publiczny"
+                },
+                "805-805": {
+                    "description": "Mizerny"
+                },
+                "806-806": {
+                    "description": "Czysty"
+                },
+                "807-807": {
+                    "description": "Mruczący"
+                },
+                "808-808": {
+                    "description": "Zakłopotany"
+                },
+                "809-809": {
+                    "description": "Osobliwy"
+                },
+                "810-810": {
+                    "description": "Wykwalifikowany"
+                },
+                "811-811": {
+                    "description": "Kłótliwy"
+                },
+                "812-812": {
+                    "description": "Zrzędliwy"
+                },
+                "813-813": {
+                    "description": "Szybki"
+                },
+                "814-814": {
+                    "description": "Najszybszy"
+                },
+                "815-815": {
+                    "description": "Cichy"
+                },
+                "816-816": {
+                    "description": "Typowy"
+                },
+                "817-817": {
+                    "description": "Donkiszotowski"
+                },
+                "818-818": {
+                    "description": "Rasowy"
+                },
+                "819-819": {
+                    "description": "Radykalny"
+                },
+                "820-820": {
+                    "description": "Deszczowy"
+                },
+                "821-821": {
+                    "description": "Losowy"
+                },
+                "822-822": {
+                    "description": "Prędki"
+                },
+                "823-823": {
+                    "description": "Rzadki"
+                },
+                "824-824": {
+                    "description": "Chrapliwy"
+                },
+                "825-825": {
+                    "description": "Racjonalny"
+                },
+                "826-826": {
+                    "description": "Obszarpany"
+                },
+                "827-827": {
+                    "description": "Surowy"
+                },
+                "828-828": {
+                    "description": "Gotowy"
+                },
+                "829-829": {
+                    "description": "Prawdziwy"
+                },
+                "830-830": {
+                    "description": "Realistyczny"
+                },
+                "831-831": {
+                    "description": "Tylny"
+                },
+                "832-832": {
+                    "description": "Rozsądny"
+                },
+                "833-833": {
+                    "description": "Niedawny"
+                },
+                "834-834": {
+                    "description": "Pomniejszony"
+                },
+                "835-835": {
+                    "description": "Zbędny"
+                },
+                "836-836": {
+                    "description": "Regionalny"
+                },
+                "837-837": {
+                    "description": "Zarejestrowany"
+                },
+                "838-838": {
+                    "description": "Regularny"
+                },
+                "839-839": {
+                    "description": "Regulacyjny"
+                },
+                "840-840": {
+                    "description": "Spokrewniony"
+                },
+                "841-841": {
+                    "description": "Względny"
+                },
+                "842-842": {
+                    "description": "Odprężony"
+                },
+                "843-843": {
+                    "description": "Istotny"
+                },
+                "844-844": {
+                    "description": "Niezawodny"
+                },
+                "845-845": {
+                    "description": "Uspokojony"
+                },
+                "846-846": {
+                    "description": "Religijny"
+                },
+                "847-847": {
+                    "description": "Niechętny"
+                },
+                "848-848": {
+                    "description": "Pozostały"
+                },
+                "849-849": {
+                    "description": "Niezwykły"
+                },
+                "850-850": {
+                    "description": "Odległy"
+                },
+                "851-851": {
+                    "description": "Odnowiony"
+                },
+                "852-852": {
+                    "description": "Reprezentacyjny"
+                },
+                "853-853": {
+                    "description": "Odpychający"
+                },
+                "854-854": {
+                    "description": "Wymagany"
+                },
+                "855-855": {
+                    "description": "Osiadły"
+                },
+                "856-856": {
+                    "description": "Mieszkalny"
+                },
+                "857-857": {
+                    "description": "Dźwięczny"
+                },
+                "858-858": {
+                    "description": "Szanowany"
+                },
+                "859-859": {
+                    "description": "Odpowiedni"
+                },
+                "860-860": {
+                    "description": "Odpowiedzialny"
+                },
+                "861-861": {
+                    "description": "Wynikowy"
+                },
+                "862-862": {
+                    "description": "Detaliczny"
+                },
+                "863-863": {
+                    "description": "Emerytowany"
+                },
+                "864-864": {
+                    "description": "Rewolucyjny"
+                },
+                "865-865": {
+                    "description": "Bogaty"
+                },
+                "866-866": {
+                    "description": "Niedorzeczny"
+                },
+                "867-867": {
+                    "description": "Prawy"
+                },
+                "868-868": {
+                    "description": "Sztywny"
+                },
+                "869-869": {
+                    "description": "Dojrzały"
+                },
+                "870-870": {
+                    "description": "Wschodzący"
+                },
+                "871-871": {
+                    "description": "Rywalizujący"
+                },
+                "872-872": {
+                    "description": "Pieczony"
+                },
+                "873-873": {
+                    "description": "Krzepki"
+                },
+                "874-874": {
+                    "description": "Toczący się"
+                },
+                "875-875": {
+                    "description": "Romantyczny"
+                },
+                "876-876": {
+                    "description": "Zgniły"
+                },
+                "877-877": {
+                    "description": "Szorstki"
+                },
+                "878-878": {
+                    "description": "Okrągły"
+                },
+                "879-879": {
+                    "description": "Królewski"
+                },
+                "880-880": {
+                    "description": "Gumowy"
+                },
+                "881-881": {
+                    "description": "Opryskliwy"
+                },
+                "882-882": {
+                    "description": "Panujący"
+                },
+                "883-883": {
+                    "description": "Biegnący"
+                },
+                "884-884": {
+                    "description": "Wiejski"
+                },
+                "885-885": {
+                    "description": "Święty"
+                },
+                "886-886": {
+                    "description": "Smutny"
+                },
+                "887-887": {
+                    "description": "Bezpieczny"
+                },
+                "888-888": {
+                    "description": "Słony"
+                },
+                "889-889": {
+                    "description": "Zadowalający"
+                },
+                "890-890": {
+                    "description": "Zadowolony"
+                },
+                "891-891": {
+                    "description": "Wystraszony"
+                },
+                "892-892": {
+                    "description": "Przerażający"
+                },
+                "893-893": {
+                    "description": "Rozproszony"
+                },
+                "894-894": {
+                    "description": "Naukowy"
+                },
+                "895-895": {
+                    "description": "Pogardliwy"
+                },
+                "896-896": {
+                    "description": "Wychudzony"
+                },
+                "897-897": {
+                    "description": "Skrzeczący"
+                },
+                "898-898": {
+                    "description": "Drugorzędny"
+                },
+                "899-899": {
+                    "description": "Tajny"
+                },
+                "900-900": {
+                    "description": "Zabezpieczony"
+                },
+                "901-901": {
+                    "description": "Doborowy"
+                },
+                "902-902": {
+                    "description": "Wybrany"
+                },
+                "903-903": {
+                    "description": "Wybredny"
+                },
+                "904-904": {
+                    "description": "Samolubny"
+                },
+                "905-905": {
+                    "description": "Znaczeniowy"
+                },
+                "906-906": {
+                    "description": "Starszy"
+                },
+                "907-907": {
+                    "description": "Rozsądny"
+                },
+                "908-908": {
+                    "description": "Wrażliwy"
+                },
+                "909-909": {
+                    "description": "Oddzielny"
+                },
+                "910-910": {
+                    "description": "Poważny"
+                },
+                "911-911": {
+                    "description": "Surowy"
+                },
+                "912-912": {
+                    "description": "Płciowy"
+                },
+                "913-913": {
+                    "description": "Kudłaty"
+                },
+                "914-914": {
+                    "description": "Chwiejny"
+                },
+                "915-915": {
+                    "description": "Płytki"
+                },
+                "916-916": {
+                    "description": "Wspólny"
+                },
+                "917-917": {
+                    "description": "Ostry"
+                },
+                "918-918": {
+                    "description": "Stromy"
+                },
+                "919-919": {
+                    "description": "Błyszczący"
+                },
+                "920-920": {
+                    "description": "Drżący"
+                },
+                "921-921": {
+                    "description": "Wstrząśnięty"
+                },
+                "922-922": {
+                    "description": "Krótki"
+                },
+                "923-923": {
+                    "description": "Piskliwy"
+                },
+                "924-924": {
+                    "description": "Nieśmiały"
+                },
+                "925-925": {
+                    "description": "Chory"
+                },
+                "926-926": {
+                    "description": "Znaczący"
+                },
+                "927-927": {
+                    "description": "Milczący"
+                },
+                "928-928": {
+                    "description": "Jedwabisty"
+                },
+                "929-929": {
+                    "description": "Niemądry"
+                },
+                "930-930": {
+                    "description": "Podobny"
+                },
+                "931-931": {
+                    "description": "Prosty"
+                },
+                "932-932": {
+                    "description": "Pojedynczy"
+                },
+                "933-933": {
+                    "description": "Wprawny"
+                },
+                "934-934": {
+                    "description": "Chudy"
+                },
+                "935-935": {
+                    "description": "Senny"
+                },
+                "936-936": {
+                    "description": "Drobny"
+                },
+                "937-937": {
+                    "description": "Szczupły"
+                },
+                "938-938": {
+                    "description": "Oślizgły"
+                },
+                "939-939": {
+                    "description": "Śliski"
+                },
+                "940-940": {
+                    "description": "Powolny"
+                },
+                "941-941": {
+                    "description": "Mały"
+                },
+                "942-942": {
+                    "description": "Inteligentny"
+                },
+                "943-943": {
+                    "description": "Uśmiechnięty"
+                },
+                "944-944": {
+                    "description": "Zadymiony"
+                },
+                "945-945": {
+                    "description": "Gładki"
+                },
+                "946-946": {
+                    "description": "Towarzyski"
+                },
+                "947-947": {
+                    "description": "Socjalistyczny"
+                },
+                "948-948": {
+                    "description": "Miękki"
+                },
+                "949-949": {
+                    "description": "Słoneczny"
+                },
+                "950-950": {
+                    "description": "Jedyny"
+                },
+                "951-951": {
+                    "description": "Solidny"
+                },
+                "952-952": {
+                    "description": "Wyrafinowany"
+                },
+                "953-953": {
+                    "description": "Obolały"
+                },
+                "954-954": {
+                    "description": "Skruszony"
+                },
+                "955-955": {
+                    "description": "Zdrowy"
+                },
+                "956-956": {
+                    "description": "Kwaśny"
+                },
+                "957-957": {
+                    "description": "Południowy"
+                },
+                "958-958": {
+                    "description": "Radziecki"
+                },
+                "959-959": {
+                    "description": "Zapasowy"
+                },
+                "960-960": {
+                    "description": "Iskrzący"
+                },
+                "961-961": {
+                    "description": "Przestrzenny"
+                },
+                "962-962": {
+                    "description": "Specjalny"
+                },
+                "963-963": {
+                    "description": "Konkretny"
+                },
+                "964-964": {
+                    "description": "Określony"
+                },
+                "965-965": {
+                    "description": "Widowiskowy"
+                },
+                "966-966": {
+                    "description": "Pikantny"
+                },
+                "967-967": {
+                    "description": "Duchowy"
+                },
+                "968-968": {
+                    "description": "Wspaniały"
+                },
+                "969-969": {
+                    "description": "Spontaniczny"
+                },
+                "970-970": {
+                    "description": "Sportowy"
+                },
+                "971-971": {
+                    "description": "Nieskazitelny"
+                },
+                "972-972": {
+                    "description": "Cętkowany"
+                },
+                "973-973": {
+                    "description": "Kwadratowy"
+                },
+                "974-974": {
+                    "description": "Kwiczący"
+                },
+                "975-975": {
+                    "description": "Stabilny"
+                },
+                "976-976": {
+                    "description": "Czerstwy"
+                },
+                "977-977": {
+                    "description": "Standardowy"
+                },
+                "978-978": {
+                    "description": "Statyczny"
+                },
+                "979-979": {
+                    "description": "Statystyczny"
+                },
+                "980-980": {
+                    "description": "Ustawowy"
+                },
+                "981-981": {
+                    "description": "Stabilny"
+                },
+                "982-982": {
+                    "description": "Stromy"
+                },
+                "983-983": {
+                    "description": "Lepki"
+                },
+                "984-984": {
+                    "description": "Sztywny"
+                },
+                "985-985": {
+                    "description": "Nieruchomy"
+                },
+                "986-986": {
+                    "description": "Skąpy"
+                },
+                "987-987": {
+                    "description": "Burzliwy"
+                },
+                "988-988": {
+                    "description": "Prosty"
+                },
+                "989-989": {
+                    "description": "Bezpośredni"
+                },
+                "990-990": {
+                    "description": "Dziwny"
+                },
+                "991-991": {
+                    "description": "Strategiczny"
+                },
+                "992-992": {
+                    "description": "Surowy"
+                },
+                "993-993": {
+                    "description": "Uderzający"
+                },
+                "994-994": {
+                    "description": "Pasiasty"
+                },
+                "995-995": {
+                    "description": "Silny"
+                },
+                "996-996": {
+                    "description": "Strukturalny"
+                },
+                "997-997": {
+                    "description": "Zakleszczony"
+                },
+                "998-998": {
+                    "description": "Głupi"
+                },
+                "999-999": {
+                    "description": "Subiektywny"
+                },
+                "1000-1000": {
+                    "description": "Kolejny"
+                },
+                "1001-1001": {
+                    "description": "Znaczny"
+                },
+                "1002-1002": {
+                    "description": "Subtelny"
+                },
+                "1003-1003": {
+                    "description": "Skuteczny"
+                },
+                "1004-1004": {
+                    "description": "Następujący"
+                },
+                "1005-1005": {
+                    "description": "Nagły"
+                },
+                "1006-1006": {
+                    "description": "Wystarczający"
+                },
+                "1007-1007": {
+                    "description": "Odpowiedni"
+                },
+                "1008-1008": {
+                    "description": "Słoneczny"
+                },
+                "1009-1009": {
+                    "description": "Świetny"
+                },
+                "1010-1010": {
+                    "description": "Znakomity"
+                },
+                "1011-1011": {
+                    "description": "Nadrzędny"
+                },
+                "1012-1012": {
+                    "description": "Wspierający"
+                },
+                "1013-1013": {
+                    "description": "Domniemany"
+                },
+                "1014-1014": {
+                    "description": "Najwyższy"
+                },
+                "1015-1015": {
+                    "description": "Pewny"
+                },
+                "1016-1016": {
+                    "description": "Zaskoczony"
+                },
+                "1017-1017": {
+                    "description": "Zaskakujący"
+                },
+                "1018-1018": {
+                    "description": "Otaczający"
+                },
+                "1019-1019": {
+                    "description": "Ocalały"
+                },
+                "1020-1020": {
+                    "description": "Podejrzliwy"
+                },
+                "1021-1021": {
+                    "description": "Słodki"
+                },
+                "1022-1022": {
+                    "description": "Zwinny"
+                },
+                "1023-1023": {
+                    "description": "Symboliczny"
+                },
+                "1024-1024": {
+                    "description": "Współczujący"
+                },
+                "1025-1025": {
+                    "description": "Systematyczny"
+                },
+                "1026-1026": {
+                    "description": "Wysoki"
+                },
+                "1027-1027": {
+                    "description": "Oswojony"
+                },
+                "1028-1028": {
+                    "description": "Cierpki"
+                },
+                "1029-1029": {
+                    "description": "Bezsmakowy"
+                },
+                "1030-1030": {
+                    "description": "Smaczny"
+                },
+                "1031-1031": {
+                    "description": "Techniczny"
+                },
+                "1032-1032": {
+                    "description": "Technologiczny"
+                },
+                "1033-1033": {
+                    "description": "Nastoletni"
+                },
+                "1034-1034": {
+                    "description": "Tymczasowy"
+                },
+                "1035-1035": {
+                    "description": "Czuły"
+                },
+                "1036-1036": {
+                    "description": "Napięty"
+                },
+                "1037-1037": {
+                    "description": "Straszny"
+                },
+                "1038-1038": {
+                    "description": "Terytorialny"
+                },
+                "1039-1039": {
+                    "description": "Drażliwy"
+                },
+                "1040-1040": {
+                    "description": "Ówczesny"
+                },
+                "1041-1041": {
+                    "description": "Teoretyczny"
+                },
+                "1042-1042": {
+                    "description": "Gruby"
+                },
+                "1043-1043": {
+                    "description": "Cienki"
+                },
+                "1044-1044": {
+                    "description": "Spragniony"
+                },
+                "1045-1045": {
+                    "description": "Dokładny"
+                },
+                "1046-1046": {
+                    "description": "Rozważny"
+                },
+                "1047-1047": {
+                    "description": "Bezmyślny"
+                },
+                "1048-1048": {
+                    "description": "Grzmiący"
+                },
+                "1049-1049": {
+                    "description": "Ciasny"
+                },
+                "1050-1050": {
+                    "description": "Maleńki"
+                },
+                "1051-1051": {
+                    "description": "Zmęczony"
+                },
+                "1052-1052": {
+                    "description": "Najlepszy"
+                },
+                "1053-1053": {
+                    "description": "Torysowski"
+                },
+                "1054-1054": {
+                    "description": "Całkowity"
+                },
+                "1055-1055": {
+                    "description": "Wytrzymały"
+                },
+                "1056-1056": {
+                    "description": "Toksyczny"
+                },
+                "1057-1057": {
+                    "description": "Tradycyjny"
+                },
+                "1058-1058": {
+                    "description": "Tragiczny"
+                },
+                "1059-1059": {
+                    "description": "Potężny"
+                },
+                "1060-1060": {
+                    "description": "Podstępny"
+                },
+                "1061-1061": {
+                    "description": "Tropikalny"
+                },
+                "1062-1062": {
+                    "description": "Zatroskany"
+                },
+                "1063-1063": {
+                    "description": "Typowy"
+                },
+                "1064-1064": {
+                    "description": "Najbrzydszy"
+                },
+                "1065-1065": {
+                    "description": "Brzydki"
+                },
+                "1066-1066": {
+                    "description": "Ostateczny"
+                },
+                "1067-1067": {
+                    "description": "Niezdolny"
+                },
+                "1068-1068": {
+                    "description": "Niedopuszczalny"
+                },
+                "1069-1069": {
+                    "description": "Nieświadomy"
+                },
+                "1070-1070": {
+                    "description": "Niepewny"
+                },
+                "1071-1071": {
+                    "description": "Niezmieniony"
+                },
+                "1072-1072": {
+                    "description": "Niewygodny"
+                },
+                "1073-1073": {
+                    "description": "Nieprzytomny"
+                },
+                "1074-1074": {
+                    "description": "Podziemny"
+                },
+                "1075-1075": {
+                    "description": "Ukryty"
+                },
+                "1076-1076": {
+                    "description": "Bezrobotny"
+                },
+                "1077-1077": {
+                    "description": "Nierówny"
+                },
+                "1078-1078": {
+                    "description": "Nieoczekiwany"
+                },
+                "1079-1079": {
+                    "description": "Niesprawiedliwy"
+                },
+                "1080-1080": {
+                    "description": "Pechowy"
+                },
+                "1081-1081": {
+                    "description": "Nieszczęśliwy"
+                },
+                "1082-1082": {
+                    "description": "Jednolity"
+                },
+                "1083-1083": {
+                    "description": "Niezainteresowany"
+                },
+                "1084-1084": {
+                    "description": "Wyjątkowy"
+                },
+                "1085-1085": {
+                    "description": "Zjednoczony"
+                },
+                "1086-1086": {
+                    "description": "Uniwersalny"
+                },
+                "1087-1087": {
+                    "description": "Nieznany"
+                },
+                "1088-1088": {
+                    "description": "Nieprawdopodobny"
+                },
+                "1089-1089": {
+                    "description": "Niepotrzebny"
+                },
+                "1090-1090": {
+                    "description": "Nieprzyjemny"
+                },
+                "1091-1091": {
+                    "description": "Nieestetyczny"
+                },
+                "1092-1092": {
+                    "description": "Nietypowy"
+                },
+                "1093-1093": {
+                    "description": "Niechętny"
+                },
+                "1094-1094": {
+                    "description": "Górny"
+                },
+                "1095-1095": {
+                    "description": "Zdenerwowany"
+                },
+                "1096-1096": {
+                    "description": "Spięty"
+                },
+                "1097-1097": {
+                    "description": "Miejski"
+                },
+                "1098-1098": {
+                    "description": "Pilny"
+                },
+                "1099-1099": {
+                    "description": "Używany"
+                },
+                "1100-1100": {
+                    "description": "Użyteczny"
+                },
+                "1101-1101": {
+                    "description": "Bezużyteczny"
+                },
+                "1102-1102": {
+                    "description": "Zwykły"
+                },
+                "1103-1103": {
+                    "description": "Niejasny"
+                },
+                "1104-1104": {
+                    "description": "Ważny"
+                },
+                "1105-1105": {
+                    "description": "Wartościowy"
+                },
+                "1106-1106": {
+                    "description": "Zmienny"
+                },
+                "1107-1107": {
+                    "description": "Urozmaicony"
+                },
+                "1108-1108": {
+                    "description": "Różnorodny"
+                },
+                "1109-1109": {
+                    "description": "Zmieniający się"
+                },
+                "1110-1110": {
+                    "description": "Rozległy"
+                },
+                "1111-1111": {
+                    "description": "Słowny"
+                },
+                "1112-1112": {
+                    "description": "Pionowy"
+                },
+                "1113-1113": {
+                    "description": "Prawdziwy"
+                },
+                "1114-1114": {
+                    "description": "Zastępczy"
+                },
+                "1115-1115": {
+                    "description": "Złośliwy"
+                },
+                "1116-1116": {
+                    "description": "Zwycięski"
+                },
+                "1117-1117": {
+                    "description": "Gwałtowny"
+                },
+                "1118-1118": {
+                    "description": "Widoczny"
+                },
+                "1119-1119": {
+                    "description": "Przyjezdny"
+                },
+                "1120-1120": {
+                    "description": "Wizualny"
+                },
+                "1121-1121": {
+                    "description": "Żywotny"
+                },
+                "1122-1122": {
+                    "description": "Szklisty"
+                },
+                "1123-1123": {
+                    "description": "Pełen życia"
+                },
+                "1124-1124": {
+                    "description": "Wyrazisty"
+                },
+                "1125-1125": {
+                    "description": "Wokalny"
+                },
+                "1126-1126": {
+                    "description": "Zawodowy"
+                },
+                "1127-1127": {
+                    "description": "Bezgłośny"
+                },
+                "1128-1128": {
+                    "description": "Obszerny"
+                },
+                "1129-1129": {
+                    "description": "Dobrowolny"
+                },
+                "1130-1130": {
+                    "description": "Podatny"
+                },
+                "1131-1131": {
+                    "description": "Wędrowny"
+                },
+                "1132-1132": {
+                    "description": "Ciepły"
+                },
+                "1133-1133": {
+                    "description": "Rozrzutny"
+                },
+                "1134-1134": {
+                    "description": "Wodnisty"
+                },
+                "1135-1135": {
+                    "description": "Słaby"
+                },
+                "1136-1136": {
+                    "description": "Zamożny"
+                },
+                "1137-1137": {
+                    "description": "Znużony"
+                },
+                "1138-1138": {
+                    "description": "Malutki"
+                },
+                "1139-1139": {
+                    "description": "Cotygodniowy"
+                },
+                "1140-1140": {
+                    "description": "Dziwaczny"
+                },
+                "1141-1141": {
+                    "description": "Mile widziany"
+                },
+                "1142-1142": {
+                    "description": "Zdrowy"
+                },
+                "1143-1143": {
+                    "description": "Zachodni"
+                },
+                "1144-1144": {
+                    "description": "Mokry"
+                },
+                "1145-1145": {
+                    "description": "Szepczący"
+                },
+                "1146-1146": {
+                    "description": "Cały"
+                },
+                "1147-1147": {
+                    "description": "Nikczemny"
+                },
+                "1148-1148": {
+                    "description": "Szeroki"
+                },
+                "1149-1149": {
+                    "description": "Rozpowszechniony"
+                },
+                "1150-1150": {
+                    "description": "Dziki"
+                },
+                "1151-1151": {
+                    "description": "Samowolny"
+                },
+                "1152-1152": {
+                    "description": "Chętny"
+                },
+                "1153-1153": {
+                    "description": "Smukły"
+                },
+                "1154-1154": {
+                    "description": "Przebiegły"
+                },
+                "1155-1155": {
+                    "description": "Mądry"
+                },
+                "1156-1156": {
+                    "description": "Zwiewny"
+                },
+                "1157-1157": {
+                    "description": "Paplający"
+                },
+                "1158-1158": {
+                    "description": "Dowcipny"
+                },
+                "1159-1159": {
+                    "description": "Wspaniały"
+                },
+                "1160-1160": {
+                    "description": "Drewniany"
+                },
+                "1161-1161": {
+                    "description": "Pracujący"
+                },
+                "1162-1162": {
+                    "description": "Ogólnoświatowy"
+                },
+                "1163-1163": {
+                    "description": "Zmartwiony"
+                },
+                "1164-1164": {
+                    "description": "Niepokojący"
+                },
+                "1165-1165": {
+                    "description": "Wartościowy"
+                },
+                "1166-1166": {
+                    "description": "Godny"
+                },
+                "1167-1167": {
+                    "description": "Pisany"
+                },
+                "1168-1168": {
+                    "description": "Błędny"
+                },
+                "1169-1169": {
+                    "description": "Żądny zmian"
+                },
+                "1170-1170": {
+                    "description": "Gościnny"
+                },
+                "1171-1171": {
+                    "description": "Obcogatunkowy"
+                },
+                "1172-1172": {
+                    "description": "Ksenofobiczny"
+                },
+                "1173-1173": {
+                    "description": "Sucholubny"
+                },
+                "1174-1174": {
+                    "description": "Kserotermiczny"
+                },
+                "1175-1175": {
+                    "description": "Gadatliwy"
+                },
+                "1176-1176": {
+                    "description": "Zawodzący"
+                },
+                "1177-1177": {
+                    "description": "Najbardziej ujadający"
+                },
+                "1178-1178": {
+                    "description": "Ujadający"
+                },
+                "1179-1179": {
+                    "description": "Ziewający"
+                },
+                "1180-1180": {
+                    "description": "Roczny"
+                },
+                "1181-1181": {
+                    "description": "Tęskniący"
+                },
+                "1182-1182": {
+                    "description": "Drożdżowy"
+                },
+                "1183-1183": {
+                    "description": "Krzyczący"
+                },
+                "1184-1184": {
+                    "description": "Skomlący"
+                },
+                "1185-1185": {
+                    "description": "Ustępliwy"
+                },
+                "1186-1186": {
+                    "description": "Jodłujący"
+                },
+                "1187-1187": {
+                    "description": "Młody"
+                },
+                "1188-1188": {
+                    "description": "Najmłodszy"
+                },
+                "1189-1189": {
+                    "description": "Młodzieńczy"
+                },
+                "1190-1190": {
+                    "description": "Iterbowy"
+                },
+                "1191-1191": {
+                    "description": "Obrzydliwy"
+                },
+                "1192-1192": {
+                    "description": "Smakowity"
+                },
+                "1193-1193": {
+                    "description": "Zwariowany"
+                },
+                "1194-1194": {
+                    "description": "Gorliwy"
+                },
+                "1195-1195": {
+                    "description": "Zerowy"
+                },
+                "1196-1196": {
+                    "description": "Pełen zapału"
+                },
+                "1197-1197": {
+                    "description": "Wyrazisty"
+                },
+                "1198-1198": {
+                    "description": "Żwawy"
+                },
+                "1199-1199": {
+                    "description": "Strefowy"
+                },
+                "1200-1200": {
+                    "description": "Mięsożerny"
+                },
+                "1201-1201": {
+                    "description": "Grzbiecisty"
+                },
+                "1202-1202": {
+                    "description": "Zygotyczny"
+                }
+            }
         }
     }
 }

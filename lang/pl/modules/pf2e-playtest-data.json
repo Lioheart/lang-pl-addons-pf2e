@@ -1,0 +1,124 @@
+{
+  "PFPT": {
+    "Daredevil": {
+      "Adrenaline": {
+        "Alteration": "Wykonanie tej akcji zapewnia ci adrenalinę."
+      },
+      "BreakawayAttack": {
+        "DamageLabel": "Atak Rekwizytem – rodzaj obrażeń"
+      },
+      "ExhilaratingAthlete": {
+        "Addendum": "Skacząc pionowo, możesz pokonać 5 stóp. Długość poziomego Skoku wzrasta do 15 stóp, jeśli twoja Szybkość wynosi co najmniej 15 stóp, lub do 20 stóp, jeśli wynosi co najmniej 30 stóp.",
+        "Note": "ST twojego Skoku Wzwyż i Skoku w Dal zmniejsza się o 10. Ta korzyść nie kumuluje się z innymi zdolnościami zmniejszającymi te ST."
+      },
+      "RiskyOverextension": {
+        "Label": "Ryzykowne Wychylenie – dodaj cechę mordercze"
+      },
+      "ScramblingRetreat": {
+        "Label": "Gorączkowy Odwrót"
+      },
+      "WeaponTwistStunt": {
+        "ModifierLabel": "Sztuczka – Wykręcenie Broni (Rozbrojenie)"
+      }
+    },
+    "Slayer": {
+      "ApplySpiritOil": {
+        "ReinforcedPrompt": "Czy twój olej duchowy jest wzmocniony?"
+      },
+      "BloodseekingBlade": {
+        "BloodyFuller": {
+          "Label": "Krwawa Strudzina",
+          "Note": "Jeśli twoja zdobycz jest odporna na obrażenia fizyczne od tego charakterystycznego narzędzia, ignorujesz tyle punktów odporności, ile wynosi 1 + liczba kości obrażeń broni.",
+          "Reinforced": {
+            "ToggleLabel": "Krwawa Strudzina – wzmocnione pierwsze Uderzenie"
+          }
+        },
+        "Label": "Ostrze Łaknące Krwi",
+        "SpecializedArsenal": {
+          "Note": "Jeśli twoja zdobycz jest odporna na jakiekolwiek obrażenia od tego charakterystycznego narzędzia, ignorujesz tyle punktów odporności, ile wynosi 1 + liczba kości obrażeń broni.",
+          "ToggleLabel": "Ostrze Łaknące Krwi – Wyspecjalizowany Arsenał"
+        }
+      },
+      "ChymistsVials": {
+        "IgnitionVial": {
+          "Reinforced": {
+            "ToggleLabel": "Fiolka Zapłonowa – wzmocnione obrażenia"
+          }
+        },
+        "Label": "Fiolki Chemika"
+      },
+      "ConsecratedPanoply": {
+        "HuntingSpike": {
+          "Label": "Kolec Łowiecki",
+          "MaterialToggleLabel": "Kolec Łowiecki – materiał",
+          "TraitLabel": "Kolec Łowiecki – cecha"
+        },
+        "Label": "Poświęcony Rynsztunek",
+        "SafeguardCharms": {
+          "Label": "Talizmany Ochronne",
+          "Reinforced": {
+            "ToggleLabel": "Talizmany Ochronne – zastosuj wzmocnioną premię"
+          }
+        }
+      },
+      "PersonalizedGear": {
+        "PairedBloodseekerToggleLabel": "Sparowany Krwiopijca ma cechę parowanie"
+      },
+      "Reinforced": {
+        "Label": "Wzmocnione"
+      },
+      "RepellingShield": {
+        "ToggleLabel": "Odpychająca Tarcza jest podniesiona"
+      },
+      "ShareInsight": {
+        "BloodseekingBlade": {
+          "Note": "Ignorujesz 3 punkty odporności zdobyczy na wszystkie zadawane przez ciebie obrażenia."
+        },
+        "ToggleLabel": "Podziel się Spostrzeżeniem – obrona przed zdobyczą Pogromcy lub obranie jej za cel"
+      },
+      "ShiftingCombination": {
+        "ToggleLabel": "Kara za Zmienną Kombinację"
+      },
+      "SlayersArsenal": {
+        "Prompt": "Wybierz charakterystyczne narzędzie."
+      },
+      "SpikedSurcoat": {
+        "Reinforced": {
+          "ToggleLabel": "Opończa z Kolcami – wzmocnione obrażenia"
+        }
+      },
+      "ViciousSpike": {
+        "Note": "Zadajesz obrażenia jak przy trafieniu, przyjmując, że na każdej kości obrażeń wypadło 1. Dotyczy to wszystkich kości, w tym kości run broni, zaklęć i specjalnych zdolności."
+      },
+      "WardedMail": {
+        "FortifiedPlate": {
+          "Reinforced": {
+            "ToggleLabel": "Wzmocniona Zbroja Płytowa – zwiększona odporność"
+          }
+        },
+        "Label": "Chroniona Kolczuga"
+      }
+    },
+    "Trait": {
+      "Daredevil": "Śmiałek",
+      "Diacritic": "Znak diakrytyczny",
+      "Grave": "Grobowy",
+      "Invocation": "Przywołanie",
+      "Necromancer": "Nekromanta",
+      "Relentless": "Nieustępliwy",
+      "Risky": "Ryzykowny",
+      "Rune": "Runa",
+      "Runesmith": "Kowal Run",
+      "Slayer": "Pogromca",
+      "Thrall": "Sługa"
+    },
+    "TraitDescription": {
+      "Diacritic": "Znak diakrytyczny to szczególna runa, którą nakładasz na inną runę, aby ją zmienić lub wzmocnić. Nie możesz nałożyć go bezpośrednio na stworzenie ani przedmiot. Każdy efekt usuwający lub przywołujący runę podstawową usuwa lub przywołuje również jej znak diakrytyczny. Runa może mieć tylko jeden taki znak.",
+      "Invocation": "Akcja przywołania pozwala kowalowi run uwolnić moc runy przez wypowiedzenie jej prawdziwego imienia. Musisz mówić wyraźnie i donośnie. O ile inna zdolność nie stanowi inaczej, musisz znajdować się w promieniu 30 stóp od każdej przywoływanej runy. Runa znika natychmiast po rozstrzygnięciu akcji.",
+      "Relentless": "Akcje z cechą nieustępliwy to techniki wyćwiczone do tego stopnia, że stosujesz je odruchowo. Dodatkową akcję ze zdolności Na Polowaniu możesz wykorzystać na dowolną akcję z tą cechą. W przypadku aktywności za 2 lub 3 akcje uzupełnij ją odpowiednio jedną lub dwiema zwykłymi akcjami.",
+      "Risky": "Akcje z tą cechą zapewniają ci adrenalinę do początku twojej następnej tury. Zyskujesz ją na początku ryzykownej akcji, zanim się poruszysz lub wykonasz jakikolwiek rzut. Zachowujesz ją nawet wtedy, gdy związany z akcją atak lub test umiejętności zakończy się porażką.",
+      "Rune": "Kowal run nie rzuca zaklęć, ale za pomocą run wywołuje rozmaite efekty magiczne. Runy można nakładać przez <strong>rytowanie</strong> lub <strong>kreślenie</strong>. Runy wyryte w trakcie eksploracji pozostają na stałe, a nakreślone znikają z końcem twojej następnej tury. Działają tak samo. Niektóre zdolności dotyczą nosicieli run, czyli stworzeń mających twoją runę na ciele lub na trzymanym wyposażeniu.",
+      "Thrall": "Słudzy to nieumarli, którzy nie są poplecznikami z cechą przywołany. Nie wykonują akcji, ale możesz wykorzystywać ich do różnych zdolności. O ile nie wskazano inaczej, sługa jest Mały lub Średni (wybierasz przy tworzeniu) i musi powstać na wolnym polu. Może pomagać w oskrzydlaniu tak, jakby mógł wykonywać Uderzenia wręcz bez broni. Ma 1 PW. Ataki zawsze go trafiają, a wszystkie jego rzuty obronne kończą się porażką. Jest niewrażliwy na krwawienie, efekty śmierci, choroby, efekty mentalne i trucizny. Jeśli efekt odwołuje się do jego poziomu, przyjmij poziom −1. Zaklęcia i zdolności tworzące sługi mają cechę sługa."
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "pf2e-jb2a-macros": {
+    "updateMenu": {
+      "deleted": "Poniższe efekty z poprzedniej wersji PF2e Animations zostaną USUNIĘTE.",
+      "added": "Poniższe efekty zostaną dodane do ustawień automatycznego rozpoznawania.",
+      "custom": "Poniższe efekty zostaną pominięte, ponieważ istnieją już ich kopie z nieznanego źródła.",
+      "customHint": "Aby użyć wersji z PF2e Animations, usuń je z menu automatycznego rozpoznawania.",
+      "updated": "Poniższe efekty z poprzedniej wersji PF2e Animations lub domyślnego menu Automated Animations zostaną zaktualizowane.",
+      "nothing": "Brak aktualizacji.",
+      "blacklisted": "Poniższe efekty dodano do listy wykluczeń. Zostaną usunięte z menu automatycznego rozpoznawania.",
+      "warning": "Utwórz kopię zapasową menu automatycznego rozpoznawania! Tej operacji nie można cofnąć.",
+      "debugCustom": "Poniższe efekty pochodzą spoza PF2e Animations. Pozostaną w menu automatycznego rozpoznawania."
+    },
+    "notifications": {
+      "killAnimationsOnKill": "Usunięto animacje pokonanego uczestnika walki „{name}”.",
+      "unevenGrid": "Rozmiar pola siatki sceny jest nieparzysty ({grid} px). Może to przesunąć położenie celu!",
+      "gridless": "Celowniki działają najlepiej na scenach z siatką. Na scenach bez siatki mogą wystąpić problemy.",
+      "wrongVersion": "Aby korzystać ze wszystkich funkcji PF2e Animations, zaktualizuj <b>{modules}</b>.",
+      "noDependencies": "Aby korzystać ze wszystkich funkcji PF2e Animations, włącz <b>{modules}</b>.",
+      "noJB2A": "Aby korzystać z PF2e Animations, włącz <a href=\"https://jb2a.com/home/content-information/#free_library\">moduł JB2A</a>.",
+      "update": "Wczytano PF2e Animations v{version}. Sprawdź, czy są nowe animacje do dodania w menu automatycznego rozpoznawania.",
+      "noToken": "Nie znaleziono żetonu źródłowego.",
+      "noDummy": "Brakuje pomocniczych aktorów do makr przywoływania.",
+      "creatingDummy": " Tworzenie pomocniczych BN-ów… ",
+      "outOfRange": "Cel jest poza zasięgiem.",
+      "noPack": "Nie znaleziono kompendium „pf2e-jb2a-macros.Actions”.",
+      "tooManyArgs": "Zbyt wiele argumentów makra! Nie można łączyć następujących argumentów – {issues}",
+      "noPrem": "Potrzebujesz <a href='https://www.patreon.com/JB2A/membership'>wersji premium zasobów JB2A</a>, żeby używać tej animacji!",
+      "metaData": "Aktualizacja zastąpi tę animację. Aby ją zachować, tymczasowo zmień <b>animację</b> lub <b>wariant</b> albo włącz tryb diagnostyczny w ustawieniach i ponownie kliknij przycisk metadanych."
+    },
+    "macro": {
+      "outOfRange": "Poza zasięgiem!",
+      "suddenCharge": {
+        "notif": "Nagła Szarża! Wybierz miejsce docelowe. Kliknij prawym przyciskiem, aby anulować.",
+        "suddenCharge": "Nagła Szarża"
+      },
+      "disguise": {
+        "humanoidForm": "🎭Humanoidalna Postać🎭",
+        "illusoryDisguise": "🎭Iluzoryczne Przebranie🎭",
+        "cast": "Rzuć zaklęcie!",
+        "name": "Nazwa",
+        "tokenImage": "Obraz żetonu",
+        "tokenImageHint": "Sprawdź, czy obraz działa na scenie. Ograniczenia CORS mogą zablokować jego wyświetlanie.",
+        "tokenScale": "Skala żetonu",
+        "tokenScaleHint": "Przydatne, jeśli nowy żeton jest mniejszy od oryginalnego lub jego grafika wystaje poza obramowanie.",
+        "invisible": "Ukryć pierwotny żeton?",
+        "invisibleHint": "Domyślnie ukrywa pierwotny żeton pod przebraniem. Przydatne, jeśli nowy żeton jest mniejszy lub przedstawia postać z góry."
+      },
+      "summoning": {
+        "player": {
+          "unique": "Własne filtry według ustawienia {unique}.",
+          "dancingLights": "Wybierz tańczące światła…",
+          "sorted": "Sortowanie według poziomu i alfabetu.",
+          "nameArg": "Filtr nazwy – <b>{name}</b>.",
+          "summonArg": "Filtr poziomu <b>(maksymalny poziom {multiplier} przy zaklęciu rangi {spellLevel})</b>.",
+          "levelArg": "Filtr poziomu <b>od {level1} do {level2} włącznie</b>.",
+          "traitsArg": "Filtr cech – <b>{traits}</b>.",
+          "hasImageArg": "Filtrowanie według dostępności <b>obrazu</b> stworzenia.",
+          "uncommonArg": "Można wybierać stworzenia <b>niezwykłe i rzadsze</b>.",
+          "sourceArg": "Filtr źródeł – <b>{sources}</b>.",
+          "label": "Sposób sortowania",
+          "creature": "Stworzenie",
+          "nothingFound": "Brak wyników. Zmień ustawienia filtrów.",
+          "amount": "Liczba",
+          "title": "Przywołaj dowolne stworzenie",
+          "level": "Poziom {level}"
+        },
+        "gm": {
+          "title": "Prośba Gracza o Przywołanie",
+          "unknownUser": "Nieznany gracz",
+          "declined": "Odrzucone!",
+          "content": "<p>{user} chce przywołać <b>{amount} {actorName}</b>.</p><p>Szablon wskazuje miejsce, w którym pojawi się stworzenie po zaakceptowaniu prośby. Przed akceptacją możesz przesunąć szablon.</p><p>Zamknięcie okna lub odrzucenie prośby usunie szablon i anuluje przywołanie.</p>"
+        }
+      }
+    },
+    "settings": {
+      "killAnimationsOnKillNotify": {
+        "name": "Powiadamiaj o usuwaniu animacji pokonanych żetonów",
+        "hint": "Wyświetla powiadomienie po usunięciu animacji z żetonu oznaczonego na liście inicjatywy jako pokonany."
+      },
+      "killAnimationsOnKill": {
+        "name": "Usuwaj animacje pokonanych żetonów",
+        "hint": "Automatycznie usuwa animacje z żetonów oznaczonych na liście inicjatywy jako pokonane."
+      },
+      "onlyImageSummons": {
+        "name": "Przywołuj tylko stworzenia z obrazem",
+        "hint": "Pozwala przywoływać wyłącznie stworzenia, które mają obraz."
+      },
+      "allowUncommonSummons": {
+        "name": "Zezwól na przywoływanie rzadszych stworzeń",
+        "hint": "Pozwala graczom przywoływać stworzenia niezwykłe, rzadkie i unikatowe. Aby zezwolić na to dla konkretnego zaklęcia, dodaj „uncommon” do jego argumentów w menu automatycznego rozpoznawania lub na karcie postaci."
+      },
+      "disableHitAnims": {
+        "name": "Wyłącz animacje trafień i chybień",
+        "hint": "Aktualizacja modułu przywraca animacje usunięte z menu automatycznego rozpoznawania. Ta opcja pozwala je trwale wyłączyć."
+      },
+      "randomHitAnims": {
+        "name": "Wyświetlaj animacje chybień obok celu",
+        "hint": "Przesuwa animacje chybień i krytycznych chybień poza cel."
+      },
+      "autoAccept": {
+        "name": "Automatycznie akceptuj efekty",
+        "hint": "Automatycznie akceptuje efekty z makr, np. nałożenie efektu Szału po użyciu akcji Szał."
+      },
+      "autoUpdate": {
+        "name": "Otwórz menu aktualizacji po zmianie wersji modułu",
+        "hint": "Po aktualizacji modułu automatycznie otwiera menu aktualizacji automatycznego rozpoznawania."
+      },
+      "smallTokenScale": {
+        "name": "Domyślna skala Małych żetonów",
+        "hint": "Określa skalę animacji dla Małych postaci. Jeśli w PF2e włączono skalowanie żetonów według rozmiaru, to ustawienie jest niedostępne, a skala wynosi 0,8."
+      },
+      "debug": {
+        "name": "Tryb diagnostyczny",
+        "hint": "Wyświetla w konsoli informacje o działaniu PF2e Animations."
+      },
+      "tmfx": {
+        "name": "Używaj Token Magic Effects",
+        "hint": "Niektóre animacje używają Token Magic FX zamiast Sequencera. Ta opcja jest widoczna tylko kiedy zainstalowany jest moduł Token Magic FX."
+      },
+      "autorecUpdate": {
+        "name": "Aktualizacja animacji",
+        "label": "Menu Aktualizacji"
+      }
+    },
+    "welcomeMessage": {
+      "header": "Witamy w PF2e Animations!",
+      "description": "Moduł udostępnia gotowe animacje do PF2e. Na słabszych komputerach lub przy wielu efektach na ekranie gra może działać wolniej. Wiele efektów pojawia się szczególnie często na wyższych poziomach.<p/>Aby ukryć animacje, w ustawieniach modułu <b>Sequencer</b> wyłącz opcję <b>„Włącz efekty”</b>.",
+      "footer": "Możesz bezpiecznie usunąć tę wiadomość, nie otrzymasz kolejnej.",
+      "settingsButton": "Otwórz Ustawienia"
+    }
+  }
+}

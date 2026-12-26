@@ -55,9 +55,30 @@
     {
       "lang": "pl",
       "name": "Polski",
+      "path": "lang/pl/modules/pf2e-alchemist-remaster-ducttape.json",
+      "system": "pf2e",
+      "module": "pf2e-alchemist-remaster-ducttape"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl/modules/pf2e-animal-companions.json",
+      "system": "pf2e",
+      "module": "pf2e-animal-companions"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
       "path": "lang/pl/modules/pf2e-animist.json",
       "system": "pf2e",
       "module": "pf2e-animist"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl/modules/pf2e-automations.json",
+      "system": "pf2e",
+      "module": "pf2e-automations"
     },
     {
       "lang": "pl",
@@ -69,9 +90,51 @@
     {
       "lang": "pl",
       "name": "Polski",
+      "path": "lang/pl/modules/pf2e-bestiary-tracking.json",
+      "system": "pf2e",
+      "module": "pf2e-bestiary-tracking"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
       "path": "lang/pl/modules/pf2e-decks-harrow.json",
       "system": "pf2e",
       "module": "pf2e-decks-harrow"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl/modules/pf2e-drag-attach.json",
+      "system": "pf2e",
+      "module": "pf2e-drag-attach"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl/modules/pf2e-flatcheck-helper.json",
+      "system": "pf2e",
+      "module": "pf2e-flatcheck-helper"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl/modules/pf2e-item-activations.json",
+      "system": "pf2e",
+      "module": "pf2e-item-activations"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl/modules/pf2e-jb2a-macros.json",
+      "system": "pf2e",
+      "module": "pf2e-jb2a-macros"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl/modules/pf2e-kineticists-companion.json",
+      "system": "pf2e",
+      "module": "pf2e-kineticists-companion"
     },
     {
       "lang": "pl",
@@ -83,6 +146,76 @@
     {
       "lang": "pl",
       "name": "Polski",
+      "path": "lang/pl/modules/pf2e-kingmaker-tools.json",
+      "system": "pf2e",
+      "module": "pf2e-kingmaker-tools"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl/modules/pf2e-playtest-data.json",
+      "system": "pf2e",
+      "module": "pf2e-playtest-data"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl/modules/pf2e-ranged-combat.json",
+      "system": "pf2e",
+      "module": "pf2e-ranged-combat"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl/modules/pf2e-reaction.json",
+      "system": "pf2e",
+      "module": "pf2e-reaction"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl/modules/pf2e-rpg-numbers.json",
+      "system": "pf2e",
+      "module": "pf2e-rpg-numbers"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl/modules/pf2e-shop-generator.json",
+      "system": "pf2e",
+      "module": "pf2e-shop-generator"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl/modules/pf2e-stealthy.json",
+      "system": "pf2e",
+      "module": "pf2e-stealthy"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl/modules/pf2e-subsystem-helper.json",
+      "system": "pf2e",
+      "module": "pf2e-subsystem-helper"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl/modules/pf2e-summons-assistant.json",
+      "system": "pf2e",
+      "module": "pf2e-summons-assistant"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl/modules/pf2e-thaum-vuln.json",
+      "system": "pf2e",
+      "module": "pf2e-thaum-vuln"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
       "path": "lang/pl/modules/pf2e-tokens-characters.json",
       "system": "pf2e",
       "module": "pf2e-tokens-characters"
@@ -90,9 +223,51 @@
     {
       "lang": "pl",
       "name": "Polski",
+      "path": "lang/pl/modules/pf2e-trigger-animations-trove.json",
+      "system": "pf2e",
+      "module": "pf2e-trigger-animations-trove"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl/modules/pf2e-trigger-trove.json",
+      "system": "pf2e",
+      "module": "pf2e-trigger-trove"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl/modules/pf2e-unified-spellbook.json",
+      "system": "pf2e",
+      "module": "pf2e-unified-spellbook"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl/modules/phils-pf2e-action-colours.json",
+      "system": "pf2e",
+      "module": "phils-pf2e-action-colours"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl/modules/trigger-animations.json",
+      "system": "pf2e",
+      "module": "trigger-animations"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
       "path": "lang/pl/modules/wayfinder.json",
       "system": "pf2e",
       "module": "wayfinder"
+    },
+    {
+      "lang": "pl",
+      "name": "Polski",
+      "path": "lang/pl/modules/xdy-pf2e-workbench.json",
+      "system": "pf2e",
+      "module": "xdy-pf2e-workbench"
     }
   ],
   "packs": [

@@ -1,0 +1,3102 @@
+{
+  "trigger-animations": {
+    "healthcheck": {
+      "active": "Aktywne.",
+      "disabled": "Wyłączono!",
+      "all": "Wszystkie są włączone.",
+      "none": "Wszystkie są wyłączone!",
+      "part": "Włączono {in}/{max}.",
+      "unique": {
+        "tokenMagic": "W module Token Magic FX włączono Auto Template Effects. Wystąpią konflikty efektów wizualnych.",
+        "seqVFX": "W module Sequencer wyłączono efekty wizualne!",
+        "seqSFX": "Sequencer ma wyłączone efekty dźwiękowe!"
+      }
+    },
+    "settings": {
+      "quality": {
+        "name": "Liczba animacji",
+        "hint": "Sugerowana liczba animacji na zdarzenie. Nie wszystkie wyzwalacze uwzględniają tę preferencję użytkownika.",
+        "choices": {
+          "minimal": "Minimalna",
+          "low": "Mała",
+          "medium": "Średnia",
+          "high": "Duża"
+        }
+      },
+      "volume": {
+        "name": "Głośność animacji",
+        "hint": "Mnożnik głośności wszystkich dźwięków i efektów animacji. Zmienisz go tutaj lub suwakiem w zakładce list odtwarzania.",
+        "short": "Animacje"
+      },
+      "show-template-button": {
+        "name": "Pokaż przycisk szablonu",
+        "hint": "Wyświetla w nagłówkach kart przedmiotów przycisk Trigger Animations do szybkiego tworzenia szablonów animacji."
+      },
+      "autoanimations-override": {
+        "name": "Zastąp Automated Animations",
+        "hint": "Wstrzymuje A-A, gdy Trigger Animations uruchamia własną animację tego samego przedmiotu."
+      },
+      "autoanimations-override-timeout": {
+        "name": "Czas oczekiwania na zastąpienie (ms)",
+        "hint": "Czas wstrzymania A-A do potwierdzenia animacji przez Trigger Animations. Zwiększ go, jeśli animacje się nakładają, lub zmniejsz, jeśli A-A działa z opóźnieniem. Wartość 0 wyłącza zastępowanie."
+      },
+      "database-edit-role": {
+        "name": "Minimalna rola do edycji wyzwalaczy",
+        "hint": "Minimalna rola pozwalająca edytować bazę Trigger Animations. Użytkownicy z niższą rolą nadal mogą przeglądać i uruchamiać wyzwalacze, ale nie mogą ich zmieniać ani usuwać.",
+        "choices": {
+          "player": "Gracz",
+          "trusted": "Zaufany gracz",
+          "assistant": "Asystent MG",
+          "gamemaster": "Mistrz Gry"
+        }
+      }
+    },
+    "crosshair": {
+      "progress": "Oczekiwanie na ustawienie celownika"
+    },
+    "anim-trigger": {
+      "setting": {
+        "name": "Trigger Animations",
+        "hint": "Zarejestruj wyzwalacze w module.",
+        "label": "Zarejestruj wyzwalacze"
+      },
+      "io": {
+        "tieTo": {
+          "title": "Powiąż z UUID",
+          "tooltip": "Identyfikatory UUID dokumentów rozdzielone przecinkami. Usunięcie dowolnego z tych dokumentów kończy efekt. Pozostaw puste, aby pominąć."
+        },
+        "tieToDocs": {
+          "title": "Powiąż z dokumentami",
+          "tooltip": "Dokumenty powiązane z efektem. Usunięcie któregokolwiek kończy efekt."
+        },
+        "effect": {
+          "title": "Efekt",
+          "tooltip": "Sekcja efektu, którą inne węzły mogą modyfikować w dowolnej kolejności."
+        },
+        "animation": {
+          "title": "Animacja",
+          "tooltip": "Sekcja animacji, którą inne węzły mogą modyfikować w dowolnej kolejności."
+        },
+        "crosshair": {
+          "title": "Celownik",
+          "tooltip": "Konfigurowany celownik. Podłącz węzły modyfikatorów do wyjścia „Skonfiguruj” węzła „Celownik”."
+        },
+        "sound": {
+          "title": "Dźwięk",
+          "tooltip": "Sekcja dźwięku, którą inne węzły mogą modyfikować w dowolnej kolejności."
+        },
+        "scrollingText": {
+          "title": "Przewijany tekst",
+          "tooltip": "Sekcja przewijanego tekstu, którą inne węzły mogą modyfikować w dowolnej kolejności."
+        },
+        "canvasPan": {
+          "title": "Przesunięcie widoku",
+          "tooltip": "Sekcja przesuwania widoku, którą inne węzły mogą modyfikować w dowolnej kolejności."
+        },
+        "ease": {
+          "title": "Krzywa przejścia",
+          "tooltip": "Funkcja określająca przebieg animacji w czasie."
+        },
+        "delay": {
+          "title": "Opóźnienie",
+          "tooltip": "Opóźnienie rozpoczęcia tej części animacji w milisekundach."
+        },
+        "duration": {
+          "title": "Czas trwania",
+          "tooltip": "Czas trwania w ms. Ustaw 0, aby pominąć."
+        },
+        "gridUnits": {
+          "title": "Jednostki siatki",
+          "tooltip": "Traktuj wartości jako jednostki siatki zamiast pikseli."
+        },
+        "local": {
+          "title": "Lokalnie",
+          "tooltip": "Zastosuj przesunięcie w lokalnym układzie współrzędnych efektu przed obrotem."
+        },
+        "offset": {
+          "title": "Przesunięcie",
+          "tooltip": "Przesunięcie względem pozycji jako wektor X/Y. Ustaw 0,0, aby pominąć."
+        },
+        "randomOffset": {
+          "title": "Losowe przesunięcie",
+          "tooltip": "Mnożnik losowego przesunięcia w granicach celu. Ustaw 0, aby pominąć."
+        },
+        "cacheLocation": {
+          "title": "Zapamiętaj położenie",
+          "tooltip": "Zapisz pozycję celu od razu, zanim rozpocznie się efekt."
+        },
+        "attachTo": {
+          "title": "Przypnij do",
+          "tooltip": "Przypnij efekt do celu, aby podążał za jego ruchem."
+        },
+        "motion": {
+          "title": "Ruch",
+          "tooltip": "Sekcja ruchu, którą inne węzły mogą modyfikować w dowolnej kolejności."
+        },
+        "motionDuration": {
+          "title": "Czas trwania",
+          "tooltip": "Czas ruchu w ms. Obejmuje całą trasę, chyba że poszczególne punkty mają własne czasy."
+        },
+        "motionReturn": {
+          "title": "Powrót",
+          "tooltip": "Animuj powrót do stanu początkowego. Bez tej opcji grafika wraca natychmiast po ruchu, chyba że ruch jest trwały. Opcja nie działa przy zachowaniu ruchu do kolejnego przemieszczenia."
+        },
+        "returnDuration": {
+          "title": "Czas powrotu",
+          "tooltip": "Czas powrotu w ms. Przy 0 jest równy czasowi ruchu."
+        },
+        "easeOut": {
+          "title": "Krzywa powrotu",
+          "tooltip": "Krzywa przejścia przy powrocie."
+        },
+        "returnWaypoints": {
+          "title": "Punkty trasy powrotnej",
+          "tooltip": "Tablica JSON punktów trasy powrotnej, używana z punktami trasy. Pozostaw puste, aby wrócić tą samą drogą w odwrotnej kolejności."
+        },
+        "fadeInDuration": {
+          "title": "Pojawianie się",
+          "tooltip": "Czas narastania siły na początku w ms."
+        },
+        "fadeOutDuration": {
+          "title": "Zanikanie",
+          "tooltip": "Czas wygaszania siły na końcu w ms."
+        }
+      },
+      "node": {
+        "ez": {
+          "ez-effect": {
+            "title": "Prosty efekt",
+            "subtitle": "Gotowy efekt na celu",
+            "io": {
+              "target": {
+                "title": "Cel",
+                "tooltip": "Miejsce odtworzenia efektu, zwykle żeton objęty działaniem."
+              },
+              "rotateTowards": {
+                "title": "Obróć w stronę",
+                "tooltip": "Obróć efekt w stronę tej pozycji. Bez połączenia zachowa domyślny kierunek."
+              },
+              "rotation": {
+                "title": "Obrót",
+                "tooltip": "Dodatkowy obrót w stopniach. Większość efektów biegnie od lewej do prawej, więc dodatnie kąty obracają je zgodnie z ruchem wskazówek zegara."
+              },
+              "randomRotation": {
+                "title": "Losowy obrót",
+                "tooltip": "Obróć efekt o losowy kąt, aby często używany znacznik wyglądał za każdym razem inaczej."
+              },
+              "file": {
+                "title": "Plik",
+                "tooltip": "Ścieżka do pliku efektu lub wpisu w bazie Sequencera."
+              },
+              "item": {
+                "title": "Przedmiot",
+                "tooltip": "Przedmiot wywołujący efekt. Określa jego nazwę i źródło."
+              },
+              "fadeIn": {
+                "title": "Pojawianie się",
+                "tooltip": "Czas pojawiania się efektu w ms. Ustaw 0, aby pominąć."
+              },
+              "fadeOut": {
+                "title": "Zanikanie",
+                "tooltip": "Czas zanikania efektu na końcu w ms. Ustaw 0, aby pominąć."
+              },
+              "document": {
+                "title": "Dokument",
+                "tooltip": "Dokument powiązany z efektem. Usunięcie dokumentu kończy trwały efekt."
+              },
+              "scale": {
+                "title": "Skala",
+                "tooltip": "Skaluj efekt względem rozmiaru celu. Wartość 1 oznacza ten sam rozmiar."
+              },
+              "persist": {
+                "title": "Zachowaj",
+                "tooltip": "Zachowaj efekt do chwili zakończenia go lub usunięcia powiązanego dokumentu."
+              },
+              "persistTokenPrototype": {
+                "title": "Zachowaj na prototypie żetonu",
+                "tooltip": "Zapisz trwały efekt w prototypie żetonu, aby dziedziczyły go kopie."
+              },
+              "waitUntilFinished": {
+                "title": "Czekaj na zakończenie",
+                "tooltip": "Wznów sekwencję dopiero po zakończeniu efektu."
+              },
+              "waitDelay": {
+                "title": "Opóźnienie oczekiwania",
+                "tooltip": "Przy włączonej opcji „Czekaj na zakończenie” zmienia czas oczekiwania o podaną liczbę ms. Wartość ujemna przyspiesza wznowienie. W przeciwnym razie wartość dodatnia opóźnia rozpoczęcie efektu."
+              }
+            }
+          },
+          "ez-ranged": {
+            "title": "Prosty atak dystansowy",
+            "subtitle": "Gotowy efekt pocisku",
+            "group": {
+              "impact": "Trafienie",
+              "return": "Powrót"
+            },
+            "io": {
+              "source": {
+                "title": "Źródło",
+                "tooltip": "Punkt startu pocisku, zwykle atakujący."
+              },
+              "target": {
+                "title": "Cel",
+                "tooltip": "Punkt, w stronę którego rozciąga się pocisk, zwykle atakowany żeton."
+              },
+              "file": {
+                "title": "Plik",
+                "tooltip": "Ścieżka do pliku efektu lub wpisu w bazie Sequencera."
+              },
+              "item": {
+                "title": "Przedmiot",
+                "tooltip": "Przedmiot, z którego oddano strzał. Nadaje efektowi nazwę i źródło, dzięki czemu inne węzły mogą go później odnaleźć lub zakończyć."
+              },
+              "outcome": {
+                "title": "Wynik",
+                "tooltip": "Stopień sukcesu ataku. Przy porażce i krytycznej porażce pocisk chybia."
+              },
+              "impactFile": {
+                "title": "Plik",
+                "tooltip": "Efekt w miejscu uderzenia pocisku – na celu lub obok niego przy chybieniu. Pozostaw puste, aby pominąć."
+              },
+              "impactScale": {
+                "title": "Skala",
+                "tooltip": "Rozmiar efektu trafienia względem celu. Wartość 1 dopasowuje rozmiar, a 0 zachowuje rozmiar pliku."
+              },
+              "impactDelay": {
+                "title": "Opóźnienie",
+                "tooltip": "Odstęp w ms między końcem lotu a początkiem trafienia i powrotu. Wartości ujemne przyspieszają te efekty, co zwykle jest potrzebne, bo pocisk zanika po trafieniu."
+              },
+              "returnFile": {
+                "title": "Plik",
+                "tooltip": "Efekt powrotny od miejsca trafienia do źródła, np. powracający sztylet. Pozostaw puste, aby pominąć."
+              },
+              "impact": {
+                "title": "Trafienie",
+                "tooltip": "Efekt trafienia, jeśli ustawiono plik trafienia."
+              },
+              "return": {
+                "title": "Powrót",
+                "tooltip": "Efekt powrotu, jeśli ustawiono plik powrotu."
+              },
+              "waitUntilFinished": {
+                "title": "Czekaj na zakończenie",
+                "tooltip": "Wznów sekwencję dopiero po zakończeniu efektu."
+              },
+              "waitDelay": {
+                "title": "Opóźnienie oczekiwania",
+                "tooltip": "Przy włączonej opcji „Czekaj na zakończenie” zmienia czas oczekiwania o podaną liczbę ms. Wartość ujemna przyspiesza wznowienie. W przeciwnym razie wartość dodatnia opóźnia rozpoczęcie efektu."
+              }
+            }
+          },
+          "ez-melee": {
+            "title": "Prosty atak wręcz",
+            "subtitle": "Gotowy zamach bronią",
+            "io": {
+              "source": {
+                "title": "Źródło",
+                "tooltip": "Kto wykonuje zamach, zwykle atakujący. Jeśli jest żetonem, zamach podąża za nim."
+              },
+              "target": {
+                "title": "Cel",
+                "tooltip": "Cel zamachu, zwykle atakowany żeton."
+              },
+              "file": {
+                "title": "Plik",
+                "tooltip": "Ścieżka do pliku efektu lub wpisu w bazie Sequencera."
+              },
+              "item": {
+                "title": "Przedmiot",
+                "tooltip": "Użyta broń lub przedmiot. Określa nazwę i źródło efektu."
+              },
+              "outcome": {
+                "title": "Wynik",
+                "tooltip": "Stopień sukcesu ataku. Przy porażce i krytycznej porażce zamach chybia."
+              },
+              "scale": {
+                "title": "Skala",
+                "tooltip": "Rozmiar zamachu względem źródła. Grafiki ataków wręcz są zwykle około czterokrotnie większe od żetonu."
+              },
+              "anchor": {
+                "title": "Punkt zakotwiczenia",
+                "tooltip": "Położenie źródła w efekcie od 0,0 (lewy górny róg) do 1,1 (prawy dolny). Domyślnie nieco na lewo od środka, aby zamach sięgał poza źródło."
+              },
+              "randomMirror": {
+                "title": "Losowe odbicie",
+                "tooltip": "Losowo odbijaj zamach w pionie, aby kolejne ataki różniły się kierunkiem."
+              },
+              "waitUntilFinished": {
+                "title": "Czekaj na zakończenie",
+                "tooltip": "Wznów sekwencję dopiero po zakończeniu efektu."
+              },
+              "waitDelay": {
+                "title": "Opóźnienie oczekiwania",
+                "tooltip": "Przy włączonej opcji „Czekaj na zakończenie” zmienia czas oczekiwania o podaną liczbę ms. Wartość ujemna przyspiesza wznowienie. W przeciwnym razie wartość dodatnia opóźnia rozpoczęcie efektu."
+              }
+            }
+          },
+          "ez-sound": {
+            "title": "Prosty dźwięk",
+            "subtitle": "Gotowy dźwięk",
+            "io": {
+              "location": {
+                "title": "Położenie",
+                "tooltip": "Miejsce emisji dźwięku. Głośność maleje z odległością. Bez połączenia wszyscy usłyszą pełną głośność."
+              },
+              "moveTowards": {
+                "title": "Przemieść w stronę",
+                "tooltip": "Przesuń źródło dźwięku w tym kierunku, np. dla przelatującego pocisku. Wymaga ustawienia położenia."
+              },
+              "file": {
+                "title": "Plik",
+                "tooltip": "Ścieżka do pliku dźwiękowego lub wpisu w bazie Sequencera."
+              },
+              "item": {
+                "title": "Przedmiot",
+                "tooltip": "Przedmiot wywołujący dźwięk. Określa jego nazwę i źródło."
+              },
+              "volume": {
+                "title": "Głośność",
+                "tooltip": "Głośność od 0 do 1. Domyślna wartość Sequencera to 0,8."
+              },
+              "radius": {
+                "title": "Promień",
+                "tooltip": "Zasięg słyszalności od źródła dźwięku w jednostkach sceny (zwykle w stopach)."
+              },
+              "sound": {
+                "title": "Dźwięk",
+                "tooltip": "Sekcja dźwięku, którą inne węzły mogą modyfikować w dowolnej kolejności."
+              },
+              "waitUntilFinished": {
+                "title": "Czekaj na zakończenie",
+                "tooltip": "Wznów sekwencję dopiero po zakończeniu dźwięku."
+              },
+              "waitDelay": {
+                "title": "Opóźnienie oczekiwania",
+                "tooltip": "Przy włączonej opcji „Czekaj na zakończenie” zmienia czas oczekiwania o podaną liczbę ms. Wartość ujemna przyspiesza wznowienie. W przeciwnym razie wartość dodatnia opóźnia odtworzenie dźwięku."
+              }
+            }
+          },
+          "ez-template": {
+            "title": "Prosty szablon",
+            "subtitle": "Gotowy efekt szablonu",
+            "io": {
+              "template": {
+                "title": "Szablon",
+                "tooltip": "Region szablonu pomiarowego, do którego należy dopasować efekt."
+              },
+              "file": {
+                "title": "Plik",
+                "tooltip": "Ścieżka do pliku efektu lub wpisu w bazie Sequencera."
+              },
+              "item": {
+                "title": "Przedmiot",
+                "tooltip": "Przedmiot tworzący szablon. Określa nazwę i źródło efektu."
+              },
+              "scale": {
+                "title": "Skala promienia",
+                "tooltip": "Mnożnik rozmiaru szablonów zawierających jedno koło."
+              },
+              "waitUntilFinished": {
+                "title": "Czekaj na zakończenie",
+                "tooltip": "Wznów sekwencję dopiero po zakończeniu efektu."
+              },
+              "waitDelay": {
+                "title": "Opóźnienie oczekiwania",
+                "tooltip": "Przy włączonej opcji „Czekaj na zakończenie” zmienia czas oczekiwania o podaną liczbę ms. Wartość ujemna przyspiesza wznowienie. W przeciwnym razie wartość dodatnia opóźnia rozpoczęcie efektu."
+              }
+            }
+          }
+        },
+        "action": {
+          "execute-animation-ta": {
+            "title": "Uruchom animację",
+            "subtitle": "Uruchamia animację o podanej nazwie i przekazuje jej sekwencję.",
+            "io": {
+              "sequence": {
+                "title": "Sekwencja",
+                "tooltip": "Podłącz sekcję (np. efekt), aby w tym miejscu dołączyć zagnieżdżoną animację do sekwencji wyzwalacza. Jej węzeł „Odtwórz” doda tu swoje sekcje zamiast je odtwarzać. Bez połączenia animacja odtworzy się niezależnie."
+              },
+              "name": {
+                "title": "Nazwa",
+                "tooltip": "Nazwy animacji do uruchomienia, dopasowywane do węzłów „Rozpocznij animację”. Rozdziel nazwy przecinkami. Puste pole przejmuje nazwę, z którą uruchomiono bieżącą animację."
+              },
+              "skipSelf": {
+                "title": "Pomiń ten wyzwalacz",
+                "tooltip": "Pomiń ten wyzwalacz i przekaż nazwę kolejnemu pasującemu wyzwalaczowi, np. drugiemu `damage:*`. Animacje uruchomione stąd również pominą ten wyzwalacz."
+              },
+              "ignore": {
+                "title": "Ignoruj wyzwalacze",
+                "tooltip": "Nazwy pomijanych wyzwalaczy rozdzielone przecinkami. Animacje uruchomione stąd również je pominą."
+              },
+              "actor": {
+                "title": "Aktor",
+                "tooltip": "Aktor źródłowy przekazywany do zagnieżdżonej animacji."
+              },
+              "sources": {
+                "title": "Źródła",
+                "tooltip": "Źródłowe żetony lub obiekty przekazywane do zagnieżdżonej animacji."
+              },
+              "targets": {
+                "title": "Cele",
+                "tooltip": "Docelowe żetony lub obiekty przekazywane do zagnieżdżonej animacji."
+              },
+              "item": {
+                "title": "Przedmiot",
+                "tooltip": "Przedmiot źródłowy przekazywany do zagnieżdżonej animacji."
+              },
+              "options": {
+                "title": "Opcje",
+                "tooltip": "Lista opcji tekstowych przekazywanych do zagnieżdżonej animacji, np. opcji rzutu."
+              },
+              "await": {
+                "title": "Poczekaj",
+                "tooltip": "Zaczekaj na zakończenie zagnieżdżonej animacji. Opcja jest zawsze aktywna po podłączeniu sekwencji."
+              },
+              "input": {
+                "title": "Dane wejściowe",
+                "tooltip": "Dodatkowe wartości przekazywane na wyjścia ścieżek węzła „Rozpocznij animację” zagnieżdżonej animacji."
+              }
+            }
+          },
+          "crosshair-pick": {
+            "title": "Wybierz położenie",
+            "subtitle": "Prosi użytkownika o umieszczenie celownika i czeka na wybór.",
+            "outs": {
+              "placed": "Umieszczono",
+              "cancelled": "Anulowano"
+            },
+            "io": {
+              "type": {
+                "title": "Rodzaj",
+                "tooltip": "Kształt szablonu celownika (circle, cone, rect, ray)."
+              },
+              "distance": {
+                "title": "Odległość",
+                "tooltip": "Promień lub długość w jednostkach siatki. Przy 0 obowiązuje domyślna wartość Sequencera."
+              },
+              "angle": {
+                "title": "Kąt",
+                "tooltip": "Kąt stożka w stopniach. Ustaw 0 dla wartości domyślnej."
+              },
+              "direction": {
+                "title": "Kierunek",
+                "tooltip": "Kierunek początkowy stożka lub promienia w stopniach. Ustaw 0, aby pominąć."
+              },
+              "width": {
+                "title": "Szerokość",
+                "tooltip": "Szerokość promienia w jednostkach siatki. Ustaw 0 dla wartości domyślnej."
+              },
+              "label": {
+                "title": "Etykieta",
+                "tooltip": "Tekst na celowniku. Pozostaw puste, aby pominąć."
+              },
+              "borderColor": {
+                "title": "Kolor obramowania",
+                "tooltip": "Kolor obramowania celownika w zapisie szesnastkowym (np. #000000). Puste pole zachowuje kolor domyślny."
+              },
+              "fillColor": {
+                "title": "Kolor wypełnienia",
+                "tooltip": "Kolor wypełnienia celownika w zapisie szesnastkowym. Puste pole oznacza kolor użytkownika."
+              },
+              "gridHighlight": {
+                "title": "Podświetlenie siatki",
+                "tooltip": "Podświetl objęte działaniem pola siatki. Domyślnie włączone."
+              },
+              "lockDrag": {
+                "title": "Zablokuj przeciąganie",
+                "tooltip": "Zablokuj przeciąganie punktu końcowego. Domyślnie włączone."
+              },
+              "timeout": {
+                "title": "Limit czasu",
+                "tooltip": "Liczba sekund na umieszczenie celownika przed anulowaniem. Wartość 0 wyłącza limit."
+              },
+              "config": {
+                "title": "Konfiguracja",
+                "tooltip": "Obiekt JSON łączony z danymi wejściowymi także na niższych poziomach. Pozwala ustawić ikonę, ograniczenia zasięgu położenia i kolory wielokąta zasięgu."
+              },
+              "user": {
+                "title": "Użytkownik",
+                "tooltip": "Kto umieszcza celownik. Domyślnie użytkownik, który wywołał animację, a gdy jest niedostępny, osoba wykonująca wyzwalacz."
+              },
+              "location": {
+                "title": "Położenie",
+                "tooltip": "Wybrany punkt do wykorzystania przez węzły położenia."
+              },
+              "directionOut": {
+                "title": "Kierunek",
+                "tooltip": "Wybrany kierunek w stopniach."
+              },
+              "distanceOut": {
+                "title": "Odległość",
+                "tooltip": "Wybrana odległość w jednostkach siatki."
+              }
+            }
+          }
+        },
+        "extractor": {
+          "extract-coordinates": {
+            "title": "Odczytaj współrzędne",
+            "subtitle": "Zapisuje bieżącą pozycję celu",
+            "io": {
+              "target": {
+                "title": "Cel",
+                "tooltip": "Cel, którego bieżące współrzędne na mapie należy zapisać."
+              },
+              "coordinates": {
+                "title": "Współrzędne",
+                "tooltip": "Zapisane współrzędne X/Y celu jako punkt."
+              }
+            }
+          },
+          "template-info": {
+            "title": "Dane szablonu",
+            "subtitle": "Położenie i kierunek szablonu.",
+            "io": {
+              "template": {
+                "title": "Szablon",
+                "tooltip": "Region szablonu pomiarowego do odczytania."
+              },
+              "center": {
+                "title": "Środek",
+                "tooltip": "Środek obszaru szablonu. W przypadku stożka i linii leży między początkiem a końcem."
+              },
+              "origin": {
+                "title": "Początek",
+                "tooltip": "Początek szablonu – wierzchołek stożka, początek linii lub środek wybuchu."
+              },
+              "end": {
+                "title": "Koniec",
+                "tooltip": "Dalszy koniec stożka lub linii wzdłuż ich kierunku. Dla innych kształtów pole jest puste."
+              },
+              "direction": {
+                "title": "Kierunek",
+                "tooltip": "Kierunek stożka lub linii w stopniach. Wartość 0 oznacza kierunek w prawo. Kąty rosną zgodnie z ruchem wskazówek zegara."
+              },
+              "distance": {
+                "title": "Odległość",
+                "tooltip": "Promień szablonu lub długość linii w polach siatki."
+              },
+              "shape": {
+                "title": "Kształt",
+                "tooltip": "Rodzaj obszaru szablonu zapisany przez PF2e (burst, cone, emanation, line) albo rodzaj kształtu regionu, jeśli PF2e nie podaje obszaru."
+              }
+            }
+          },
+          "massloop": {
+            "title": "Pętla zbiorcza",
+            "states": {
+              "callback": "Funkcja zwrotna",
+              "repeat": "Powtórz"
+            },
+            "io": {
+              "out": {
+                "title": "Wyjście pętli",
+                "tooltip": "Wykonuje się raz na każde powtórzenie pętli."
+              },
+              "outAfter": {
+                "title": "Wyjście końcowe",
+                "tooltip": "Wykonuje się po zakończeniu wszystkich pętli."
+              },
+              "count": {
+                "title": "Liczba",
+                "tooltip": "Liczba powtórzeń pętli."
+              },
+              "sources": {
+                "title": "Źródła"
+              },
+              "useSource": {
+                "title": "Użyj źródła, jeśli nie ma celów",
+                "tooltip": "Jeśli nie ma celów, wykonuj pętlę dla źródeł. Przydaje się przy efektach działających na użytkownika bez wskazania celu, np. po wypiciu mikstury."
+              },
+              "source": {
+                "title": "Źródło"
+              },
+              "isFinal": {
+                "title": "Ostatnie powtórzenie",
+                "tooltip": "Czy to ostatnie powtórzenie pętli."
+              },
+              "index": {
+                "title": "Indeks",
+                "tooltip": "Bieżący indeks pętli, liczony od 0."
+              }
+            }
+          }
+        },
+        "logic": {
+          "module-enabled": {
+            "title": "Moduł włączony",
+            "outs": {
+              "true": "Prawda",
+              "false": "Fałsz"
+            },
+            "io": {
+              "module": {
+                "title": "Moduł",
+                "tooltip": "Identyfikator modułu z manifestu. Wynik to „Prawda”, gdy moduł jest zainstalowany i włączony, w przeciwnym razie „Fałsz”."
+              }
+            }
+          }
+        },
+        "sequence": {
+          "effect": {
+            "title": "Efekt",
+            "subtitle": "Rozpoczyna efekt Sequencera",
+            "io": {
+              "item": {
+                "title": "Przedmiot",
+                "tooltip": "Przedmiot wywołujący efekt. Uzupełnia puste pola nazwy i źródła."
+              },
+              "name": {
+                "title": "Nazwa",
+                "tooltip": "Zapisuje pozycję efektu, dzięki czemu inne węzły mogą odwoływać się do położeń wcześniejszych efektów."
+              },
+              "origin": {
+                "title": "Początek",
+                "tooltip": "Dodaje informacje do efektu, np. UUID przedmiotu źródłowego, aby później odnaleźć lub zakończyć efekt."
+              },
+              "effect": {
+                "title": "Efekt",
+                "tooltip": "Sekcja efektu, którą inne węzły mogą modyfikować w dowolnej kolejności."
+              }
+            }
+          },
+          "animation": {
+            "title": "Animacja",
+            "subtitle": "Aktualizuje żeton za pomocą animacji",
+            "io": {
+              "target": {
+                "title": "Cel",
+                "tooltip": "Żeton, do którego mają się odnosić ruch, obrót, zanikanie i widoczność."
+              },
+              "animation": {
+                "title": "Animacja",
+                "tooltip": "Sekcja animacji, którą inne węzły mogą modyfikować w dowolnej kolejności."
+              }
+            }
+          },
+          "crosshair": {
+            "title": "Celownik",
+            "subtitle": "Pozwala użytkownikowi ustawić celownik",
+            "io": {
+              "name": {
+                "title": "Nazwa",
+                "tooltip": "Zapisuje wybrany punkt pod nazwą, której można używać w kolejnych sekcjach."
+              },
+              "user": {
+                "title": "Użytkownik",
+                "tooltip": "Kto umieszcza celownik. Domyślnie użytkownik, który wywołał animację, a gdy jest niedostępny, osoba wykonująca wyzwalacz."
+              },
+              "timeout": {
+                "title": "Limit czasu",
+                "tooltip": "Liczba sekund na umieszczenie celownika przed anulowaniem. Wartość 0 wyłącza limit."
+              },
+              "configure": {
+                "title": "Skonfiguruj",
+                "tooltip": "Podłącz tutaj węzły kształtu, wyglądu i zachowania. Ta gałąź kończy się przed wyświetleniem celownika."
+              },
+              "placed": {
+                "title": "Umieszczono",
+                "tooltip": "Po umieszczeniu celownika wznawia działanie i przekazuje jego położenie na wyjścia."
+              },
+              "cancelled": {
+                "title": "Anulowano",
+                "tooltip": "Wznawia działanie po anulowaniu, przekroczeniu limitu czasu lub gdy nikt nie mógł ustawić celownika."
+              },
+              "crosshair": {
+                "title": "Celownik",
+                "tooltip": "Konfigurowany celownik dla węzłów podłączonych do wyjścia „Skonfiguruj”."
+              },
+              "positionName": {
+                "title": "Nazwa pozycji",
+                "tooltip": "Zwraca podaną nazwę celownika."
+              },
+              "location": {
+                "title": "Położenie",
+                "tooltip": "Wybrany punkt umieszczenia."
+              },
+              "direction": {
+                "title": "Kierunek",
+                "tooltip": "Wybrany kierunek w stopniach."
+              },
+              "distance": {
+                "title": "Odległość",
+                "tooltip": "Wybrana odległość w jednostkach siatki."
+              }
+            }
+          },
+          "sound": {
+            "title": "Dźwięk",
+            "subtitle": "Rozpoczyna sekcję dźwięku Sequencera",
+            "io": {
+              "file": {
+                "title": "Plik",
+                "tooltip": "Ścieżka do pliku lub wpisu w bazie Sequencera. Można ją też podać w węźle „Plik”."
+              },
+              "item": {
+                "title": "Przedmiot",
+                "tooltip": "Przedmiot wywołujący dźwięk. Ustawia źródło i uzupełnia pustą nazwę."
+              },
+              "name": {
+                "title": "Nazwa",
+                "tooltip": "Zapisuje pozycję dźwięku pod nazwą do użycia w kolejnych sekcjach."
+              },
+              "sound": {
+                "title": "Dźwięk",
+                "tooltip": "Sekcja dźwięku, którą inne węzły mogą modyfikować w dowolnej kolejności."
+              }
+            }
+          },
+          "scrolling-text": {
+            "title": "Przewijany tekst",
+            "subtitle": "Rozpoczyna sekcję przewijanego tekstu Sequencera.",
+            "io": {
+              "target": {
+                "title": "Cel",
+                "tooltip": "Żeton lub punkt, od którego zaczyna się przewijanie tekstu."
+              },
+              "text": {
+                "title": "Tekst",
+                "tooltip": "Tekst do przewinięcia. Pozostaw puste, aby ustawić go w węźle „Tekst”."
+              },
+              "textStyle": {
+                "title": "Styl tekstu",
+                "tooltip": "Obiekt PIXI.TextStyle w formacie JSON określający wygląd tekstu."
+              },
+              "scrollingText": {
+                "title": "Przewijany tekst",
+                "tooltip": "Sekcja przewijanego tekstu, którą inne węzły mogą modyfikować w dowolnej kolejności."
+              }
+            }
+          },
+          "canvas-pan": {
+            "title": "Przesunięcie widoku",
+            "subtitle": "Rozpoczyna przesunięcie widoku w Sequencerze",
+            "io": {
+              "target": {
+                "title": "Cel",
+                "tooltip": "Żeton lub punkt, na który przesunie się kamera."
+              },
+              "duration": {
+                "title": "Czas trwania",
+                "tooltip": "Czas przesunięcia w ms. Ustaw 0 dla wartości domyślnej."
+              },
+              "scale": {
+                "title": "Skala",
+                "tooltip": "Powiększenie u celu. Ustaw 0, aby zachować bieżące powiększenie."
+              },
+              "canvasPan": {
+                "title": "Przesunięcie widoku",
+                "tooltip": "Sekcja przesuwania widoku, którą inne węzły mogą modyfikować w dowolnej kolejności."
+              }
+            }
+          },
+          "wait": {
+            "title": "Czekaj",
+            "subtitle": "Czeka przed następną sekcją",
+            "io": {
+              "min": {
+                "title": "Minimum",
+                "tooltip": "Czas oczekiwania w ms. Po ustawieniu maksimum czas jest losowany z zakresu. Ustaw 0, aby pominąć."
+              },
+              "max": {
+                "title": "Maksimum",
+                "tooltip": "Górna granica losowego czasu oczekiwania w ms. Wartość 0 oznacza stały czas."
+              }
+            }
+          },
+          "then-do": {
+            "title": "Następnie wykonaj",
+            "subtitle": "Wykonuje funkcję w sekwencji",
+            "io": {
+              "code": {
+                "title": "Kod",
+                "tooltip": "Kod JavaScript wykonywany jako krok sekwencji. W funkcji `this` oznacza sekwencję, więc możesz ją rozszerzyć przez this.effect(), this.wait() itp. Pozostaw puste, aby pominąć."
+              }
+            }
+          },
+          "end-effects": {
+            "title": "Zakończ efekty",
+            "subtitle": "Kończy odtwarzanie efektów",
+            "io": {
+              "target": {
+                "title": "Cel",
+                "tooltip": "Kończy efekty tylko na tym żetonie lub w tym regionie."
+              },
+              "item": {
+                "title": "Przedmiot",
+                "tooltip": "Kończy tylko efekty pochodzące z przedmiotu podanego na wejściu „Przedmiot” innego węzła."
+              },
+              "origin": {
+                "title": "Początek",
+                "tooltip": "Kończy tylko efekty o tym źródle, zwykle UUID przedmiotu. To pole ma pierwszeństwo przed polem „Przedmiot”."
+              },
+              "name": {
+                "title": "Nazwa",
+                "tooltip": "Kończy tylko efekty o tej nazwie."
+              }
+            }
+          },
+          "macro": {
+            "title": "Makro",
+            "subtitle": "Uruchamia makro w sekwencji",
+            "io": {
+              "macro": {
+                "title": "Makro",
+                "tooltip": "Nazwa, identyfikator lub UUID makra uruchamianego jako krok sekwencji. W makrze `this` oznacza sekwencję, więc makro może ją rozszerzyć. Pozostaw puste, aby pominąć."
+              },
+              "args": {
+                "title": "Argumenty",
+                "tooltip": "Obiekt JSON przekazywany do zakresu zmiennych makra."
+              }
+            }
+          },
+          "named-location": {
+            "title": "Nazwane położenie",
+            "subtitle": "Zapisuje położenie do późniejszego użycia",
+            "io": {
+              "name": {
+                "title": "Nazwa",
+                "tooltip": "Nazwa, pod którą położenie zostanie zapisane na potrzeby dalszych sekcji."
+              },
+              "location": {
+                "title": "Położenie",
+                "tooltip": "Żeton, region, punkt lub nazwane położenie do zapisania."
+              },
+              "positionName": {
+                "title": "Nazwa pozycji",
+                "tooltip": "Zwraca nazwę położenia dla innych wejść położenia."
+              }
+            }
+          },
+          "token-magic": {
+            "title": "Token Magic FX",
+            "subtitle": "Dodaje lub usuwa filtr Token Magic FX.",
+            "states": {
+              "add": "Dodaj",
+              "remove": "Usuń"
+            },
+            "group": {
+              "wait": "Czekaj na zakończenie",
+              "lifetime": "Czas działania"
+            },
+            "io": {
+              "filter": {
+                "title": "Filtr",
+                "tooltip": "Filtr przekazany bezpośrednio z węzła „Dodaj” do węzła „Usuń”. Zastępuje cel, ustawienie wstępne, parametry i tryb lokalny. Połączenie działa tylko w trakcie jednego uruchomienia wyzwalacza. Przy późniejszym usuwaniu trwałego filtra wskaż cel i ustawienie wstępne."
+              },
+              "target": {
+                "title": "Cel",
+                "tooltip": "Żeton lub region, na który zostanie nałożony filtr. Token Magic FX wymaga obiektu na mapie, więc punkty i nazwane położenia nie są obsługiwane."
+              },
+              "preset": {
+                "title": "Ustawienie wstępne",
+                "tooltip": "Nazwa ustawienia z biblioteki Token Magic FX. Jest pomijana po podaniu parametrów. Przy usuwaniu wskaż to samo ustawienie co przy dodawaniu."
+              },
+              "params": {
+                "title": "Parametry",
+                "tooltip": "Tablica JSON parametrów filtrów Token Magic FX zastępująca ustawienie wstępne. Każdy wpis wymaga pola filterType. Brakujący wspólny filterId zostanie wygenerowany."
+              },
+              "local": {
+                "title": "Lokalnie",
+                "tooltip": "Używa lokalnego filtra grafiki zamiast flag obiektu na mapie. Opcja jest wymuszona przy lokalnym odtwarzaniu sekwencji. Węzły „Dodaj” i „Usuń” muszą mieć takie samo ustawienie."
+              },
+              "waitUntilFinished": {
+                "title": "Czekaj na zakończenie",
+                "tooltip": "Wstrzymuje całą sekwencję do zakończenia operacji Token Magic FX. Dla filtrów trwałych lub o ustalonym czasie działania czeka na usunięcie filtra."
+              },
+              "persist": {
+                "title": "Zachowaj",
+                "tooltip": "Zachowuje filtr po zakończeniu sekwencji, aż upłynie czas lub zostanie usunięty powiązany dokument. Lokalnych filtrów nie zapisuje się w dokumencie, więc znikają po przeładowaniu lub zmianie obrazu albo rozmiaru żetonu."
+              },
+              "duration": {
+                "title": "Czas trwania",
+                "tooltip": "Czas działania filtra w ms od jego nałożenia. Filtr może działać dłużej niż sekwencja. Wartość 0 kończy filtr wraz z sekwencją."
+              },
+              "tieTo": {
+                "title": "Powiąż z UUID",
+                "tooltip": "Rozdzielone przecinkami UUID dokumentów. Usunięcie któregokolwiek usuwa filtr. Pozostaw puste, aby pominąć."
+              },
+              "tieToDocs": {
+                "title": "Powiąż z dokumentami",
+                "tooltip": "Dokumenty powiązane z filtrem. Usunięcie któregokolwiek usuwa filtr."
+              }
+            }
+          },
+          "play": {
+            "title": "Odtwórz",
+            "subtitle": "Odtwarza efekt Sequencera",
+            "io": {
+              "remote": {
+                "title": "Zdalnie",
+                "tooltip": "Wykonuje sekwencję niezależnie na komputerze każdego użytkownika. Po włączeniu nie obsługuje sekcji .animation()."
+              },
+              "preload": {
+                "title": "Wczytaj z wyprzedzeniem",
+                "tooltip": "W sekcjach z .file() wczytuje z wyprzedzeniem wszystkie pliki do odtworzenia."
+              },
+              "local": {
+                "title": "Lokalnie",
+                "tooltip": "Odtwarza sekcje tylko u użytkownika uruchamiającego sekwencję. Dotyczy wszystkich efektów wyzwalacza, nawet jeśli kolejne węzły „Odtwórz” działają zdalnie."
+              }
+            }
+          },
+          "motion": {
+            "title": "Ruch",
+            "subtitle": "Przesuwa żeton bez zmiany jego danych",
+            "io": {
+              "target": {
+                "title": "Cel",
+                "tooltip": "Żeton do animowania. Podłącz tekst, aby podać UUID lub identyfikator żetonu, kafla albo rysunku."
+              },
+              "item": {
+                "title": "Przedmiot",
+                "tooltip": "Przedmiot wywołujący ruch. Ustawia źródło i uzupełnia pustą nazwę."
+              },
+              "name": {
+                "title": "Nazwa",
+                "tooltip": "Nazwa ruchu, po której węzeł „Zakończ ruchy” może go zatrzymać."
+              },
+              "persist": {
+                "title": "Zachowaj",
+                "tooltip": "„Nie” odtwarza ruch raz. „Do zakończenia” utrzymuje go do użycia węzła „Zakończ ruchy” i zachowuje po przeładowaniu, chyba że sekwencja jest lokalna. „Do przemieszczenia” utrzymuje ruch do przesunięcia lub obrotu żetonu."
+              },
+              "zIndex": {
+                "title": "Indeks Z",
+                "tooltip": "Podczas ruchu wyświetla żeton przed innymi na tej samej wysokości. Wyższa wartość oznacza bliższy plan. Ustaw 0, aby pominąć."
+              },
+              "motion": {
+                "title": "Ruch",
+                "tooltip": "Sekcja ruchu, którą inne węzły mogą modyfikować w dowolnej kolejności."
+              }
+            }
+          }
+        },
+        "effect": {
+          "file": {
+            "title": "Plik",
+            "subtitle": "Wybiera pliki do odtworzenia",
+            "io": {
+              "file": {
+                "title": "Plik",
+                "tooltip": "Ścieżka zgodna z Sequencerem, prowadząca do pliku lub wpisu w bazie Sequencera."
+              },
+              "baseFolder": {
+                "title": "Folder podstawowy",
+                "tooltip": "Ścieżka folderu dodawana na początku ścieżek względnych. Pozostaw puste, aby pominąć."
+              },
+              "mustache": {
+                "title": "Mustache",
+                "tooltip": "Obiekt JSON z wartościami wstawianymi do ścieżki pliku zgodnie ze składnią Handlebars lub Mustache. Pozostaw puste, aby pominąć."
+              },
+              "fileAdv": {
+                "title": "Plik",
+                "tooltip": "Tablica JSON ścieżek do plików lub wpisów w bazie Sequencera."
+              },
+              "mustacheAdv": {
+                "title": "Mustache",
+                "tooltip": "Obiekt zawierający stałe lub funkcje wstawiane do ścieżki pliku zgodnie ze składnią Handlebars lub Mustache. Pozostaw puste, aby pominąć."
+              }
+            }
+          },
+          "location": {
+            "title": "Położenie",
+            "subtitle": "Określa położenie efektu",
+            "states": {
+              "points": "Punkt",
+              "targets": "Cel",
+              "screenSpace": "Ekran"
+            },
+            "group": {
+              "attach": "Opcje przypięcia"
+            },
+            "io": {
+              "location": {
+                "title": "Położenie",
+                "tooltip": "Miejsce odtworzenia efektu."
+              },
+              "exitOnEmpty": {
+                "title": "Przerwij przy braku danych",
+                "tooltip": "Przerwij powiązany efekt przy braku poprawnego położenia. Domyślnie włączone."
+              },
+              "align": {
+                "title": "Wyrównanie",
+                "tooltip": "Punkt obiektu, do którego przyciągany jest efekt. Domyślnie środek."
+              },
+              "edge": {
+                "title": "Krawędź",
+                "tooltip": "Umieść efekt przy krawędzi obiektu od wewnątrz, od zewnątrz lub na samej krawędzi (domyślnie)."
+              },
+              "bindVisibility": {
+                "title": "Powiąż widoczność",
+                "tooltip": "Ukryj efekt wraz z obiektem. Domyślnie włączone."
+              },
+              "bindAlpha": {
+                "title": "Powiąż krycie",
+                "tooltip": "Dopasuj krycie efektu do krycia obiektu. Domyślnie włączone."
+              },
+              "bindScale": {
+                "title": "Powiąż skalę",
+                "tooltip": "Przy skalowaniu do obiektu powiąż skalę efektu z obiektem. Domyślnie włączone."
+              },
+              "bindRotation": {
+                "title": "Powiąż obrót",
+                "tooltip": "Obracaj efekt wraz z obiektem. Domyślnie włączone."
+              },
+              "bindElevation": {
+                "title": "Powiąż wysokość",
+                "tooltip": "Dopasuj wysokość efektu do wysokości obiektu. Domyślnie włączone."
+              },
+              "snapToGrid": {
+                "title": "Przyciągaj do siatki",
+                "tooltip": "Przyciągnij końcową pozycję efektu do siatki sceny."
+              },
+              "aboveUI": {
+                "title": "Nad interfejsem",
+                "tooltip": "Wyświetl efekt ekranowy nad wszystkimi elementami interfejsu Foundry."
+              },
+              "position": {
+                "title": "Pozycja",
+                "tooltip": "Przesunięcie na ekranie względem punktu zakotwiczenia. Ustaw 0,0, aby pominąć."
+              },
+              "anchor": {
+                "title": "Punkt zakotwiczenia",
+                "tooltip": "Punkt zakotwiczenia na ekranie. X w poziomie, Y w pionie. Domyślnie 0,5."
+              },
+              "scale": {
+                "title": "Skala ekranu",
+                "tooltip": "Obiekt JSON z polami x, y, fitX, fitY, ratioX, ratioY sterującymi skalowaniem na ekranie. Pozostaw puste, aby pominąć."
+              }
+            }
+          },
+          "flow": {
+            "title": "Przebieg",
+            "subtitle": "Kolejność, powtórzenia i warunki",
+            "group": {
+              "wait": "Czekaj na zakończenie",
+              "delay": "Opóźnienie",
+              "repeat": "Powtórzenia"
+            },
+            "io": {
+              "playIf": {
+                "title": "Odtwórz, jeśli",
+                "tooltip": "Odtwarzaj efekt tylko wtedy, gdy warunek jest spełniony. Domyślnie włączone."
+              },
+              "async": {
+                "title": "Asynchronicznie",
+                "tooltip": "Zaczekaj na zakończenie każdego powtórzenia przed rozpoczęciem następnego."
+              },
+              "waitUntilFinished": {
+                "title": "Czekaj na zakończenie",
+                "tooltip": "Wstrzymaj całą sekwencję do zakończenia tego efektu."
+              },
+              "waitDelayMin": {
+                "title": "Min. czas oczekiwania",
+                "tooltip": "Dodatkowy czas oczekiwania po zakończeniu w ms. Po ustawieniu maksimum jest losowany z zakresu. Ujemna wartość uruchamia następny efekt wcześniej."
+              },
+              "waitDelayMax": {
+                "title": "Maks. czas oczekiwania",
+                "tooltip": "Górna granica losowego opóźnienia po zakończeniu w ms. Przy 0 opóźnienie jest stałe."
+              },
+              "delayMin": {
+                "title": "Min. opóźnienie",
+                "tooltip": "Opóźnienie efektu w ms. Po ustawieniu maksimum jest losowane z zakresu. Ustaw 0, aby pominąć."
+              },
+              "delayMax": {
+                "title": "Maks. opóźnienie",
+                "tooltip": "Górna granica losowego opóźnienia odtwarzania w ms. Przy 0 opóźnienie jest stałe."
+              },
+              "repeats": {
+                "title": "Powtórzenia",
+                "tooltip": "Liczba powtórzeń efektu. Ustaw 0, aby pominąć."
+              },
+              "repeatDelayMin": {
+                "title": "Min. odstęp między powtórzeniami",
+                "tooltip": "Odstęp między powtórzeniami w ms. Po ustawieniu maksimum jest losowany z zakresu."
+              },
+              "repeatDelayMax": {
+                "title": "Maks. odstęp między powtórzeniami",
+                "tooltip": "Górna granica losowego odstępu między powtórzeniami w ms. Przy 0 odstęp jest stały."
+              }
+            }
+          },
+          "timing": {
+            "title": "Czas odtwarzania",
+            "subtitle": "Czas trwania i zakres odtwarzania",
+            "states": {
+              "milliseconds": "Milisekundy",
+              "percentage": "Procent"
+            },
+            "io": {
+              "playbackRate": {
+                "title": "Prędkość odtwarzania",
+                "tooltip": "Mnożnik prędkości odtwarzania. Wartość 2 podwaja prędkość, a 0,5 zmniejsza ją o połowę. Wartość 1 pozostawia prędkość bez zmian."
+              },
+              "startTime": {
+                "title": "Czas rozpoczęcia",
+                "tooltip": "Zacznij od tego miejsca w efekcie (ms). Ustaw 0, aby pominąć."
+              },
+              "endTime": {
+                "title": "Czas zakończenia",
+                "tooltip": "Zakończ efekt w tym miejscu (ms). Ustaw 0, aby pominąć."
+              },
+              "startPerc": {
+                "title": "Początek (%)",
+                "tooltip": "Zacznij od podanej części czasu trwania efektu (0–1). Ustaw 0, aby pominąć."
+              },
+              "endPerc": {
+                "title": "Koniec (%)",
+                "tooltip": "Zakończ efekt po tej części czasu trwania (0–1). Ustaw 0, aby pominąć."
+              }
+            }
+          },
+          "audio": {
+            "title": "Dźwięk",
+            "subtitle": "Głośność i wyciszanie dźwięku",
+            "group": {
+              "fadeIn": "Pojawianie się",
+              "fadeOut": "Zanikanie"
+            },
+            "io": {
+              "volume": {
+                "title": "Głośność",
+                "tooltip": "Głośność od 0 do 1. Ustaw –1, aby pominąć."
+              }
+            }
+          },
+          "rotation": {
+            "title": "Obrót",
+            "subtitle": "Obraca efekt i grafikę",
+            "group": {
+              "rotateIn": "Obrót na początku",
+              "rotateOut": "Obrót na końcu"
+            },
+            "io": {
+              "rotate": {
+                "title": "Obróć",
+                "tooltip": "Obróć kontener efektu o podaną liczbę stopni. Ustaw 0, aby pominąć."
+              },
+              "randomRotation": {
+                "title": "Losowy obrót",
+                "tooltip": "Obróć efekt o losowy kąt."
+              },
+              "spriteRotation": {
+                "title": "Obrót grafiki",
+                "tooltip": "Obróć grafikę o podaną liczbę stopni bez obracania kontenera. Ustaw 0, aby pominąć."
+              },
+              "randomSpriteRotation": {
+                "title": "Losowy obrót grafiki",
+                "tooltip": "Obróć losowo tylko grafikę."
+              },
+              "zeroSpriteRotation": {
+                "title": "Wyzeruj obrót grafiki",
+                "tooltip": "Zachowaj orientację grafiki przy obrocie kontenera."
+              },
+              "degrees": {
+                "title": "Stopnie",
+                "tooltip": "Liczba stopni obrotu w trakcie animacji."
+              }
+            }
+          },
+          "scale": {
+            "title": "Skala",
+            "subtitle": "Zmienia rozmiar efektu",
+            "states": {
+              "factor": "Mnożnik",
+              "object": "Do obiektu",
+              "size": "Rozmiar",
+              "spritePoint": "Punkt skalowania"
+            },
+            "group": {
+              "scaleIn": "Skalowanie na początku",
+              "scaleOut": "Skalowanie na końcu"
+            },
+            "io": {
+              "scale": {
+                "title": "Skala",
+                "tooltip": "Ogólny mnożnik rozmiaru. Ustaw 0, aby pominąć."
+              },
+              "scaleMax": {
+                "title": "Maks. skala",
+                "tooltip": "Przy wartości dodatniej losuje jednolitą skalę między ustawioną skalą a tą wartością."
+              },
+              "scalePoint": {
+                "title": "Skala",
+                "tooltip": "Mnożnik rozmiaru dla każdej osi. Wartość 0 na jednej osi zachowuje skalę 1, a na obu pomija skalowanie. Przy rozciąganiu zwiększ Y, aby poszerzyć efekt."
+              },
+              "objectScale": {
+                "title": "Skala obiektu",
+                "tooltip": "Skaluj efekt względem rozmiaru celu. Wartość 1 oznacza ten sam rozmiar."
+              },
+              "uniform": {
+                "title": "Jednolicie",
+                "tooltip": "Skaluj obie osie równomiernie względem obiektu."
+              },
+              "considerTokenScale": {
+                "title": "Uwzględnij skalę żetonu",
+                "tooltip": "Uwzględnij własną skalę żetonu w obliczeniach."
+              },
+              "width": {
+                "title": "Szerokość",
+                "tooltip": "Szerokość efektu w pikselach lub jednostkach siatki. Ustaw 0, aby pominąć."
+              },
+              "height": {
+                "title": "Wysokość",
+                "tooltip": "Wysokość efektu w pikselach lub jednostkach siatki. Ustaw 0, aby pominąć."
+              },
+              "spriteScale": {
+                "title": "Skala grafiki",
+                "tooltip": "Mnożnik skali, pomijany przy rozciąganiu. Ustaw 0, aby pominąć."
+              },
+              "spriteScaleMax": {
+                "title": "Maks. skala grafiki",
+                "tooltip": "Przy wartości dodatniej losuje jednolitą skalę grafiki pomiędzy jej skalą a tą wartością."
+              },
+              "spriteScalePoint": {
+                "title": "Skala grafiki",
+                "tooltip": "Mnożnik skali dla każdej osi, pomijany przy rozciąganiu. Ustaw oba na 0, aby pominąć. Przy osobnych skalach osi nie można losować z zakresu."
+              },
+              "fadeScale": {
+                "title": "Skala",
+                "tooltip": "Skala początkowa przy pojawianiu się lub końcowa przy zanikaniu."
+              },
+              "fadeScalePoint": {
+                "title": "Skala",
+                "tooltip": "Skala każdej osi na początku pojawiania się lub na końcu zanikania."
+              }
+            }
+          },
+          "sprite": {
+            "title": "Grafika",
+            "subtitle": "Zakotwiczenie, odbicie i przesunięcie",
+            "group": {
+              "anchor": "Punkt zakotwiczenia",
+              "mirror": "Odbicie",
+              "offset": "Przesunięcie"
+            },
+            "io": {
+              "anchor": {
+                "title": "Punkt zakotwiczenia",
+                "tooltip": "Punkt obrotu efektu. X w poziomie, Y w pionie. Domyślnie 0,5."
+              },
+              "spriteAnchor": {
+                "title": "Punkt zakotwiczenia grafiki",
+                "tooltip": "Punkt obrotu grafiki wewnątrz efektu. X w poziomie, Y w pionie. Domyślnie 0,5."
+              },
+              "center": {
+                "title": "Środek",
+                "tooltip": "Wyśrodkuj grafikę w miejscu efektu (zakotwiczenie 0.5, 0.5)."
+              },
+              "mirrorX": {
+                "title": "Odbicie w osi X",
+                "tooltip": "Odbij grafikę w poziomie."
+              },
+              "mirrorY": {
+                "title": "Odbicie w osi Y",
+                "tooltip": "Odbij grafikę w pionie."
+              },
+              "randomizeMirrorX": {
+                "title": "Losowe odbicie w osi X",
+                "tooltip": "Losowo odbij grafikę w poziomie."
+              },
+              "randomizeMirrorY": {
+                "title": "Losowe odbicie w osi Y",
+                "tooltip": "Losowo odbij grafikę w pionie."
+              }
+            }
+          },
+          "aim": {
+            "title": "Celowanie",
+            "subtitle": "Skieruj, rozciągnij lub przesuń w stronę celu.",
+            "states": {
+              "rotateTowards": "Obróć w stronę",
+              "stretchTo": "Rozciągnij do",
+              "moveTowards": "Przemieść w stronę"
+            },
+            "io": {
+              "towards": {
+                "title": "W stronę",
+                "tooltip": "Wymagany cel – punkt, żeton, wskazany cel lub nazwany efekt."
+              },
+              "missed": {
+                "title": "Pudło",
+                "tooltip": "Przesuń efekt, aby zasymulować chybienie."
+              },
+              "rotationOffset": {
+                "title": "Korekta obrotu",
+                "tooltip": "Dodatkowy obrót po wycelowaniu w stopniach. Ustaw 0, aby pominąć."
+              },
+              "onlyX": {
+                "title": "Tylko oś X",
+                "tooltip": "Rozciągnij do celu tylko w osi X."
+              },
+              "tiling": {
+                "title": "Kafelkowanie",
+                "tooltip": "Powtarzaj teksturę wzdłuż rozciągniętego efektu zamiast ją skalować."
+              },
+              "requiresLineOfSight": {
+                "title": "Wymaga linii wzroku",
+                "tooltip": "Pomiń efekt, jeśli ściany zasłaniają cel. Wymaga opcji „Przypnij do”."
+              },
+              "hideLineOfSight": {
+                "title": "Ukrywaj za ścianami",
+                "tooltip": "Ukryj część efektu zasłoniętą przez ściany."
+              },
+              "rotate": {
+                "title": "Obróć",
+                "tooltip": "Obróć efekt w kierunku ruchu. Domyślnie włączone."
+              },
+              "moveSpeed": {
+                "title": "Prędkość ruchu",
+                "tooltip": "Prędkość ruchu w pikselach na klatkę. Ustaw 0, aby użyć czasu trwania."
+              }
+            }
+          },
+          "layer": {
+            "title": "Warstwy",
+            "subtitle": "Kolejność wyświetlania i wysokość",
+            "group": {
+              "elevation": "Wysokość nad ziemią"
+            },
+            "io": {
+              "belowTokens": {
+                "title": "Pod żetonami",
+                "tooltip": "Wyświetl efekt pod żetonami."
+              },
+              "belowTiles": {
+                "title": "Pod kaflami",
+                "tooltip": "Wyświetl efekt pod kaflami."
+              },
+              "aboveLighting": {
+                "title": "Nad oświetleniem",
+                "tooltip": "Wyświetl efekt ponad ciemnością i mgłą wojny."
+              },
+              "aboveInterface": {
+                "title": "Nad interfejsem",
+                "tooltip": "Wyświetl efekt ponad wszystkimi elementami interfejsu Foundry."
+              },
+              "zIndex": {
+                "title": "Indeks Z",
+                "tooltip": "Kolejność rysowania efektów na tej samej wysokości. Ustaw 0, aby pominąć."
+              },
+              "sortLayer": {
+                "title": "Warstwa sortowania",
+                "tooltip": "Warstwa określa kolejność wyświetlania efektu względem żetonów, kafli i pogody. Ustaw 0, aby pominąć."
+              },
+              "elevation": {
+                "title": "Wysokość nad ziemią",
+                "tooltip": "Wysokość efektu. Aby pominąć, ustaw wysokość i górną granicę na 0 i wyłącz wysokość bezwzględną."
+              },
+              "elevationTop": {
+                "title": "Górna granica wysokości",
+                "tooltip": "Wartość dodatnia wyznacza górną granicę zakresu od podanej wysokości efektu."
+              },
+              "absolute": {
+                "title": "Bezwzględna",
+                "tooltip": "Traktuj wysokość jako bezwzględną, niezależną od wysokości źródła."
+              },
+              "topInclusive": {
+                "title": "Uwzględnij górną granicę",
+                "tooltip": "Uwzględnij górną granicę w zakresie. Dotyczy tylko zakresów."
+              },
+              "levels": {
+                "title": "Poziomy",
+                "tooltip": "Identyfikatory lub nazwy poziomów, na których efekt będzie widoczny, oddzielone przecinkami (moduł Levels). Pozostaw puste, aby pominąć."
+              }
+            }
+          },
+          "persist": {
+            "title": "Trwałość",
+            "subtitle": "Zachowanie i zapętlanie efektu",
+            "group": {
+              "persist": "Zachowaj",
+              "loop": "Opcje pętli"
+            },
+            "io": {
+              "persist": {
+                "title": "Zachowaj",
+                "tooltip": "Zachowaj efekt na scenie do chwili zakończenia go w menedżerze efektów."
+              },
+              "persistTokenPrototype": {
+                "title": "Zachowaj na prototypie żetonu",
+                "tooltip": "Zapisz trwały efekt we wzorcu żetonu, aby dziedziczyły go kopie."
+              },
+              "temporary": {
+                "title": "Tymczasowy",
+                "tooltip": "Zablokuj zapis flag trwałego efektu w dokumencie."
+              },
+              "extraEndDuration": {
+                "title": "Dodatkowy czas na zakończenie",
+                "tooltip": "Czas pozostawienia trwałego efektu przed usunięciem (ms). Ustaw 0, aby pominąć."
+              },
+              "loops": {
+                "title": "Liczba pętli",
+                "tooltip": "Liczba odtworzeń efektu w pętli. Wartość 0 oznacza ustawienie domyślne (bez ograniczeń dla efektów trwałych)."
+              },
+              "loopDelay": {
+                "title": "Opóźnienie pętli",
+                "tooltip": "Przerwa między kolejnymi odtworzeniami (ms)."
+              },
+              "endOnLastLoop": {
+                "title": "Zakończ po ostatniej pętli",
+                "tooltip": "Zakończ efekt po ostatnim odtworzeniu bez zatrzymywania ostatniej klatki."
+              }
+            }
+          },
+          "visibility": {
+            "title": "Widoczność",
+            "subtitle": "Kto widzi efekt i jak dobrze go widać",
+            "group": {
+              "mask": "Maska",
+              "fadeIn": "Pojawianie się",
+              "fadeOut": "Zanikanie"
+            },
+            "io": {
+              "locally": {
+                "title": "Lokalnie",
+                "tooltip": "Odtwórz efekt tylko u bieżącego użytkownika."
+              },
+              "private": {
+                "title": "Prywatnie",
+                "tooltip": "Ukryj efekt w menedżerze efektów."
+              },
+              "xray": {
+                "title": "Prześwietlenie",
+                "tooltip": "Pokaż efekt przez ściany i poza polem widzenia."
+              },
+              "constrainedByWalls": {
+                "title": "Ogranicz ścianami",
+                "tooltip": "Przytnij efekt do ścian wokół jego źródła."
+              },
+              "users": {
+                "title": "Użytkownicy",
+                "tooltip": "Pokaż efekt tylko tym użytkownikom. Pozostaw bez połączenia, aby pokazać wszystkim."
+              },
+              "masks": {
+                "title": "Maski",
+                "tooltip": "Żetony, kafle, regiony lub kształty PIXI ograniczające obszar efektu. Każdy wpis dodaje maskę."
+              },
+              "maskToSource": {
+                "title": "Maskuj według źródła",
+                "tooltip": "Użyj obiektu źródłowego efektu jako maski."
+              },
+              "opacity": {
+                "title": "Krycie",
+                "tooltip": "Krycie efektu od 0 do 1. Ustaw –1, aby pominąć."
+              }
+            }
+          },
+          "style": {
+            "title": "Styl",
+            "subtitle": "Zabarwienie, tryb mieszania i filtry",
+            "group": {
+              "filter": "Filtr"
+            },
+            "io": {
+              "tint": {
+                "title": "Zabarwienie",
+                "tooltip": "Kolor nakładany na efekt w zapisie szesnastkowym (np. #ff0000). Pozostaw puste, aby pominąć."
+              },
+              "blendMode": {
+                "title": "Tryb mieszania",
+                "tooltip": "Tryb mieszania warstw. Pozostaw tryb normalny, aby pominąć."
+              },
+              "filterType": {
+                "title": "Filtr",
+                "tooltip": "Filtr wizualny do zastosowania. Wybierz „Brak”, aby pominąć."
+              },
+              "filterData": {
+                "title": "Dane filtra",
+                "tooltip": "Obiekt JSON z opcjami wybranego filtra."
+              },
+              "filterName": {
+                "title": "Nazwa filtra",
+                "tooltip": "Opcjonalna nazwa do późniejszego odwoływania się do filtra."
+              }
+            }
+          },
+          "content": {
+            "title": "Zawartość",
+            "subtitle": "Tekst, kształty i skopiowane grafiki",
+            "states": {
+              "text": "Tekst",
+              "shape": "Kształt",
+              "copySprite": "Kopiuj grafikę",
+              "tiling": "Kafelkowanie",
+              "template": "Szablon"
+            },
+            "io": {
+              "text": {
+                "title": "Tekst",
+                "tooltip": "Tekst wyświetlany jako część efektu. Wymagany w tym trybie."
+              },
+              "textStyle": {
+                "title": "Styl tekstu",
+                "tooltip": "Obiekt PIXI.TextStyle w formacie JSON określający wygląd tekstu."
+              },
+              "shapeType": {
+                "title": "Kształt",
+                "tooltip": "Rodzaj figury geometrycznej do narysowania."
+              },
+              "shapeOptions": {
+                "title": "Opcje kształtu",
+                "tooltip": "Obiekt JSON zawierający radius, width, height, points, fillColor itp. Wymagany w tym trybie."
+              },
+              "from": {
+                "title": "Od",
+                "tooltip": "Żeton lub kafel do skopiowania jako efekt. Wymagany w tym trybie."
+              },
+              "tilingScale": {
+                "title": "Skala kafelkowania",
+                "tooltip": "Skala powtarzanej tekstury jako wektor X/Y. Domyślnie (1, 1)."
+              },
+              "tilingPosition": {
+                "title": "Pozycja kafelkowania",
+                "tooltip": "Przesunięcie powtarzanej tekstury jako wektor X/Y."
+              },
+              "templateGridSize": {
+                "title": "Rozmiar siatki",
+                "tooltip": "Rozmiar wewnętrznej siatki efektu względem siatki sceny. Wymagany w tym trybie."
+              },
+              "templateStartPoint": {
+                "title": "Punkt początkowy",
+                "tooltip": "Odstęp przy lewej krawędzi efektu z szablonu."
+              },
+              "templateEndPoint": {
+                "title": "Punkt końcowy",
+                "tooltip": "Odstęp przy prawej krawędzi efektu z szablonu."
+              }
+            }
+          },
+          "animate": {
+            "title": "Animuj właściwość",
+            "subtitle": "Zmienia wartość właściwości w czasie",
+            "states": {
+              "animate": "Animuj",
+              "loop": "Zapętl"
+            },
+            "io": {
+              "target": {
+                "title": "Cel",
+                "tooltip": "Animowany element, np. sprite, spriteContainer, alphaFilter. Domyślnie sprite."
+              },
+              "property": {
+                "title": "Właściwość",
+                "tooltip": "Ścieżka animowanej właściwości, np. position.x, rotation, alpha. Wymagana."
+              },
+              "from": {
+                "title": "Od",
+                "tooltip": "Wartość na początku animacji."
+              },
+              "to": {
+                "title": "Do",
+                "tooltip": "Wartość na końcu animacji."
+              },
+              "fromEnd": {
+                "title": "Od końca",
+                "tooltip": "Odtwórz animację względem końca efektu, jak przy zanikaniu."
+              },
+              "screenSpace": {
+                "title": "Współrzędne ekranu",
+                "tooltip": "Odnoś pozycję i rozmiar do wymiarów ekranu."
+              },
+              "absolute": {
+                "title": "Bezwzględna",
+                "tooltip": "Zastąp bieżącą wartość bez dodawania do niej."
+              },
+              "values": {
+                "title": "Wartości",
+                "tooltip": "Tablica JSON z kolejnymi liczbami w pętli. Zastępuje wartości początkową i końcową."
+              },
+              "loops": {
+                "title": "Liczba pętli",
+                "tooltip": "Liczba powtórzeń w pętli. Ustaw 0, aby powtarzać bez końca."
+              },
+              "pingPong": {
+                "title": "Tam i z powrotem",
+                "tooltip": "Zmień kierunek w każdym powtórzeniu, aby uniknąć skoku do pierwszej wartości."
+              }
+            }
+          },
+          "advanced": {
+            "title": "Zaawansowane",
+            "subtitle": "Nadpisywanie i opcje dodatkowe",
+            "group": {
+              "preset": "Ustawienie wstępne",
+              "isometric": "Izometryczny"
+            },
+            "io": {
+              "override": {
+                "title": "Nadpisz",
+                "tooltip": "Kod JavaScript uruchamiany przed odtworzeniem efektu. Przyjmuje (effect, data) i musi zwrócić data. Pozostaw puste, aby pominąć."
+              },
+              "syncGroup": {
+                "title": "Grupa synchronizacji",
+                "tooltip": "Efekty o tej samej nazwie grupy rozpoczynają się jednocześnie. Pozostaw puste, aby pominąć."
+              },
+              "preset": {
+                "title": "Ustawienie wstępne",
+                "tooltip": "Zastosuj zarejestrowane ustawienie o podanej nazwie. Pozostaw puste, aby pominąć."
+              },
+              "presetArgs": {
+                "title": "Argumenty ustawienia wstępnego",
+                "tooltip": "Tablica JSON argumentów przekazywanych do ustawienia."
+              },
+              "isometric": {
+                "title": "Izometryczny",
+                "tooltip": "Wyświetl efekt na płaszczyźnie izometrycznej (moduł Isometric)."
+              },
+              "isometricOverlay": {
+                "title": "Nakładka izometryczna",
+                "tooltip": "Narysuj efekt jako nakładkę izometryczną."
+              }
+            }
+          }
+        },
+        "animation": {
+          "anim-flow": {
+            "title": "Przebieg",
+            "subtitle": "Kolejność, powtórzenia i warunki",
+            "group": {
+              "wait": "Czekaj na zakończenie",
+              "delay": "Opóźnienie",
+              "repeat": "Powtórzenia"
+            },
+            "io": {
+              "playIf": {
+                "title": "Odtwórz, jeśli",
+                "tooltip": "Animacja jest odtwarzana tylko wtedy, gdy warunek jest spełniony. Domyślnie prawda."
+              },
+              "async": {
+                "title": "Asynchronicznie",
+                "tooltip": "Zaczekaj na zakończenie każdego powtórzenia przed rozpoczęciem następnego."
+              },
+              "waitUntilFinished": {
+                "title": "Czekaj na zakończenie",
+                "tooltip": "Wstrzymaj całą sekwencję do końca tej animacji."
+              },
+              "waitDelayMin": {
+                "title": "Min. czas oczekiwania",
+                "tooltip": "Dodatkowa przerwa po zakończeniu (ms). Jeśli ustawisz maksimum, czas zostanie wylosowany z podanego zakresu. Wartość ujemna pozwala rozpocząć następną sekcję wcześniej."
+              },
+              "waitDelayMax": {
+                "title": "Maks. czas oczekiwania",
+                "tooltip": "Górna granica losowego opóźnienia po zakończeniu w ms. Przy 0 opóźnienie jest stałe."
+              },
+              "delayMin": {
+                "title": "Min. opóźnienie",
+                "tooltip": "Opóźnienie przed odtworzeniem animacji (ms). Jeśli ustawisz maksimum, czas zostanie wylosowany z podanego zakresu. Ustaw 0, aby pominąć."
+              },
+              "delayMax": {
+                "title": "Maks. opóźnienie",
+                "tooltip": "Górna granica losowego opóźnienia odtwarzania w ms. Przy 0 opóźnienie jest stałe."
+              },
+              "repeats": {
+                "title": "Powtórzenia",
+                "tooltip": "Liczba powtórzeń animacji. Ustaw 0, aby pominąć."
+              },
+              "repeatDelayMin": {
+                "title": "Min. odstęp między powtórzeniami",
+                "tooltip": "Odstęp między powtórzeniami w ms. Po ustawieniu maksimum jest losowany z zakresu."
+              },
+              "repeatDelayMax": {
+                "title": "Maks. odstęp między powtórzeniami",
+                "tooltip": "Górna granica losowego odstępu między powtórzeniami w ms. Przy 0 odstęp jest stały."
+              }
+            }
+          },
+          "anim-move": {
+            "title": "Poruszanie się",
+            "subtitle": "Przesuń lub teleportuj cel",
+            "states": {
+              "moveTowards": "Przemieść w stronę",
+              "teleportTo": "Teleportuj do"
+            },
+            "io": {
+              "towards": {
+                "title": "W stronę",
+                "tooltip": "Wymagane miejsce docelowe – punkt, żeton, wskazany cel lub nazwany efekt."
+              },
+              "closestSquare": {
+                "title": "Najbliższe pole",
+                "tooltip": "Wybierz najbliższe pole, które nie nakłada się na cel."
+              },
+              "snapToGrid": {
+                "title": "Przyciągaj do siatki",
+                "tooltip": "Przyciągnij pozycję końcową do siatki sceny."
+              },
+              "rotate": {
+                "title": "Obróć",
+                "tooltip": "Obróć cel w kierunku ruchu. Domyślnie włączone."
+              },
+              "moveSpeed": {
+                "title": "Prędkość ruchu",
+                "tooltip": "Prędkość ruchu w pikselach na klatkę. Ustaw 0, aby użyć czasu trwania."
+              },
+              "relativeToCenter": {
+                "title": "Względem środka",
+                "tooltip": "Ustal położenie po teleportacji względem środka celu, niezależnie od punktu początkowego."
+              }
+            }
+          },
+          "anim-rotation": {
+            "title": "Obrót",
+            "subtitle": "Obróć cel",
+            "group": {
+              "towards": "Obróć w stronę",
+              "rotateIn": "Obrót na początku",
+              "rotateOut": "Obrót na końcu"
+            },
+            "io": {
+              "rotate": {
+                "title": "Obróć",
+                "tooltip": "Dodaj podaną liczbę stopni do obrotu celu. Ustaw 0, aby pominąć."
+              },
+              "randomRotation": {
+                "title": "Losowy obrót",
+                "tooltip": "Obróć cel o losowy kąt."
+              },
+              "towards": {
+                "title": "W stronę",
+                "tooltip": "Punkt lub obiekt, w którego stronę ma się obrócić cel. Pozostaw bez połączenia, aby pominąć."
+              },
+              "rotationOffset": {
+                "title": "Korekta obrotu",
+                "tooltip": "Dodatkowy obrót po wycelowaniu (w stopniach)."
+              },
+              "towardsCenter": {
+                "title": "W stronę środka",
+                "tooltip": "Skieruj obrót ku środkowi celu z pominięciem krawędzi. Domyślnie włączone."
+              },
+              "degrees": {
+                "title": "Stopnie",
+                "tooltip": "Liczba stopni obrotu w trakcie animacji."
+              }
+            }
+          },
+          "anim-opacity": {
+            "title": "Krycie",
+            "subtitle": "Zanikanie i widoczność",
+            "group": {
+              "fadeIn": "Pojawianie się",
+              "fadeOut": "Zanikanie"
+            },
+            "io": {
+              "opacity": {
+                "title": "Krycie",
+                "tooltip": "Krycie celu od 0 do 1. Ustaw –1, aby pominąć."
+              },
+              "visibility": {
+                "title": "Widoczność",
+                "tooltip": "Ukryj lub pokaż cel w ramach animacji."
+              }
+            }
+          },
+          "anim-audio": {
+            "title": "Dźwięk",
+            "subtitle": "Głośność i wyciszanie dźwięku",
+            "group": {
+              "fadeIn": "Pojawianie się",
+              "fadeOut": "Zanikanie"
+            },
+            "io": {
+              "volume": {
+                "title": "Głośność",
+                "tooltip": "Głośność od 0 do 1. Ustaw –1, aby pominąć."
+              }
+            }
+          },
+          "anim-misc": {
+            "title": "Różne",
+            "subtitle": "Czas trwania, zabarwienie i ustawienia wstępne",
+            "io": {
+              "tint": {
+                "title": "Zabarwienie",
+                "tooltip": "Kolor celu w zapisie szesnastkowym (np. #ff0000). Pozostaw puste, aby pominąć."
+              },
+              "preset": {
+                "title": "Ustawienie wstępne",
+                "tooltip": "Zastosuj zarejestrowane ustawienie o podanej nazwie. Pozostaw puste, aby pominąć."
+              }
+            }
+          }
+        },
+        "crosshair": {
+          "cross-shape": {
+            "title": "Kształt",
+            "subtitle": "Rodzaj i wymiary szablonu",
+            "group": {
+              "distance": "Odległość"
+            },
+            "io": {
+              "type": {
+                "title": "Rodzaj",
+                "tooltip": "Kształt szablonu (circle, cone, rect, ray)."
+              },
+              "distance": {
+                "title": "Odległość",
+                "tooltip": "Promień lub długość w jednostkach siatki. Ustaw 0, aby pominąć."
+              },
+              "distanceMin": {
+                "title": "Min. odległość",
+                "tooltip": "Minimalna odległość przeciągania. Ustaw 0, aby użyć wartości domyślnej."
+              },
+              "distanceMax": {
+                "title": "Maks. odległość",
+                "tooltip": "Maksymalna odległość przeciągania. Ustaw 0, aby użyć wartości domyślnej."
+              },
+              "angle": {
+                "title": "Kąt",
+                "tooltip": "Kąt stożka w stopniach. Ustaw 0, aby pominąć."
+              },
+              "direction": {
+                "title": "Kierunek",
+                "tooltip": "Kierunek początkowy stożka lub promienia w stopniach. Ustaw 0, aby pominąć."
+              },
+              "width": {
+                "title": "Szerokość",
+                "tooltip": "Szerokość promienia w jednostkach siatki. Ustaw 0, aby pominąć."
+              },
+              "snapPosition": {
+                "title": "Przyciąganie pozycji",
+                "tooltip": "Tryb przyciągania do siatki (CONST.GRID_SNAPPING_MODES). Ustaw –1, aby pominąć."
+              },
+              "snapDirection": {
+                "title": "Przyciąganie kierunku",
+                "tooltip": "Krok zmiany kierunku w stopniach. Ustaw 0, aby pominąć."
+              }
+            }
+          },
+          "cross-appearance": {
+            "title": "Wygląd",
+            "subtitle": "Etykieta, ikona, kolory i tekstura",
+            "group": {
+              "label": "Etykieta",
+              "icon": "Ikona",
+              "border": "Obramowanie",
+              "fill": "Wypełnienie",
+              "texture": "Tekstura"
+            },
+            "io": {
+              "label": {
+                "title": "Etykieta",
+                "tooltip": "Tekst na celowniku. Pozostaw puste, aby pominąć."
+              },
+              "labelDx": {
+                "title": "Etykieta X",
+                "tooltip": "Poziome przesunięcie etykiety w pikselach."
+              },
+              "labelDy": {
+                "title": "Etykieta Y",
+                "tooltip": "Pionowe przesunięcie etykiety w pikselach."
+              },
+              "icon": {
+                "title": "Ikona",
+                "tooltip": "Ścieżka tekstury własnej ikony. Pozostaw puste, aby pominąć."
+              },
+              "iconBorderVisible": {
+                "title": "Obramowanie ikony",
+                "tooltip": "Pokaż obramowanie ikony."
+              },
+              "borderColor": {
+                "title": "Kolor obramowania",
+                "tooltip": "Kolor obramowania w zapisie szesnastkowym (np. #000000). Pozostaw puste, aby pominąć."
+              },
+              "borderAlpha": {
+                "title": "Krycie obramowania",
+                "tooltip": "Krycie obramowania od 0 do 1. Ustaw –1, aby użyć wartości domyślnej."
+              },
+              "fillColor": {
+                "title": "Kolor wypełnienia",
+                "tooltip": "Kolor wypełnienia w zapisie szesnastkowym. Pozostaw puste, aby pominąć."
+              },
+              "fillAlpha": {
+                "title": "Krycie wypełnienia",
+                "tooltip": "Krycie wypełnienia od 0 do 1. Ustaw –1, aby użyć wartości domyślnej."
+              },
+              "texture": {
+                "title": "Tekstura",
+                "tooltip": "Ścieżka tekstury celownika. Pozostaw puste, aby pominąć."
+              },
+              "textureAlpha": {
+                "title": "Krycie tekstury",
+                "tooltip": "Krycie tekstury od 0 do 1. Ustaw –1, aby użyć wartości domyślnej."
+              },
+              "textureScale": {
+                "title": "Skala tekstury",
+                "tooltip": "Mnożnik skali tekstury. Ustaw 0, aby użyć wartości domyślnej."
+              },
+              "gridHighlight": {
+                "title": "Podświetlenie siatki",
+                "tooltip": "Podświetl objęte działaniem pola siatki. Domyślnie włączone."
+              }
+            }
+          },
+          "cross-behavior": {
+            "title": "Zachowanie",
+            "subtitle": "Ograniczenia położenia i trwałość",
+            "group": {
+              "location": "Położenie"
+            },
+            "io": {
+              "location": {
+                "title": "Położenie",
+                "tooltip": "Zakotwicz celownik wokół tej pozycji i ogranicz jego zasięg. Pozostaw bez połączenia, aby pominąć."
+              },
+              "limitMinRange": {
+                "title": "Min. zasięg",
+                "tooltip": "Minimalny zasięg od punktu zakotwiczenia w jednostkach siatki. Ustaw 0, aby pominąć."
+              },
+              "limitMaxRange": {
+                "title": "Maks. zasięg",
+                "tooltip": "Maksymalny zasięg od punktu zakotwiczenia w jednostkach siatki. Ustaw 0, aby pominąć."
+              },
+              "showRange": {
+                "title": "Pokaż zasięg",
+                "tooltip": "Pokaż dozwolony zasięg."
+              },
+              "lockToEdge": {
+                "title": "Przytwierdź do krawędzi",
+                "tooltip": "Zablokuj celownik na granicy zasięgu."
+              },
+              "lockToEdgeDirection": {
+                "title": "Zablokuj kierunek krawędzi",
+                "tooltip": "Zablokuj kierunek tak, by wskazywał od punktu zakotwiczenia na zewnątrz."
+              },
+              "wallBehavior": {
+                "title": "Reakcja na ściany",
+                "tooltip": "Wpływ ścian na umieszczanie celownika (dowolne miejsce, linia wzroku, bez kolizji)."
+              },
+              "lockDrag": {
+                "title": "Zablokuj przeciąganie",
+                "tooltip": "Zablokuj przeciąganie punktu końcowego. Domyślnie włączone."
+              },
+              "lockManualRotation": {
+                "title": "Zablokuj obrót",
+                "tooltip": "Zablokuj ręczny obrót celownika."
+              },
+              "persist": {
+                "title": "Zachowaj",
+                "tooltip": "Po umieszczeniu utwórz szablon pomiarowy zgodny z celownikiem."
+              }
+            }
+          },
+          "cross-from-token": {
+            "title": "Z żetonu",
+            "subtitle": "Kształt i przyciąganie jak dla żetonu",
+            "io": {
+              "token": {
+                "title": "Żeton",
+                "tooltip": "Nadaj celownikowi wygląd żetonu. Wybrana pozycja odpowiada środkowi żetonu. Aby go tam przenieść, użyj teleportacji względem środka."
+              }
+            }
+          }
+        },
+        "sound": {
+          "snd-file": {
+            "title": "Plik",
+            "subtitle": "Wybiera pliki dźwiękowe do odtworzenia",
+            "io": {
+              "file": {
+                "title": "Plik",
+                "tooltip": "Ścieżka pliku dźwiękowego lub tablica ścieżek (bezpośrednich lub z bazy Sequencera). Pozostaw puste, aby pominąć."
+              },
+              "baseFolder": {
+                "title": "Folder podstawowy",
+                "tooltip": "Ścieżka folderu dodawana na początku ścieżek względnych. Pozostaw puste, aby pominąć."
+              },
+              "mustache": {
+                "title": "Mustache",
+                "tooltip": "Obiekt JSON z wartościami wstawianymi do ścieżki pliku zgodnie ze składnią Handlebars. Pozostaw puste, aby pominąć."
+              },
+              "override": {
+                "title": "Nadpisz",
+                "tooltip": "Kod JavaScript uruchamiany przed odtworzeniem dźwięku. Przyjmuje (sound, data) i musi zwrócić data. Pozostaw puste, aby pominąć."
+              },
+              "fileAdv": {
+                "title": "Plik",
+                "tooltip": "Tablica JSON ścieżek do plików lub wpisów w bazie Sequencera."
+              },
+              "mustacheAdv": {
+                "title": "Mustache",
+                "tooltip": "Obiekt z wartościami stałymi lub funkcjami wstawianymi do ścieżki pliku zgodnie ze składnią Handlebars. Pozostaw puste, aby pominąć."
+              }
+            }
+          },
+          "snd-flow": {
+            "title": "Przebieg",
+            "subtitle": "Kolejność, powtórzenia i warunki",
+            "group": {
+              "wait": "Czekaj na zakończenie",
+              "delay": "Opóźnienie",
+              "repeat": "Powtórzenia"
+            },
+            "io": {
+              "playIf": {
+                "title": "Odtwórz, jeśli",
+                "tooltip": "Dźwięk jest odtwarzany tylko wtedy, gdy warunek jest spełniony. Domyślnie prawda."
+              },
+              "async": {
+                "title": "Asynchronicznie",
+                "tooltip": "Zaczekaj na zakończenie każdego powtórzenia przed rozpoczęciem następnego."
+              },
+              "waitUntilFinished": {
+                "title": "Czekaj na zakończenie",
+                "tooltip": "Wstrzymaj całą sekwencję do końca tego dźwięku."
+              },
+              "waitDelayMin": {
+                "title": "Min. czas oczekiwania",
+                "tooltip": "Dodatkowa przerwa po zakończeniu (ms). Jeśli ustawisz maksimum, czas zostanie wylosowany z podanego zakresu."
+              },
+              "waitDelayMax": {
+                "title": "Maks. czas oczekiwania",
+                "tooltip": "Górna granica losowego opóźnienia po zakończeniu w ms. Przy 0 opóźnienie jest stałe."
+              },
+              "delayMin": {
+                "title": "Min. opóźnienie",
+                "tooltip": "Opóźnienie przed odtworzeniem dźwięku (ms). Jeśli ustawisz maksimum, czas zostanie wylosowany z podanego zakresu. Ustaw 0, aby pominąć."
+              },
+              "delayMax": {
+                "title": "Maks. opóźnienie",
+                "tooltip": "Górna granica losowego opóźnienia odtwarzania w ms. Przy 0 opóźnienie jest stałe."
+              },
+              "repeats": {
+                "title": "Powtórzenia",
+                "tooltip": "Liczba powtórzeń dźwięku. Ustaw 0, aby pominąć."
+              },
+              "repeatDelayMin": {
+                "title": "Min. odstęp między powtórzeniami",
+                "tooltip": "Odstęp między powtórzeniami w ms. Po ustawieniu maksimum jest losowany z zakresu."
+              },
+              "repeatDelayMax": {
+                "title": "Maks. odstęp między powtórzeniami",
+                "tooltip": "Górna granica losowego odstępu między powtórzeniami w ms. Przy 0 odstęp jest stały."
+              },
+              "preset": {
+                "title": "Ustawienie wstępne",
+                "tooltip": "Zastosuj zarejestrowane ustawienie o podanej nazwie. Pozostaw puste, aby pominąć."
+              }
+            }
+          },
+          "snd-timing": {
+            "title": "Czas odtwarzania",
+            "subtitle": "Czas trwania i zakres odtwarzania",
+            "states": {
+              "milliseconds": "Milisekundy",
+              "percentage": "Procent"
+            },
+            "io": {
+              "startTime": {
+                "title": "Czas rozpoczęcia",
+                "tooltip": "Zacznij od tego miejsca w nagraniu (ms). Ustaw 0, aby pominąć."
+              },
+              "endTime": {
+                "title": "Czas zakończenia",
+                "tooltip": "Zakończ dźwięk w tym miejscu nagrania (ms). Ustaw 0, aby pominąć."
+              },
+              "startPerc": {
+                "title": "Początek (%)",
+                "tooltip": "Zacznij od podanej części czasu trwania dźwięku (0–1). Ustaw 0, aby pominąć."
+              },
+              "endPerc": {
+                "title": "Koniec (%)",
+                "tooltip": "Zakończ dźwięk po tej części czasu trwania (0–1). Ustaw 0, aby pominąć."
+              }
+            }
+          },
+          "snd-volume": {
+            "title": "Głośność",
+            "subtitle": "Głośność i wyciszanie dźwięku",
+            "group": {
+              "fadeIn": "Pojawianie się",
+              "fadeOut": "Zanikanie"
+            },
+            "io": {
+              "volume": {
+                "title": "Głośność",
+                "tooltip": "Głośność od 0 do 1. Ustaw –1, aby pominąć."
+              }
+            }
+          },
+          "snd-location": {
+            "title": "Położenie",
+            "subtitle": "Miejsce, z którego dochodzi dźwięk",
+            "states": {
+              "atLocation": "W położeniu",
+              "attachTo": "Przypnij do"
+            },
+            "group": {
+              "toLocation": "Do położenia",
+              "move": "Przemieść w stronę"
+            },
+            "io": {
+              "location": {
+                "title": "Położenie",
+                "tooltip": "Żeton lub punkt, z którego dobiega dźwięk. Przy pustej wartości wybrane ustawienie decyduje o pominięciu dźwięku lub odtworzeniu go dla wszystkich."
+              },
+              "exitOnEmpty": {
+                "title": "Przy braku położenia",
+                "tooltip": "Opcja zakończenia pomija dźwięk, gdy brakuje prawidłowej lokalizacji. Odtwarzanie globalne pomija tylko główną lokalizację i zachowuje pozostałe ustawienia dźwięku.",
+                "options": {
+                  "exit": "Przerwij przy braku danych",
+                  "global": "Odtwórz globalnie przy braku położenia"
+                }
+              },
+              "bindVisibility": {
+                "title": "Powiąż widoczność",
+                "tooltip": "Wycisz dźwięk, gdy powiązany obiekt jest ukryty. Domyślnie włączone."
+              },
+              "bindElevation": {
+                "title": "Powiąż wysokość",
+                "tooltip": "Śledź wysokość powiązanego obiektu. Domyślnie włączone."
+              },
+              "toTarget": {
+                "title": "Do położenia",
+                "tooltip": "Druga lokalizacja do wyboru dźwięku z bazy według odległości. Pozostaw bez połączenia, aby pominąć."
+              },
+              "moveTowards": {
+                "title": "Przemieść w stronę",
+                "tooltip": "Miejsce, w którego stronę przemieszcza się dźwięk. Pozostaw bez połączenia, aby pominąć."
+              },
+              "moveSpeed": {
+                "title": "Prędkość ruchu",
+                "tooltip": "Prędkość ruchu w pikselach na klatkę. Ustaw 0, aby użyć czasu trwania."
+              }
+            }
+          },
+          "snd-spatial": {
+            "title": "Przestrzenny",
+            "subtitle": "Dźwięk przestrzenny i efekty",
+            "group": {
+              "pan": "Panorama",
+              "baseEffect": "Efekt podstawowy",
+              "muffledEffect": "Efekt stłumiony",
+              "elevation": "Wysokość nad ziemią"
+            },
+            "io": {
+              "radius": {
+                "title": "Promień",
+                "tooltip": "Promień słyszalności w jednostkach siatki. Ustaw 0, aby pominąć."
+              },
+              "constrainedByWalls": {
+                "title": "Ogranicz ścianami",
+                "tooltip": "Ściany całkowicie blokują dźwięk."
+              },
+              "distanceEasing": {
+                "title": "Tłumienie z odległością",
+                "tooltip": "Stopniowo zmniejszaj głośność wraz z odległością od źródła. Domyślnie włączone."
+              },
+              "audioChannel": {
+                "title": "Kanał dźwięku",
+                "tooltip": "Kanał wyjściowy (muzyka, otoczenie, interfejs). Wybierz opcję domyślną, aby pominąć."
+              },
+              "alwaysForGMs": {
+                "title": "Zawsze dla MG",
+                "tooltip": "MG słyszą dźwięk tak, jakby stali w jego źródle."
+              },
+              "globalSound": {
+                "title": "Dźwięk globalny",
+                "tooltip": "Zawsze odtwarzaj globalnie, niezależnie od lokalizacji."
+              },
+              "panSound": {
+                "title": "Panoramuj dźwięk",
+                "tooltip": "Przesuwaj dźwięk między lewym i prawym kanałem zależnie od położenia względem słuchacza."
+              },
+              "panDistanceToEase": {
+                "title": "Wygładź zmianę odległości",
+                "tooltip": "Odległość, na której stopniowo zmienia się panorama dźwięku. Ustaw 0, aby użyć wartości domyślnej."
+              },
+              "baseEffectType": {
+                "title": "Rodzaj",
+                "tooltip": "Efekt dźwiękowy przy braku przeszkód. Wybierz „Brak”, aby pominąć."
+              },
+              "baseEffectIntensity": {
+                "title": "Natężenie",
+                "tooltip": "Intensywność efektu podstawowego."
+              },
+              "muffledEffectType": {
+                "title": "Rodzaj",
+                "tooltip": "Efekt dźwiękowy przy przechodzeniu przez ściany. Wybierz „Brak”, aby pominąć."
+              },
+              "muffledEffectIntensity": {
+                "title": "Natężenie",
+                "tooltip": "Intensywność tłumienia."
+              },
+              "elevation": {
+                "title": "Wysokość nad ziemią",
+                "tooltip": "Wysokość źródła dźwięku. Ustaw 0 i wyłącz wysokość bezwzględną, aby pominąć."
+              },
+              "absolute": {
+                "title": "Bezwzględna",
+                "tooltip": "Użyj wysokości bezwzględnej, niezależnej od wysokości źródła."
+              },
+              "levels": {
+                "title": "Poziomy",
+                "tooltip": "Identyfikatory lub nazwy poziomów, na których słychać dźwięk, oddzielone przecinkami (moduł Levels). Pozostaw puste, aby pominąć."
+              }
+            }
+          },
+          "snd-users": {
+            "title": "Użytkownicy",
+            "subtitle": "Kto słyszy dźwięk",
+            "io": {
+              "locally": {
+                "title": "Lokalnie",
+                "tooltip": "Odtwórz dźwięk tylko u bieżącego użytkownika."
+              },
+              "users": {
+                "title": "Użytkownicy",
+                "tooltip": "Odtwórz dźwięk tylko tym użytkownikom. Pozostaw bez połączenia, aby odtworzyć wszystkim."
+              }
+            }
+          },
+          "snd-persist": {
+            "title": "Trwałość",
+            "subtitle": "Zachowanie i zapętlanie dźwięku",
+            "group": {
+              "persist": "Zachowaj",
+              "loop": "Opcje pętli"
+            },
+            "io": {
+              "persist": {
+                "title": "Zachowaj",
+                "tooltip": "Zachowaj dźwięk na scenie do chwili zatrzymania go w menedżerze dźwięków."
+              },
+              "persistTokenPrototype": {
+                "title": "Zachowaj na prototypie żetonu",
+                "tooltip": "Zapisz trwały dźwięk we wzorcu żetonu, aby dziedziczyły go kopie."
+              },
+              "extraEndDuration": {
+                "title": "Dodatkowy czas na zakończenie",
+                "tooltip": "Czas pozostawienia trwałego dźwięku przed usunięciem (ms). Ustaw 0, aby pominąć."
+              },
+              "loops": {
+                "title": "Liczba pętli",
+                "tooltip": "Liczba odtworzeń dźwięku w pętli. Ustaw 0, aby użyć wartości domyślnej."
+              },
+              "loopDelay": {
+                "title": "Opóźnienie pętli",
+                "tooltip": "Przerwa między kolejnymi odtworzeniami (ms)."
+              },
+              "endOnLastLoop": {
+                "title": "Zakończ po ostatniej pętli",
+                "tooltip": "Zakończ dźwięk po ostatnim odtworzeniu pętli."
+              }
+            }
+          }
+        },
+        "scrollingText": {
+          "scroll-flow": {
+            "title": "Przebieg",
+            "subtitle": "Kolejność, powtórzenia i warunki",
+            "group": {
+              "wait": "Czekaj na zakończenie",
+              "delay": "Opóźnienie",
+              "repeat": "Powtórzenia"
+            },
+            "io": {
+              "playIf": {
+                "title": "Odtwórz, jeśli",
+                "tooltip": "Tekst pojawia się tylko wtedy, gdy warunek jest spełniony. Domyślnie prawda."
+              },
+              "async": {
+                "title": "Asynchronicznie",
+                "tooltip": "Zaczekaj na zakończenie każdego powtórzenia przed rozpoczęciem następnego."
+              },
+              "waitUntilFinished": {
+                "title": "Czekaj na zakończenie",
+                "tooltip": "Wstrzymaj całą sekwencję do końca tej sekcji."
+              },
+              "waitDelayMin": {
+                "title": "Min. czas oczekiwania",
+                "tooltip": "Dodatkowa przerwa po zakończeniu (ms). Jeśli ustawisz maksimum, czas zostanie wylosowany z podanego zakresu."
+              },
+              "waitDelayMax": {
+                "title": "Maks. czas oczekiwania",
+                "tooltip": "Górna granica losowego opóźnienia po zakończeniu w ms. Przy 0 opóźnienie jest stałe."
+              },
+              "delayMin": {
+                "title": "Min. opóźnienie",
+                "tooltip": "Opóźnienie przed wyświetleniem tekstu (ms). Jeśli ustawisz maksimum, czas zostanie wylosowany z podanego zakresu. Ustaw 0, aby pominąć."
+              },
+              "delayMax": {
+                "title": "Maks. opóźnienie",
+                "tooltip": "Górna granica losowego opóźnienia odtwarzania w ms. Przy 0 opóźnienie jest stałe."
+              },
+              "repeats": {
+                "title": "Powtórzenia",
+                "tooltip": "Liczba powtórzeń tekstu. Ustaw 0, aby pominąć."
+              },
+              "repeatDelayMin": {
+                "title": "Min. odstęp między powtórzeniami",
+                "tooltip": "Odstęp między powtórzeniami w ms. Po ustawieniu maksimum jest losowany z zakresu."
+              },
+              "repeatDelayMax": {
+                "title": "Maks. odstęp między powtórzeniami",
+                "tooltip": "Górna granica losowego odstępu między powtórzeniami w ms. Przy 0 odstęp jest stały."
+              },
+              "preset": {
+                "title": "Ustawienie wstępne",
+                "tooltip": "Zastosuj zarejestrowane ustawienie o podanej nazwie. Pozostaw puste, aby pominąć."
+              }
+            }
+          },
+          "scroll-place": {
+            "title": "Umieszczenie",
+            "subtitle": "Gdzie tekst się pojawia i kto go widzi",
+            "io": {
+              "location": {
+                "title": "Położenie",
+                "tooltip": "Żeton lub punkt, od którego zaczyna się przewijanie tekstu. Pozostaw bez połączenia, aby pominąć."
+              },
+              "locally": {
+                "title": "Lokalnie",
+                "tooltip": "Pokaż tekst tylko u bieżącego użytkownika."
+              },
+              "users": {
+                "title": "Użytkownicy",
+                "tooltip": "Pokaż tekst tylko tym użytkownikom. Pozostaw bez połączenia, aby pokazać wszystkim."
+              }
+            }
+          },
+          "scroll-text": {
+            "title": "Tekst",
+            "subtitle": "Treść, punkt zakotwiczenia i kierunek przewijania",
+            "io": {
+              "text": {
+                "title": "Tekst",
+                "tooltip": "Tekst do przewinięcia. Pozostaw puste, aby zachować tekst z węzła „Utwórz”."
+              },
+              "textStyle": {
+                "title": "Styl tekstu",
+                "tooltip": "Obiekt PIXI.TextStyle w formacie JSON określający wygląd tekstu."
+              },
+              "anchor": {
+                "title": "Punkt zakotwiczenia",
+                "tooltip": "Położenie tekstu względem wskazanego miejsca. Wybierz opcję domyślną, aby pominąć."
+              },
+              "direction": {
+                "title": "Kierunek",
+                "tooltip": "Kierunek przewijania tekstu. Wybierz opcję domyślną, aby pominąć."
+              },
+              "jitter": {
+                "title": "Drgania",
+                "tooltip": "Stopień losowości pozycji początkowej (0–1). Ustaw 0, aby pominąć."
+              },
+              "duration": {
+                "title": "Czas trwania",
+                "tooltip": "Czas wyświetlania tekstu na ekranie (ms). Ustaw 0, aby użyć wartości domyślnej."
+              }
+            }
+          }
+        },
+        "canvasPan": {
+          "pan-flow": {
+            "title": "Przebieg",
+            "subtitle": "Kolejność, powtórzenia i warunki",
+            "group": {
+              "wait": "Czekaj na zakończenie",
+              "delay": "Opóźnienie",
+              "repeat": "Powtórzenia"
+            },
+            "io": {
+              "playIf": {
+                "title": "Odtwórz, jeśli",
+                "tooltip": "Kamera przesunie się tylko wtedy, gdy warunek jest spełniony. Domyślnie prawda."
+              },
+              "async": {
+                "title": "Asynchronicznie",
+                "tooltip": "Zaczekaj na zakończenie każdego powtórzenia przed rozpoczęciem następnego."
+              },
+              "waitUntilFinished": {
+                "title": "Czekaj na zakończenie",
+                "tooltip": "Wstrzymaj całą sekwencję do zakończenia przesuwania kamery."
+              },
+              "waitDelayMin": {
+                "title": "Min. czas oczekiwania",
+                "tooltip": "Dodatkowa przerwa po zakończeniu (ms). Jeśli ustawisz maksimum, czas zostanie wylosowany z podanego zakresu."
+              },
+              "waitDelayMax": {
+                "title": "Maks. czas oczekiwania",
+                "tooltip": "Górna granica losowego opóźnienia po zakończeniu w ms. Przy 0 opóźnienie jest stałe."
+              },
+              "delayMin": {
+                "title": "Min. opóźnienie",
+                "tooltip": "Opóźnienie przed przesunięciem kamery (ms). Jeśli ustawisz maksimum, czas zostanie wylosowany z podanego zakresu. Ustaw 0, aby pominąć."
+              },
+              "delayMax": {
+                "title": "Maks. opóźnienie",
+                "tooltip": "Górna granica losowego opóźnienia odtwarzania w ms. Przy 0 opóźnienie jest stałe."
+              },
+              "repeats": {
+                "title": "Powtórzenia",
+                "tooltip": "Liczba powtórzeń przesunięcia kamery. Ustaw 0, aby pominąć."
+              },
+              "repeatDelayMin": {
+                "title": "Min. odstęp między powtórzeniami",
+                "tooltip": "Odstęp między powtórzeniami w ms. Po ustawieniu maksimum jest losowany z zakresu."
+              },
+              "repeatDelayMax": {
+                "title": "Maks. odstęp między powtórzeniami",
+                "tooltip": "Górna granica losowego odstępu między powtórzeniami w ms. Przy 0 odstęp jest stały."
+              },
+              "preset": {
+                "title": "Ustawienie wstępne",
+                "tooltip": "Zastosuj zarejestrowane ustawienie o podanej nazwie. Pozostaw puste, aby pominąć."
+              }
+            }
+          },
+          "pan-place": {
+            "title": "Umieszczenie",
+            "subtitle": "Dokąd przesunąć widok i kto to zobaczy",
+            "io": {
+              "location": {
+                "title": "Położenie",
+                "tooltip": "Żeton lub punkt, na który ma się przesunąć kamera. Pozostaw bez połączenia, aby pominąć."
+              },
+              "locally": {
+                "title": "Lokalnie",
+                "tooltip": "Przesuń kamerę tylko u bieżącego użytkownika."
+              },
+              "users": {
+                "title": "Użytkownicy",
+                "tooltip": "Przesuń kamerę tylko u tych użytkowników. Pozostaw bez połączenia, aby przesunąć u wszystkich."
+              }
+            }
+          },
+          "pan-control": {
+            "title": "Sterowanie",
+            "subtitle": "Prędkość, powiększenie, blokada i wstrząsy",
+            "group": {
+              "shake": "Wstrząsy"
+            },
+            "io": {
+              "speed": {
+                "title": "Prędkość",
+                "tooltip": "Prędkość przesuwania w pikselach na klatkę. Ustaw 0, aby użyć czasu trwania."
+              },
+              "scale": {
+                "title": "Skala",
+                "tooltip": "Powiększenie u celu. Ustaw 0, aby zachować bieżące powiększenie."
+              },
+              "lockView": {
+                "title": "Zablokuj widok",
+                "tooltip": "Czas blokady kamery w miejscu docelowym (ms). Ustaw 0, aby pominąć."
+              },
+              "shake": {
+                "title": "Wstrząsy",
+                "tooltip": "Włącz drgania kamery, aby użyć poniższych ustawień."
+              },
+              "shakeDuration": {
+                "title": "Czas trwania",
+                "tooltip": "Czas trwania drgań (ms)."
+              },
+              "shakeStrength": {
+                "title": "Siła",
+                "tooltip": "Maksymalne przesunięcie przy drganiach w pikselach."
+              },
+              "shakeFrequency": {
+                "title": "Częstotliwość",
+                "tooltip": "Czas między zmianami kierunku drgań (ms)."
+              },
+              "shakeFadeIn": {
+                "title": "Pojawianie się",
+                "tooltip": "Czas narastania drgań (ms)."
+              },
+              "shakeFadeOut": {
+                "title": "Zanikanie",
+                "tooltip": "Czas wygaszania drgań (ms)."
+              },
+              "shakeRotation": {
+                "title": "Obrót",
+                "tooltip": "Lekko obracaj kamerę podczas drgań. Domyślnie włączone."
+              }
+            }
+          }
+        },
+        "event": {
+          "animation-event": {
+            "title": "Rozpocznij animację",
+            "io": {
+              "name": {
+                "title": "Nazwa",
+                "tooltip": "Wymagana nazwa określająca, które animacje zostaną wywołane. Kilka nazw oddziel przecinkami."
+              },
+              "actor": {
+                "title": "Aktor",
+                "tooltip": "Aktor będący źródłem animacji."
+              },
+              "targets": "Cele",
+              "item": "Przedmiot",
+              "sources": "Źródła",
+              "options": {
+                "title": "Opcje",
+                "tooltip": "Lista opcji tekstowych modyfikujących efekt (np. opcje rzutu PF2e)."
+              },
+              "matchedName": {
+                "title": "Dopasowana nazwa",
+                "tooltip": "Pasująca nazwa z tego węzła. Przydatna przy kilku nazwach lub wzorcach. Wzorzec zwraca własną treść (np. `attack:*bow*`), nawet gdy pasuje do innej nazwy. Przy kilku dopasowaniach liczy się pierwsze."
+              },
+              "path": {
+                "title": "Ścieżka",
+                "tooltip": "Pobierz dowolną wartość ze wskazanej ścieżki w przekazanych danych (np. outcome)."
+              },
+              "softFail": {
+                "title": "Łagodna obsługa błędów",
+                "tooltip": "Pozwól Sequencerowi kontynuować sekwencję mimo nieznalezienia plików."
+              }
+            }
+          }
+        },
+        "value": {
+          "random-list": {
+            "title": "Losowa lista",
+            "states": {
+              "list": "Z listy",
+              "between": "Między",
+              "any": "Z tablicy"
+            },
+            "io": {
+              "list": {
+                "title": "Lista",
+                "tooltip": "Lista możliwości oddzielonych przecinkami. Jedna z nich zostanie wylosowana."
+              },
+              "min": {
+                "title": "Minimum",
+                "tooltip": "Dolna granica losowania (włącznie)."
+              },
+              "max": {
+                "title": "Maksimum",
+                "tooltip": "Górna granica losowania (wyłącznie)."
+              },
+              "value": {
+                "title": "Wartość",
+                "tooltip": "Wylosowany wynik."
+              },
+              "any": {
+                "title": "Tablica",
+                "tooltip": "Tablica możliwości z innego węzła. Zostanie z niej wylosowany jeden element."
+              },
+              "recurse": {
+                "title": "Rekurencyjnie",
+                "tooltip": "Jeśli wylosowany element też jest tablicą, losuj z niej dalej, aż wynikiem będzie wartość innego rodzaju."
+              },
+              "type": {
+                "title": "Rodzaj",
+                "tooltip": "Wybierz liczbę całkowitą (integer) lub zmiennoprzecinkową (float). Górna granica jest wyłączona, więc dla liczb całkowitych z zakresu 1–4 możliwe wyniki to 1, 2 i 3."
+              }
+            }
+          },
+          "get-setting": {
+            "title": "Pobierz ustawienie",
+            "subtitle": "Odczytuje zarejestrowane ustawienie gry",
+            "io": {
+              "module": {
+                "title": "Moduł",
+                "tooltip": "Identyfikator modułu, systemu lub rdzenia Foundry, w którym zarejestrowano ustawienie."
+              },
+              "key": {
+                "title": "Klucz",
+                "tooltip": "Klucz, pod którym zarejestrowano ustawienie."
+              },
+              "output": {
+                "title": "Wynik",
+                "tooltip": "Dodaj wyjście dla każdej odczytywanej wartości i wybierz jego typ. Pusta ścieżka zwraca całe ustawienie. Podaj ścieżkę właściwości (np. enabled), aby odczytać część obiektu.",
+                "path": {
+                  "label": "Ścieżka"
+                }
+              }
+            }
+          },
+          "module-file": {
+            "title": "Plik modułu",
+            "subtitle": {
+              "jb2a": "Pobierz pliki JB2A z Patreona lub bezpłatne",
+              "custom": "Pobierz pliki z jednego z dwóch modułów"
+            },
+            "states": {
+              "jb2a": "JB2A",
+              "custom": "Własne"
+            },
+            "io": {
+              "patreon": {
+                "title": "Ścieżka wersji z Patreona",
+                "tooltip": "Ścieżka pliku lub wpisu w bazie, gdy aktywny jest moduł JB2A Patreon (jb2a_patreon)."
+              },
+              "free": {
+                "title": "Ścieżka wersji bezpłatnej",
+                "tooltip": "Ścieżka pliku lub wpisu w bazie, gdy aktywny jest bezpłatny moduł JB2A (JB2A_DnD5e)."
+              },
+              "module1": {
+                "title": "Moduł 1",
+                "tooltip": "Identyfikator pierwszego sprawdzanego modułu zgodny z manifestem. Jeśli moduł jest zainstalowany i włączony, węzeł zwraca plik 1."
+              },
+              "file1": {
+                "title": "Plik 1",
+                "tooltip": "Ścieżka pliku lub wpisu w bazie, gdy aktywny jest moduł 1."
+              },
+              "module2": {
+                "title": "Moduł 2",
+                "tooltip": "Identyfikator drugiego sprawdzanego modułu. Używany tylko wtedy, gdy moduł 1 jest nieaktywny."
+              },
+              "file2": {
+                "title": "Plik 2",
+                "tooltip": "Ścieżka pliku lub wpisu w bazie, gdy aktywny jest moduł 2."
+              },
+              "value": {
+                "title": "Ścieżka",
+                "tooltip": "Ścieżka pierwszego aktywnego modułu. Pusta, jeśli żaden z modułów nie jest zainstalowany i włączony."
+              }
+            }
+          },
+          "is-miss": {
+            "title": "Czy chybiono",
+            "subtitle": "Czy atak chybił",
+            "io": {
+              "outcome": {
+                "title": "Wynik",
+                "tooltip": "Stopień sukcesu ataku, zwykle z wyjścia „Wynik” zdarzenia."
+              },
+              "missed": {
+                "title": "Pudło",
+                "tooltip": "Prawda przy porażce lub krytycznej porażce. Połącz z wejściem „Chybienie” węzła celowania."
+              }
+            }
+          },
+          "pixi-shape": {
+            "title": "Kształt PIXI",
+            "subtitle": "Kształt maskujący efekty",
+            "states": {
+              "circle": "Koło",
+              "rectangle": "Prostokąt",
+              "polygon": "Wielokąt",
+              "walls": "Ściany"
+            },
+            "io": {
+              "location": {
+                "title": "Położenie",
+                "tooltip": "Środkiem figury może być żeton, region lub punkt. Pozostaw puste, aby użyć samego przesunięcia. Nazwane lokalizacje są dostępne dopiero po uruchomieniu sekwencji i tutaj nie działają."
+              },
+              "offset": {
+                "title": "Przesunięcie",
+                "tooltip": "Przesuwa figurę względem jej lokalizacji. Przy braku lokalizacji określa środek figury we współrzędnych sceny."
+              },
+              "gridUnits": {
+                "title": "Jednostki siatki",
+                "tooltip": "Odczytuj przesunięcie, wymiary i punkty w polach siatki."
+              },
+              "radius": {
+                "title": "Promień",
+                "tooltip": "Promień koła od jego środka."
+              },
+              "width": {
+                "title": "Szerokość",
+                "tooltip": "Szerokość prostokąta o środku we wskazanej lokalizacji."
+              },
+              "height": {
+                "title": "Wysokość",
+                "tooltip": "Wysokość prostokąta o środku we wskazanej lokalizacji."
+              },
+              "points": {
+                "title": "Punkty",
+                "tooltip": "Wierzchołki wielokąta jako pary x,y względem lokalizacji, np. 0,-1 1,1 -1,1 dla trójkąta. Wymagane są co najmniej trzy."
+              },
+              "wallType": {
+                "title": "Blokowane przez",
+                "tooltip": "Określa, które ściany przycinają figurę na podstawie ustawień wzroku, dźwięku, ruchu lub światła. Ściany są odczytywane tylko raz, w chwili wyzwolenia. W odróżnieniu od opcji ograniczania widoczności przez ściany, późniejsze otwarcie drzwi nie zmieni figury."
+              },
+              "wallRadius": {
+                "title": "Promień",
+                "tooltip": "Zasięg figury od wskazanej lokalizacji. Ustaw 0, aby znieść ograniczenie."
+              },
+              "shape": {
+                "title": "Kształt",
+                "tooltip": "Figura umieszczona tam, gdzie znajdowała się lokalizacja w chwili wyzwolenia. Połącz z wejściem „Maski” węzła widoczności."
+              }
+            }
+          },
+          "get-quality": {
+            "title": "Pobierz jakość",
+            "subtitle": "Odczytuje ustawienie jakości Trigger Animations",
+            "io": {
+              "output": {
+                "minimal": {
+                  "title": "Minimalna",
+                  "tooltip": "Najwyżej jedna animacja, bez trwałych efektów."
+                },
+                "low": {
+                  "title": "Mała",
+                  "tooltip": "Ogranicz liczbę efektów. Trwałe efekty powinny być bardzo proste lub wyświetlane z przerwami."
+                },
+                "medium": {
+                  "title": "Średnia",
+                  "tooltip": "Ustawienie domyślne. Efektowne animacje z umiarkowaną liczbą trwałych efektów."
+                },
+                "high": {
+                  "title": "Duża",
+                  "tooltip": "Wszystkie efekty!"
+                }
+              }
+            }
+          }
+        },
+        "motion": {
+          "motion-flow": {
+            "title": "Przebieg",
+            "subtitle": "Kolejność, powtórzenia i warunki",
+            "group": {
+              "wait": "Czekaj na zakończenie",
+              "delay": "Opóźnienie",
+              "repeat": "Powtórzenia"
+            },
+            "io": {
+              "playIf": {
+                "title": "Odtwórz, jeśli",
+                "tooltip": "Ruch zostanie odtworzony tylko wtedy, gdy warunek jest spełniony. Domyślnie prawda."
+              },
+              "async": {
+                "title": "Asynchronicznie",
+                "tooltip": "Zaczekaj na zakończenie każdego powtórzenia przed rozpoczęciem następnego."
+              },
+              "waitUntilFinished": {
+                "title": "Czekaj na zakończenie",
+                "tooltip": "Wstrzymaj całą sekwencję do zakończenia ruchu. Ruch trwały kończy się dopiero po jego zatrzymaniu."
+              },
+              "waitDelayMin": {
+                "title": "Min. czas oczekiwania",
+                "tooltip": "Dodatkowa przerwa po zakończeniu (ms). Jeśli ustawisz maksimum, czas zostanie wylosowany z podanego zakresu. Wartość ujemna pozwala rozpocząć następną sekcję wcześniej."
+              },
+              "waitDelayMax": {
+                "title": "Maks. czas oczekiwania",
+                "tooltip": "Górna granica losowego opóźnienia po zakończeniu w ms. Przy 0 opóźnienie jest stałe."
+              },
+              "delayMin": {
+                "title": "Min. opóźnienie",
+                "tooltip": "Opóźnienie przed rozpoczęciem ruchu (ms). Jeśli ustawisz maksimum, czas zostanie wylosowany z podanego zakresu. Ustaw 0, aby pominąć."
+              },
+              "delayMax": {
+                "title": "Maks. opóźnienie",
+                "tooltip": "Górna granica losowego opóźnienia odtwarzania w ms. Przy 0 opóźnienie jest stałe."
+              },
+              "repeats": {
+                "title": "Powtórzenia",
+                "tooltip": "Liczba powtórzeń ruchu. Ustaw 0, aby pominąć."
+              },
+              "repeatDelayMin": {
+                "title": "Min. odstęp między powtórzeniami",
+                "tooltip": "Odstęp między powtórzeniami w ms. Po ustawieniu maksimum jest losowany z zakresu."
+              },
+              "repeatDelayMax": {
+                "title": "Maks. odstęp między powtórzeniami",
+                "tooltip": "Górna granica losowego odstępu między powtórzeniami w ms. Przy 0 odstęp jest stały."
+              },
+              "preset": {
+                "title": "Ustawienie wstępne",
+                "tooltip": "Zastosuj zarejestrowane ustawienie o podanej nazwie. Pozostaw puste, aby pominąć."
+              }
+            }
+          },
+          "motion-users": {
+            "title": "Użytkownicy",
+            "subtitle": "Kto widzi ruch",
+            "io": {
+              "locally": {
+                "title": "Lokalnie",
+                "tooltip": "Odtwórz ruch tylko u bieżącego użytkownika."
+              },
+              "users": {
+                "title": "Użytkownicy",
+                "tooltip": "Pokaż ruch tylko tym użytkownikom. Pozostaw bez połączenia, aby pokazać wszystkim."
+              }
+            }
+          },
+          "motion-move": {
+            "title": "Przemieść",
+            "subtitle": "Przenieś grafikę w wybrane miejsce lub przesuń o podaną wartość",
+            "states": {
+              "moveTo": "Przemieść do",
+              "moveBy": "Przesuń o"
+            },
+            "group": {
+              "return": "Powrót"
+            },
+            "io": {
+              "destination": {
+                "title": "Punkt docelowy",
+                "tooltip": "Miejsce docelowe. Przy żetonie wyrównuje narożniki, a przy punkcie, regionie lub nazwanej lokalizacji wyśrodkowuje grafikę. Tekst inny niż nazwa lokalizacji oznacza UUID lub identyfikator żetonu."
+              },
+              "offset": {
+                "title": "Przesunięcie",
+                "tooltip": "Przesunięcie w pikselach lub polach siatki po włączeniu jednostek siatki. Używane, gdy nie określono odległości i kierunku."
+              },
+              "distance": {
+                "title": "Odległość",
+                "tooltip": "Odległość ruchu we wskazanym kierunku w pikselach lub polach siatki po włączeniu jednostek siatki."
+              },
+              "direction": {
+                "title": "Kierunek",
+                "tooltip": "Żeton, region lub punkt wyznaczający kierunek ruchu. Można też włączyć oddalanie. Wymaga podania odległości."
+              },
+              "awayFrom": {
+                "title": "W kierunku od",
+                "tooltip": "Oddalaj się od wskazanego celu, jak przy odepchnięciu."
+              },
+              "attachTo": {
+                "title": "Przypnij do",
+                "tooltip": "Śledź aktualną pozycję żetonu w każdej klatce, aby uwzględnić zmiany po wyzwoleniu. Tylko dla żetonów i innych obiektów na scenie."
+              },
+              "ignoreMotion": {
+                "title": "Ignoruj ruch",
+                "tooltip": "Użyj rzeczywistej pozycji żetonu niezależnie od przesunięć jego grafiki podczas ruchu."
+              },
+              "waypoints": {
+                "title": "Punkty trasy",
+                "tooltip": "Tablica JSON punktów trasy, np. [{\"x\":0,\"y\":0},{\"x\":100,\"y\":0}], lub obiektów {\"v\":{\"x\":100,\"y\":0},\"duration\":300,\"hold\":200}. „Przenieś do” przyjmuje współrzędne lewego górnego rogu na scenie, a „Przesuń o” przyjmuje przesunięcia. Zastępuje powyższe dane."
+              }
+            }
+          },
+          "motion-rotate": {
+            "title": "Obróć",
+            "subtitle": "Obraca grafikę",
+            "states": {
+              "rotateTo": "Obróć do",
+              "rotateBy": "Obróć o"
+            },
+            "group": {
+              "return": "Powrót"
+            },
+            "io": {
+              "degrees": {
+                "title": "Kąt",
+                "tooltip": "Docelowy kąt obrotu w stopniach, liczony tak jak obrót żetonu."
+              },
+              "degreesBy": {
+                "title": "Stopnie",
+                "tooltip": "Kąt obrotu w stopniach. Wartość ujemna odwraca kierunek, a 720 oznacza dwa pełne obroty."
+              },
+              "waypoints": {
+                "title": "Punkty trasy",
+                "tooltip": "Tablica JSON kolejnych kątów, np. [0, 45, -45, 0], lub obiektów {\"v\":45,\"duration\":100,\"hold\":200}. Zastępuje powyższą wartość."
+              }
+            }
+          },
+          "motion-fade": {
+            "title": "Zanikanie",
+            "subtitle": "Wyświetla lub wygasza grafikę",
+            "states": {
+              "fadeTo": "Zmień krycie na",
+              "fadeBy": "Zmień krycie o"
+            },
+            "group": {
+              "return": "Powrót"
+            },
+            "io": {
+              "alpha": {
+                "title": "Krycie",
+                "tooltip": "Docelowe krycie od 0 (niewidoczny) do 1."
+              },
+              "alphaBy": {
+                "title": "Zmiana",
+                "tooltip": "Zmiana krycia od –1 do 1. Wartość ujemna przyciemnia, dodatnia rozjaśnia."
+              },
+              "waypoints": {
+                "title": "Punkty trasy",
+                "tooltip": "Tablica JSON kolejnych wartości krycia, np. [1, 0.2, 1], lub obiektów {\"v\":0.2,\"duration\":300,\"hold\":500}. Zastępuje powyższą wartość."
+              }
+            }
+          },
+          "motion-scale": {
+            "title": "Skala",
+            "subtitle": "Powiększa lub pomniejsza grafikę",
+            "states": {
+              "scaleTo": "Ustaw skalę na",
+              "scaleBy": "Zmień skalę o"
+            },
+            "group": {
+              "return": "Powrót"
+            },
+            "io": {
+              "scale": {
+                "title": "Skala",
+                "tooltip": "Docelowy rozmiar na każdej osi jako wielokrotność zwykłego rozmiaru grafiki."
+              },
+              "scaleBy": {
+                "title": "Zmiana",
+                "tooltip": "Wartość dodawana do skali żetonu na każdej osi. Wartość ujemna zmniejsza żeton."
+              },
+              "waypoints": {
+                "title": "Punkty trasy",
+                "tooltip": "Tablica JSON kolejnych skal, np. [1, 1.5, 1] lub [{\"x\":1,\"y\":1},{\"x\":1.2,\"y\":0.8}], lub obiektów {\"v\":1.5,\"duration\":200}. Zastępuje powyższą wartość."
+              }
+            }
+          },
+          "motion-tint": {
+            "title": "Zabarwienie",
+            "subtitle": "Barwi grafikę na wybrany kolor",
+            "group": {
+              "return": "Powrót"
+            },
+            "io": {
+              "color": {
+                "title": "Kolor",
+                "tooltip": "Docelowe zabarwienie w zapisie szesnastkowym, np. #ff0000."
+              },
+              "waypoints": {
+                "title": "Punkty trasy",
+                "tooltip": "Tablica JSON kolejnych kolorów, np. [\"#ffffff\", \"#ff0000\"], lub obiektów {\"v\":\"#ff0000\",\"duration\":100}. Zastępuje ustawienie koloru."
+              }
+            }
+          },
+          "motion-noise": {
+            "title": "Szum",
+            "subtitle": "Wprawia grafikę w drgania",
+            "group": {
+              "direction": "Kierunek",
+              "fade": "Zanikanie"
+            },
+            "io": {
+              "strength": {
+                "title": "Siła",
+                "tooltip": "Przesunięcie grafiki przy każdym wstrząsie w pikselach na każdej osi. Ustaw 0 na jednej osi, aby drgania występowały tylko na drugiej."
+              },
+              "scaledToObject": {
+                "title": "Skaluj względem żetonu",
+                "tooltip": "Traktuj siłę jako część rozmiaru żetonu. Wartość 0,1 przesuwa żeton o jedną dziesiątą jego szerokości i wysokości."
+              },
+              "rotationStrength": {
+                "title": "Obrót",
+                "tooltip": "Kąt skręcania grafiki w obie strony w stopniach. Ustaw 0, aby pominąć."
+              },
+              "frequency": {
+                "title": "Częstotliwość",
+                "tooltip": "Odstęp między wstrząsami (ms). Niższa wartość daje szybsze drgania."
+              },
+              "duration": {
+                "title": "Czas trwania",
+                "tooltip": "Czas trwania drgań (ms). Dla ruchu trwałego jest to długość jednej pętli."
+              },
+              "directionMin": {
+                "title": "Min. kierunek",
+                "tooltip": "Kierunek każdego wstrząsu jest losowany z zakresu między kierunkiem minimalnym i maksymalnym w stopniach. Zakres od 0 do 360 daje drgania we wszystkich kierunkach."
+              },
+              "directionMax": {
+                "title": "Maks. kierunek",
+                "tooltip": "Drugi koniec zakresu kierunków, maksymalnie 720."
+              }
+            }
+          },
+          "motion-oscillate": {
+            "title": "Oscylacja",
+            "subtitle": "Unosi, kołysze lub pulsacyjnie zmienia grafikę",
+            "group": {
+              "fade": "Zanikanie",
+              "x": "X",
+              "y": "Y",
+              "rotation": "Obrót",
+              "scale": "Skala",
+              "alpha": "Krycie"
+            },
+            "io": {
+              "period": {
+                "title": "Okres",
+                "tooltip": "Czas jednego pełnego cyklu fali (ms)."
+              },
+              "waveform": {
+                "title": "Kształt fali",
+                "tooltip": "Sinusoida zmienia się płynnie, fala trójkątna narasta i opada równomiernie, a prostokątna przełącza się między skrajnościami."
+              },
+              "duration": {
+                "title": "Czas trwania",
+                "tooltip": "Czas trwania (ms). Pomijany przy ruchu trwałym, który powtarza się do zatrzymania."
+              },
+              "xAmplitude": {
+                "title": "Amplituda",
+                "tooltip": "Wychylenie grafiki w lewo i w prawo w pikselach. Ustaw 0, aby pominąć tę oś."
+              },
+              "yAmplitude": {
+                "title": "Amplituda",
+                "tooltip": "Wychylenie grafiki w górę i w dół w pikselach. Ustaw 0, aby pominąć tę oś."
+              },
+              "rotationAmplitude": {
+                "title": "Amplituda",
+                "tooltip": "Kąt kołysania grafiki w stopniach. Ustaw 0, aby pominąć tę oś."
+              },
+              "scaleAmplitude": {
+                "title": "Amplituda",
+                "tooltip": "Odchylenie rozmiaru od wartości bazowej. Przy 0,05 rozmiar pulsuje od 0,95 do 1,05. Ustaw 0, aby pominąć tę oś."
+              },
+              "alphaAmplitude": {
+                "title": "Amplituda",
+                "tooltip": "Odchylenie krycia od wartości bazowej. Ustaw 0, aby pominąć tę oś."
+              },
+              "scaled": {
+                "title": "Skaluj względem żetonu",
+                "tooltip": "Traktuj amplitudę jako część rozmiaru żetonu."
+              },
+              "baseline": {
+                "title": "Wartość bazowa",
+                "tooltip": "Wartość, wokół której oscyluje fala. Wartość 1 oznacza stan zwykły."
+              },
+              "phase": {
+                "title": "Faza",
+                "tooltip": "Przesunięcie fazy początkowej na tej osi w stopniach. Przy sinusoidzie o równych amplitudach różnica faz X i Y o 90 stopni daje ruch po okręgu. Przy fazie innej niż 0 lub 180 żeton zaczyna poza pozycją spoczynkową. Dodaj stopniowe pojawianie się, aby uniknąć skoku."
+              }
+            }
+          },
+          "end-motions": {
+            "title": "Zakończ ruchy",
+            "subtitle": "Kończy ruchy w ramach sekwencji",
+            "io": {
+              "target": {
+                "title": "Cel",
+                "tooltip": "Żeton, którego ruchy mają się zakończyć. Podłącz tekst z UUID, aby wskazać kafel lub rysunek. Pozostaw bez połączenia, aby zakończyć ruchy wszystkich obiektów na scenie."
+              },
+              "name": {
+                "title": "Nazwa",
+                "tooltip": "Zakończ tylko ruchy o tej nazwie. Pozostaw puste, aby zakończyć wszystkie."
+              },
+              "settle": {
+                "title": "Wygaszenie ruchu",
+                "tooltip": "Czas płynnego powrotu do stanu początkowego (ms). Przy wartości 0 grafika wraca natychmiast."
+              }
+            }
+          }
+        }
+      },
+      "category": {
+        "ez": {
+          "title": "Proste ustawienia wstępne"
+        },
+        "action": {
+          "title": "Akcja"
+        },
+        "value": {
+          "title": "Wartość"
+        },
+        "sequence": {
+          "title": "Sekwencja"
+        },
+        "effect": {
+          "title": "Modyfikatory efektów"
+        },
+        "animation": {
+          "title": "Animacja"
+        },
+        "crosshair": {
+          "title": "Celownik"
+        },
+        "sound": {
+          "title": "Dźwięk"
+        },
+        "scrollingText": {
+          "title": "Przewijany tekst"
+        },
+        "canvasPan": {
+          "title": "Przesunięcie widoku"
+        },
+        "motion": {
+          "title": "Ruch"
+        }
+      }
+    }
+  }
+}

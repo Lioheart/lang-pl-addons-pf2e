@@ -1,0 +1,272 @@
+{
+  "pf2e-stealthy": {
+    "lesserCover": "Lesser Cover: +1",
+    "standardCover": "Standard Cover: +2",
+    "greaterCover": "Greater Cover: +4",
+    "logLevel": {
+      "name": "Logging Level",
+      "none": "No logging",
+      "debug": "Debug level",
+      "log": "Log level"
+    },
+    "activity": "Exploration Activity: {activity}",
+    "panZoomToCombat": {
+      "name": "Pan/Zoom to combat",
+      "hint": "When combat starts, pan/zoom-out the camera to fit observed and hidden combatants for controlled tokens without removing any currently viewed portion of the canvas from view. It will ignore any foundry-hidden or undetected combatants."
+    },
+    "visionHack": {
+      "name": "Vision Hack",
+      "hint": "Tokens with a Stealth effect will dynamically adjust their visibility depending on their hidden or undetected status relevant to the controlled token(s).\nNote: this is a hacky vanilla solution and will likely experience weirdness mixing with invisibility, etc."
+    },
+    "requireActivity": {
+      "name": "Require 'Avoid Notice' activity",
+      "hint": "PCs are required to set the 'Avoid Notice' exploration activity active to sneak at combat start. If disabled, PCs instead need to use stealth for initiative.",
+      "error": "{actor} needs to use {action} to get Stealthy at combat start."
+    },
+    "showEyeballs": {
+      "name": "Enable vision alerts",
+      "hint": "Display alerts on canvas tokens which have some visibility to controlled token's stealthy conditions."
+    },
+    "collapseTargetList": {
+      "name": "Collapse initiative target lists",
+      "hint": "Initially collapse target lists when adding them to initiative chat cards."
+    },
+    "coverProvider": {
+      "name": "Cover Provider",
+      "hint": "Choose the module you wish to provide cover calculations for PF2e Stealthy, or set it to the default of 'Disabled' if you don't want any automatic cover processing in the stealth rolls. The list of options adapts to the modules you have activated.",
+      "toolbelt": "PF2e Toolbelt",
+      "autocover": "AutoCover - Automatic Cover Calculator",
+      "disabled": "Disabled"
+    },
+    "showInitiative": {
+      "name": "Display stealth results on initiative card",
+      "hint": "Shows target lists and stealth results vs each observer on initiative card when combat is started"
+    },
+    "hideFromAllies": {
+      "name": "Party stealth affects party members",
+      "hint": "If enabled, party member stealth effect can affect other party members. This checkbox doesn't apply to neutral or opposing tokens."
+    },
+    "keepDeadOut": {
+      "name": "Prevent dead NPCs from joining combat",
+      "hint": "If enabled, NPCs with the dead condition will not be added to the combat. This helps sometimes when restarting an encounter."
+    },
+    "alwaysSelected": {
+      "name": "Players always keep a token selected",
+      "hint": "If enabled, keeps at least one owned token selected (whenever possible) on a player client."
+    },
+    "vetCombatStart": {
+      "name": "Use Stealthy Combat Start dialog",
+      "hint": "If enabled and Combat is started with some combatants that use stealth, a dialog will present that allows the GM to adjust any stealth settings before Foundry's Combat Start machinery starts up"
+    },
+    "undetectedColor": {
+      "name": "GM-undetected halo color",
+      "hint": "Pick the halo color to use when vision hack is showing the GM an undetected token"
+    },
+    "tickerLineColor": {
+      "name": "Ticker line color",
+      "hint": "Pick the color used for the base pair-wise ticker line when hovering"
+    },
+    "tickerSegmentColor": {
+      "name": "Ticker segment color",
+      "hint": "Pick the segment color for the moving segments of the pair-wise ticker line while hovering"
+    },
+    "notifications": {
+      "noSocketLib": "PF2e Stealthy needs socketlib module to be active in order to pan/zoom to combat. Please activate it.",
+      "target1": "Point Out action requires a single token to be targeted",
+      "noToDos": "No relevant actions for PF2e Stealthy for this context: {controlled} controlled token(s), {targeted} targeted token(s)",
+      "avoidNotice": "'PF2e Stealthy' is a replacement of and extension to 'PF2e Avoid Notice'. Please disable 'PF2e Avoid Notice'",
+      "keepDeadOut": "Dead or defeated NPCs are rejected from combat"
+    },
+    "schema": {
+      "name": "Schema Version",
+      "hint": "Set this to a previous version to force a data migration from the specified version to the current version."
+    },
+    "config": {
+      "initiative": "Combat & Initiative UI",
+      "stealth": "Stealth Mechanics",
+      "vision": "Vision & Awareness UI",
+      "debug": "Debug Options"
+    },
+    "menu": {
+      "name": "PF2e Stealthy popup menu",
+      "hint": "Main interface for PF2e Stealthy",
+      "bindings": {
+        "name": "PF2e Stealthy Menu",
+        "hint": "Open the PF2e Stealthy menu"
+      },
+      "nothingToDo": "PF2e Stealthy has no available actions for the given token(s)",
+      "noTokensSelected": "No tokens selected",
+      "tokensSelected": "{type} Tokens",
+      "tokensConnected": "Connected Tokens",
+      "type": {
+        "targeted": "Targeted",
+        "controlled": "Controlled"
+      },
+      "cancel": "Cancel",
+      "refresh": {
+        "label": "Refresh All Clients",
+        "hint": "Refresh all client screens to clear up any visibility issues"
+      },
+      "clearAllStealth": {
+        "label": "Remove All Stealth Effects",
+        "hint": "Remove stealth effects from all canvas tokens"
+      },
+      "prepareAmbush": {
+        "label": "Prepare Ambush",
+        "hint": "All {type} NPC tokens become ghosted and use stealth for initiative"
+      },
+      "clearAmbush": {
+        "label": "Clear Ambush",
+        "hint": "All {type} NPC tokens become unghosted and use perception for initiative"
+      },
+      "editStealth": {
+        "label": "Edit Stealth Effect"
+      },
+      "removeStealth": {
+        "label": "Remove Stealth Effects"
+      },
+      "editControlledStealth": {
+        "label": "Edit Controlled Stealth Effect",
+        "hint": "Edit Stealth Effects for controlled token"
+      },
+      "removeControlledStealth": {
+        "label": "Remove Controlled Stealth Effects",
+        "hint": "Remove Stealth Effects from controlled tokens"
+      },
+      "editTargetedStealth": {
+        "label": "Edit Targeted Stealth Effect",
+        "hint": "Edit Stealth Effect for targeted token"
+      },
+      "removeTargetedStealth": {
+        "label": "Remove Targeted Stealth Effects",
+        "hint": "Remove Stealth Effects from targeted tokens"
+      },
+      "undoReveals": {
+        "label": "Undo Stealth Reveals",
+        "hint": "Undo any stealth reveals of {type} tokens"
+      },
+      "explorationCheck": {
+        "avoidLabel": "Resolve Avoid Notice Detection",
+        "ambushLabel": "Resolve Ambush Detection",
+        "bothLabel": "Resolve Ambush vs. Avoid Notice Detection",
+        "naLabel": "No exploration stealth resolution needed",
+        "hint": "Run a stealth vs perception check for all stealthing {type} tokens"
+      },
+      "revealControlledToTargeted": {
+        "label": "Reveal controlled tokens to targeted",
+        "hint": "Reveal controlled tokens to targeted tokens"
+      },
+      "revealControlledAsHiddenToTargeted": {
+        "label": "Reveal controlled tokens as hidden to targeted",
+        "hint": "Reveal controlled tokens as hidden to targeted tokens"
+      },
+      "revealTargetedToControlled": {
+        "label": "Reveal targeted tokens to controlled",
+        "hint": "Reveal targeted tokens to controlled tokens"
+      },
+      "revealTargetedAsHiddenToControlled": {
+        "label": "Reveal targeted tokens as hidden to controlled",
+        "hint": "Reveal targeted tokens as hidden to controlled tokens"
+      },
+      "undoControlledRevealsToTargeted": {
+        "label": "Undo controlled tokens' reveals to targeted",
+        "hint": "Undo any reveals of controlled tokens' to targeted tokens"
+      },
+      "undoTargetedRevealsToControlled": {
+        "label": "Undo reveals of targeted tokens' condition",
+        "hint": "Undo any reveals of targeted tokens' to controlled tokens"
+      },
+      "declump": {
+        "label": "Declump Initiative",
+        "disabledLabel": "Declump Initiative (Requires combat to have started)",
+        "hint": "Preserve initiative order but spread out all initiatives"
+      },
+      "endOfList": "end of list so I don't have to mess with commas"
+    },
+    "effects": {
+      "stealthy": {
+        "name": "Stealthy",
+        "description": "Stealth effect which applies hidden/undetected to observer tokens as appropriate"
+      },
+      "apply": "Apply Changes",
+      "noChange": "No Change"
+    },
+    "initiative": {
+      "vs": "vs {name}"
+    },
+    "dc": "DC {dc}",
+    "explorationCheck": {
+      "title": "Exploration Stealth Resolution",
+      "checkLabel": "Check result:",
+      "observed": "Observed: {count}",
+      "hidden": "Hidden: {count}",
+      "undetected": "Undetected: {count}",
+      "createEncounter": "Add All to Combat",
+      "observedEnemies": "Noticable Enemies",
+      "observedFriendlies": "Noticable Party Members",
+      "reopen": "Reopen Resolver"
+    },
+    "hide": {
+      "retain": "Success retains undetected status"
+    },
+    "sneak": {
+      "observed": "Prerequisite: hidden or undetected condition",
+      "sneakAdept": "Sneak Adept",
+      "legendarySneak": "Legendary Sneak doesn't require cover or concealment",
+      "seesInvisible": "Sees Invisible"
+    },
+    "seek": {
+      "was": "Was {stealth}"
+    },
+    "pointOut": {
+      "subject": "Points out {name}",
+      "to": "to {name}",
+      "hiddens": "Hidden to {count}",
+      "notStealthy": "Target isn't stealthy",
+      "undetected": "Target is undetected by acting token",
+      "noAllies": "No allies need the target pointed out"
+    },
+    "edit": {
+      "subject": "Editing stealth for {name}"
+    },
+    "endStealth": {
+      "beforeLabel": "End Stealth before Action",
+      "afterLabel": "End Stealth after Action",
+      "hiddenInstead": "or reduce to hidden",
+      "hiddenTooltip": "Reduce undetected stealth to hidden instead of removing stealth entirely"
+    },
+    "badge": {
+      "observed": "OBS",
+      "hidden": "HDN",
+      "undetected": "UDT"
+    },
+    "startCombat": {
+      "title": "Verify Stealthy Combatants",
+      "cancel": "Cancel Combat Start",
+      "confirm": "Confirm Combat Start",
+      "cancelled": "Combat start cancelled",
+      "substitute": "(using {skill}) ",
+      "initCheck": "Stealth {substitute}Check: {result}",
+      "ineligible": "Ineligible PCs",
+      "ineligibleBecause": "These PCs must use the 'Avoid Notice' activity to gain stealth",
+      "unrolled1": "{name} needs to roll initiative",
+      "unrolled2": "{name1} and {name2} need to roll initiative",
+      "unrolled": "{count} combatants need to roll initiative",
+      "proceedTitle": "PF2e Stealthy - Confirm Start Combat",
+      "choice": "{message}<p>Do you wish to proceed with combat start anyway?</p>"
+    },
+    "explorationCheckDialog": {
+      "title": "Exploration Stealth Resolver",
+      "cancel": "No Combat at this time",
+      "confirm": "Add Combatants to Combat",
+      "missingActors": "Please {clownCar} to the canvas before adding combatants to combat",
+      "noticableEnemies": "Noticable Enemies",
+      "noticableFriendlies": "Noticable Party Members",
+      "stealthResult": "Stealth Check:"
+    },
+    "distractingShadows": {
+      "bigger": "Distracting Shadows: lesser cover from larger creature",
+      "maybe": "Distracting Shadows: lesser cover from maybe larger creature?"
+    }
+  }
+}

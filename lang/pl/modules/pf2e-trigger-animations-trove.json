@@ -1,0 +1,67 @@
+{
+  "pf2e-trigger-animations-trove": {
+    "module-settings": {
+      "disable-trigger-enable-spam": {
+        "name": "Czy wszystkie wyzwalacze animacji są włączone?",
+        "hint": "Zaznacz tę opcję, aby ukryć przypomnienie.",
+        "message": "<b>[Trigger Animation Trove (PF2e)]</b> Aby moduł działał poprawnie, włącz wszystkie wyzwalacze w folderze animacji modułu Trigger Engine. <br><br> Przejdź do <code>Ustawień gry</code> → <code>Trigger Engine</code> → <code>Rejestracji wyzwalaczy</code> → <code>Animacji</code>. Kliknij ikonę folderu, włącz wszystkie wyzwalacze w tym folderze i kliknij przycisk zapisu u góry. <br><br> Ten komunikat będzie pojawiać się przy każdym uruchomieniu, dopóki nie potwierdzisz wykonania tych czynności w ustawieniach modułu."
+      },
+      "force-refresh-menu": {
+        "label": "Włącz wszystkie animacje",
+        "hint": "Ponownie wyświetla pytanie o włączenie wszystkich animacji, na przykład po zamknięciu poprzedniego okna."
+      },
+      "force-trigger-refresh-menu": {
+        "label": "Włącz wszystkie wyzwalacze",
+        "hint": "Ponownie wyświetla pytanie o włączenie wszystkich wyzwalaczy, na przykład po zamknięciu poprzedniego okna."
+      },
+      "token-image-form": {
+        "enable": {
+          "name": "Automatycznie zmieniaj wizerunek żetonu po przemianie",
+          "hint": "Efekty zmieniające wygląd, takie jak Zwierzęca Postać, zmienią też grafikę żetonu za pomocą elementu reguł Token Image."
+        }
+      },
+      "do-pan-effects": {
+        "name": "Włącz przesuwanie widoku",
+        "hint": "Po wyłączeniu tej opcji animacje z tego zestawu nie będą przesuwać widoku."
+      }
+    },
+    "message": {
+      "update": {
+        "title": "Zaktualizowano Trigger Animation Trove do wersji",
+        "animations": {
+          "button": "Włącz nowe animacje"
+        },
+        "triggers": {
+          "button": "Włącz nowe wyzwalacze"
+        }
+      }
+    },
+    "notification": {
+      "no-jb2a": {
+        "header": "Brak JB2A",
+        "body": {
+          "issue-explained": "Nie znaleziono zainstalowanego pakietu JB2A. Jest on niezbędny do odtwarzania animacji z Trigger Animation Trove.",
+          "versions": "Zainstaluj i włącz wersję <a href='{freeLink}'>bezpłatną</a> lub <a href='{patreonLink}'>z Patreona</a>.",
+          "version-diff-note": "Każda animacja z tego zestawu ma bezpłatny odpowiednik. Może się on nieco różnić pod względem wyglądu i precyzji."
+        }
+      }
+    },
+    "animation": {
+      "recall-knowledge": {
+        "think": {
+          "a": "Pomyśl.",
+          "b": "Pomyśl..",
+          "c": "Pomyśl..."
+        },
+        "finale": {
+          "eureka": "Eureka!",
+          "got-it": "Już wiem!",
+          "found-it": "Mam!",
+          "perfect": "Idealnie!",
+          "thisll-do": "To wystarczy.",
+          "hope-im-right": "Oby to było to."
+        }
+      }
+    }
+  }
+}

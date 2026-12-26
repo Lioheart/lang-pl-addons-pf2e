@@ -1,0 +1,272 @@
+{
+  "pf2e-stealthy": {
+    "lesserCover": "Mniejsza osłona +1",
+    "standardCover": "Standardowa osłona +2",
+    "greaterCover": "Większa osłona +4",
+    "logLevel": {
+      "name": "Poziom rejestrowania komunikatów",
+      "none": "Bez rejestrowania",
+      "debug": "Komunikaty diagnostyczne",
+      "log": "Komunikaty standardowe"
+    },
+    "activity": "Aktywność eksploracyjna – {activity}",
+    "panZoomToCombat": {
+      "name": "Dostosuj widok do walki",
+      "hint": "Na początku walki kamera obejmie wszystkich walczących, którzy są Obserwowani lub Ukryci względem zaznaczonych żetonów. Wcześniej widoczny obszar pozostanie w kadrze. Kamera pominie walczących Niewykrytych oraz żetony ukryte przez MG."
+    },
+    "visionHack": {
+      "name": "Dostosuj widoczność żetonów",
+      "hint": "Żetony z efektem Ukrycia zmieniają widoczność zależnie od tego, czy są Ukryte, czy Niewykryte względem zaznaczonych żetonów. W połączeniu np. z niewidzialnością mogą wystąpić błędy wyświetlania."
+    },
+    "requireActivity": {
+      "name": "Wymagaj Unikania Wykrycia",
+      "hint": "Aby rozpocząć walkę w ukryciu, BG muszą wykonywać aktywność eksploracyjną Unikanie Wykrycia. Po wyłączeniu tej opcji wystarczy, że użyją Ukrycia do określenia inicjatywy.",
+      "error": "Aby rozpocząć walkę w ukryciu, {actor} musi użyć akcji {action}."
+    },
+    "showEyeballs": {
+      "name": "Włącz ostrzeżenia o widoczności",
+      "hint": "Oznacza na mapie obserwatorów, którzy mogą dostrzec ukrywający się zaznaczony żeton."
+    },
+    "collapseTargetList": {
+      "name": "Zwiń listy celów na kartach inicjatywy",
+      "hint": "Początkowo zwija listy celów na kartach inicjatywy na czacie."
+    },
+    "coverProvider": {
+      "name": "Moduł obliczający osłonę",
+      "hint": "Wybierz aktywny moduł, który będzie obliczał osłonę dla PF2e Stealthy. Aby pominąć automatyczne obliczanie osłony w testach Ukrycia, pozostaw opcję „Wyłączono”.",
+      "toolbelt": "PF2e Toolbelt",
+      "autocover": "AutoCover – automatyczne obliczanie osłony",
+      "disabled": "Wyłączono"
+    },
+    "showInitiative": {
+      "name": "Pokaż wyniki Ukrycia na karcie inicjatywy",
+      "hint": "Na początku walki wyświetla na karcie inicjatywy listę celów i wyniki testów Ukrycia względem poszczególnych obserwatorów."
+    },
+    "hideFromAllies": {
+      "name": "Uwzględniaj Ukrycie między członkami drużyny",
+      "hint": "Członkowie drużyny mogą się ukrywać przed sobą nawzajem. To ustawienie nie dotyczy żetonów neutralnych ani wrogich."
+    },
+    "keepDeadOut": {
+      "name": "Pomiń martwych BN przy dodawaniu do walki",
+      "hint": "Pomija martwych BN, co przydaje się przy ponownym rozpoczynaniu starcia."
+    },
+    "alwaysSelected": {
+      "name": "Zawsze zaznaczaj żeton gracza",
+      "hint": "Jeśli to możliwe, gracz zawsze ma zaznaczony przynajmniej jeden własny żeton."
+    },
+    "vetCombatStart": {
+      "name": "Pokaż okno Ukrycia przed walką",
+      "hint": "Jeśli któryś z walczących korzysta z Ukrycia, przed rozpoczęciem walki MG może dostosować ustawienia Ukrycia."
+    },
+    "undetectedColor": {
+      "name": "Kolor poświaty Niewykrytych u MG",
+      "hint": "Wybierz kolor, którym MG widzi obrys Niewykrytego żetonu po dostosowaniu widoczności."
+    },
+    "tickerLineColor": {
+      "name": "Kolor linii łączącej",
+      "hint": "Wybierz kolor linii łączącej parę żetonów po najechaniu kursorem."
+    },
+    "tickerSegmentColor": {
+      "name": "Kolor ruchomych odcinków",
+      "hint": "Wybierz kolor ruchomych odcinków linii łączącej żetony po najechaniu kursorem."
+    },
+    "notifications": {
+      "noSocketLib": "Aby dostosować widok do walki, włącz moduł socketlib.",
+      "target1": "Akcja Wskaż Palcem wymaga wskazania dokładnie jednego żetonu jako celu.",
+      "noToDos": "Brak pasujących akcji PF2e Stealthy. Zaznaczone żetony – {controlled}, wskazane cele – {targeted}.",
+      "avoidNotice": "PF2e Stealthy zastępuje i rozszerza PF2e Avoid Notice. Wyłącz PF2e Avoid Notice.",
+      "keepDeadOut": "Martwi i pokonani BN nie uczestniczą w walce."
+    },
+    "schema": {
+      "name": "Wersja schematu danych",
+      "hint": "Ustaw wcześniejszą wersję, aby wymusić migrację danych z niej do bieżącej wersji."
+    },
+    "config": {
+      "initiative": "Walka i inicjatywa",
+      "stealth": "Zasady Ukrycia",
+      "vision": "Widzenie i wykrywanie",
+      "debug": "Opcje diagnostyczne"
+    },
+    "menu": {
+      "name": "Menu podręczne PF2e Stealthy",
+      "hint": "Główny interfejs PF2e Stealthy",
+      "bindings": {
+        "name": "Menu PF2e Stealthy",
+        "hint": "Otwórz menu PF2e Stealthy"
+      },
+      "nothingToDo": "Brak dostępnych akcji PF2e Stealthy dla tych żetonów",
+      "noTokensSelected": "Nie zaznaczono żetonów",
+      "tokensSelected": "Żetony – {type}",
+      "tokensConnected": "Powiązane żetony",
+      "type": {
+        "targeted": "Wskazane jako cele",
+        "controlled": "Zaznaczone"
+      },
+      "cancel": "Anuluj",
+      "refresh": {
+        "label": "Odśwież widok u wszystkich",
+        "hint": "Odśwież widok u wszystkich uczestników gry, aby usunąć problemy z widocznością"
+      },
+      "clearAllStealth": {
+        "label": "Usuń wszystkie efekty Ukrycia",
+        "hint": "Usuń efekty Ukrycia ze wszystkich żetonów na mapie"
+      },
+      "prepareAmbush": {
+        "label": "Przygotuj zasadzkę",
+        "hint": "Żetony BN ({type}) staną się półprzezroczyste i użyją Ukrycia do określenia inicjatywy"
+      },
+      "clearAmbush": {
+        "label": "Odwołaj zasadzkę",
+        "hint": "Żetony BN ({type}) odzyskają pełną widoczność i użyją Percepcji do określenia inicjatywy"
+      },
+      "editStealth": {
+        "label": "Edytuj efekt Ukrycia"
+      },
+      "removeStealth": {
+        "label": "Usuń efekty Ukrycia"
+      },
+      "editControlledStealth": {
+        "label": "Edytuj Ukrycie zaznaczonego żetonu",
+        "hint": "Edytuj efekty Ukrycia zaznaczonego żetonu"
+      },
+      "removeControlledStealth": {
+        "label": "Usuń Ukrycie zaznaczonych żetonów",
+        "hint": "Usuń efekty Ukrycia z zaznaczonych żetonów"
+      },
+      "editTargetedStealth": {
+        "label": "Edytuj Ukrycie celu",
+        "hint": "Edytuj efekt Ukrycia wskazanego celu"
+      },
+      "removeTargetedStealth": {
+        "label": "Usuń Ukrycie celów",
+        "hint": "Usuń efekty Ukrycia ze wskazanych celów"
+      },
+      "undoReveals": {
+        "label": "Cofnij ujawnienie",
+        "hint": "Cofnij ujawnienie żetonów ({type})"
+      },
+      "explorationCheck": {
+        "avoidLabel": "Rozstrzygnij Unikanie Wykrycia",
+        "ambushLabel": "Rozstrzygnij wykrycie zasadzki",
+        "bothLabel": "Rozstrzygnij zasadzkę wobec Unikania Wykrycia",
+        "naLabel": "Nie trzeba rozstrzygać Ukrycia podczas eksploracji",
+        "hint": "Wykonaj test Ukrycia przeciwko Percepcji dla wszystkich ukrywających się żetonów ({type})"
+      },
+      "revealControlledToTargeted": {
+        "label": "Ujawnij zaznaczone żetony celom",
+        "hint": "Pozwól wskazanym celom dostrzec zaznaczone żetony"
+      },
+      "revealControlledAsHiddenToTargeted": {
+        "label": "Pokaż zaznaczone jako Ukryte",
+        "hint": "Zaznaczone żetony staną się Ukryte względem wskazanych celów"
+      },
+      "revealTargetedToControlled": {
+        "label": "Ujawnij cele zaznaczonym żetonom",
+        "hint": "Pozwól zaznaczonym żetonom dostrzec wskazane cele"
+      },
+      "revealTargetedAsHiddenToControlled": {
+        "label": "Pokaż cele jako Ukryte",
+        "hint": "Wskazane cele staną się Ukryte względem zaznaczonych żetonów"
+      },
+      "undoControlledRevealsToTargeted": {
+        "label": "Cofnij ujawnienie zaznaczonych żetonów",
+        "hint": "Cofnij ujawnienie zaznaczonych żetonów wskazanym celom"
+      },
+      "undoTargetedRevealsToControlled": {
+        "label": "Cofnij ujawnienie celów",
+        "hint": "Cofnij ujawnienie wskazanych celów zaznaczonym żetonom"
+      },
+      "declump": {
+        "label": "Rozdziel wyniki inicjatywy",
+        "disabledLabel": "Rozdziel wyniki inicjatywy (wymaga rozpoczęcia walki)",
+        "hint": "Zwiększ odstępy między wynikami inicjatywy, zachowując kolejność"
+      },
+      "endOfList": "Koniec listy"
+    },
+    "effects": {
+      "stealthy": {
+        "name": "W ukryciu",
+        "description": "Efekt Ukrycia określa dla każdego obserwatora, czy żeton jest Ukryty, czy Niewykryty"
+      },
+      "apply": "Zastosuj zmiany",
+      "noChange": "Bez zmian"
+    },
+    "initiative": {
+      "vs": "przeciwko {name}"
+    },
+    "dc": "ST {dc}",
+    "explorationCheck": {
+      "title": "Rozstrzyganie Ukrycia podczas eksploracji",
+      "checkLabel": "Wynik testu",
+      "observed": "Obserwowani – {count}",
+      "hidden": "Ukryci – {count}",
+      "undetected": "Niewykryci – {count}",
+      "createEncounter": "Dodaj wszystkich do walki",
+      "observedEnemies": "Dostrzegalni przeciwnicy",
+      "observedFriendlies": "Dostrzegalni członkowie drużyny",
+      "reopen": "Ponownie otwórz okno rozstrzygania"
+    },
+    "hide": {
+      "retain": "Sukces pozwala pozostać Niewykrytym"
+    },
+    "sneak": {
+      "observed": "Wymagany stan Ukryty lub Niewykryty",
+      "sneakAdept": "Adept Skradania się",
+      "legendarySneak": "Legendarne Skradanie nie wymaga osłony ani przysłonięcia",
+      "seesInvisible": "Widzi Niewidzialnych"
+    },
+    "seek": {
+      "was": "Poprzednio – {stealth}"
+    },
+    "pointOut": {
+      "subject": "Wskazuje palcem cel {name}",
+      "to": "dla {name}",
+      "hiddens": "Ukryty przed tyloma obserwatorami – {count}",
+      "notStealthy": "Cel się nie ukrywa",
+      "undetected": "Cel jest Niewykryty względem działającego żetonu",
+      "noAllies": "Żaden sojusznik nie potrzebuje wskazania celu"
+    },
+    "edit": {
+      "subject": "Edycja Ukrycia – {name}"
+    },
+    "endStealth": {
+      "beforeLabel": "Zakończ Ukrycie przed akcją",
+      "afterLabel": "Zakończ Ukrycie po akcji",
+      "hiddenInstead": "lub zmień na Ukryty",
+      "hiddenTooltip": "Zamiast kończyć Ukrycie, zmień stan Niewykryty na Ukryty"
+    },
+    "badge": {
+      "observed": "OBS",
+      "hidden": "UKR",
+      "undetected": "NWD"
+    },
+    "startCombat": {
+      "title": "Sprawdź ukrywających się walczących",
+      "cancel": "Odwołaj rozpoczęcie walki",
+      "confirm": "Potwierdź rozpoczęcie walki",
+      "cancelled": "Odwołano rozpoczęcie walki",
+      "substitute": "({skill}) ",
+      "initCheck": "Test Ukrycia {substitute}– {result}",
+      "ineligible": "BG niespełniający wymagań",
+      "ineligibleBecause": "Ci BG muszą wykonywać aktywność Unikanie Wykrycia, aby się ukryć",
+      "unrolled1": "{name} musi wykonać rzut na inicjatywę",
+      "unrolled2": "{name1} i {name2} muszą wykonać rzut na inicjatywę",
+      "unrolled": "Liczba walczących bez rzutu na inicjatywę – {count}",
+      "proceedTitle": "PF2e Stealthy – potwierdź rozpoczęcie walki",
+      "choice": "{message}<p>Czy mimo to rozpocząć walkę?</p>"
+    },
+    "explorationCheckDialog": {
+      "title": "Ukrycie podczas eksploracji",
+      "cancel": "Obecnie nie trwa żadna walka",
+      "confirm": "Dodaj uczestników walki",
+      "missingActors": "Przed dodaniem uczestników walki umieść na mapie {clownCar}",
+      "noticableEnemies": "Dostrzegalni przeciwnicy",
+      "noticableFriendlies": "Dostrzegalni członkowie drużyny",
+      "stealthResult": "Test Ukrycia"
+    },
+    "distractingShadows": {
+      "bigger": "Rozpraszające Cienie – mniejsza osłona za większym stworzeniem",
+      "maybe": "Rozpraszające Cienie – czy większe stworzenie zapewnia mniejszą osłonę?"
+    }
+  }
+}

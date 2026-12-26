@@ -1,0 +1,62 @@
+{
+  "phils-pf2e-action-colours": {
+    "settings": {
+      "speedAttribute": {
+        "name": "Ścieżka do Szybkości",
+        "hint": "Ścieżka do wartości Szybkości lub obiektu zawierającego różne rodzaje Szybkości (np. system.movement.speeds). Możesz je przełączać w panelu żetonu."
+      },
+      "dashMultiplier": {
+        "name": "Pierścienie akcji i mnożnik",
+        "hint": "2 oznacza żółty pierścień dwóch akcji, a 3 pomarańczowy pierścień trzech akcji. Wartość 0 wyłącza dodatkowy pierścień."
+      },
+      "walkColor": {
+        "name": "Kolor ruchu za 1 akcję"
+      },
+      "dashColor": {
+        "name": "Kolor ruchu za 2 akcje"
+      },
+      "dashColor2": {
+        "name": "Kolor ruchu za 3 akcje"
+      },
+      "unreachableColor": {
+        "name": "Kolor poza zasięgiem"
+      },
+      "smartRouting": {
+        "name": "Automatyczne wyznaczanie trasy (beta)",
+        "hint": "Podczas przeciągania żetonu algorytm A* wyznacza trasę omijającą ściany."
+      },
+      "routingMode": {
+        "name": "Tryb wyznaczania trasy",
+        "hint": "Kiedy automatycznie wyznaczać trasę?",
+        "choices": {
+          "always": "Zawsze",
+          "combat": "Tylko w walce"
+        }
+      },
+      "ghostTrail": {
+        "name": "Pokaż ślad ruchu",
+        "hint": "Po najechaniu na żeton zobaczysz trasę przebytą przez niego w tej rundzie."
+      },
+      "ghostTrailMode": {
+        "name": "Tryb zapisywania śladu",
+        "hint": "Kiedy zapisywać przebytą trasę?",
+        "choices": {
+          "always": "Zawsze",
+          "combat": "Tylko w walce"
+        }
+      },
+      "ghostTrailTimeout": {
+        "name": "Czas wyświetlania śladu (w sekundach)",
+        "hint": "Wartość większa od 0 określa, po ilu sekundach od zatrzymania się żetonu ślad zniknie. Przydaje się w trybie „Zawsze”."
+      },
+      "ghostTrailShare": {
+        "name": "Udostępniaj ślady ruchu",
+        "hint": "Pozwala innym graczom zobaczyć trasy twoich żetonów."
+      },
+      "fallbackSpeed": {
+        "name": "Domyślna Szybkość",
+        "hint": "Szybkość używana przy pomiarach bez żetonu, np. za pomocą linijki."
+      }
+    }
+  }
+}

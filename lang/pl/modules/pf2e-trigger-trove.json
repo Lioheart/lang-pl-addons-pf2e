@@ -1,0 +1,692 @@
+{
+  "TRIGGERTROVE": {
+    "AcidSplash": {
+      "Trigger": {
+        "Description": "Krytyczny sukces ataku za pomocą zaklęcia <strong>Kwasowy Rozprysk</strong> nakłada na cel odpowiednie uporczywe obrażenia od kwasu."
+      }
+    },
+    "ActionHero": {
+      "Trigger": {
+        "Description": "<p>Jeśli postać ze stylem walki <strong>Bohater Kina Akcji</strong> trafi Uderzeniem z broni automatycznej, cel pozostaje przygwożdżony do początku jej następnej tury.</p>"
+      }
+    },
+    "AirAuraJunction": {
+      "Trigger": {
+        "Description": "<p>Gdy uczestnik walki zaczyna turę w aurze kinetyka z <strong>Bramą Powietrza</strong> i <strong>połączeniem aury</strong>, otrzymuje odpowiednią premię do Szybkości do końca tury.</p><p>Premia pokrywa się z efektem systemowym w obrębie aury, ale po jej opuszczeniu utrzymuje się do końca tury.</p>"
+      }
+    },
+    "AldoriSwordlord": {
+      "Trigger": {
+        "Description": "Po ataku <em>szablą pojedynkową Aldorich</em> postać z atutem <strong>Mistrz Miecza Aldori</strong> zyskuje efekt odpowiedni do stopnia sukcesu."
+      }
+    },
+    "AmuletsAbeyance": {
+      "Trigger": {
+        "Description": "Gdy cel otrzyma obrażenia, usuń efekt odporności zapewniany przez <strong>Powstrzymanie Amuletem</strong>."
+      }
+    },
+    "AttackedFromWithin": {
+      "Trigger": {
+        "Description": "<p>Po rzucie obronnym przeciwko <strong>Atakowi od Wewnątrz</strong> zwiększ wartość stanu Przestraszony zależnie od stopnia sukcesu. Przy krytycznej porażce postać jest też Odsłonięta przez 1 rundę.</p>"
+      }
+    },
+    "AuraOfCourage": {
+      "Trigger": {
+        "Description": "Gdy postać z <strong>Aurą Odwagi</strong> kończy turę, wszyscy sojusznicy w aurze zmniejszają o 1 wartość stanu Przestraszony."
+      }
+    },
+    "Befuddle": {
+      "Trigger": {
+        "Description": "Po rzucie obronnym przeciwko Otumanieniu zastosuj odpowiednie wartości stanów Niezdarny, Ogłupiony i Zdezorientowany."
+      }
+    },
+    "BlindingAura": {
+      "Trigger": {
+        "Description": "<p>Gdy postać zaczyna turę w <strong>Oślepiającej Aurze</strong> świetlistego dziecka, wyślij zdolność na czat. Po nieudanym rzucie obronnym nałóż stan Oślepiony odpowiednio do stopnia porażki. Krytyczny sukces zapobiega ponownemu wyzwoleniu aury przez tę postać.</p>"
+      }
+    },
+    "BonMot": {
+      "Trigger": {
+        "Description": "Po teście Dyplomacji w ramach <strong>Drwiny</strong> zastosuj efekt wobec celu lub wykonującego test zależnie od wyniku. Po sukcesie usuń też z wykonującego test ewentualny efekt wcześniejszej krytycznej porażki w Drwinie."
+      }
+    },
+    "BoostEidolon": {
+      "Trigger": {
+        "Description": "Rzucenie zaklęcia <strong>Doładowanie Eidolona</strong> usuwa z celu ewentualne Wzmocnienie Eidolona i nakłada Doładowanie Eidolona."
+      }
+    },
+    "BrutalBeating": {
+      "Trigger": {
+        "Description": "Gdy postać z atutem <strong>Brutalne Lanie</strong> zada obrażenia, cel zyskuje stan Przestraszony 1."
+      }
+    },
+    "CastIntoTime": {
+      "Trigger": {
+        "Description": "<p>Po rzucie obronnym przeciwko zaklęciu <strong>Rzucony w Czas</strong> nałóż stan Mdłości o wartości zależnej od stopnia sukcesu.</p>"
+      }
+    },
+    "CausticBlast": {
+      "Trigger": {
+        "Description": "<p>Krytyczna porażka w rzucie obronnym przeciwko zaklęciu <strong>Żrący Wybuch</strong> powoduje uporczywe obrażenia od kwasu.</p>"
+      }
+    },
+    "ChampionsResistance": {
+      "Trigger": {
+        "Description": "<p>Gdy cel otrzyma obrażenia, usuń efekt <strong>Odporności Czempiona</strong>.</p><p>Jeśli czempion ma <strong>Przebłysk Odkupienia</strong>, sprawca obrażeń jest też Osłabiony do końca swojej następnej tury. Atut <strong>Ciężar Winy</strong> pozwala czempionowi wybrać między stanami Ogłupiony i Osłabiony.</p>",
+        "Redemption": {
+          "AwaitConfirmation": {
+            "Prompt": "Czy chcesz użyć Ciężaru Winy, aby wróg stał się Ogłupiony zamiast Osłabiony?",
+            "Title": "Ciężar Winy"
+          }
+        }
+      }
+    },
+    "CommandingPresence": {
+      "Trigger": {
+        "Description": "<p>Gdy cel wejdzie w aurę <strong>Władczej Obecności</strong>, wyślij zdolność na czat i dodaj efekt śledzący niewrażliwość celu. Po nieudanym rzucie obronnym nałóż stan Przestraszony o odpowiedniej wartości.</p>"
+      }
+    },
+    "CriticalSpecialization": {
+      "Trigger": {
+        "Description": {
+          "Axe": "Jeśli postać ze specjalizacją krytyczną w toporach zada obrażenia krytyczne toporem, a w zasięgu znajduje się dodatkowy cel, utwórz drugą wiadomość z podstawowymi obrażeniami topora z pierwotnego rzutu.",
+          "Bow": "Gdy postać ze specjalizacją krytyczną w łukach zada obrażenia krytyczne łukiem, cel staje się Unieruchomiony.",
+          "Spear": "Po zadaniu obrażeń krytycznych włócznią przez postać ze specjalizacją krytyczną w tej grupie broni cel jest Niezdarny do początku tury atakującego. Runa dotkliwości wydłuża efekt o rundę.",
+          "Sword": "Po zadaniu obrażeń krytycznych mieczem przez postać ze specjalizacją krytyczną w tej grupie broni cel jest Odsłonięty do początku tury atakującego. Z runą dotkliwości efekt trwa do końca tej tury."
+        }
+      }
+    },
+    "CrownedInTempestsFury": {
+      "Trigger": {
+        "Description": "Gdy cel wejdzie w aurę kinetyczną postaci w postawie <strong>Korona Gniewu Burzy</strong> lub rozpocznie w niej turę, rzuć 2k12 na obrażenia od elektryczności dla tego celu."
+      }
+    },
+    "Crushing": {
+      "Trigger": {
+        "Description": "Po trafieniu krytycznym bronią z <strong>runą miażdżenia</strong> lub <strong>większą runą miażdżenia</strong> cel staje się Niezdarny i Osłabiony."
+      }
+    },
+    "CuttingInsult": {
+      "Trigger": {
+        "Description": "<p>Po rzucie obronnym przeciwko zaklęciu <strong>Cięta Obraza</strong> zastosuj stan Przestraszony o wartości zależnej od stopnia sukcesu.</p>"
+      }
+    },
+    "Daze": {
+      "Trigger": {
+        "Description": "<p>Krytyczna porażka w rzucie obronnym przeciwko sztuczce <strong>Oszołomienie</strong> nadaje stan Ogłuszony 1.</p>"
+      }
+    },
+    "Defend": {
+      "Trigger": {
+        "Description": "<p>Jeśli postać dołączająca do walki wykonuje aktywność eksploracyjną <strong>Obrona</strong>, dodaj efekt podniesienia tarczy.</p><p>Usuń efekt na początku pierwszej tury tej postaci.</p>"
+      }
+    },
+    "Demoralize": {
+      "Trigger": {
+        "Description": "<p>Po udanym teście <strong>Demoralizacji</strong> cel zyskuje stan Przestraszony 1 (2 przy krytycznym sukcesie). Niezależnie od wyniku dodaj efekt śledzący niewrażliwość celu.</p>"
+      }
+    },
+    "DiamondDust": {
+      "Item": {
+        "ToggleLabel": "Diamentowy Pył – aura aktywna"
+      },
+      "Trigger": {
+        "Description": "Gdy postać wejdzie w aurę <strong>Diamentowego Pyłu</strong> lub zakończy w niej turę, rzuć na obrażenia i dodaj efekt śledzący niewrażliwość na kolejne wyzwolenia. Przeciągnij na rzucającego <strong>Efekt pomocniczy: Diamentowy Pył</strong> z karty zaklęcia <em>Diamentowy Pył</em> na czacie. Znajdziesz go w kompendium <strong>Przedmioty pomocnicze</strong> w folderze Zbiór wyzwalaczy."
+      }
+    },
+    "Disarm": {
+      "Trigger": {
+        "Description": "<p>Po udanym teście <strong>Rozbrojenia</strong> dodaj celowi efekt sukcesu. Przy krytycznej porażce wykonujący test jest Odsłonięty do początku swojej następnej tury.</p>"
+      }
+    },
+    "DistractingChatter": {
+      "Label": "Rozpraszająca Paplanina",
+      "Trigger": {
+        "Description": "<p>Po rzucie obronnym przeciwko zaklęciu <strong>Rozpraszająca Paplanina</strong> zastosuj efekt automatyzujący stan Odsłonięty i przypominający o płaskim teście przy używaniu zdolności słuchowych.</p>",
+        "EffectAddendum": "<p>Aby użyć zdolności słuchowych lub werbalnych komponentów zaklęć, musisz odnieść sukces w teście @Check[flat|dc:5|showDC:all].</p>",
+        "EffectDescription": "<p>Otaczasz cel kakofonią nakładających się głosów, szeptów, krzyków i pomruków. Cel jest Odsłonięty, otrzymuje karę statusową –2 do testów Percepcji opartych wyłącznie na słuchu i musi odnieść sukces w teście @Check[flat|dc:5], aby użyć zdolności słuchowych lub werbalnych komponentów zaklęć. Stworzenie próbujące objąć cel efektem słuchowym również musi odnieść sukces w teście @Check[flat|dc:5], inaczej próba się nie udaje. Czas trwania zależy od rzutu obronnego celu na Wolę.</p>"
+      }
+    },
+    "DistractingShot": {
+      "Trigger": {
+        "Description": "<p>Gdy postać z <strong>Rozpraszającym Strzałem</strong> trafi krytycznie swoją zdobycz lub trafi ją dwukrotnie w tej samej turze, zdobycz jest Odsłonięta do początku następnej tury atakującego.</p><p>Z <strong>Większym Rozpraszającym Strzałem</strong> efekt trwa do końca następnej tury atakującego. Już po jednym trafieniu zdobycz jest Odsłonięta do początku jego następnej tury.</p>"
+      }
+    },
+    "DivineImmolation": {
+      "Trigger": {
+        "Description": "<p>Po rzucie obronnym przeciwko zaklęciu <strong>Boskie Spopielenie</strong> zastosuj uporczywe obrażenia od ognia zależne od stopnia sukcesu. Cel niewrażliwy na ogień otrzymuje zamiast nich uporczywe obrażenia duchowe.</p>"
+      }
+    },
+    "DyingAndWounded": {
+      "Trigger": {
+        "Description": "<p>Kiedy obrażenia sprowadzą BG do 0 PW, zwiększ wartość stanu <strong>Umierający</strong> o 1 (o 2 przy trafieniu krytycznym lub krytycznej porażce rzutu obronnego) oraz o bieżącą wartość stanu Ranny.</p><p>Gdy BG traci stan Umierający, zwiększ o 1 wartość stanu <strong>Ranny</strong>.</p><p>Po teście powrotu do zdrowia BG zwiększ lub zmniejsz wartość stanu Umierający odpowiednio do stopnia sukcesu.</p>",
+        "AwaitConfirmation": {
+          "Prompt": "Twoje PW spadły do 0. Czy przyczyną było trafienie krytyczne lub krytyczna porażka w rzucie obronnym?",
+          "Title": "Zbiór wyzwalaczy – automatyzacja stanów Umierający i Ranny"
+        }
+      }
+    },
+    "Dominate": {
+      "Trigger": {
+        "Description": "<p>Po rzucie obronnym przeciwko zaklęciu <strong>Dominacja</strong> zastosuj stan Kontrolowany lub Ogłuszony zależnie od stopnia sukcesu.</p>",
+        "EffectDescription": {
+          "CriticalFailure": "Jesteś Kontrolowany. Jeśli rozkaz jest sprzeczny z twoją naturą, np. nakazuje zabić sojuszników, możesz wykonać rzut obronny @Check[will|options:item:type:spell|traits:concentrate,incapacitation,manipulate,mental]. Sukces kończy zaklęcie.",
+          "Failure": "Jesteś Kontrolowany, ale na końcu każdej swojej tury możesz wykonać rzut obronny @Check[will|options:item:type:spell|traits:concentrate,incapacitation,manipulate,mental]. Sukces kończy zaklęcie."
+        }
+      }
+    },
+    "DreadFlickering": {
+      "Trigger": {
+        "Description": "Gdy żywe stworzenie zakończy turę w aurze <strong>Upiornego Migotania</strong>, wyślij zdolność na czat. Po nieudanym rzucie obronnym nałóż odpowiednią wartość stanu Przestraszony. Przy krytycznym sukcesie dodaj efekt śledzący niewrażliwość."
+      }
+    },
+    "ElegantBuckler": {
+      "Trigger": {
+        "Description": "Po krytycznej porażce ataku przeciwko postaci korzystającej z Eleganckiego Puklerza postać ta zyskuje Polot do końca swojej następnej tury."
+      }
+    },
+    "EnduringMight": {
+      "Trigger": {
+        "Description": "Gdy cel otrzyma obrażenia, usuń efekt odporności zapewniany przez <strong>Nieskończoną Potęgę</strong>."
+      }
+    },
+    "EnergyShot": {
+      "Item": {
+        "ResourceLabel": "Strzały Energetyczne"
+      },
+      "Label": "Strzał Energetyczny",
+      "Trigger": {
+        "Description": "<p>Gdy postać ze <strong>Strzałem Energetycznym</strong> dołączy do walki, zapytaj, czy użyje tej darmowej akcji. Jeśli tak, dodaj efekt pomocniczy, który śledzi zużyte strzały za pomocą specjalnego zasobu.</p><p>Każdy atak kuszą lub bronią palną postaci z tym efektem zużywa 1 punkt energii. Gdy zasób spadnie do zera, usuń efekt.</p>",
+        "Prompt": "Zbiór wyzwalaczy – czy używasz Strzału Energetycznego w tej walce?"
+      }
+    },
+    "Enfeeble": {
+      "Trigger": {
+        "Description": "Po rzucie obronnym przeciwko zaklęciu <strong>Osłabienie</strong> zastosuj stan Osłabiony o wartości zależnej od stopnia sukcesu."
+      }
+    },
+    "EngulfAndSwallowWhole": {
+      "Trigger": {
+        "Description": "Gdy stworzenie zostanie <strong>Pochłonięte</strong> lub <strong>Połknięte w Całości</strong>, na końcu jego tury rzuć na obrażenia odpowiedniej zdolności."
+      }
+    },
+    "EntanglingFlora": {
+      "Trigger": {
+        "Description": "Po umieszczeniu regionu <strong>Oplątującej Roślinności</strong> nadaj mu właściwości trudnego terenu."
+      }
+    },
+    "ExtravagantParry": {
+      "Trigger": {
+        "Description": "Gdy atak chybi postać korzystającą z <strong>Ekstrawaganckiego Parowania</strong>, zyskuje ona Polot do końca swojej następnej tury."
+      }
+    },
+    "Fear": {
+      "Trigger": {
+        "Description": "Po rzucie obronnym przeciwko zaklęciu <strong>Strach</strong> nałóż stan Przestraszony zależnie od stopnia sukcesu. Przy krytycznej porażce dodaj też Ucieczkę na 1 rundę."
+      }
+    },
+    "Fearsome": {
+      "Trigger": {
+        "Description": "Po trafieniu krytycznym bronią z <strong>runą przerażenia</strong> lub <strong>większą runą przerażenia</strong> cel zyskuje odpowiednio stan Przestraszony 1 lub 2."
+      }
+    },
+    "FetidFumes": {
+      "Trigger": {
+        "Description": "<p>Gdy postać wejdzie w aurę <strong>Cuchnących Oparów</strong> lub zacznie w niej turę, wyślij zdolność na czat. Po nieudanym rzucie obronnym dodaj Mdłości 1. Do czasu usunięcia tego efektu postać nie może ponownie wyzwolić Cuchnących Oparów.</p>"
+      }
+    },
+    "FinishingFollowThrough": {
+      "Trigger": {
+        "Description": "Gdy cios kończący postaci z <strong>Dokończeniem Ciosu</strong> sprowadzi cel do 0 PW, postać zyskuje Polot."
+      }
+    },
+    "FiveHundredToads": {
+      "Trigger": {
+        "Description": "Po umieszczeniu regionu zaklęcia <strong>500 Ropuch</strong> nadaj mu właściwości trudnego terenu."
+      }
+    },
+    "FlameBarrier": {
+      "Trigger": {
+        "Description": "Gdy cel otrzyma obrażenia, usuń efekt odporności zapewniany przez <strong>Barierę Ognioodporną</strong>."
+      }
+    },
+    "FlashyDodge": {
+      "Trigger": {
+        "Description": "Gdy atak chybi postać korzystającą z <strong>Efektownego Uniku</strong>, zyskuje ona Polot do końca swojej następnej tury."
+      }
+    },
+    "Fortification": {
+      "Trigger": {
+        "AttackRolled": {
+          "CreateChatMessage": "<p><strong>Uwaga ze Zbioru wyzwalaczy</strong> Po sukcesie dzięki <em>runie fortyfikacji</em> to trafienie krytyczne staje się zwykłym trafieniem.</p>"
+        },
+        "Description": "<p>Gdy atak trafi krytycznie cel w pancerzu z <strong>runą fortyfikacji</strong> lub <strong>większą runą fortyfikacji</strong>, wykonaj płaski test o odpowiednim ST.</p><p>Jeśli postać ma atut Doskonała Ochrona, test obsłuży automatyzacja systemu.</p>"
+      }
+    },
+    "FrightfulPresence": {
+      "Trigger": {
+        "Description": "Gdy cel wejdzie w aurę <strong>Przerażającej Obecności</strong>, wyślij zdolność na czat i dodaj efekt śledzący niewrażliwość celu. Po nieudanym rzucie obronnym nałóż stan Przestraszony o odpowiedniej wartości."
+      }
+    },
+    "Frostbite": {
+      "Trigger": {
+        "Description": "Przy krytycznej porażce w rzucie obronnym przeciwko <strong>Odmrożeniu</strong> dodaj efekt podatności na obrażenia obuchowe."
+      }
+    },
+    "FuriousFinish": {
+      "Trigger": {
+        "Addendum": "Jesteś Zmęczony, dopóki nie odpoczniesz przez co najmniej 10 minut.",
+        "Description": "<p>Gdy postać z aktywnym <strong>Finałem Szału</strong> i Szałem zada obrażenia, usuń z niej oba efekty i dodaj stan Zmęczony.</p>"
+      }
+    },
+    "Generic": {
+      "Note": {
+        "Label": "Uwaga ze Zbioru wyzwalaczy"
+      }
+    },
+    "Gibbering": {
+      "Trigger": {
+        "Description": "Gdy postać zacznie turę w aurze <strong>Bełkotu</strong>, wyślij zdolność na czat. Po udanym rzucie obronnym dodaj efekt śledzący niewrażliwość. Po porażce postać jest Zdezorientowana do początku swojej następnej tury."
+      }
+    },
+    "Grapple": {
+      "Trigger": {
+        "Description": "Po udanym teście <strong>Chwytania</strong> cel jest Pochwycony. Przy krytycznym sukcesie jest zamiast tego Obezwładniony."
+      }
+    },
+    "ImpressiveLanding": {
+      "Trigger": {
+        "Description": "<p>Po umieszczeniu regionu <strong>Imponującego Lądowania</strong> nadaj mu właściwości trudnego terenu i rzuć na obrażenia. Gdy cel je otrzyma, będzie Odsłonięty do początku swojej następnej tury.</p>"
+      }
+    },
+    "IncendiaryAura": {
+      "Trigger": {
+        "Description": "<p>Gdy cel w <strong>Zapalającej Aurze</strong> otrzyma obrażenia od ognia, dodaj mu odpowiednią ilość uporczywych obrażeń od ognia.</p><p><em>Wyzwalacz wykrywa obrażenia od ognia wyłącznie wtedy, gdy są głównym rodzajem obrażeń rzutu.</em></p>"
+      }
+    },
+    "IncredibleScout": {
+      "Trigger": {
+        "Description": "Gdy postać z atutem <strong>Niesamowity Zwiadowca</strong> prowadząca Zwiad dołączy do walki, dodaj efekt zwiększający premię ze Zwiadu wszystkim korzystającym z niego sojusznikom."
+      }
+    },
+    "InnerRadianceTorrent": {
+      "Trigger": {
+        "Description": "<p>Krytyczna porażka w rzucie obronnym przeciwko zaklęciu <strong>Strumień Wewnętrznego Blasku</strong> nadaje stan Oślepiony na 1 rundę.</p>"
+      }
+    },
+    "IntenseHeat": {
+      "Trigger": {
+        "Description": "Gdy postać wejdzie w aurę <strong>Dotkliwego Gorąca</strong> lub zacznie w niej turę, rzuć na obrażenia i wyślij na czat rzut obronny."
+      }
+    },
+    "Inviolable": {
+      "Trigger": {
+        "Description": "Gdy atak trafi cel ze zdolnością Nienaruszalność, rzuć 3k6 na obrażenia duchowe. Jeśli cel jest święty lub nieświęty, obrażenia zyskują odpowiednią cechę."
+      }
+    },
+    "KineticAura": {
+      "Trigger": {
+        "Description": "Gdy obrażenia pozbawią cel przytomności, usuń z niego <strong>Aurę Kinetyczną</strong>."
+      }
+    },
+    "MagicalFetters": {
+      "Trigger": {
+        "Description": "<p>Po rzucie obronnym przeciwko zaklęciu <strong>Magiczne Okowy</strong> nałóż efekt odpowiedni do stopnia sukcesu.</p>"
+      }
+    },
+    "MarshalStances": {
+      "Trigger": {
+        "Description": "Po sukcesie lub krytycznym sukcesie testu umiejętności dla jednej z postaw – <strong>Postawa Przebiegłości Devrina</strong>, <strong>Postawa Marszałka Grozy</strong>, <strong>Inspirująca Postawa Marszałka</strong> albo <strong>Postawa Stratega</strong> – dodaj efekt danej postawy. Przy krytycznej porażce dodaj zamiast niego tymczasową blokadę ponownego użycia."
+      }
+    },
+    "MartialPerformance": {
+      "Trigger": {
+        "Description": "<p>Gdy postać z atutem <strong>Żołnierskie Występy</strong> zada obrażenia wrogowi pod wpływem własnego <em>Hymnu Odwagi</em>, <em>Jednoczącego Hymnu</em> lub <em>Pieśni Siły</em>, wydłuż działanie tych kompozycji o 1 rundę. Następnie dodaj efekt zapobiegający ponownemu wydłużeniu.</p><p>Przeciągnij efekt kompozycji z karty postaci wyzwalającej efekt na czacie.</p>"
+      }
+    },
+    "MirrorImage": {
+      "Item": {
+        "ResourceLabel": "Lustrzane Odbicia"
+      },
+      "Trigger": {
+        "Description": "Jeśli atak chybi cel z efektem <strong>Lustrzanego Odbicia</strong>, zmniejsz licznik efektu o 1. Przy trafieniu rzuć odpowiednią kością, aby ustalić, czy atak trafia właściwy cel, czy jego odbicie. W drugim przypadku zmniejsz licznik o 1.",
+        "Note": {
+          "Hit": "<strong>Lustrzane Odbicie</strong> Atak cię trafia! Wszystkie twoje odbicia pozostają.",
+          "Miss": "<strong>Lustrzane Odbicie</strong> Atak cię chybia! Jedno z twoich odbić zostaje zniszczone."
+        }
+      }
+    },
+    "MountainResilience": {
+      "Trigger": {
+        "Description": "<p>Gdy postać pod wpływem <strong>Odporności Gór</strong> otrzyma od ataku obrażenia obuchowe, kłute lub cięte, skróć czas działania efektu o 1 minutę.</p><p><em>Wyzwalacz działa tylko wtedy, gdy są to główne obrażenia rzutu. Obejmuje to większość przypadków, ale część obrażeń może zostać pominięta.</em></p>"
+      }
+    },
+    "MudPit": {
+      "Trigger": {
+        "Description": "Po umieszczeniu regionu <strong>Błotnej Jamy</strong> nadaj mu właściwości trudnego terenu."
+      }
+    },
+    "Nettleskin": {
+      "Trigger": {
+        "Description": "<p>Gdy cel z pomocniczym efektem <strong>Pokrzywowej Skóry</strong> sąsiaduje z napastnikiem i zostanie trafiony atakiem wręcz lub bez broni, rzuć na obrażenia <em>Pokrzywowej Skóry</em>. Po ich zadaniu skróć działanie zaklęcia o 1 rundę.</p><p>Podczas rzucania zaklęcia przeciągnij <strong>Efekt pomocniczy: Pokrzywowa Skóra</strong> na rzucającego. Aby obrażenia skalowały się poprawnie, przeciągnij efekt z karty zaklęcia na czacie. Znajdziesz go w kompendium <strong>Przedmioty pomocnicze</strong> w folderze Zbiór wyzwalaczy.</p>"
+      }
+    },
+    "OneShotOneKill": {
+      "Label": "Jeden Strzał, Jeden Trup",
+      "Trigger": {
+        "Description": "Gdy postać z <strong>Jednym Strzałem, Jednym Trupem</strong> dołączy do walki, zapytaj, czy skorzysta z darmowej akcji. Jeśli tak, dodaj efekt zapewniający dodatkowe obrażenia precyzyjne, a następnie usuń go, gdy pierwsze udane Uderzenie zada obrażenia.",
+        "Prompt": "Zbiór wyzwalaczy – czy używasz zdolności Jeden Strzał, Jeden Trup w tej walce?"
+      }
+    },
+    "Overdrive": {
+      "Trigger": {
+        "Description": "Po teście Rzemiosła w ramach <strong>Podkręcenia</strong> nałóż na wykonującego test efekt odpowiadający stopniowi sukcesu. Przy krytycznej porażce dodaj efekt śledzący awarię gadżetów i rzuć 1k4, aby ustalić jego czas trwania."
+      }
+    },
+    "Panache": {
+      "Trigger": {
+        "Description": "<p>Gdy postać ze zdolnością klasową <strong>Polot</strong> wykonuje test akcji z cechą brawura, przyznaj jej Polot zależnie od stopnia sukcesu.</p><p>Jeśli atakujący używa ciosu kończącego, usuń Polot po rozstrzygnięciu ewentualnych obrażeń ataku.</p>"
+      }
+    },
+    "Parch": {
+      "Trigger": {
+        "Description": "Po rzucie obronnym przeciwko Wysuszeniu zastosuj odpowiednią karę statusową do ST i testów oraz stan Zamroczony."
+      }
+    },
+    "PhaseFamiliar": {
+      "Trigger": {
+        "Description": "Gdy cel otrzyma obrażenia, usuń efekt odporności zapewniany przez zaklęcie <strong>Fazowy Chowaniec</strong>."
+      }
+    },
+    "QiRush": {
+      "Trigger": {
+        "Description": "Po rzuceniu zaklęcia rzucający staje się Przysłonięty na 1 rundę."
+      }
+    },
+    "Rage": {
+      "Trigger": {
+        "Description": "Gdy obrażenia pozbawią przytomności postać w <strong>Szale</strong>, usuń Szał i dodaj efekt niewrażliwości na tymczasowe PW z tej zdolności. Jeśli postać ma <strong>Ożywczy Szał</strong>, niewrażliwość trwa do końca jej następnej tury."
+      }
+    },
+    "RapidRetreat": {
+      "Trigger": {
+        "Description": "Gdy cel otrzyma obrażenia, usuń efekt odporności zapewniany przez <strong>Szybki Odwrót</strong>."
+      }
+    },
+    "RavelOfThorns": {
+      "Trigger": {
+        "Description": "Jeśli postać zaczyna turę w aurze kinetycznej postaci w postawie <strong>Plątanina Cierni</strong>, dodaj efekt nakładający odpowiednią karę do Szybkości. Usuń go, gdy postać opuści aurę."
+      }
+    },
+    "ReinforceEidolon": {
+      "Trigger": {
+        "Description": "Rzucenie zaklęcia <strong>Wzmocnienie Eidolona</strong> usuwa z celu ewentualne Doładowanie Eidolona i nakłada Wzmocnienie Eidolona."
+      }
+    },
+    "RejuvenatingTouch": {
+      "Trigger": {
+        "Description": "Jeśli <em>Nałożenie Rąk</em> leczy cel, a rzucający ma atut <strong>Odmładzający Dotyk</strong>, cel zyskuje tymczasowe PW z tego atutu."
+      }
+    },
+    "ReplenishmentOfWar": {
+      "Trigger": {
+        "Description": "Gdy postać z Odnową Wojenną zada obrażenia Uderzeniem ulubioną bronią swojego bóstwa, przyznaj jej tymczasowe PW zależne od wyniku Uderzenia. Wyzwalacz nie działa w przypadku postaci ze Wspólną Odnową."
+      }
+    },
+    "RevitalizingFinisher": {
+      "Trigger": {
+        "Description": "Gdy atakujący trafi <strong>Ożywczym Ciosem Kończącym</strong>, on i wszyscy sojusznicy w promieniu 30 stóp zyskują tymczasowe PW w liczbie równej połowie jego poziomu. W razie porażki korzysta tylko atakujący."
+      }
+    },
+    "Rooting": {
+      "Item": {
+        "DescriptionOverride": {
+          "Basic": "Cel ataku zostaje Unieruchomiony ([[/act escape dc=23]]) i na czas unieruchomienia zyskuje stan Niezdarny 1.",
+          "Greater": "Cel ataku zostaje Unieruchomiony ([[/act escape dc=28]]) i na czas unieruchomienia zyskuje stan Niezdarny 1.",
+          "Major": "Cel ataku zostaje Unieruchomiony ([[/act escape dc=34]]) i na czas unieruchomienia zyskuje stan Niezdarny 1.",
+          "True": "Cel ataku zostaje Unieruchomiony ([[/act escape dc=41]]) i na czas unieruchomienia zyskuje stan Niezdarny 1."
+        }
+      },
+      "Trigger": {
+        "Description": "Po trafieniu krytycznym bronią z <strong>runą zakorzenienia</strong> nałóż na cel stany Niezdarny i Unieruchomiony."
+      }
+    },
+    "SafeElements": {
+      "Addendum": "Wyzwalacz pomija cel, na który przeciągnięto <strong>Efekt pomocniczy: Bezpieczne Żywioły</strong> bezpośrednio <strong>z karty kinetyka</strong>. Efekt znajdziesz w kompendium <strong>Przedmioty pomocnicze</strong> w folderze Zbiór wyzwalaczy."
+    },
+    "SawtoothTerrain": {
+      "Trigger": {
+        "Description": "<p>Po rzucie obronnym przeciwko zaklęciu <strong>Teren Pełen Piłokształtnych Ostrzy</strong> zastosuj uporczywe obrażenia od krwawienia i efekt kary do Szybkości zależne od stopnia sukcesu. Usuń efekt po magicznym leczeniu. Szablon tego zaklęcia tworzy trudny teren.</p>",
+        "EffectDescription": {
+          "CriticalFailure": "Otrzymujesz karę okolicznościową –15 stóp do Szybkości aż do magicznego leczenia lub udanego testu @Check[medicine] przeciwko ST zaklęć rzucającego w ramach Udzielenia Pierwszej Pomocy.",
+          "Failure": "Otrzymujesz karę okolicznościową –10 stóp do Szybkości aż do magicznego leczenia lub udanego testu @Check[medicine] przeciwko ST zaklęć rzucającego w ramach Udzielenia Pierwszej Pomocy."
+        }
+      }
+    },
+    "ScarsOfSteel": {
+      "Label": "Stalowe Blizny",
+      "Trigger": {
+        "AwaitConfirmation": {
+          "Prompt": "Zbiór wyzwalaczy – przeciwnik trafił cię krytycznie atakiem zadającym obrażenia fizyczne. Czy używasz Stalowych Blizn?"
+        },
+        "Description": "<p>Jeśli postać w Szale zostanie trafiona krytycznie atakiem zadającym obrażenia fizyczne i ma jeszcze dostępne użycia Stalowych Blizn, zapytaj, czy chce skorzystać ze zdolności. Jeśli tak, dodaj efekt pomocniczy zapewniający odporność i zużyj jedno użycie Stalowych Blizn.</p><p>Po otrzymaniu obrażeń usuń ten efekt.</p>"
+      }
+    },
+    "Scout": {
+      "Trigger": {
+        "Description": "Gdy postać prowadząca <strong>Zwiad</strong> dołączy do walki, dodaj efekt Zwiadu wszystkim sojuszniczym żetonom na scenie."
+      }
+    },
+    "ScoutDedication": {
+      "Trigger": {
+        "Description": "Gdy postać z atutem <strong>Archetyp Zwiadowcy</strong> prowadząca Zwiad dołączy do walki, zwiększ premię ze Zwiadu dla niej i wszystkich korzystających z niej sojuszników."
+      }
+    },
+    "ScoutsWarning": {
+      "Label": "Ostrzeżenie Zwiadowcy",
+      "Trigger": {
+        "AwaitConfirmation": {
+          "Prompt": "Zbiór wyzwalaczy – czy używasz Ostrzeżenia Zwiadowcy? Rzut na inicjatywę musi być testem Percepcji, Ukrycia lub Przetrwania."
+        },
+        "Description": "Gdy postać z <strong>Ostrzeżeniem Zwiadowcy</strong> dołączy do walki, zapytaj, czy użyje tej darmowej akcji. Jeśli tak, dodaj efekt Ostrzeżenia Zwiadowcy jej oraz sojusznikom."
+      }
+    },
+    "SelfishShield": {
+      "Trigger": {
+        "Description": "<p>Gdy cel z efektem <strong>Samolubnej Tarczy</strong> otrzyma obrażenia, usuń efekt i dodaj efekt dodatkowych obrażeń Samolubnej Tarczy. Przypomnij użytkownikowi, aby obrał za cel sprawcę obrażeń. Jeśli cel ma <strong>Ciągły Egoizm</strong>, dodaj również jego efekt.</p>",
+        "Note": "<p><strong>Uwaga ze Zbioru wyzwalaczy</strong> Dodano efekt dodatkowych obrażeń Samolubnej Tarczy! Aby go aktywować, obierz za cel sprawcę obrażeń.</p>"
+      }
+    },
+    "SharedStratagem": {
+      "Trigger": {
+        "ChatMessage": {
+          "PF2E": "<p><strong>Uwaga ze Zbioru wyzwalaczy</strong> Aby skorzystać ze Wspólnego Fortelu, przeciągnij ten efekt na wybranego sojusznika!</p><p>@UUID[Compendium.pf2e-trigger-trove.auxiliary-items.Item.u6Czd41XiuFK70J3]{Efekt pomocniczy: Wspólny Fortel}</p>",
+          "SF2E": "<p><strong>Uwaga ze Zbioru wyzwalaczy</strong> Aby skorzystać ze Wspólnego Fortelu, przeciągnij ten efekt na wybranego sojusznika!</p><p>@UUID[Compendium.pf2e-trigger-trove.sf2e-auxiliary-items.Item.u6Czd41XiuFK70J3]{Efekt pomocniczy: Wspólny Fortel}</p>"
+        },
+        "Description": "<p>Jeśli postać ze Wspólnym Fortelem trafi cel Obmyślenia Fortelu, który nie jest jeszcze objęty Wspólnym Fortelem, oznacz go odpowiednim efektem. Wyślij na czat efekt pomocniczy, który sojusznik może przeciągnąć na siebie, aby skorzystać ze Wspólnego Fortelu.</p><p>Gdy postać z efektem pomocniczym atakuje cel oznaczony przez śledczego, jest on Odsłonięty na ten atak.</p><p><em>Wyzwalacz może działać nieprawidłowo, jeśli kilka postaci wzajemnie wspiera się Wspólnym Fortelem.</em></p>"
+      }
+    },
+    "ShieldsOfTheSpirit": {
+      "Trigger": {
+        "Description": "Jeśli cel ataku jest pod wpływem <strong>Duchowych Tarcz</strong> i znajduje się w aurze czempiona lub korzysta z atutu <strong>Bezpieczeństwo</strong>, rzuć na obrażenia zadawane atakującemu przez <em>Duchowe Tarcze</em>."
+      }
+    },
+    "ShockAndAwe": {
+      "Trigger": {
+        "Description": "<p>Po rzucie obronnym przeciwko zaklęciu <strong>Szok i Przerażenie</strong> nałóż stany Przestraszony i Ogłuszony zależnie od stopnia sukcesu.</p>"
+      }
+    },
+    "ShockRune": {
+      "Trigger": {
+        "Description": "Po trafieniu krytycznym bronią z <strong>runą porażenia</strong> utwórz drugą wiadomość z rzutem na obrażenia runy, o ile w zasięgu są odpowiednie cele."
+      }
+    },
+    "Slow": {
+      "Trigger": {
+        "Description": "Po rzucie obronnym przeciwko zaklęciu <strong>Spowolnienie</strong> zastosuj stan Spowolniony zależnie od stopnia sukcesu."
+      }
+    },
+    "Smoke": {
+      "Trigger": {
+        "Description": "<p>Gdy postać rozpocznie turę w aurze <strong>Dymu</strong>, wyślij zdolność na czat. Przy nieudanym rzucie obronnym zwiększ wartość Mdłości do 2. Niezależnie od wyniku dodaj efekt śledzący tymczasową niewrażliwość na Dym.</p>"
+      }
+    },
+    "SpikeSkin": {
+      "Trigger": {
+        "Description": "<p>Gdy cel pod wpływem <strong>Kolczastej Skóry</strong> otrzyma obrażenia od ataku bez broni lub bronią wręcz bez cechy zasięg, rzuć na obrażenia Kolczastej Skóry. Każde obrażenia fizyczne otrzymane przez cel, bez względu na źródło, skracają działanie zaklęcia o 1 minutę.</p>"
+      }
+    },
+    "SpiritLink": {
+      "Trigger": {
+        "Description": "<p>Na początku tury postaci z własnym efektem pomocniczym <strong>Duchowej Więzi</strong> poszukaj na scenie żetonu z identycznym efektem. Jeśli żeton ma mniej PW niż jego maksimum, wyślij na czat rzut na obrażenia i leczenie, które obie strony więzi mogą zastosować do siebie.</p><p>Dodaj <strong>Efekt pomocniczy: Duchowa Więź</strong> do opisu zaklęcia i przeciągnij go <strong>z karty zaklęcia na czacie</strong> na rzucającego oraz cel. Efekt znajdziesz w kompendium <strong>Przedmioty pomocnicze</strong> w folderze Zbiór wyzwalaczy.</p>",
+        "Note": "<p>Na początku każdej twojej tury cel odzyskuje 2 PW za każdą rangę <em>Duchowej Więzi</em>, maksymalnie do pełnej liczby PW. Tracisz tyle PW, ile odzyskał cel.</p>"
+      }
+    },
+    "StandMessage": {
+      "Trigger": {
+        "Description": "Po usunięciu stanu Przewrócony wyślij na czat akcję Wstawanie lub, jeśli stworzenie ma odpowiedni atut, Zerwanie się na Nogi."
+      }
+    },
+    "StaggeringFire": {
+      "Trigger": {
+        "Description": "Gdy postać korzystająca z <strong>Oszałamiającego Strzału</strong> trafi lub trafi krytycznie bronią z grupy łuków, cel otrzymuje odpowiednią karę do Szybkości."
+      }
+    },
+    "SteamKnight": {
+      "Trigger": {
+        "Description": "Jeśli na początku tury postaci w postawie <strong>Parowy Rycerz</strong> w jej aurze kinetycznej jest przynajmniej jeden wróg, rzuć na obrażenia. Dodaj przypomnienie o darmowej akcji zadającej te obrażenia i wymaganym rzucie obronnym.",
+        "Note": "<strong>Parowy Rycerz</strong> <span class=\"action-glyph\">F</span> Na początku każdej swojej tury możesz w ramach darmowej akcji wypuścić parę. Zadaje ona obrażenia od ognia każdemu stworzeniu w twojej aurze kinetycznej (rzut obronny @Check[reflex|against:kineticist|basic|options:area-effect,forced-movement]). Przy porażce stworzenie zostaje też odepchnięte o 5 stóp."
+      }
+    },
+    "Stench": {
+      "Trigger": {
+        "Description": "<p>Gdy postać wejdzie w aurę <strong>Smrodu</strong> lub rozpocznie w niej turę, wyślij zdolność na czat. Po udanym rzucie obronnym dodaj efekt śledzący niewrażliwość. Po porażce nałóż stany Mdłości i Spowolniony odpowiednio do wyniku rzutu.</p>"
+      }
+    },
+    "SuppressingFire": {
+      "Trigger": {
+        "Description": "<p>Jeśli stworzenie nie zda rzutu obronnego przeciwko broni obszarowej użytej przez postać ze zdolnością klasową <strong>Ogień Zaporowy</strong>, pozostaje przygwożdżone do początku następnej tury atakującego.</p>"
+      }
+    },
+    "SwaggeringInitiative": {
+      "Label": "Zuchwała Inicjatywa",
+      "Trigger": {
+        "AwaitConfirmation": {
+          "Prompt": "Zbiór wyzwalaczy – czy używasz Zuchwałej Inicjatywy w tym starciu?"
+        },
+        "Description": "Gdy postać z atutem <strong>Zuchwała Inicjatywa</strong> dołączy do walki, zapytaj, czy go użyje. Jeśli tak, włącz premię do inicjatywy. Postać zyskuje Polot, jeśli działa jako pierwsza."
+      }
+    },
+    "SwordAndPistol": {
+      "Trigger": {
+        "Description": "<p>Po udanym dystansowym Uderzeniu jednoręczną bronią palną lub kuszą przez postać z atutem <strong>Miecz i Pistolet</strong> sprawdź przełącznik tego atutu na jej karcie. Jeśli wróg jest w jej zasięgu, dodaj efekt pomocniczy, dzięki któremu cel będzie Odsłonięty na jej następny atak jednoręczną bronią do walki wręcz. Oznacz też cel efektem wyzwalacza.</p><p>Gdy tak odsłonięty cel otrzyma obrażenia od jednoręcznej broni do walki wręcz postaci z tym atutem, usuń efekt pomocniczy z atakującego i efekt wyzwalacza z celu.</p>"
+      }
+    },
+    "Taunt": {
+      "Trigger": {
+        "Description": "Jeśli <strong>Sprowokowany</strong> atakujący obierze za cel kogoś innego niż sprawca prowokacji, jest Odsłonięty do początku swojej następnej tury."
+      }
+    },
+    "ThermalNimbus": {
+      "Trigger": {
+        "Description": "Gdy postać wejdzie w aurę kinetyczną postaci w postawie <strong>Termiczna Otulina</strong> lub rozpocznie w niej turę, rzuć na odpowiednie obrażenia."
+      }
+    },
+    "TreatWounds": {
+      "Trigger": {
+        "Description": "Gdy cel odzyska PW dzięki <strong>Leczeniu Ran</strong>, usuń stan Ranny. Jeśli leczący nie ma atutu Ciągła Opieka, dodaj efekt śledzący niewrażliwość."
+      }
+    },
+    "TrickstersMirrors": {
+      "Item": {
+        "Note": "Efekt zadający obrażenia wszystkim celom na zajmowanych przez ciebie polach niszczy wszystkie lustra.",
+        "ResourceLabel": "Lustra Oszusta"
+      },
+      "Trigger": {
+        "Description": "<p>Jeśli atakowane stworzenie ma <strong>Efekt pomocniczy: Lustra Oszusta</strong>, zmniejsz zasób <strong>Lustra Oszusta</strong> w zależności od wyniku ataku i losowej liczby zgodnie z opisem zaklęcia. Jeśli atakujący jest w promieniu 5 stóp, przy zniszczeniu lustra rzuć na obrażenia.</p><p>Podczas rzucania zaklęcia przeciągnij <strong>Efekt pomocniczy: Lustra Oszusta</strong> na rzucającego. Znajdziesz go w kompendium <strong>Przedmioty pomocnicze</strong> w folderze Zbiór wyzwalaczy.</p>",
+        "Note": {
+          "Hit": "<strong>Lustro Oszusta</strong> Atak cię trafia! Wszystkie twoje lustra pozostają.",
+          "Miss": "<p>Atak cię chybia! Jedno z twoich luster zostaje zniszczone. Jeśli atakujący był w promieniu 5 stóp, musi odnieść sukces w rzucie obronnym @Check[will|basic], inaczej otrzymuje obrażenia mentalne, ponieważ sądzi, że pocięły go odłamki rozbitego lustra.</p>",
+          "MissNoDamage": "<p><strong>Lustro Oszusta</strong> Atak cię chybia! Jedno z twoich luster zostaje zniszczone.</p>"
+        }
+      }
+    },
+    "Trip": {
+      "Trigger": {
+        "Description": "Po udanym teście <strong>Przewracania</strong> cel jest Przewrócony. Przy krytycznym sukcesie rzuć też na obrażenia. Przy krytycznej porażce zamiast celu Przewrócony zostaje wykonujący test."
+      }
+    },
+    "UnbalancingBlow": {
+      "Trigger": {
+        "Description": "Gdy postać z <strong>Destabilizującym Ciosem</strong> zada obrażenia trafieniem krytycznym, cel jest Odsłonięty na jej ataki do końca jej następnej tury."
+      }
+    },
+    "UnbalancingFinisher": {
+      "Trigger": {
+        "Description": "Gdy postać zada obrażenia <strong>Destabilizującym Ciosem Kończącym</strong>, cel jest Odsłonięty do końca jej następnej tury."
+      }
+    },
+    "UnleashPsyche": {
+      "Trigger": {
+        "Description": "Po usunięciu efektu Uwolnienia Psychiki nałóż na postać stan Ogłupiony na 2 rundy i zapewnij jej na ten sam czas niewrażliwość na Uwolnienie Psychiki.",
+        "ImmunityLabel": "Uwolnienie Psychiki"
+      }
+    },
+    "VampiricFeast": {
+      "Trigger": {
+        "Description": "<p>Po rzucie obronnym przeciwko zaklęciu <strong>Wampiryczna Uczta</strong> dodaj celowi efekt zapisujący liczbę jego PW.<br>Po otrzymaniu obrażeń z <strong>Wampirycznej Uczty</strong> przyznaj rzucającemu tymczasowe PW równe różnicy między zapisanymi a obecnymi PW celu i usuń efekt pomocniczy.</p>"
+      }
+    },
+    "VibrantThorns": {
+      "Item": {
+        "Addendum": "Gdy rzucasz zaklęcie witalności, kości obrażeń kłutych od cierni zwiększają się do k6 do początku twojej następnej tury."
+      },
+      "Trigger": {
+        "Description": "<p>Jeśli cel z pomocniczym efektem Żywych Cierni zostanie trafiony w walce wręcz przez sąsiadującego napastnika lub atakiem bez broni, rzuć na obrażenia <em>Żywych Cierni</em>. Zwiększ je odpowiednio, jeśli cel ma <strong>Efekt pomocniczy: Żywe Ciernie (zwiększone obrażenia)</strong>.</p><p>Podczas rzucania zaklęcia przeciągnij <strong>Efekt pomocniczy: Żywe Ciernie</strong> na rzucającego. Znajdziesz go w kompendium <strong>Przedmioty pomocnicze</strong> w folderze Zbiór wyzwalaczy.</p>"
+      }
+    },
+    "VitalityNetwork": {
+      "Macro": {
+        "DepletedVitalityNetwork": "W sieci witalności postaci {actor} nie pozostały żadne PW.",
+        "Hint": "Liczba PW do przekazania",
+        "Label": "Przekazanie Witalności",
+        "NoVitalityNetwork": "{actor} nie ma sieci witalności.",
+        "Select": "Zaznacz żeton z siecią witalności.",
+        "Target": "Wskaż żeton jako cel, aby użyć funkcji Target Helper modułu PF2e Toolbelt."
+      },
+      "Trigger": {
+        "Description": "<p>Na początku tury postaci z <strong>Przekazaniem Witalności</strong> jej <strong>sieć witalności</strong> odzyskuje PW.</p><p>Po zaznaczeniu żetonu z siecią witalności i uruchomieniu makra Sieć Witalności możesz wybrać liczbę PW do rzutu na leczenie. Zostaną one odjęte od zasobów sieci.</p>"
+      }
+    },
+    "Vitalizing": {
+      "Trigger": {
+        "Description": "Po trafieniu krytycznym bronią z <strong>runą witalności</strong> cel zyskuje stan Osłabiony 1. Przy <strong>większej runie witalności</strong> dodaj również stan Ogłupiony 1."
+      }
+    },
+    "WarningStripes": {
+      "Trigger": {
+        "Description": "<p>Jeśli cel z efektem pomocniczym <strong>Pasów Ostrzegawczych</strong> zostanie trafiony w walce wręcz atakiem bez broni, rzuć na obrażenia zaklęcia.</p><p>Podczas rzucania zaklęcia przeciągnij <strong>Efekt pomocniczy: Pasy Ostrzegawcze</strong> na rzucającego. Aby obrażenia skalowały się poprawnie, przeciągnij efekt z karty zaklęcia na czacie. Znajdziesz go w kompendium <strong>Przedmioty pomocnicze</strong> w folderze Zbiór wyzwalaczy.</p>"
+      }
+    },
+    "WarpingPull": {
+      "Trigger": {
+        "Description": "Gdy cel otrzyma obrażenia, usuń efekt odporności zapewniany przez <strong>Teleportacyjne Przyciągnięcie</strong>."
+      }
+    },
+    "WaveOfDespair": {
+      "Trigger": {
+        "Description": "<p>Po rzucie obronnym przeciwko zaklęciu <strong>Fala Rozpaczy</strong> zastosuj efekt śledzący zależny od stopnia sukcesu. Przy krytycznej porażce zamiast tego nałóż stan Spowolniony na 1 minutę. Na początku swojej tury postać objęta efektem wykonuje rzut obronny na Wolę. Przy porażce zyskuje stan Spowolniony 1 na tę turę.</p>"
+      }
+    },
+    "WhispersOfTheVoid": {
+      "Trigger": {
+        "Description": "<p>Po rzucie obronnym przeciwko zaklęciu <strong>Szepty Pustki</strong> postać otrzymuje uporczywe obrażenia od pustki oraz stany Wysączony i Potępiony zależnie od stopnia sukcesu.</p>"
+      }
+    },
+    "WingsOfFlame": {
+      "Trigger": {
+        "Description": "<p>Gdy postać zakończy turę w aurze <strong>Skrzydeł Płomieni</strong>, wyślij zdolność na czat i rzuć na obrażenia.</p>"
+      }
+    }
+  }
+}

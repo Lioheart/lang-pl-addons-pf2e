@@ -1,0 +1,3102 @@
+{
+  "trigger-animations": {
+    "healthcheck": {
+      "active": "Active.",
+      "disabled": "Disabled!",
+      "all": "All are enabled.",
+      "none": "None are enabled!",
+      "part": "{in}/{max} are enabled.",
+      "unique": {
+        "tokenMagic": "Token Magic FX has Auto Template Effects enabled! This will cause visual conflicts.",
+        "seqVFX": "Sequencer has disabled visual effects!",
+        "seqSFX": "Sequencer has disabled sound effects!"
+      }
+    },
+    "settings": {
+      "quality": {
+        "name": "Animation Count",
+        "hint": "A user setting that suggests to Triggers how many animations you want per event. Not all Triggers may abide by this setting.",
+        "choices": {
+          "minimal": "Minimal",
+          "low": "Low",
+          "medium": "Medium",
+          "high": "High"
+        }
+      },
+      "volume": {
+        "name": "Animation Volume",
+        "hint": "Multiplies the volume of all sounds and effects played by animations. Adjust it here or from the slider in the Playlists tab.",
+        "short": "Animations"
+      },
+      "show-template-button": {
+        "name": "Show Template Button",
+        "hint": "Shows the Trigger Animations button in item sheet headers for quickly creating a template animation."
+      },
+      "autoanimations-override": {
+        "name": "Override Automated Animations",
+        "hint": "Stops A-A when Trigger Animations runs its own animation for the same item."
+      },
+      "autoanimations-override-timeout": {
+        "name": "Override Grace Period (ms)",
+        "hint": "How long A-A is stopped for until Trigger Animations confirms its own animation. Raise it if A-A sometimes animates on top of Trigger Animations, lower it if A-A animations feel delayed. Set to 0 to disable the override."
+      },
+      "database-edit-role": {
+        "name": "Minimum Triggers Access Role",
+        "hint": "The minimum role required to edit the Trigger Animations database. Users below it can still see and run triggers, they just cannot update or delete them.",
+        "choices": {
+          "player": "Player",
+          "trusted": "Trusted Player",
+          "assistant": "Assistant GM",
+          "gamemaster": "Game Master"
+        }
+      }
+    },
+    "crosshair": {
+      "progress": "Waiting for crosshair placement"
+    },
+    "anim-trigger": {
+      "setting": {
+        "name": "Trigger Animations",
+        "hint": "Register your triggers within the module.",
+        "label": "Register Triggers"
+      },
+      "io": {
+        "tieTo": {
+          "title": "Tie To UUIDs",
+          "tooltip": "Comma-separated document UUIDs; the effect ends if any are deleted. Leave empty to skip."
+        },
+        "tieToDocs": {
+          "title": "Tie To Documents",
+          "tooltip": "Documents the effect is tied to; the effect ends if any are deleted."
+        },
+        "effect": {
+          "title": "Effect",
+          "tooltip": "The individual Effect section that can be modified by other nodes regardless of order."
+        },
+        "animation": {
+          "title": "Animation",
+          "tooltip": "The individual Animation section that can be modified by other nodes regardless of order."
+        },
+        "crosshair": {
+          "title": "Crosshair",
+          "tooltip": "The crosshair being configured. Connect modifier nodes to the Crosshair node's Configure output."
+        },
+        "sound": {
+          "title": "Sound",
+          "tooltip": "The individual Sound section that can be modified by other nodes regardless of order."
+        },
+        "scrollingText": {
+          "title": "Scrolling Text",
+          "tooltip": "The individual Scrolling Text section that can be modified by other nodes regardless of order."
+        },
+        "canvasPan": {
+          "title": "Canvas Pan",
+          "tooltip": "The individual Canvas Pan section that can be modified by other nodes regardless of order."
+        },
+        "ease": {
+          "title": "Ease",
+          "tooltip": "The easing function used for the animation."
+        },
+        "delay": {
+          "title": "Delay",
+          "tooltip": "Delay in milliseconds before this part of the animation starts."
+        },
+        "duration": {
+          "title": "Duration",
+          "tooltip": "Duration in milliseconds. Leave at 0 to skip."
+        },
+        "gridUnits": {
+          "title": "Grid Units",
+          "tooltip": "Treat the values as grid units instead of pixels."
+        },
+        "local": {
+          "title": "Local",
+          "tooltip": "Apply the offset in the effect's local (pre-rotation) space."
+        },
+        "offset": {
+          "title": "Offset",
+          "tooltip": "Offset from the position, as an x/y vector. Leave at 0,0 to skip."
+        },
+        "randomOffset": {
+          "title": "Random Offset",
+          "tooltip": "Random offset multiplier within the target's bounds. Leave at 0 to skip."
+        },
+        "cacheLocation": {
+          "title": "Cache Location",
+          "tooltip": "Capture the target's position immediately instead of when the effect plays."
+        },
+        "attachTo": {
+          "title": "Attach To",
+          "tooltip": "Attach to the target so the effect follows it as it moves."
+        },
+        "motion": {
+          "title": "Motion",
+          "tooltip": "The individual Motion section that can be modified by other nodes regardless of order."
+        },
+        "motionDuration": {
+          "title": "Duration",
+          "tooltip": "How long the motion takes, in milliseconds. With Waypoints, the time for the whole path, unless the waypoints set their own."
+        },
+        "motionReturn": {
+          "title": "Return",
+          "tooltip": "Animates back to normal afterwards. Without it, the sprite snaps back when the motion ends, unless the motion persists. Ignored when the motion persists until moved."
+        },
+        "returnDuration": {
+          "title": "Return Duration",
+          "tooltip": "How long the way back takes, in milliseconds. Leave at 0 to match Duration."
+        },
+        "easeOut": {
+          "title": "Return Ease",
+          "tooltip": "The easing used on the way back."
+        },
+        "returnWaypoints": {
+          "title": "Return Waypoints",
+          "tooltip": "A JSON array of waypoints for the way back, used with Waypoints. Leave empty to retrace the path in reverse."
+        },
+        "fadeInDuration": {
+          "title": "Fade In",
+          "tooltip": "Milliseconds to ramp the strength up at the start."
+        },
+        "fadeOutDuration": {
+          "title": "Fade Out",
+          "tooltip": "Milliseconds to ramp the strength down at the end."
+        }
+      },
+      "node": {
+        "ez": {
+          "ez-effect": {
+            "title": "EZ Effect",
+            "subtitle": "Premade on-target effect",
+            "io": {
+              "target": {
+                "title": "Target",
+                "tooltip": "Where the effect is played. Usually the affected token."
+              },
+              "rotateTowards": {
+                "title": "Rotate Towards",
+                "tooltip": "Rotates the effect to face this position. Leave unconnected to keep its default direction."
+              },
+              "rotation": {
+                "title": "Rotation",
+                "tooltip": "Additional rotation in degrees. Most effects face left to right, so positive rotation turns them clockwise."
+              },
+              "randomRotation": {
+                "title": "Random Rotation",
+                "tooltip": "Turns the effect to a random angle, so a marker that plays often does not look the same every time."
+              },
+              "file": {
+                "title": "File",
+                "tooltip": "The effect file to play (a raw path or a Sequencer database path)."
+              },
+              "item": {
+                "title": "Item",
+                "tooltip": "The item that caused the effect. Fills in the effect's name and origin."
+              },
+              "fadeIn": {
+                "title": "Fade In",
+                "tooltip": "Milliseconds the effect takes to fade in. Leave at 0 to skip."
+              },
+              "fadeOut": {
+                "title": "Fade Out",
+                "tooltip": "Milliseconds the effect takes to fade out when it ends. Leave at 0 to skip."
+              },
+              "document": {
+                "title": "Document",
+                "tooltip": "The document the effect is tied to. Deleting it ends a persistent effect."
+              },
+              "scale": {
+                "title": "Scale",
+                "tooltip": "Scales the effect relative to the target object's size (1 = match)."
+              },
+              "persist": {
+                "title": "Persist",
+                "tooltip": "Keeps the effect until it is ended or its tied document is deleted."
+              },
+              "persistTokenPrototype": {
+                "title": "Persist Token Prototype",
+                "tooltip": "Stores the persistent effect on the token prototype so copies inherit it."
+              },
+              "waitUntilFinished": {
+                "title": "Wait Until Finished",
+                "tooltip": "Wait for the effect to finish before continuing the Sequence."
+              },
+              "waitDelay": {
+                "title": "Wait Delay",
+                "tooltip": "With Wait Until Finished enabled, adjusts the wait by this many milliseconds; negative values continue early. Otherwise, positive values delay the effect's start."
+              }
+            }
+          },
+          "ez-ranged": {
+            "title": "EZ Ranged",
+            "subtitle": "Premade projectile effect",
+            "group": {
+              "impact": "Impact",
+              "return": "Return"
+            },
+            "io": {
+              "source": {
+                "title": "Source",
+                "tooltip": "Where the projectile starts from. Usually the attacker."
+              },
+              "target": {
+                "title": "Target",
+                "tooltip": "What the projectile is stretched towards. Usually the token being attacked."
+              },
+              "file": {
+                "title": "File",
+                "tooltip": "The effect file to play (a raw path or a Sequencer database path)."
+              },
+              "item": {
+                "title": "Item",
+                "tooltip": "The item that caused the shot. Fills in the effect's name and origin so other nodes can find or end it later."
+              },
+              "outcome": {
+                "title": "Outcome",
+                "tooltip": "The degree of success of the attack. Failures and critical failures make the projectile miss."
+              },
+              "impactFile": {
+                "title": "File",
+                "tooltip": "An effect played where the projectile lands, on the target or beside it on a miss. Leave empty to skip."
+              },
+              "impactScale": {
+                "title": "Scale",
+                "tooltip": "Scales the impact relative to the target's size (1 = match). Leave at 0 to keep the file's own size."
+              },
+              "impactDelay": {
+                "title": "Delay",
+                "tooltip": "Milliseconds between the projectile finishing and the impact and return starting. Negative values start them early, which most projectiles need, since they fade out after hitting."
+              },
+              "returnFile": {
+                "title": "File",
+                "tooltip": "An effect stretched from where the projectile landed back to the source, like a returning dagger. Leave empty to skip."
+              },
+              "impact": {
+                "title": "Impact",
+                "tooltip": "The impact effect, when Impact File is set."
+              },
+              "return": {
+                "title": "Return",
+                "tooltip": "The return effect, when Return File is set."
+              },
+              "waitUntilFinished": {
+                "title": "Wait Until Finished",
+                "tooltip": "Wait for the effect to finish before continuing the Sequence."
+              },
+              "waitDelay": {
+                "title": "Wait Delay",
+                "tooltip": "With Wait Until Finished enabled, adjusts the wait by this many milliseconds; negative values continue early. Otherwise, positive values delay the effect's start."
+              }
+            }
+          },
+          "ez-melee": {
+            "title": "EZ Melee",
+            "subtitle": "Premade melee swing",
+            "io": {
+              "source": {
+                "title": "Source",
+                "tooltip": "Who swings. Usually the attacker; the swing follows them if they are a token."
+              },
+              "target": {
+                "title": "Target",
+                "tooltip": "What the swing is aimed at. Usually the token being attacked."
+              },
+              "file": {
+                "title": "File",
+                "tooltip": "The effect file to play (a raw path or a Sequencer database path)."
+              },
+              "item": {
+                "title": "Item",
+                "tooltip": "The weapon or item used. Fills in the effect's name and origin."
+              },
+              "outcome": {
+                "title": "Outcome",
+                "tooltip": "The degree of success of the attack. Failures and critical failures make the swing miss."
+              },
+              "scale": {
+                "title": "Scale",
+                "tooltip": "Scales the swing relative to the source's size. Melee art is usually drawn about four times the size of the token."
+              },
+              "anchor": {
+                "title": "Anchor",
+                "tooltip": "Where on the effect the source sits, from 0,0 (top left) to 1,1 (bottom right). The default places the source a little left of center, so the swing reaches past them."
+              },
+              "randomMirror": {
+                "title": "Random Mirror",
+                "tooltip": "Randomly flips the swing vertically, so repeated attacks do not all swing the same way."
+              },
+              "waitUntilFinished": {
+                "title": "Wait Until Finished",
+                "tooltip": "Wait for the effect to finish before continuing the Sequence."
+              },
+              "waitDelay": {
+                "title": "Wait Delay",
+                "tooltip": "With Wait Until Finished enabled, adjusts the wait by this many milliseconds; negative values continue early. Otherwise, positive values delay the effect's start."
+              }
+            }
+          },
+          "ez-sound": {
+            "title": "EZ Sound",
+            "subtitle": "Premade sound",
+            "io": {
+              "location": {
+                "title": "Location",
+                "tooltip": "Where the sound plays from, so it gets quieter with distance. Leave unconnected for everyone to hear it at full volume."
+              },
+              "moveTowards": {
+                "title": "Move Towards",
+                "tooltip": "Moves the sound from its Location towards this, like a projectile flying past. Needs a Location."
+              },
+              "file": {
+                "title": "File",
+                "tooltip": "The sound file to play (a raw path or a Sequencer database path)."
+              },
+              "item": {
+                "title": "Item",
+                "tooltip": "The item that caused the sound. Fills in the sound's name and origin."
+              },
+              "volume": {
+                "title": "Volume",
+                "tooltip": "How loud the sound plays, from 0 to 1. Sequencer's default is 0.8."
+              },
+              "radius": {
+                "title": "Radius",
+                "tooltip": "How far from its Location the sound can be heard, in the scene's distance units (usually feet)."
+              },
+              "sound": {
+                "title": "Sound",
+                "tooltip": "The individual Sound section that can be modified by other nodes regardless of order."
+              },
+              "waitUntilFinished": {
+                "title": "Wait Until Finished",
+                "tooltip": "Wait for the sound to finish before continuing the Sequence."
+              },
+              "waitDelay": {
+                "title": "Wait Delay",
+                "tooltip": "With Wait Until Finished enabled, adjusts the wait by this many milliseconds; negative values continue early. Otherwise, positive values delay the sound's start."
+              }
+            }
+          },
+          "ez-template": {
+            "title": "EZ Template",
+            "subtitle": "Premade template effect",
+            "io": {
+              "template": {
+                "title": "Template",
+                "tooltip": "The measured-template region to fit the effect to."
+              },
+              "file": {
+                "title": "File",
+                "tooltip": "The effect file to play (a raw path or a Sequencer database path)."
+              },
+              "item": {
+                "title": "Item",
+                "tooltip": "The item that created the template. Fills in the effect's name and origin."
+              },
+              "scale": {
+                "title": "Radius Scale",
+                "tooltip": "Size multiplier for templates containing one circular shape."
+              },
+              "waitUntilFinished": {
+                "title": "Wait Until Finished",
+                "tooltip": "Wait for the effect to finish before continuing the Sequence."
+              },
+              "waitDelay": {
+                "title": "Wait Delay",
+                "tooltip": "With Wait Until Finished enabled, adjusts the wait by this many milliseconds; negative values continue early. Otherwise, positive values delay the effect's start."
+              }
+            }
+          }
+        },
+        "action": {
+          "execute-animation-ta": {
+            "title": "Execute Animation",
+            "subtitle": "Runs a named animation, passing a Sequence",
+            "io": {
+              "sequence": {
+                "title": "Sequence",
+                "tooltip": "Connect a section (e.g. Effect) to add the nested animation to this trigger's Sequence at this point. Its Play node then adds its sections here instead of playing them. Leave unconnected for the nested animation to play on its own."
+              },
+              "name": {
+                "title": "Name",
+                "tooltip": "The name(s) of the animation(s) to run, matched against Start Animation nodes. Comma separated for multiple. Leave empty to use the name this animation was started with."
+              },
+              "skipSelf": {
+                "title": "Skip This Trigger",
+                "tooltip": "Don't match this trigger, so the name goes to the next trigger that matches it, such as a second `damage:*` trigger. Animations started from here skip this trigger too."
+              },
+              "ignore": {
+                "title": "Ignore Triggers",
+                "tooltip": "Names of triggers that won't be matched, comma separated. Animations started from here ignore them too."
+              },
+              "actor": {
+                "title": "Actor",
+                "tooltip": "The origin actor passed to the nested animation."
+              },
+              "sources": {
+                "title": "Sources",
+                "tooltip": "Source tokens/objects passed to the nested animation."
+              },
+              "targets": {
+                "title": "Targets",
+                "tooltip": "Target tokens/objects passed to the nested animation."
+              },
+              "item": {
+                "title": "Item",
+                "tooltip": "The origin item passed to the nested animation."
+              },
+              "options": {
+                "title": "Options",
+                "tooltip": "A list of string options passed to the nested animation (e.g. roll options)."
+              },
+              "await": {
+                "title": "Await",
+                "tooltip": "Wait for the nested animation to finish before continuing. Always on while Sequence is connected."
+              },
+              "input": {
+                "title": "Inputs",
+                "tooltip": "Extra values forwarded to the nested animation's Start Animation node path outputs."
+              }
+            }
+          },
+          "crosshair-pick": {
+            "title": "Pick Location",
+            "subtitle": "Has a user place a crosshair and waits for it",
+            "outs": {
+              "placed": "Placed",
+              "cancelled": "Cancelled"
+            },
+            "io": {
+              "type": {
+                "title": "Type",
+                "tooltip": "The template shape of the crosshair (circle, cone, rect, ray)."
+              },
+              "distance": {
+                "title": "Distance",
+                "tooltip": "Radius/length in grid units. Leave at 0 for the Sequencer default."
+              },
+              "angle": {
+                "title": "Angle",
+                "tooltip": "Cone angle in degrees. Leave at 0 for the default."
+              },
+              "direction": {
+                "title": "Direction",
+                "tooltip": "Starting direction in degrees (cone/ray). Leave at 0 to skip."
+              },
+              "width": {
+                "title": "Width",
+                "tooltip": "Ray width in grid units. Leave at 0 for the default."
+              },
+              "label": {
+                "title": "Label",
+                "tooltip": "Text shown on the crosshair. Leave empty to skip."
+              },
+              "borderColor": {
+                "title": "Border Color",
+                "tooltip": "Hex color for the crosshair border (e.g. #000000). Leave empty for the default."
+              },
+              "fillColor": {
+                "title": "Fill Color",
+                "tooltip": "Hex color for the crosshair fill. Leave empty for your user color."
+              },
+              "gridHighlight": {
+                "title": "Grid Highlight",
+                "tooltip": "Highlights the affected grid squares. On by default."
+              },
+              "lockDrag": {
+                "title": "Lock Drag",
+                "tooltip": "Prevents dragging the end position. On by default."
+              },
+              "timeout": {
+                "title": "Timeout",
+                "tooltip": "Seconds to wait for a placement before cancelling. Leave at 0 for no timeout."
+              },
+              "config": {
+                "title": "Config",
+                "tooltip": "A JSON object deep-merged over the inputs for rare nested options (icon, location range limits, range polygon colors)."
+              },
+              "user": {
+                "title": "User",
+                "tooltip": "Who places the crosshair. Defaults to the user who triggered the animation, or whoever runs the trigger if that user is offline."
+              },
+              "location": {
+                "title": "Location",
+                "tooltip": "The chosen placement point, for use by Location nodes."
+              },
+              "directionOut": {
+                "title": "Direction",
+                "tooltip": "The chosen direction in degrees."
+              },
+              "distanceOut": {
+                "title": "Distance",
+                "tooltip": "The chosen distance in grid units."
+              }
+            }
+          }
+        },
+        "extractor": {
+          "extract-coordinates": {
+            "title": "Extract Coordinates",
+            "subtitle": "Captures a target's current position",
+            "io": {
+              "target": {
+                "title": "Target",
+                "tooltip": "The target whose current canvas coordinates should be captured."
+              },
+              "coordinates": {
+                "title": "Coordinates",
+                "tooltip": "The target's captured X/Y coordinates as a point."
+              }
+            }
+          },
+          "template-info": {
+            "title": "Template Info",
+            "subtitle": "Where a template is and where it points",
+            "io": {
+              "template": {
+                "title": "Template",
+                "tooltip": "The measured-template region to read."
+              },
+              "center": {
+                "title": "Center",
+                "tooltip": "The middle of the template's area. For cones and lines, this is partway along them, not their starting point."
+              },
+              "origin": {
+                "title": "Origin",
+                "tooltip": "Where the template starts: the point of a cone, the start of a line, or the middle of a burst."
+              },
+              "end": {
+                "title": "End",
+                "tooltip": "The far end of a cone or line, along its Direction. Empty for other shapes."
+              },
+              "direction": {
+                "title": "Direction",
+                "tooltip": "The way a cone or line points, in degrees, with 0 facing right and angles turning clockwise."
+              },
+              "distance": {
+                "title": "Distance",
+                "tooltip": "The template's radius, or its length for lines, in grid squares."
+              },
+              "shape": {
+                "title": "Shape",
+                "tooltip": "The template's area type as pf2e records it (burst, cone, emanation, line), or the region's shape type when pf2e has none."
+              }
+            }
+          },
+          "massloop": {
+            "title": "Mass Loop",
+            "states": {
+              "callback": "Callback",
+              "repeat": "Repeat"
+            },
+            "io": {
+              "out": {
+                "title": "Looped Out",
+                "tooltip": "Executes once per loop."
+              },
+              "outAfter": {
+                "title": "Ending Out",
+                "tooltip": "Executes after all loops are finished."
+              },
+              "count": {
+                "title": "Count",
+                "tooltip": "How many times to repeat the loop."
+              },
+              "sources": {
+                "title": "Sources"
+              },
+              "useSource": {
+                "title": "Use Source if no Targets",
+                "tooltip": "When there are no targets, loops over the sources instead. Useful for things that affect the user when nothing is targeted, like drinking a potion."
+              },
+              "source": {
+                "title": "Source"
+              },
+              "isFinal": {
+                "title": "Is Final",
+                "tooltip": "Whether this is the last iteration of the loop."
+              },
+              "index": {
+                "title": "Index",
+                "tooltip": "The current index of the loop (starting from 0)."
+              }
+            }
+          }
+        },
+        "logic": {
+          "module-enabled": {
+            "title": "Module Enabled",
+            "outs": {
+              "true": "True",
+              "false": "False"
+            },
+            "io": {
+              "module": {
+                "title": "Module",
+                "tooltip": "The id of the module to check (as it appears in its manifest). Routes to True when the module is installed and enabled, otherwise False."
+              }
+            }
+          }
+        },
+        "sequence": {
+          "effect": {
+            "title": "Effect",
+            "subtitle": "Starts a Sequencer effect",
+            "io": {
+              "item": {
+                "title": "Item",
+                "tooltip": "The item that caused the effect. Fills in Name and Origin when they are left empty."
+              },
+              "name": {
+                "title": "Name",
+                "tooltip": "Causes the effect’s position to be stored and can then be used with other nodes to refer to previous effects’ locations."
+              },
+              "origin": {
+                "title": "Origin",
+                "tooltip": "Used for adding extra information to an effect, like the origin of the effect in the form of the item’s UUID to then be retrieved or ended."
+              },
+              "effect": {
+                "title": "Effect",
+                "tooltip": "The individual Effect section that can be modified by other nodes regardless of order."
+              }
+            }
+          },
+          "animation": {
+            "title": "Animation",
+            "subtitle": "Updates a token with animations",
+            "io": {
+              "target": {
+                "title": "Target",
+                "tooltip": "The token to animate. Movement, rotation, fading and visibility act on this object."
+              },
+              "animation": {
+                "title": "Animation",
+                "tooltip": "The individual Animation section that can be modified by other nodes regardless of order."
+              }
+            }
+          },
+          "crosshair": {
+            "title": "Crosshair",
+            "subtitle": "Has a user place a crosshair",
+            "io": {
+              "name": {
+                "title": "Name",
+                "tooltip": "Stores the placement as a named location so later sections can reference it by name."
+              },
+              "user": {
+                "title": "User",
+                "tooltip": "Who places the crosshair. Defaults to the user who triggered the animation, or whoever runs the trigger if that user is offline."
+              },
+              "timeout": {
+                "title": "Timeout",
+                "tooltip": "Seconds to wait for a placement before cancelling. Leave at 0 for no timeout."
+              },
+              "configure": {
+                "title": "Configure",
+                "tooltip": "Connect the Shape, Appearance and Behavior nodes here. This branch finishes before the crosshair is shown."
+              },
+              "placed": {
+                "title": "Placed",
+                "tooltip": "Continues once the crosshair is placed, with its placement in the outputs."
+              },
+              "cancelled": {
+                "title": "Cancelled",
+                "tooltip": "Continues if the crosshair was cancelled, timed out, or nobody could place it."
+              },
+              "crosshair": {
+                "title": "Crosshair",
+                "tooltip": "The crosshair being configured, for the nodes on the Configure output."
+              },
+              "positionName": {
+                "title": "Position Name",
+                "tooltip": "Simply outputs the name of the Crosshair as you've input it."
+              },
+              "location": {
+                "title": "Location",
+                "tooltip": "The chosen placement point."
+              },
+              "direction": {
+                "title": "Direction",
+                "tooltip": "The chosen direction in degrees."
+              },
+              "distance": {
+                "title": "Distance",
+                "tooltip": "The chosen distance in grid units."
+              }
+            }
+          },
+          "sound": {
+            "title": "Sound",
+            "subtitle": "Starts a Sequencer sound section",
+            "io": {
+              "file": {
+                "title": "File",
+                "tooltip": "Sound file path (a raw path or a Sequencer database path). Can also be set with the File node."
+              },
+              "item": {
+                "title": "Item",
+                "tooltip": "The item that caused the sound. Fills in its origin, and its Name when that is left empty."
+              },
+              "name": {
+                "title": "Name",
+                "tooltip": "Stores the sound's position so later sections can reference it by name."
+              },
+              "sound": {
+                "title": "Sound",
+                "tooltip": "The individual Sound section that can be modified by other nodes regardless of order."
+              }
+            }
+          },
+          "scrolling-text": {
+            "title": "Scrolling Text",
+            "subtitle": "Starts a Sequencer scrolling text section",
+            "io": {
+              "target": {
+                "title": "Target",
+                "tooltip": "The token or point the text scrolls from."
+              },
+              "text": {
+                "title": "Text",
+                "tooltip": "The text to scroll. Leave empty to set it with the Text node."
+              },
+              "textStyle": {
+                "title": "Text Style",
+                "tooltip": "A JSON PIXI.TextStyle object controlling the text appearance."
+              },
+              "scrollingText": {
+                "title": "Scrolling Text",
+                "tooltip": "The individual Scrolling Text section that can be modified by other nodes regardless of order."
+              }
+            }
+          },
+          "canvas-pan": {
+            "title": "Canvas Pan",
+            "subtitle": "Starts a Sequencer canvas pan section",
+            "io": {
+              "target": {
+                "title": "Target",
+                "tooltip": "The token or point to pan the camera to."
+              },
+              "duration": {
+                "title": "Duration",
+                "tooltip": "How long the pan takes, in milliseconds. Leave at 0 for the default."
+              },
+              "scale": {
+                "title": "Scale",
+                "tooltip": "The zoom level at the destination. Leave at 0 to keep the current zoom."
+              },
+              "canvasPan": {
+                "title": "Canvas Pan",
+                "tooltip": "The individual Canvas Pan section that can be modified by other nodes regardless of order."
+              }
+            }
+          },
+          "wait": {
+            "title": "Wait",
+            "subtitle": "Waits before the next section",
+            "io": {
+              "min": {
+                "title": "Min",
+                "tooltip": "Milliseconds to wait. With a max set, a random value between the two is used. Leave at 0 to skip."
+              },
+              "max": {
+                "title": "Max",
+                "tooltip": "Upper bound (ms) for a random wait. Leave at 0 for a fixed wait."
+              }
+            }
+          },
+          "then-do": {
+            "title": "Then Do",
+            "subtitle": "Runs a function in the sequence",
+            "io": {
+              "code": {
+                "title": "Code",
+                "tooltip": "JavaScript run as a sequence step. Inside the function, `this` is the Sequence, so you can call this.effect(), this.wait(), etc. to extend it. Leave empty to skip."
+              }
+            }
+          },
+          "end-effects": {
+            "title": "End Effects",
+            "subtitle": "Ends playing effects",
+            "io": {
+              "target": {
+                "title": "Target",
+                "tooltip": "Only ends effects on this token or region."
+              },
+              "item": {
+                "title": "Item",
+                "tooltip": "Only ends effects whose origin is this item, as set by an Item input on another node."
+              },
+              "origin": {
+                "title": "Origin",
+                "tooltip": "Only ends effects with this origin, usually an item's UUID. Used instead of Item when both are set."
+              },
+              "name": {
+                "title": "Name",
+                "tooltip": "Only ends effects with this name."
+              }
+            }
+          },
+          "macro": {
+            "title": "Macro",
+            "subtitle": "Runs a macro in the sequence",
+            "io": {
+              "macro": {
+                "title": "Macro",
+                "tooltip": "A macro name, id, or UUID to run as a sequence step. Inside the macro, `this` is the Sequence, so it can extend it. Leave empty to skip."
+              },
+              "args": {
+                "title": "Args",
+                "tooltip": "A JSON object passed to the macro's scope."
+              }
+            }
+          },
+          "named-location": {
+            "title": "Named Location",
+            "subtitle": "Stores a location for later reference",
+            "io": {
+              "name": {
+                "title": "Name",
+                "tooltip": "The name to store this location under, for use by later sections."
+              },
+              "location": {
+                "title": "Location",
+                "tooltip": "The token, region, point, or named location to store."
+              },
+              "positionName": {
+                "title": "Position Name",
+                "tooltip": "Outputs the named location's name for use by other location inputs."
+              }
+            }
+          },
+          "token-magic": {
+            "title": "Token Magic FX",
+            "subtitle": "Adds or removes a Token Magic FX filter",
+            "states": {
+              "add": "Add",
+              "remove": "Remove"
+            },
+            "group": {
+              "wait": "Wait Until Finished",
+              "lifetime": "Lifetime"
+            },
+            "io": {
+              "filter": {
+                "title": "Filter",
+                "tooltip": "The applied filter, passed straight from an Add node to a Remove node. Connected, it replaces Target, Preset, Params and Local. It only lives for one trigger run, so a persisted filter removed later has to be matched by Target and Preset instead."
+              },
+              "target": {
+                "title": "Target",
+                "tooltip": "The token or region to apply the filter to. Points and named locations are not supported, as Token Magic FX needs a placeable."
+              },
+              "preset": {
+                "title": "Preset",
+                "tooltip": "Name of a Token Magic FX preset, as listed in its preset library. Ignored when Params is filled in. Removing needs the same preset that was added."
+              },
+              "params": {
+                "title": "Params",
+                "tooltip": "A JSON array of raw Token Magic FX filter params, used instead of a preset. Each entry needs at least a filterType; a shared filterId is generated when missing."
+              },
+              "local": {
+                "title": "Local",
+                "tooltip": "Targets the client-only filter on the sprite rather than the placeable's flags. Forced on when the Sequence itself plays locally, and must match between the Add and Remove nodes."
+              },
+              "waitUntilFinished": {
+                "title": "Wait Until Finished",
+                "tooltip": "Pauses the whole sequence until the Token Magic FX operation finishes. For a filter with a Duration or Persist enabled, this waits until the filter is removed."
+              },
+              "persist": {
+                "title": "Persist",
+                "tooltip": "Keeps the filter after the Sequence ends, until a Duration or a tied document removes it. Local filters are not saved to the document, so they are lost on reload or when the token's image or size changes."
+              },
+              "duration": {
+                "title": "Duration",
+                "tooltip": "How long (ms) the filter lasts, counted from the moment it is applied. Setting this makes the filter outlive the Sequence. Leave at 0 to end with the Sequence instead."
+              },
+              "tieTo": {
+                "title": "Tie To UUIDs",
+                "tooltip": "Comma-separated document UUIDs; the filter is removed if any of them are deleted. Leave empty to skip."
+              },
+              "tieToDocs": {
+                "title": "Tie To Documents",
+                "tooltip": "Documents the filter is tied to; it is removed if any of them are deleted."
+              }
+            }
+          },
+          "play": {
+            "title": "Play",
+            "subtitle": "Plays the Sequencer Effect",
+            "io": {
+              "remote": {
+                "title": "Remote",
+                "tooltip": "Causes the sequence to be executed on each users’ machine independently. This does not support .animation() sections when set to true."
+              },
+              "preload": {
+                "title": "Preload",
+                "tooltip": "Causes any section with .file() entries to preload all files that would be played."
+              },
+              "local": {
+                "title": "Local",
+                "tooltip": "Causes sections to be played only locally to the user executing the sequence. This applies to all effects applied within this Trigger, even if there are subsequent non-local Play nodes."
+              }
+            }
+          },
+          "motion": {
+            "title": "Motion",
+            "subtitle": "Moves a token without changing it",
+            "io": {
+              "target": {
+                "title": "Target",
+                "tooltip": "The token to animate. Connect a text to use the UUID or ID of a token, tile or drawing instead."
+              },
+              "item": {
+                "title": "Item",
+                "tooltip": "The item that caused the motion. Fills in its origin, and its Name when that is left empty."
+              },
+              "name": {
+                "title": "Name",
+                "tooltip": "Names the motion so an End Motions node can end it later."
+              },
+              "persist": {
+                "title": "Persist",
+                "tooltip": "No: the motion plays once. Until Ended: it holds until an End Motions node ends it, and survives reloads unless the Sequence is played locally. Until Moved: it holds until the token is moved or rotated."
+              },
+              "zIndex": {
+                "title": "Z-Index",
+                "tooltip": "Draws the token in front of others at the same elevation while the motion runs. Higher is in front. Leave at 0 to skip."
+              },
+              "motion": {
+                "title": "Motion",
+                "tooltip": "The individual Motion section that can be modified by other nodes regardless of order."
+              }
+            }
+          }
+        },
+        "effect": {
+          "file": {
+            "title": "File",
+            "subtitle": "Sets what files to play",
+            "io": {
+              "file": {
+                "title": "File",
+                "tooltip": "Sequencer compatible file path (either a raw path or a Sequencer database path)."
+              },
+              "baseFolder": {
+                "title": "Base Folder",
+                "tooltip": "A folder path prepended to relative file paths. Leave empty to skip."
+              },
+              "mustache": {
+                "title": "Mustache",
+                "tooltip": "A JSON object of values substituted into the file path using Handlebars/mustache syntax. Leave empty to skip."
+              },
+              "fileAdv": {
+                "title": "File",
+                "tooltip": "JSON array of Sequencer compatible file paths (either raw paths or Sequencer database paths)."
+              },
+              "mustacheAdv": {
+                "title": "Mustache",
+                "tooltip": "An object of values, static or functions, substituted into the file path using Handlebars/mustache syntax. Leave empty to skip."
+              }
+            }
+          },
+          "location": {
+            "title": "Location",
+            "subtitle": "Sets where the effect is",
+            "states": {
+              "points": "Point",
+              "targets": "Target",
+              "screenSpace": "Screen"
+            },
+            "group": {
+              "attach": "Attach Options"
+            },
+            "io": {
+              "location": {
+                "title": "Location",
+                "tooltip": "Where the effect will be played."
+              },
+              "exitOnEmpty": {
+                "title": "Exit on Empty",
+                "tooltip": "Abort the connected effect when no valid location is provided. On by default."
+              },
+              "align": {
+                "title": "Align",
+                "tooltip": "Which point on the attached object the effect snaps to. Defaults to center."
+              },
+              "edge": {
+                "title": "Edge",
+                "tooltip": "Snap the effect to the inner, outer, or on the object's edge. Defaults to on."
+              },
+              "bindVisibility": {
+                "title": "Bind Visibility",
+                "tooltip": "Hides the effect when the attached object is hidden. On by default."
+              },
+              "bindAlpha": {
+                "title": "Bind Alpha",
+                "tooltip": "Matches the effect's alpha to the attached object's. On by default."
+              },
+              "bindScale": {
+                "title": "Bind Scale",
+                "tooltip": "Binds the effect's scale to the object when Scale To Object is used. On by default."
+              },
+              "bindRotation": {
+                "title": "Bind Rotation",
+                "tooltip": "Rotates the effect along with the attached object. On by default."
+              },
+              "bindElevation": {
+                "title": "Bind Elevation",
+                "tooltip": "Matches the effect's elevation to the attached object's. On by default."
+              },
+              "snapToGrid": {
+                "title": "Snap To Grid",
+                "tooltip": "Snaps the effect's final location to the scene grid."
+              },
+              "aboveUI": {
+                "title": "Above UI",
+                "tooltip": "Renders the screen-space effect above all Foundry interface elements."
+              },
+              "position": {
+                "title": "Position",
+                "tooltip": "Screen-space position offset from the anchor. Leave at 0,0 to skip."
+              },
+              "anchor": {
+                "title": "Anchor",
+                "tooltip": "Screen anchor. X is left/right. Y is up/down. Default is 0.5."
+              },
+              "scale": {
+                "title": "Screen Scale",
+                "tooltip": "A JSON object with x, y, fitX, fitY, ratioX, ratioY controlling screen-space scaling. Leave empty to skip."
+              }
+            }
+          },
+          "flow": {
+            "title": "Flow",
+            "subtitle": "Sequencing, repeats and conditions",
+            "group": {
+              "wait": "Wait Until Finished",
+              "delay": "Delay",
+              "repeat": "Repeats"
+            },
+            "io": {
+              "playIf": {
+                "title": "Play If",
+                "tooltip": "The effect only plays when this is true. Defaults to true."
+              },
+              "async": {
+                "title": "Async",
+                "tooltip": "Waits for each repetition to finish before the next one starts."
+              },
+              "waitUntilFinished": {
+                "title": "Wait Until Finished",
+                "tooltip": "Pauses the whole sequence until this effect finishes before continuing."
+              },
+              "waitDelayMin": {
+                "title": "Min Wait",
+                "tooltip": "Extra delay (ms) after finishing before continuing. With a max set, a random value between the two is used. May be negative to start next effect early."
+              },
+              "waitDelayMax": {
+                "title": "Max Wait",
+                "tooltip": "Upper bound (ms) for a random wait delay. Leave at 0 for a fixed delay."
+              },
+              "delayMin": {
+                "title": "Min Delay",
+                "tooltip": "Delay (ms) before the effect plays. With a max set, a random value between the two is used. Leave at 0 to skip."
+              },
+              "delayMax": {
+                "title": "Max Delay",
+                "tooltip": "Upper bound (ms) for a random play delay. Leave at 0 for a fixed delay."
+              },
+              "repeats": {
+                "title": "Repeats",
+                "tooltip": "How many times to repeat the effect. Leave at 0 to skip."
+              },
+              "repeatDelayMin": {
+                "title": "Min Repeat Delay",
+                "tooltip": "Delay (ms) between repetitions. With a max set, a random value between the two is used."
+              },
+              "repeatDelayMax": {
+                "title": "Max Repeat Delay",
+                "tooltip": "Upper bound (ms) for a random delay between repetitions. Leave at 0 for a fixed delay."
+              }
+            }
+          },
+          "timing": {
+            "title": "Timing",
+            "subtitle": "Duration and playback range",
+            "states": {
+              "milliseconds": "Milliseconds",
+              "percentage": "Percentage"
+            },
+            "io": {
+              "playbackRate": {
+                "title": "Playback Rate",
+                "tooltip": "Multiplies playback speed (2 = twice as fast, 0.5 = half). Leave at 1 to skip."
+              },
+              "startTime": {
+                "title": "Start Time",
+                "tooltip": "Skips to this millisecond position within the effect. Leave at 0 to skip."
+              },
+              "endTime": {
+                "title": "End Time",
+                "tooltip": "Stops the effect at this millisecond position. Leave at 0 to skip."
+              },
+              "startPerc": {
+                "title": "Start %",
+                "tooltip": "Skips to this fraction (0-1) of the effect's duration. Leave at 0 to skip."
+              },
+              "endPerc": {
+                "title": "End %",
+                "tooltip": "Stops the effect at this fraction (0-1) of its duration. Leave at 0 to skip."
+              }
+            }
+          },
+          "audio": {
+            "title": "Audio",
+            "subtitle": "Volume and audio fades",
+            "group": {
+              "fadeIn": "Fade In",
+              "fadeOut": "Fade Out"
+            },
+            "io": {
+              "volume": {
+                "title": "Volume",
+                "tooltip": "Audio volume from 0 to 1. Leave at -1 to skip."
+              }
+            }
+          },
+          "rotation": {
+            "title": "Rotation",
+            "subtitle": "Rotates the effect and sprite",
+            "group": {
+              "rotateIn": "Rotate In",
+              "rotateOut": "Rotate Out"
+            },
+            "io": {
+              "rotate": {
+                "title": "Rotate",
+                "tooltip": "Rotates the effect's container by this many degrees. Leave at 0 to skip."
+              },
+              "randomRotation": {
+                "title": "Random Rotation",
+                "tooltip": "Applies a random rotation to the effect."
+              },
+              "spriteRotation": {
+                "title": "Sprite Rotation",
+                "tooltip": "Rotates the sprite by this many degrees without rotating its container. Leave at 0 to skip."
+              },
+              "randomSpriteRotation": {
+                "title": "Random Sprite Rotation",
+                "tooltip": "Applies a random rotation to the sprite only."
+              },
+              "zeroSpriteRotation": {
+                "title": "Zero Sprite Rotation",
+                "tooltip": "Keeps the sprite from rotating when its container rotates."
+              },
+              "degrees": {
+                "title": "Degrees",
+                "tooltip": "How many degrees to rotate over the animation."
+              }
+            }
+          },
+          "scale": {
+            "title": "Scale",
+            "subtitle": "Resizes the effect",
+            "states": {
+              "factor": "Factor",
+              "object": "To Object",
+              "size": "Size",
+              "spritePoint": "Scale Point"
+            },
+            "group": {
+              "scaleIn": "Scale In",
+              "scaleOut": "Scale Out"
+            },
+            "io": {
+              "scale": {
+                "title": "Scale",
+                "tooltip": "Overall size multiplier. Leave at 0 to skip."
+              },
+              "scaleMax": {
+                "title": "Scale Max",
+                "tooltip": "When above 0, a random uniform scale between Scale and this value is picked."
+              },
+              "scalePoint": {
+                "title": "Scale",
+                "tooltip": "Overall size multiplier per axis. An axis left at 0 stays at 1; leave both at 0 to skip. With Stretch To, increase Y to widen the effect."
+              },
+              "objectScale": {
+                "title": "Object Scale",
+                "tooltip": "Scales the effect relative to the target object's size (1 = match)."
+              },
+              "uniform": {
+                "title": "Uniform",
+                "tooltip": "Scale both axes equally based on the object."
+              },
+              "considerTokenScale": {
+                "title": "Consider Token Scale",
+                "tooltip": "Factor the token's own scale into the calculation."
+              },
+              "width": {
+                "title": "Width",
+                "tooltip": "Effect width in pixels (or grid units). Leave at 0 to skip."
+              },
+              "height": {
+                "title": "Height",
+                "tooltip": "Effect height in pixels (or grid units). Leave at 0 to skip."
+              },
+              "spriteScale": {
+                "title": "Sprite Scale",
+                "tooltip": "Multiplies with Scale. Ignored by Stretch To. Leave at 0 to skip."
+              },
+              "spriteScaleMax": {
+                "title": "Sprite Scale Max",
+                "tooltip": "When above 0, a random uniform sprite scale between Sprite Scale and this value is picked."
+              },
+              "spriteScalePoint": {
+                "title": "Sprite Scale",
+                "tooltip": "Multiplies with Scale per axis. Ignored by Stretch To. Leave both at 0 to skip. No random range is available for per-axis scaling."
+              },
+              "fadeScale": {
+                "title": "Scale",
+                "tooltip": "The scale to animate from (in) or to (out)."
+              },
+              "fadeScalePoint": {
+                "title": "Scale",
+                "tooltip": "The per-axis scale to animate from (in) or to (out)."
+              }
+            }
+          },
+          "sprite": {
+            "title": "Sprite",
+            "subtitle": "Anchor, mirroring and offset",
+            "group": {
+              "anchor": "Anchor",
+              "mirror": "Mirror",
+              "offset": "Offset"
+            },
+            "io": {
+              "anchor": {
+                "title": "Anchor",
+                "tooltip": "The effect's pivot. X is left/right. Y is up/down. Default is 0.5."
+              },
+              "spriteAnchor": {
+                "title": "Sprite Anchor",
+                "tooltip": "The sprite's pivot within the effect. X is left/right. Y is up/down. Default is 0.5."
+              },
+              "center": {
+                "title": "Center",
+                "tooltip": "Centers the sprite at the effect location (anchor 0.5, 0.5)."
+              },
+              "mirrorX": {
+                "title": "Mirror X",
+                "tooltip": "Flips the sprite horizontally."
+              },
+              "mirrorY": {
+                "title": "Mirror Y",
+                "tooltip": "Flips the sprite vertically."
+              },
+              "randomizeMirrorX": {
+                "title": "Randomize Mirror X",
+                "tooltip": "Randomly flips the sprite horizontally."
+              },
+              "randomizeMirrorY": {
+                "title": "Randomize Mirror Y",
+                "tooltip": "Randomly flips the sprite vertically."
+              }
+            }
+          },
+          "aim": {
+            "title": "Aim",
+            "subtitle": "Point, stretch or move towards a target",
+            "states": {
+              "rotateTowards": "Rotate Towards",
+              "stretchTo": "Stretch To",
+              "moveTowards": "Move Towards"
+            },
+            "io": {
+              "towards": {
+                "title": "Towards",
+                "tooltip": "The target to aim at: a point, a token/target, or a named effect. Required."
+              },
+              "missed": {
+                "title": "Missed",
+                "tooltip": "Offsets the effect to simulate a missed attack."
+              },
+              "rotationOffset": {
+                "title": "Rotation Offset",
+                "tooltip": "Extra rotation (degrees) applied after aiming. Leave at 0 to skip."
+              },
+              "onlyX": {
+                "title": "Only X",
+                "tooltip": "Only stretches along the X axis to reach the target."
+              },
+              "tiling": {
+                "title": "Tiling",
+                "tooltip": "Tiles the texture along the stretched length instead of scaling it."
+              },
+              "requiresLineOfSight": {
+                "title": "Requires Line Of Sight",
+                "tooltip": "Skips the effect if walls block the line to the target. Requires Attach To."
+              },
+              "hideLineOfSight": {
+                "title": "Hide Behind Walls",
+                "tooltip": "Hides the portion of the effect blocked by walls."
+              },
+              "rotate": {
+                "title": "Rotate",
+                "tooltip": "Rotates the effect to face the direction of movement. Defaults to true."
+              },
+              "moveSpeed": {
+                "title": "Move Speed",
+                "tooltip": "Movement speed in pixels per frame. Leave at 0 to use the duration instead."
+              }
+            }
+          },
+          "layer": {
+            "title": "Layering",
+            "subtitle": "Render order and elevation",
+            "group": {
+              "elevation": "Elevation"
+            },
+            "io": {
+              "belowTokens": {
+                "title": "Below Tokens",
+                "tooltip": "Renders the effect beneath tokens."
+              },
+              "belowTiles": {
+                "title": "Below Tiles",
+                "tooltip": "Renders the effect beneath tiles."
+              },
+              "aboveLighting": {
+                "title": "Above Lighting",
+                "tooltip": "Renders the effect above darkness and fog-of-war."
+              },
+              "aboveInterface": {
+                "title": "Above Interface",
+                "tooltip": "Renders the effect above all Foundry UI elements."
+              },
+              "zIndex": {
+                "title": "Z-Index",
+                "tooltip": "Drawing order for effects at the same elevation. Leave at 0 to skip."
+              },
+              "sortLayer": {
+                "title": "Sort Layer",
+                "tooltip": "Canvas sort layer, placing the effect among tokens, tiles or weather. Leave at 0 to skip."
+              },
+              "elevation": {
+                "title": "Elevation",
+                "tooltip": "Vertical elevation of the effect. Leave at 0 (with Top at 0 and Absolute off) to skip."
+              },
+              "elevationTop": {
+                "title": "Elevation Top",
+                "tooltip": "When above 0, the effect spans an elevation range from Elevation to this value."
+              },
+              "absolute": {
+                "title": "Absolute",
+                "tooltip": "Treat the elevation as an absolute value rather than relative to the source."
+              },
+              "topInclusive": {
+                "title": "Top Inclusive",
+                "tooltip": "Range form only: include the top value in the range."
+              },
+              "levels": {
+                "title": "Levels",
+                "tooltip": "Comma-separated level ids or names to restrict the effect to (Levels module). Leave empty to skip."
+              }
+            }
+          },
+          "persist": {
+            "title": "Persistence",
+            "subtitle": "Persist and loop the effect",
+            "group": {
+              "persist": "Persist",
+              "loop": "Loop Options"
+            },
+            "io": {
+              "persist": {
+                "title": "Persist",
+                "tooltip": "Keeps the effect on the canvas indefinitely until ended through the Effect Manager."
+              },
+              "persistTokenPrototype": {
+                "title": "Persist Token Prototype",
+                "tooltip": "Stores the persisted effect on the token's prototype so copies inherit it."
+              },
+              "temporary": {
+                "title": "Temporary",
+                "tooltip": "Prevents a persisted effect's flags from being saved to the document."
+              },
+              "extraEndDuration": {
+                "title": "Extra End Duration",
+                "tooltip": "Keeps a persisted effect around for this many ms before removal. Leave at 0 to skip."
+              },
+              "loops": {
+                "title": "Loops",
+                "tooltip": "How many times the effect loops. Leave at 0 for the default (infinite for persisted effects)."
+              },
+              "loopDelay": {
+                "title": "Loop Delay",
+                "tooltip": "Delay (ms) between each loop."
+              },
+              "endOnLastLoop": {
+                "title": "End On Last Loop",
+                "tooltip": "Ends the effect when the final loop completes instead of holding the last frame."
+              }
+            }
+          },
+          "visibility": {
+            "title": "Visibility",
+            "subtitle": "Who sees the effect and how visible it is",
+            "group": {
+              "mask": "Mask",
+              "fadeIn": "Fade In",
+              "fadeOut": "Fade Out"
+            },
+            "io": {
+              "locally": {
+                "title": "Locally",
+                "tooltip": "Plays the effect only on the current client."
+              },
+              "private": {
+                "title": "Private",
+                "tooltip": "Hides the effect from the Effect Manager UI."
+              },
+              "xray": {
+                "title": "X-Ray",
+                "tooltip": "Makes the effect visible through walls and vision masking."
+              },
+              "constrainedByWalls": {
+                "title": "Constrained By Walls",
+                "tooltip": "Clips the effect to the walls around its source."
+              },
+              "users": {
+                "title": "Users",
+                "tooltip": "Restricts the effect's visibility to these users. Leave unconnected to show to everyone."
+              },
+              "masks": {
+                "title": "Masks",
+                "tooltip": "Tokens, tiles, regions or PIXI Shapes the effect is masked to. Each entry adds a mask."
+              },
+              "maskToSource": {
+                "title": "Mask To Source",
+                "tooltip": "Masks the effect to its own source object."
+              },
+              "opacity": {
+                "title": "Opacity",
+                "tooltip": "Effect opacity from 0 to 1. Leave at -1 to skip."
+              }
+            }
+          },
+          "style": {
+            "title": "Style",
+            "subtitle": "Tint, blend mode and filters",
+            "group": {
+              "filter": "Filter"
+            },
+            "io": {
+              "tint": {
+                "title": "Tint",
+                "tooltip": "A hex color (e.g. #ff0000) overlaid on the effect. Leave empty to skip."
+              },
+              "blendMode": {
+                "title": "Blend Mode",
+                "tooltip": "Compositing blend mode. Leave at normal to skip."
+              },
+              "filterType": {
+                "title": "Filter",
+                "tooltip": "The visual filter to apply. Leave at None to skip."
+              },
+              "filterData": {
+                "title": "Filter Data",
+                "tooltip": "A JSON object of options for the chosen filter."
+              },
+              "filterName": {
+                "title": "Filter Name",
+                "tooltip": "An optional name to reference this filter later."
+              }
+            }
+          },
+          "content": {
+            "title": "Content",
+            "subtitle": "Text, shapes and copied sprites",
+            "states": {
+              "text": "Text",
+              "shape": "Shape",
+              "copySprite": "Copy Sprite",
+              "tiling": "Tiling",
+              "template": "Template"
+            },
+            "io": {
+              "text": {
+                "title": "Text",
+                "tooltip": "The text to render as part of the effect. Required for this mode."
+              },
+              "textStyle": {
+                "title": "Text Style",
+                "tooltip": "A JSON PIXI.TextStyle object controlling the text appearance."
+              },
+              "shapeType": {
+                "title": "Shape",
+                "tooltip": "The kind of geometric shape to draw."
+              },
+              "shapeOptions": {
+                "title": "Shape Options",
+                "tooltip": "A JSON object with radius, width, height, points, fillColor, etc. Required for this mode."
+              },
+              "from": {
+                "title": "From",
+                "tooltip": "The token or tile to copy as an effect. Required for this mode."
+              },
+              "tilingScale": {
+                "title": "Tiling Scale",
+                "tooltip": "Scale of the tiled texture as an x/y vector. Defaults to 1,1."
+              },
+              "tilingPosition": {
+                "title": "Tiling Position",
+                "tooltip": "Position offset of the tiled texture as an x/y vector."
+              },
+              "templateGridSize": {
+                "title": "Grid Size",
+                "tooltip": "The effect's internal grid size relative to the scene grid. Required for this mode."
+              },
+              "templateStartPoint": {
+                "title": "Start Point",
+                "tooltip": "Padding at the left edge of the templated effect."
+              },
+              "templateEndPoint": {
+                "title": "End Point",
+                "tooltip": "Padding at the right edge of the templated effect."
+              }
+            }
+          },
+          "animate": {
+            "title": "Animate Property",
+            "subtitle": "Animates a raw property over time",
+            "states": {
+              "animate": "Animate",
+              "loop": "Loop"
+            },
+            "io": {
+              "target": {
+                "title": "Target",
+                "tooltip": "Which part to animate, e.g. sprite, spriteContainer, alphaFilter. Defaults to sprite."
+              },
+              "property": {
+                "title": "Property",
+                "tooltip": "The property path to animate, e.g. position.x, rotation, alpha. Required."
+              },
+              "from": {
+                "title": "From",
+                "tooltip": "The value to animate from."
+              },
+              "to": {
+                "title": "To",
+                "tooltip": "The value to animate to."
+              },
+              "fromEnd": {
+                "title": "From End",
+                "tooltip": "Plays the animation from the end of the effect, like a fade out."
+              },
+              "screenSpace": {
+                "title": "Screen Space",
+                "tooltip": "Interprets position/size values in screen dimensions."
+              },
+              "absolute": {
+                "title": "Absolute",
+                "tooltip": "Overrides the current value rather than adding to it."
+              },
+              "values": {
+                "title": "Values",
+                "tooltip": "A JSON array of numbers to loop between. When set, overrides From/To."
+              },
+              "loops": {
+                "title": "Loops",
+                "tooltip": "How many times to loop. Leave at 0 for infinite."
+              },
+              "pingPong": {
+                "title": "Ping Pong",
+                "tooltip": "Reverses direction each loop instead of snapping back to the first value."
+              }
+            }
+          },
+          "advanced": {
+            "title": "Advanced",
+            "subtitle": "Overrides and meta options",
+            "group": {
+              "preset": "Preset",
+              "isometric": "Isometric"
+            },
+            "io": {
+              "override": {
+                "title": "Override",
+                "tooltip": "JavaScript run before the effect plays. Receives (effect, data) and must return data. Leave empty to skip."
+              },
+              "syncGroup": {
+                "title": "Sync Group",
+                "tooltip": "Effects sharing this group name start at the same time. Leave empty to skip."
+              },
+              "preset": {
+                "title": "Preset",
+                "tooltip": "Applies a registered preset by name. Leave empty to skip."
+              },
+              "presetArgs": {
+                "title": "Preset Args",
+                "tooltip": "A JSON array of arguments passed to the preset."
+              },
+              "isometric": {
+                "title": "Isometric",
+                "tooltip": "Renders the effect on the isometric plane (Isometric module)."
+              },
+              "isometricOverlay": {
+                "title": "Isometric Overlay",
+                "tooltip": "Draws the effect as an isometric overlay."
+              }
+            }
+          }
+        },
+        "animation": {
+          "anim-flow": {
+            "title": "Flow",
+            "subtitle": "Sequencing, repeats and conditions",
+            "group": {
+              "wait": "Wait Until Finished",
+              "delay": "Delay",
+              "repeat": "Repeats"
+            },
+            "io": {
+              "playIf": {
+                "title": "Play If",
+                "tooltip": "The animation only plays when this is true. Defaults to true."
+              },
+              "async": {
+                "title": "Async",
+                "tooltip": "Waits for each repetition to finish before the next one starts."
+              },
+              "waitUntilFinished": {
+                "title": "Wait Until Finished",
+                "tooltip": "Pauses the whole sequence until this animation finishes before continuing."
+              },
+              "waitDelayMin": {
+                "title": "Min Wait",
+                "tooltip": "Extra delay (ms) after finishing before continuing. With a max set, a random value between the two is used. May be negative to start the next section early."
+              },
+              "waitDelayMax": {
+                "title": "Max Wait",
+                "tooltip": "Upper bound (ms) for a random wait delay. Leave at 0 for a fixed delay."
+              },
+              "delayMin": {
+                "title": "Min Delay",
+                "tooltip": "Delay (ms) before the animation plays. With a max set, a random value between the two is used. Leave at 0 to skip."
+              },
+              "delayMax": {
+                "title": "Max Delay",
+                "tooltip": "Upper bound (ms) for a random play delay. Leave at 0 for a fixed delay."
+              },
+              "repeats": {
+                "title": "Repeats",
+                "tooltip": "How many times to repeat the animation. Leave at 0 to skip."
+              },
+              "repeatDelayMin": {
+                "title": "Min Repeat Delay",
+                "tooltip": "Delay (ms) between repetitions. With a max set, a random value between the two is used."
+              },
+              "repeatDelayMax": {
+                "title": "Max Repeat Delay",
+                "tooltip": "Upper bound (ms) for a random delay between repetitions. Leave at 0 for a fixed delay."
+              }
+            }
+          },
+          "anim-move": {
+            "title": "Movement",
+            "subtitle": "Move or teleport the target",
+            "states": {
+              "moveTowards": "Move Towards",
+              "teleportTo": "Teleport To"
+            },
+            "io": {
+              "towards": {
+                "title": "Towards",
+                "tooltip": "The destination: a point, a token/target, or a named effect. Required."
+              },
+              "closestSquare": {
+                "title": "Closest Square",
+                "tooltip": "Picks the closest non-overlapping square to the target."
+              },
+              "snapToGrid": {
+                "title": "Snap To Grid",
+                "tooltip": "Snaps the final position to the scene grid."
+              },
+              "rotate": {
+                "title": "Rotate",
+                "tooltip": "Rotates the target to face its direction of movement. Defaults to true."
+              },
+              "moveSpeed": {
+                "title": "Move Speed",
+                "tooltip": "Movement speed in pixels per frame. Leave at 0 to use the duration instead."
+              },
+              "relativeToCenter": {
+                "title": "Relative To Center",
+                "tooltip": "Teleports relative to the target's center instead of its origin."
+              }
+            }
+          },
+          "anim-rotation": {
+            "title": "Rotation",
+            "subtitle": "Rotate the target",
+            "group": {
+              "towards": "Rotate Towards",
+              "rotateIn": "Rotate In",
+              "rotateOut": "Rotate Out"
+            },
+            "io": {
+              "rotate": {
+                "title": "Rotate",
+                "tooltip": "Adds this many degrees to the target's rotation. Leave at 0 to skip."
+              },
+              "randomRotation": {
+                "title": "Random Rotation",
+                "tooltip": "Applies a random rotation to the target."
+              },
+              "towards": {
+                "title": "Towards",
+                "tooltip": "A point or object to rotate the target towards. Leave unconnected to skip."
+              },
+              "rotationOffset": {
+                "title": "Rotation Offset",
+                "tooltip": "Extra rotation (degrees) applied after aiming."
+              },
+              "towardsCenter": {
+                "title": "Towards Center",
+                "tooltip": "Rotates towards the center of the target rather than its edge. Defaults to true."
+              },
+              "degrees": {
+                "title": "Degrees",
+                "tooltip": "How many degrees to rotate over the animation."
+              }
+            }
+          },
+          "anim-opacity": {
+            "title": "Opacity",
+            "subtitle": "Fade and visibility",
+            "group": {
+              "fadeIn": "Fade In",
+              "fadeOut": "Fade Out"
+            },
+            "io": {
+              "opacity": {
+                "title": "Opacity",
+                "tooltip": "Target opacity from 0 to 1. Leave at -1 to skip."
+              },
+              "visibility": {
+                "title": "Visibility",
+                "tooltip": "Hide or show the target as part of the animation."
+              }
+            }
+          },
+          "anim-audio": {
+            "title": "Audio",
+            "subtitle": "Volume and audio fades",
+            "group": {
+              "fadeIn": "Fade In",
+              "fadeOut": "Fade Out"
+            },
+            "io": {
+              "volume": {
+                "title": "Volume",
+                "tooltip": "Audio volume from 0 to 1. Leave at -1 to skip."
+              }
+            }
+          },
+          "anim-misc": {
+            "title": "Misc",
+            "subtitle": "Duration, tint and presets",
+            "io": {
+              "tint": {
+                "title": "Tint",
+                "tooltip": "A hex color (e.g. #ff0000) applied to the target. Leave empty to skip."
+              },
+              "preset": {
+                "title": "Preset",
+                "tooltip": "Applies a registered preset by name. Leave empty to skip."
+              }
+            }
+          }
+        },
+        "crosshair": {
+          "cross-shape": {
+            "title": "Shape",
+            "subtitle": "Template type and dimensions",
+            "group": {
+              "distance": "Distance"
+            },
+            "io": {
+              "type": {
+                "title": "Type",
+                "tooltip": "The template shape (circle, cone, rect, ray)."
+              },
+              "distance": {
+                "title": "Distance",
+                "tooltip": "Radius/length in grid units. Leave at 0 to skip."
+              },
+              "distanceMin": {
+                "title": "Min Distance",
+                "tooltip": "Minimum draggable distance. Leave at 0 for the default."
+              },
+              "distanceMax": {
+                "title": "Max Distance",
+                "tooltip": "Maximum draggable distance. Leave at 0 for the default."
+              },
+              "angle": {
+                "title": "Angle",
+                "tooltip": "Cone angle in degrees. Leave at 0 to skip."
+              },
+              "direction": {
+                "title": "Direction",
+                "tooltip": "Starting direction in degrees (cone/ray). Leave at 0 to skip."
+              },
+              "width": {
+                "title": "Width",
+                "tooltip": "Ray width in grid units. Leave at 0 to skip."
+              },
+              "snapPosition": {
+                "title": "Snap Position",
+                "tooltip": "Grid snapping mode for the position (CONST.GRID_SNAPPING_MODES). Leave at -1 to skip."
+              },
+              "snapDirection": {
+                "title": "Snap Direction",
+                "tooltip": "Degrees the direction snaps along. Leave at 0 to skip."
+              }
+            }
+          },
+          "cross-appearance": {
+            "title": "Appearance",
+            "subtitle": "Label, icon, colors and texture",
+            "group": {
+              "label": "Label",
+              "icon": "Icon",
+              "border": "Border",
+              "fill": "Fill",
+              "texture": "Texture"
+            },
+            "io": {
+              "label": {
+                "title": "Label",
+                "tooltip": "Text shown on the crosshair. Leave empty to skip."
+              },
+              "labelDx": {
+                "title": "Label X",
+                "tooltip": "Horizontal label offset in pixels."
+              },
+              "labelDy": {
+                "title": "Label Y",
+                "tooltip": "Vertical label offset in pixels."
+              },
+              "icon": {
+                "title": "Icon",
+                "tooltip": "Texture path for a custom icon. Leave empty to skip."
+              },
+              "iconBorderVisible": {
+                "title": "Icon Border",
+                "tooltip": "Shows a border around the icon."
+              },
+              "borderColor": {
+                "title": "Border Color",
+                "tooltip": "Hex color for the border (e.g. #000000). Leave empty to skip."
+              },
+              "borderAlpha": {
+                "title": "Border Alpha",
+                "tooltip": "Border opacity from 0 to 1. Leave at -1 for the default."
+              },
+              "fillColor": {
+                "title": "Fill Color",
+                "tooltip": "Hex color for the fill. Leave empty to skip."
+              },
+              "fillAlpha": {
+                "title": "Fill Alpha",
+                "tooltip": "Fill opacity from 0 to 1. Leave at -1 for the default."
+              },
+              "texture": {
+                "title": "Texture",
+                "tooltip": "Texture path for the crosshair. Leave empty to skip."
+              },
+              "textureAlpha": {
+                "title": "Texture Alpha",
+                "tooltip": "Texture opacity from 0 to 1. Leave at -1 for the default."
+              },
+              "textureScale": {
+                "title": "Texture Scale",
+                "tooltip": "Texture scale multiplier. Leave at 0 for the default."
+              },
+              "gridHighlight": {
+                "title": "Grid Highlight",
+                "tooltip": "Highlights the affected grid squares. On by default."
+              }
+            }
+          },
+          "cross-behavior": {
+            "title": "Behavior",
+            "subtitle": "Placement limits and persistence",
+            "group": {
+              "location": "Location"
+            },
+            "io": {
+              "location": {
+                "title": "Location",
+                "tooltip": "Anchor the crosshair around this position and limit its range. Leave unconnected to skip."
+              },
+              "limitMinRange": {
+                "title": "Min Range",
+                "tooltip": "Minimum range from the anchor in grid units. Leave at 0 to skip."
+              },
+              "limitMaxRange": {
+                "title": "Max Range",
+                "tooltip": "Maximum range from the anchor in grid units. Leave at 0 to skip."
+              },
+              "showRange": {
+                "title": "Show Range",
+                "tooltip": "Displays the allowed range."
+              },
+              "lockToEdge": {
+                "title": "Lock To Edge",
+                "tooltip": "Locks the crosshair to the edge of the range."
+              },
+              "lockToEdgeDirection": {
+                "title": "Lock Edge Direction",
+                "tooltip": "Locks the direction to point away from the anchor."
+              },
+              "wallBehavior": {
+                "title": "Wall Behavior",
+                "tooltip": "How walls restrict placement (anywhere, line of sight, no collidables)."
+              },
+              "lockDrag": {
+                "title": "Lock Drag",
+                "tooltip": "Prevents dragging the end position. On by default."
+              },
+              "lockManualRotation": {
+                "title": "Lock Rotation",
+                "tooltip": "Prevents manual rotation of the crosshair."
+              },
+              "persist": {
+                "title": "Persist",
+                "tooltip": "Spawns a measured template matching the crosshair after placement."
+              }
+            }
+          },
+          "cross-from-token": {
+            "title": "From Token",
+            "subtitle": "Shaped and snapped like a token",
+            "io": {
+              "token": {
+                "title": "Token",
+                "tooltip": "Makes the crosshair resemble the token. Note that the placed Location is where the token's center would be; to move the token there, teleport it with Relative To Center."
+              }
+            }
+          }
+        },
+        "sound": {
+          "snd-file": {
+            "title": "File",
+            "subtitle": "Sets what sound files to play",
+            "io": {
+              "file": {
+                "title": "File",
+                "tooltip": "Sound file path or array (raw path or Sequencer database path). Leave empty to skip."
+              },
+              "baseFolder": {
+                "title": "Base Folder",
+                "tooltip": "A folder path prepended to relative file paths. Leave empty to skip."
+              },
+              "mustache": {
+                "title": "Mustache",
+                "tooltip": "A JSON object of values substituted into the file path using Handlebars syntax. Leave empty to skip."
+              },
+              "override": {
+                "title": "Override",
+                "tooltip": "JavaScript run before the sound plays. Receives (sound, data) and must return data. Leave empty to skip."
+              },
+              "fileAdv": {
+                "title": "File",
+                "tooltip": "JSON array of Sequencer compatible file paths (either raw paths or Sequencer database paths)."
+              },
+              "mustacheAdv": {
+                "title": "Mustache",
+                "tooltip": "An object of values, static or functions, substituted into the file path using Handlebars syntax. Leave empty to skip."
+              }
+            }
+          },
+          "snd-flow": {
+            "title": "Flow",
+            "subtitle": "Sequencing, repeats and conditions",
+            "group": {
+              "wait": "Wait Until Finished",
+              "delay": "Delay",
+              "repeat": "Repeats"
+            },
+            "io": {
+              "playIf": {
+                "title": "Play If",
+                "tooltip": "The sound only plays when this is true. Defaults to true."
+              },
+              "async": {
+                "title": "Async",
+                "tooltip": "Waits for each repetition to finish before the next one starts."
+              },
+              "waitUntilFinished": {
+                "title": "Wait Until Finished",
+                "tooltip": "Pauses the whole sequence until this sound finishes before continuing."
+              },
+              "waitDelayMin": {
+                "title": "Min Wait",
+                "tooltip": "Extra delay (ms) after finishing before continuing. With a max set, a random value between the two is used."
+              },
+              "waitDelayMax": {
+                "title": "Max Wait",
+                "tooltip": "Upper bound (ms) for a random wait delay. Leave at 0 for a fixed delay."
+              },
+              "delayMin": {
+                "title": "Min Delay",
+                "tooltip": "Delay (ms) before the sound plays. With a max set, a random value between the two is used. Leave at 0 to skip."
+              },
+              "delayMax": {
+                "title": "Max Delay",
+                "tooltip": "Upper bound (ms) for a random play delay. Leave at 0 for a fixed delay."
+              },
+              "repeats": {
+                "title": "Repeats",
+                "tooltip": "How many times to repeat the sound. Leave at 0 to skip."
+              },
+              "repeatDelayMin": {
+                "title": "Min Repeat Delay",
+                "tooltip": "Delay (ms) between repetitions. With a max set, a random value between the two is used."
+              },
+              "repeatDelayMax": {
+                "title": "Max Repeat Delay",
+                "tooltip": "Upper bound (ms) for a random delay between repetitions. Leave at 0 for a fixed delay."
+              },
+              "preset": {
+                "title": "Preset",
+                "tooltip": "Applies a registered preset by name. Leave empty to skip."
+              }
+            }
+          },
+          "snd-timing": {
+            "title": "Timing",
+            "subtitle": "Duration and playback range",
+            "states": {
+              "milliseconds": "Milliseconds",
+              "percentage": "Percentage"
+            },
+            "io": {
+              "startTime": {
+                "title": "Start Time",
+                "tooltip": "Skips to this millisecond position within the sound. Leave at 0 to skip."
+              },
+              "endTime": {
+                "title": "End Time",
+                "tooltip": "Stops the sound at this millisecond position. Leave at 0 to skip."
+              },
+              "startPerc": {
+                "title": "Start %",
+                "tooltip": "Skips to this fraction (0-1) of the sound's duration. Leave at 0 to skip."
+              },
+              "endPerc": {
+                "title": "End %",
+                "tooltip": "Stops the sound at this fraction (0-1) of its duration. Leave at 0 to skip."
+              }
+            }
+          },
+          "snd-volume": {
+            "title": "Volume",
+            "subtitle": "Volume and audio fades",
+            "group": {
+              "fadeIn": "Fade In",
+              "fadeOut": "Fade Out"
+            },
+            "io": {
+              "volume": {
+                "title": "Volume",
+                "tooltip": "Audio volume from 0 to 1. Leave at -1 to skip."
+              }
+            }
+          },
+          "snd-location": {
+            "title": "Location",
+            "subtitle": "Where the sound plays from",
+            "states": {
+              "atLocation": "At Location",
+              "attachTo": "Attach To"
+            },
+            "group": {
+              "toLocation": "To Location",
+              "move": "Move Towards"
+            },
+            "io": {
+              "location": {
+                "title": "Location",
+                "tooltip": "The token or point the sound plays from. When empty, the selected behavior determines whether this sound exits or plays globally."
+              },
+              "exitOnEmpty": {
+                "title": "On Empty Location",
+                "tooltip": "Exit aborts this sound when no valid location is provided. Play Globally skips only the primary location and keeps the rest of the sound section.",
+                "options": {
+                  "exit": "Exit on Empty",
+                  "global": "Play Globally on Empty"
+                }
+              },
+              "bindVisibility": {
+                "title": "Bind Visibility",
+                "tooltip": "Mutes the sound while the attached object is hidden. On by default."
+              },
+              "bindElevation": {
+                "title": "Bind Elevation",
+                "tooltip": "Tracks the attached object's elevation. On by default."
+              },
+              "toTarget": {
+                "title": "To Location",
+                "tooltip": "A second location used to pick a database range-finding sound. Leave unconnected to skip."
+              },
+              "moveTowards": {
+                "title": "Move Towards",
+                "tooltip": "A destination the sound moves towards. Leave unconnected to skip."
+              },
+              "moveSpeed": {
+                "title": "Move Speed",
+                "tooltip": "Movement speed in pixels per frame. Leave at 0 to use the duration instead."
+              }
+            }
+          },
+          "snd-spatial": {
+            "title": "Spatial",
+            "subtitle": "Positional audio and effects",
+            "group": {
+              "pan": "Pan",
+              "baseEffect": "Base Effect",
+              "muffledEffect": "Muffled Effect",
+              "elevation": "Elevation"
+            },
+            "io": {
+              "radius": {
+                "title": "Radius",
+                "tooltip": "Radius in grid units the sound plays within. Leave at 0 to skip."
+              },
+              "constrainedByWalls": {
+                "title": "Constrained By Walls",
+                "tooltip": "Fully blocks the sound with walls."
+              },
+              "distanceEasing": {
+                "title": "Distance Easing",
+                "tooltip": "Eases the volume by distance from the origin. On by default."
+              },
+              "audioChannel": {
+                "title": "Audio Channel",
+                "tooltip": "The output channel (music, environment, interface). Leave at Default to skip."
+              },
+              "alwaysForGMs": {
+                "title": "Always For GMs",
+                "tooltip": "GMs hear the sound as if standing at its origin."
+              },
+              "globalSound": {
+                "title": "Global Sound",
+                "tooltip": "Ignores location and always plays globally."
+              },
+              "panSound": {
+                "title": "Pan Sound",
+                "tooltip": "Pans the audio left/right based on position relative to the listener."
+              },
+              "panDistanceToEase": {
+                "title": "Ease Distance",
+                "tooltip": "Distance over which the panning eases. Leave at 0 for the default."
+              },
+              "baseEffectType": {
+                "title": "Type",
+                "tooltip": "Audio effect applied when the sound is unobstructed. Leave at None to skip."
+              },
+              "baseEffectIntensity": {
+                "title": "Intensity",
+                "tooltip": "Intensity of the base effect."
+              },
+              "muffledEffectType": {
+                "title": "Type",
+                "tooltip": "Audio effect applied when the sound passes through walls. Leave at None to skip."
+              },
+              "muffledEffectIntensity": {
+                "title": "Intensity",
+                "tooltip": "Intensity of the muffled effect."
+              },
+              "elevation": {
+                "title": "Elevation",
+                "tooltip": "Vertical elevation of the sound. Leave at 0 (with Absolute off) to skip."
+              },
+              "absolute": {
+                "title": "Absolute",
+                "tooltip": "Treat the elevation as absolute rather than relative to the source."
+              },
+              "levels": {
+                "title": "Levels",
+                "tooltip": "Comma-separated level ids or names to restrict the sound to (Levels module). Leave empty to skip."
+              }
+            }
+          },
+          "snd-users": {
+            "title": "Users",
+            "subtitle": "Who hears the sound",
+            "io": {
+              "locally": {
+                "title": "Locally",
+                "tooltip": "Plays the sound only on the current client."
+              },
+              "users": {
+                "title": "Users",
+                "tooltip": "Restricts the sound to these users. Leave unconnected to play for everyone."
+              }
+            }
+          },
+          "snd-persist": {
+            "title": "Persistence",
+            "subtitle": "Persist and loop the sound",
+            "group": {
+              "persist": "Persist",
+              "loop": "Loop Options"
+            },
+            "io": {
+              "persist": {
+                "title": "Persist",
+                "tooltip": "Keeps the sound on the canvas indefinitely until ended through the Sound Manager."
+              },
+              "persistTokenPrototype": {
+                "title": "Persist Token Prototype",
+                "tooltip": "Stores the persisted sound on the token's prototype so copies inherit it."
+              },
+              "extraEndDuration": {
+                "title": "Extra End Duration",
+                "tooltip": "Keeps a persisted sound around for this many ms before removal. Leave at 0 to skip."
+              },
+              "loops": {
+                "title": "Loops",
+                "tooltip": "How many times the sound loops. Leave at 0 for the default."
+              },
+              "loopDelay": {
+                "title": "Loop Delay",
+                "tooltip": "Delay (ms) between each loop."
+              },
+              "endOnLastLoop": {
+                "title": "End On Last Loop",
+                "tooltip": "Ends the sound when the final loop completes."
+              }
+            }
+          }
+        },
+        "scrollingText": {
+          "scroll-flow": {
+            "title": "Flow",
+            "subtitle": "Sequencing, repeats and conditions",
+            "group": {
+              "wait": "Wait Until Finished",
+              "delay": "Delay",
+              "repeat": "Repeats"
+            },
+            "io": {
+              "playIf": {
+                "title": "Play If",
+                "tooltip": "The text only plays when this is true. Defaults to true."
+              },
+              "async": {
+                "title": "Async",
+                "tooltip": "Waits for each repetition to finish before the next one starts."
+              },
+              "waitUntilFinished": {
+                "title": "Wait Until Finished",
+                "tooltip": "Pauses the whole sequence until this section finishes before continuing."
+              },
+              "waitDelayMin": {
+                "title": "Min Wait",
+                "tooltip": "Extra delay (ms) after finishing before continuing. With a max set, a random value between the two is used."
+              },
+              "waitDelayMax": {
+                "title": "Max Wait",
+                "tooltip": "Upper bound (ms) for a random wait delay. Leave at 0 for a fixed delay."
+              },
+              "delayMin": {
+                "title": "Min Delay",
+                "tooltip": "Delay (ms) before the text plays. With a max set, a random value between the two is used. Leave at 0 to skip."
+              },
+              "delayMax": {
+                "title": "Max Delay",
+                "tooltip": "Upper bound (ms) for a random play delay. Leave at 0 for a fixed delay."
+              },
+              "repeats": {
+                "title": "Repeats",
+                "tooltip": "How many times to repeat the text. Leave at 0 to skip."
+              },
+              "repeatDelayMin": {
+                "title": "Min Repeat Delay",
+                "tooltip": "Delay (ms) between repetitions. With a max set, a random value between the two is used."
+              },
+              "repeatDelayMax": {
+                "title": "Max Repeat Delay",
+                "tooltip": "Upper bound (ms) for a random delay between repetitions. Leave at 0 for a fixed delay."
+              },
+              "preset": {
+                "title": "Preset",
+                "tooltip": "Applies a registered preset by name. Leave empty to skip."
+              }
+            }
+          },
+          "scroll-place": {
+            "title": "Placement",
+            "subtitle": "Where the text appears and who sees it",
+            "io": {
+              "location": {
+                "title": "Location",
+                "tooltip": "The token or point the text scrolls from. Leave unconnected to skip."
+              },
+              "locally": {
+                "title": "Locally",
+                "tooltip": "Shows the text only on the current client."
+              },
+              "users": {
+                "title": "Users",
+                "tooltip": "Restricts the text to these users. Leave unconnected to show to everyone."
+              }
+            }
+          },
+          "scroll-text": {
+            "title": "Text",
+            "subtitle": "Content, anchor and scroll direction",
+            "io": {
+              "text": {
+                "title": "Text",
+                "tooltip": "The text to scroll. Leave empty to keep the text set on the Create node."
+              },
+              "textStyle": {
+                "title": "Text Style",
+                "tooltip": "A JSON PIXI.TextStyle object controlling the text appearance."
+              },
+              "anchor": {
+                "title": "Anchor",
+                "tooltip": "Where the text appears relative to its location. Leave at Default to skip."
+              },
+              "direction": {
+                "title": "Direction",
+                "tooltip": "The direction the text scrolls towards. Leave at Default to skip."
+              },
+              "jitter": {
+                "title": "Jitter",
+                "tooltip": "Randomization (0-1) applied to the starting position. Leave at 0 to skip."
+              },
+              "duration": {
+                "title": "Duration",
+                "tooltip": "How long the text stays on screen, in milliseconds. Leave at 0 for the default."
+              }
+            }
+          }
+        },
+        "canvasPan": {
+          "pan-flow": {
+            "title": "Flow",
+            "subtitle": "Sequencing, repeats and conditions",
+            "group": {
+              "wait": "Wait Until Finished",
+              "delay": "Delay",
+              "repeat": "Repeats"
+            },
+            "io": {
+              "playIf": {
+                "title": "Play If",
+                "tooltip": "The pan only plays when this is true. Defaults to true."
+              },
+              "async": {
+                "title": "Async",
+                "tooltip": "Waits for each repetition to finish before the next one starts."
+              },
+              "waitUntilFinished": {
+                "title": "Wait Until Finished",
+                "tooltip": "Pauses the whole sequence until the pan finishes before continuing."
+              },
+              "waitDelayMin": {
+                "title": "Min Wait",
+                "tooltip": "Extra delay (ms) after finishing before continuing. With a max set, a random value between the two is used."
+              },
+              "waitDelayMax": {
+                "title": "Max Wait",
+                "tooltip": "Upper bound (ms) for a random wait delay. Leave at 0 for a fixed delay."
+              },
+              "delayMin": {
+                "title": "Min Delay",
+                "tooltip": "Delay (ms) before the pan plays. With a max set, a random value between the two is used. Leave at 0 to skip."
+              },
+              "delayMax": {
+                "title": "Max Delay",
+                "tooltip": "Upper bound (ms) for a random play delay. Leave at 0 for a fixed delay."
+              },
+              "repeats": {
+                "title": "Repeats",
+                "tooltip": "How many times to repeat the pan. Leave at 0 to skip."
+              },
+              "repeatDelayMin": {
+                "title": "Min Repeat Delay",
+                "tooltip": "Delay (ms) between repetitions. With a max set, a random value between the two is used."
+              },
+              "repeatDelayMax": {
+                "title": "Max Repeat Delay",
+                "tooltip": "Upper bound (ms) for a random delay between repetitions. Leave at 0 for a fixed delay."
+              },
+              "preset": {
+                "title": "Preset",
+                "tooltip": "Applies a registered preset by name. Leave empty to skip."
+              }
+            }
+          },
+          "pan-place": {
+            "title": "Placement",
+            "subtitle": "Where to pan and who sees it",
+            "io": {
+              "location": {
+                "title": "Location",
+                "tooltip": "The token or point to pan the camera to. Leave unconnected to skip."
+              },
+              "locally": {
+                "title": "Locally",
+                "tooltip": "Pans the camera only on the current client."
+              },
+              "users": {
+                "title": "Users",
+                "tooltip": "Restricts the pan to these users. Leave unconnected to pan for everyone."
+              }
+            }
+          },
+          "pan-control": {
+            "title": "Control",
+            "subtitle": "Speed, zoom, lock and shake",
+            "group": {
+              "shake": "Shake"
+            },
+            "io": {
+              "speed": {
+                "title": "Speed",
+                "tooltip": "Pan speed in pixels per frame. Leave at 0 to use the duration instead."
+              },
+              "scale": {
+                "title": "Scale",
+                "tooltip": "The zoom level at the destination. Leave at 0 to keep the current zoom."
+              },
+              "lockView": {
+                "title": "Lock View",
+                "tooltip": "Locks the camera at the destination for this many milliseconds. Leave at 0 to skip."
+              },
+              "shake": {
+                "title": "Shake",
+                "tooltip": "Shakes the camera. Enable to use the shake settings below."
+              },
+              "shakeDuration": {
+                "title": "Duration",
+                "tooltip": "How long the shake lasts, in milliseconds."
+              },
+              "shakeStrength": {
+                "title": "Strength",
+                "tooltip": "Maximum shake offset in pixels."
+              },
+              "shakeFrequency": {
+                "title": "Frequency",
+                "tooltip": "How often the shake changes direction, in milliseconds."
+              },
+              "shakeFadeIn": {
+                "title": "Fade In",
+                "tooltip": "How long the shake takes to ramp up, in milliseconds."
+              },
+              "shakeFadeOut": {
+                "title": "Fade Out",
+                "tooltip": "How long the shake takes to settle, in milliseconds."
+              },
+              "shakeRotation": {
+                "title": "Rotation",
+                "tooltip": "Also rotates the camera slightly while shaking. On by default."
+              }
+            }
+          }
+        },
+        "event": {
+          "animation-event": {
+            "title": "Start Animation",
+            "io": {
+              "name": {
+                "title": "Name",
+                "tooltip": "Required name of the animation, filtering which animations are triggered. Comma separated for multiple animations."
+              },
+              "actor": {
+                "title": "Actor",
+                "tooltip": "The origin actor of the animation."
+              },
+              "targets": "Targets",
+              "item": "Item",
+              "sources": "Sources",
+              "options": {
+                "title": "Options",
+                "tooltip": "A list of string options that can be used to modify the effect (e.g. pf2e roll options)."
+              },
+              "matchedName": {
+                "title": "Matched Name",
+                "tooltip": "Which of this node's names matched, useful when using a wildcard or several names. Wildcards report themselves (e.g. `attack:*bow*`) rather than the name they matched, and the first entry wins if several match."
+              },
+              "path": {
+                "title": "Path",
+                "tooltip": "Extracts whatever data you want from a given path of the provided data (e.g. outcome)."
+              },
+              "softFail": {
+                "title": "Soft Fail",
+                "tooltip": "Makes sequencer consider all failures to find files a non-issue and continue executing the sequence, rather than halt the execution."
+              }
+            }
+          }
+        },
+        "value": {
+          "random-list": {
+            "title": "Random List",
+            "states": {
+              "list": "From List",
+              "between": "Between",
+              "any": "From Array"
+            },
+            "io": {
+              "list": {
+                "title": "List",
+                "tooltip": "A comma separated list of candidates. One of them is picked at random."
+              },
+              "min": {
+                "title": "Min",
+                "tooltip": "The lowest number that can be picked (inclusive)."
+              },
+              "max": {
+                "title": "Max",
+                "tooltip": "The upper bound of the random number (exclusive)."
+              },
+              "value": {
+                "title": "Value",
+                "tooltip": "The randomly picked result."
+              },
+              "any": {
+                "title": "Array",
+                "tooltip": "An array of candidates from another node. A random element is picked from it."
+              },
+              "recurse": {
+                "title": "Recurse",
+                "tooltip": "When the picked element is itself an array, keep picking from it until a non-array value is found."
+              },
+              "type": {
+                "title": "Type",
+                "tooltip": "Whether to pick a whole number (integer) or a decimal (float). The maximum is exclusive (i.e. 1-4 will pick 1, 2, 3.)"
+              }
+            }
+          },
+          "get-setting": {
+            "title": "Get Setting",
+            "subtitle": "Reads a registered game setting",
+            "io": {
+              "module": {
+                "title": "Module",
+                "tooltip": "The id of the module (or system/core) the setting is registered under."
+              },
+              "key": {
+                "title": "Key",
+                "tooltip": "The key the setting is registered with."
+              },
+              "output": {
+                "title": "Output",
+                "tooltip": "Add an output for each value you want to read, and pick its type. Leave the path empty to return the whole setting, or enter a property path (e.g. enabled) to dig into an object setting.",
+                "path": {
+                  "label": "Path"
+                }
+              }
+            }
+          },
+          "module-file": {
+            "title": "Module File",
+            "subtitle": {
+              "jb2a": "Get Patreon/Free JB2A files",
+              "custom": "Get files between two modules"
+            },
+            "states": {
+              "jb2a": "JB2A",
+              "custom": "Custom"
+            },
+            "io": {
+              "patreon": {
+                "title": "Patreon Path",
+                "tooltip": "The file path (or database path) to use when the JB2A Patreon module (jb2a_patreon) is active."
+              },
+              "free": {
+                "title": "Free Path",
+                "tooltip": "The file path (or database path) to use when the free JB2A module (JB2A_DnD5e) is active."
+              },
+              "module1": {
+                "title": "Module 1",
+                "tooltip": "The id of the first module to check (as it appears in its manifest). If it is installed and enabled, File 1 is returned."
+              },
+              "file1": {
+                "title": "File 1",
+                "tooltip": "The file path (or database path) to use when Module 1 is active."
+              },
+              "module2": {
+                "title": "Module 2",
+                "tooltip": "The id of the second module to check. It is only used when Module 1 is not active."
+              },
+              "file2": {
+                "title": "File 2",
+                "tooltip": "The file path (or database path) to use when Module 2 is active."
+              },
+              "value": {
+                "title": "Path",
+                "tooltip": "The path belonging to the first active module. Empty when neither module is installed and enabled."
+              }
+            }
+          },
+          "is-miss": {
+            "title": "Is Miss",
+            "subtitle": "Whether an attack missed",
+            "io": {
+              "outcome": {
+                "title": "Outcome",
+                "tooltip": "The attack's degree of success, usually the Outcome output of the event."
+              },
+              "missed": {
+                "title": "Missed",
+                "tooltip": "True for a failure or critical failure. Connect it to an Aim node's Missed."
+              }
+            }
+          },
+          "pixi-shape": {
+            "title": "PIXI Shape",
+            "subtitle": "A shape to mask effects to",
+            "states": {
+              "circle": "Circle",
+              "rectangle": "Rectangle",
+              "polygon": "Polygon",
+              "walls": "Walls"
+            },
+            "io": {
+              "location": {
+                "title": "Location",
+                "tooltip": "The shape's center: a token, region or point. Leave empty to place the shape by Offset alone. Named locations do not work here, as they are only known once the Sequence plays."
+              },
+              "offset": {
+                "title": "Offset",
+                "tooltip": "Moves the shape away from its Location. With no Location, this is the shape's center in scene coordinates."
+              },
+              "gridUnits": {
+                "title": "Grid Units",
+                "tooltip": "Reads Offset, sizes and points in grid squares instead of pixels."
+              },
+              "radius": {
+                "title": "Radius",
+                "tooltip": "How far the circle reaches from its center."
+              },
+              "width": {
+                "title": "Width",
+                "tooltip": "The rectangle's width, centered on its Location."
+              },
+              "height": {
+                "title": "Height",
+                "tooltip": "The rectangle's height, centered on its Location."
+              },
+              "points": {
+                "title": "Points",
+                "tooltip": "The polygon's corners as x,y pairs around its Location, e.g. 0,-1 1,1 -1,1 for a triangle. Needs at least three."
+              },
+              "wallType": {
+                "title": "Blocked By",
+                "tooltip": "Which walls cut the shape off, going by each wall's Sight, Sound, Movement or Light setting. The walls are read once when the trigger runs, so unlike Visibility's Constrained By Walls, the shape does not change when a door opens later."
+              },
+              "wallRadius": {
+                "title": "Radius",
+                "tooltip": "How far the shape reaches from its Location. Leave at 0 for no limit."
+              },
+              "shape": {
+                "title": "Shape",
+                "tooltip": "The shape, placed where its Location was when the trigger ran. Connect it to a Visibility node's Masks."
+              }
+            }
+          },
+          "get-quality": {
+            "title": "Get Quality",
+            "subtitle": "Reads TA's quality setting",
+            "io": {
+              "output": {
+                "minimal": {
+                  "title": "Minimal",
+                  "tooltip": "As low as one or no animation, and persistent effects should not be run at all."
+                },
+                "low": {
+                  "title": "Low",
+                  "tooltip": "Keep the total count of effects low and persistent effects should be very simple if not shown in intervals."
+                },
+                "medium": {
+                  "title": "Medium",
+                  "tooltip": "The default. Fancy, but keeping the amount of persistent effects reasonable."
+                },
+                "high": {
+                  "title": "High",
+                  "tooltip": "All the Effects!"
+                }
+              }
+            }
+          }
+        },
+        "motion": {
+          "motion-flow": {
+            "title": "Flow",
+            "subtitle": "Sequencing, repeats and conditions",
+            "group": {
+              "wait": "Wait Until Finished",
+              "delay": "Delay",
+              "repeat": "Repeats"
+            },
+            "io": {
+              "playIf": {
+                "title": "Play If",
+                "tooltip": "The motion only plays when this is true. Defaults to true."
+              },
+              "async": {
+                "title": "Async",
+                "tooltip": "Waits for each repetition to finish before the next one starts."
+              },
+              "waitUntilFinished": {
+                "title": "Wait Until Finished",
+                "tooltip": "Pauses the whole sequence until the motion finishes before continuing. A persistent motion finishes when it is ended."
+              },
+              "waitDelayMin": {
+                "title": "Min Wait",
+                "tooltip": "Extra delay (ms) after finishing before continuing. With a max set, a random value between the two is used. May be negative to start the next section early."
+              },
+              "waitDelayMax": {
+                "title": "Max Wait",
+                "tooltip": "Upper bound (ms) for a random wait delay. Leave at 0 for a fixed delay."
+              },
+              "delayMin": {
+                "title": "Min Delay",
+                "tooltip": "Delay (ms) before the motion plays. With a max set, a random value between the two is used. Leave at 0 to skip."
+              },
+              "delayMax": {
+                "title": "Max Delay",
+                "tooltip": "Upper bound (ms) for a random play delay. Leave at 0 for a fixed delay."
+              },
+              "repeats": {
+                "title": "Repeats",
+                "tooltip": "How many times to repeat the motion. Leave at 0 to skip."
+              },
+              "repeatDelayMin": {
+                "title": "Min Repeat Delay",
+                "tooltip": "Delay (ms) between repetitions. With a max set, a random value between the two is used."
+              },
+              "repeatDelayMax": {
+                "title": "Max Repeat Delay",
+                "tooltip": "Upper bound (ms) for a random delay between repetitions. Leave at 0 for a fixed delay."
+              },
+              "preset": {
+                "title": "Preset",
+                "tooltip": "Applies a registered preset by name. Leave empty to skip."
+              }
+            }
+          },
+          "motion-users": {
+            "title": "Users",
+            "subtitle": "Who sees the motion",
+            "io": {
+              "locally": {
+                "title": "Locally",
+                "tooltip": "Plays the motion only on the current client."
+              },
+              "users": {
+                "title": "Users",
+                "tooltip": "Restricts the motion to these users. Leave unconnected to play for everyone."
+              }
+            }
+          },
+          "motion-move": {
+            "title": "Move",
+            "subtitle": "Moves the sprite to a place or by an offset",
+            "states": {
+              "moveTo": "Move To",
+              "moveBy": "Move By"
+            },
+            "group": {
+              "return": "Return"
+            },
+            "io": {
+              "destination": {
+                "title": "Destination",
+                "tooltip": "Where to move. A token is matched corner to corner; a point, region or named location gets the sprite centered on it. A text that is not a named location is read as a token's UUID or ID."
+              },
+              "offset": {
+                "title": "Offset",
+                "tooltip": "How far to move, in pixels (or grid squares with Grid Units). Used when Distance and Direction are not set."
+              },
+              "distance": {
+                "title": "Distance",
+                "tooltip": "How far to move towards Direction, in pixels (or grid squares with Grid Units)."
+              },
+              "direction": {
+                "title": "Direction",
+                "tooltip": "A token, region or point to move towards, or away from with Away From. Needs a Distance."
+              },
+              "awayFrom": {
+                "title": "Away From",
+                "tooltip": "Moves away from Direction instead of towards it, like a knockback."
+              },
+              "attachTo": {
+                "title": "Attach To",
+                "tooltip": "Follows the token's live position frame by frame, instead of where it was when the trigger ran. Only for tokens and other placeables."
+              },
+              "ignoreMotion": {
+                "title": "Ignore Motion",
+                "tooltip": "Uses the token's real position instead of where its own motions are showing it."
+              },
+              "waypoints": {
+                "title": "Waypoints",
+                "tooltip": "A JSON array of points to travel through, such as [{\"x\":0,\"y\":0},{\"x\":100,\"y\":0}], or of {\"v\":{\"x\":100,\"y\":0},\"duration\":300,\"hold\":200} objects. Move To takes the top-left corner's canvas coordinates; Move By takes offsets. Replaces the inputs above."
+              }
+            }
+          },
+          "motion-rotate": {
+            "title": "Rotate",
+            "subtitle": "Rotates the sprite",
+            "states": {
+              "rotateTo": "Rotate To",
+              "rotateBy": "Rotate By"
+            },
+            "group": {
+              "return": "Return"
+            },
+            "io": {
+              "degrees": {
+                "title": "Angle",
+                "tooltip": "The angle to rotate to, in degrees, the same as the token's rotation."
+              },
+              "degreesBy": {
+                "title": "Degrees",
+                "tooltip": "How far to rotate, in degrees. Negative turns the other way; 720 spins twice."
+              },
+              "waypoints": {
+                "title": "Waypoints",
+                "tooltip": "A JSON array of angles to go through, such as [0, 45, -45, 0], or of {\"v\":45,\"duration\":100,\"hold\":200} objects. Replaces the value above."
+              }
+            }
+          },
+          "motion-fade": {
+            "title": "Fade",
+            "subtitle": "Fades the sprite in or out",
+            "states": {
+              "fadeTo": "Fade To",
+              "fadeBy": "Fade By"
+            },
+            "group": {
+              "return": "Return"
+            },
+            "io": {
+              "alpha": {
+                "title": "Opacity",
+                "tooltip": "The opacity to fade to, from 0 (invisible) to 1."
+              },
+              "alphaBy": {
+                "title": "Change",
+                "tooltip": "How much to change the opacity, from -1 to 1. Negative dims, positive brightens."
+              },
+              "waypoints": {
+                "title": "Waypoints",
+                "tooltip": "A JSON array of opacities to go through, such as [1, 0.2, 1], or of {\"v\":0.2,\"duration\":300,\"hold\":500} objects. Replaces the value above."
+              }
+            }
+          },
+          "motion-scale": {
+            "title": "Scale",
+            "subtitle": "Grows or shrinks the sprite",
+            "states": {
+              "scaleTo": "Scale To",
+              "scaleBy": "Scale By"
+            },
+            "group": {
+              "return": "Return"
+            },
+            "io": {
+              "scale": {
+                "title": "Scale",
+                "tooltip": "The size to scale to, per axis, as a multiple of the sprite's normal size."
+              },
+              "scaleBy": {
+                "title": "Change",
+                "tooltip": "How much to add to the token's scale, per axis. Negative shrinks."
+              },
+              "waypoints": {
+                "title": "Waypoints",
+                "tooltip": "A JSON array of scales to go through, such as [1, 1.5, 1] or [{\"x\":1,\"y\":1},{\"x\":1.2,\"y\":0.8}], or of {\"v\":1.5,\"duration\":200} objects. Replaces the value above."
+              }
+            }
+          },
+          "motion-tint": {
+            "title": "Tint",
+            "subtitle": "Tints the sprite a color",
+            "group": {
+              "return": "Return"
+            },
+            "io": {
+              "color": {
+                "title": "Color",
+                "tooltip": "The color to tint to, as a hex color such as #ff0000."
+              },
+              "waypoints": {
+                "title": "Waypoints",
+                "tooltip": "A JSON array of colors to sweep through, such as [\"#ffffff\", \"#ff0000\"], or of {\"v\":\"#ff0000\",\"duration\":100} objects. Replaces Color."
+              }
+            }
+          },
+          "motion-noise": {
+            "title": "Noise",
+            "subtitle": "Shakes the sprite",
+            "group": {
+              "direction": "Direction",
+              "fade": "Fade"
+            },
+            "io": {
+              "strength": {
+                "title": "Strength",
+                "tooltip": "How far each shake pushes the sprite, in pixels, per axis. Set an axis to 0 to shake only along the other."
+              },
+              "scaledToObject": {
+                "title": "Scaled to Token",
+                "tooltip": "Reads Strength as a fraction of the token's size, so 0.1 shakes it by a tenth of its width and height."
+              },
+              "rotationStrength": {
+                "title": "Rotation",
+                "tooltip": "How far the sprite twists back and forth, in degrees. Leave at 0 to skip."
+              },
+              "frequency": {
+                "title": "Frequency",
+                "tooltip": "Milliseconds between shakes. Lower is twitchier."
+              },
+              "duration": {
+                "title": "Duration",
+                "tooltip": "How long the shake lasts, in milliseconds. When the motion persists, this is the length of one loop."
+              },
+              "directionMin": {
+                "title": "Min Direction",
+                "tooltip": "Each shake goes in a random direction between Min and Max Direction, in degrees. 0 to 360 shakes every way."
+              },
+              "directionMax": {
+                "title": "Max Direction",
+                "tooltip": "The other end of the direction range, up to 720."
+              }
+            }
+          },
+          "motion-oscillate": {
+            "title": "Oscillate",
+            "subtitle": "Bobs, sways or pulses the sprite",
+            "group": {
+              "fade": "Fade",
+              "x": "X",
+              "y": "Y",
+              "rotation": "Rotation",
+              "scale": "Scale",
+              "alpha": "Opacity"
+            },
+            "io": {
+              "period": {
+                "title": "Period",
+                "tooltip": "Milliseconds for one full cycle of the wave."
+              },
+              "waveform": {
+                "title": "Waveform",
+                "tooltip": "Sine is smooth, Triangle ramps evenly, Square flips between the two ends."
+              },
+              "duration": {
+                "title": "Duration",
+                "tooltip": "How long it lasts, in milliseconds. Ignored when the motion persists, where it loops until ended."
+              },
+              "xAmplitude": {
+                "title": "Amplitude",
+                "tooltip": "How far the sprite swings left and right, in pixels. Leave at 0 to skip this axis."
+              },
+              "yAmplitude": {
+                "title": "Amplitude",
+                "tooltip": "How far the sprite swings up and down, in pixels. Leave at 0 to skip this axis."
+              },
+              "rotationAmplitude": {
+                "title": "Amplitude",
+                "tooltip": "How far the sprite rocks, in degrees. Leave at 0 to skip this axis."
+              },
+              "scaleAmplitude": {
+                "title": "Amplitude",
+                "tooltip": "How far the size swings around Baseline; 0.05 pulses between 0.95 and 1.05. Leave at 0 to skip this axis."
+              },
+              "alphaAmplitude": {
+                "title": "Amplitude",
+                "tooltip": "How far the opacity swings around Baseline. Leave at 0 to skip this axis."
+              },
+              "scaled": {
+                "title": "Scaled to Token",
+                "tooltip": "Reads Amplitude as a fraction of the token's size."
+              },
+              "baseline": {
+                "title": "Baseline",
+                "tooltip": "The value the wave swings around, 1 being normal."
+              },
+              "phase": {
+                "title": "Phase",
+                "tooltip": "Shifts where in the wave this axis starts, in degrees. With a Sine wave and equal amplitudes, X and Y phases 90 apart trace a circle. Phases other than 0 or 180 start the token away from its resting spot, so add a Fade In to avoid a jump."
+              }
+            }
+          },
+          "end-motions": {
+            "title": "End Motions",
+            "subtitle": "Ends motions as part of the Sequence",
+            "io": {
+              "target": {
+                "title": "Target",
+                "tooltip": "The token whose motions to end. Connect a text to use a tile's or drawing's UUID. Leave unconnected to end motions on everything in the scene."
+              },
+              "name": {
+                "title": "Name",
+                "tooltip": "Only ends motions with this name. Leave empty to end all of them."
+              },
+              "settle": {
+                "title": "Settle",
+                "tooltip": "Milliseconds to ease back to normal over. At 0, the sprite snaps back at once."
+              }
+            }
+          }
+        }
+      },
+      "category": {
+        "ez": {
+          "title": "EZ Presets"
+        },
+        "action": {
+          "title": "Action"
+        },
+        "value": {
+          "title": "Value"
+        },
+        "sequence": {
+          "title": "Sequence"
+        },
+        "effect": {
+          "title": "Effect Modifiers"
+        },
+        "animation": {
+          "title": "Animation"
+        },
+        "crosshair": {
+          "title": "Crosshair"
+        },
+        "sound": {
+          "title": "Sound"
+        },
+        "scrollingText": {
+          "title": "Scrolling Text"
+        },
+        "canvasPan": {
+          "title": "Canvas Pan"
+        },
+        "motion": {
+          "title": "Motion"
+        }
+      }
+    }
+  }
+}

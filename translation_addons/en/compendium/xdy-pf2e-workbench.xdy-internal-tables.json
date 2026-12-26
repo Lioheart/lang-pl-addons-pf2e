@@ -3,7 +3,3615 @@
     "entries": {
         "Workbench Adjectives": {
             "name": "Workbench Adjectives",
-            "description": "Source: https://github.com/andreasonny83/unique-names-generator/blob/main/src/dictionaries/adjectives.ts\nLicense: https://github.com/andreasonny83/unique-names-generator/blob/main/LICENSE"
+            "description": "Source: https://github.com/andreasonny83/unique-names-generator/blob/main/src/dictionaries/adjectives.ts\nLicense: https://github.com/andreasonny83/unique-names-generator/blob/main/LICENSE",
+            "results": {
+                "1-1": {
+                    "description": "Able"
+                },
+                "2-2": {
+                    "description": "Above"
+                },
+                "3-3": {
+                    "description": "Absent"
+                },
+                "4-4": {
+                    "description": "Absolute"
+                },
+                "5-5": {
+                    "description": "Abstract"
+                },
+                "6-6": {
+                    "description": "Abundant"
+                },
+                "7-7": {
+                    "description": "Academic"
+                },
+                "8-8": {
+                    "description": "Acceptable"
+                },
+                "9-9": {
+                    "description": "Accepted"
+                },
+                "10-10": {
+                    "description": "Accessible"
+                },
+                "11-11": {
+                    "description": "Accurate"
+                },
+                "12-12": {
+                    "description": "Accused"
+                },
+                "13-13": {
+                    "description": "Active"
+                },
+                "14-14": {
+                    "description": "Actual"
+                },
+                "15-15": {
+                    "description": "Acute"
+                },
+                "16-16": {
+                    "description": "Added"
+                },
+                "17-17": {
+                    "description": "Additional"
+                },
+                "18-18": {
+                    "description": "Adequate"
+                },
+                "19-19": {
+                    "description": "Adjacent"
+                },
+                "20-20": {
+                    "description": "Administrative"
+                },
+                "21-21": {
+                    "description": "Adorable"
+                },
+                "22-22": {
+                    "description": "Advanced"
+                },
+                "23-23": {
+                    "description": "Adverse"
+                },
+                "24-24": {
+                    "description": "Advisory"
+                },
+                "25-25": {
+                    "description": "Aesthetic"
+                },
+                "26-26": {
+                    "description": "Afraid"
+                },
+                "27-27": {
+                    "description": "Aggregate"
+                },
+                "28-28": {
+                    "description": "Aggressive"
+                },
+                "29-29": {
+                    "description": "Agreeable"
+                },
+                "30-30": {
+                    "description": "Agreed"
+                },
+                "31-31": {
+                    "description": "Agricultural"
+                },
+                "32-32": {
+                    "description": "Alert"
+                },
+                "33-33": {
+                    "description": "Alive"
+                },
+                "34-34": {
+                    "description": "Alleged"
+                },
+                "35-35": {
+                    "description": "Allied"
+                },
+                "36-36": {
+                    "description": "Alone"
+                },
+                "37-37": {
+                    "description": "Alright"
+                },
+                "38-38": {
+                    "description": "Alternative"
+                },
+                "39-39": {
+                    "description": "Amateur"
+                },
+                "40-40": {
+                    "description": "Amazing"
+                },
+                "41-41": {
+                    "description": "Ambitious"
+                },
+                "42-42": {
+                    "description": "Amused"
+                },
+                "43-43": {
+                    "description": "Ancient"
+                },
+                "44-44": {
+                    "description": "Angry"
+                },
+                "45-45": {
+                    "description": "Annoyed"
+                },
+                "46-46": {
+                    "description": "Annual"
+                },
+                "47-47": {
+                    "description": "Anonymous"
+                },
+                "48-48": {
+                    "description": "Anxious"
+                },
+                "49-49": {
+                    "description": "Appalling"
+                },
+                "50-50": {
+                    "description": "Apparent"
+                },
+                "51-51": {
+                    "description": "Applicable"
+                },
+                "52-52": {
+                    "description": "Appropriate"
+                },
+                "53-53": {
+                    "description": "Arbitrary"
+                },
+                "54-54": {
+                    "description": "Architectural"
+                },
+                "55-55": {
+                    "description": "Armed"
+                },
+                "56-56": {
+                    "description": "Arrogant"
+                },
+                "57-57": {
+                    "description": "Artificial"
+                },
+                "58-58": {
+                    "description": "Artistic"
+                },
+                "59-59": {
+                    "description": "Ashamed"
+                },
+                "60-60": {
+                    "description": "Asleep"
+                },
+                "61-61": {
+                    "description": "Assistant"
+                },
+                "62-62": {
+                    "description": "Associated"
+                },
+                "63-63": {
+                    "description": "Atomic"
+                },
+                "64-64": {
+                    "description": "Attractive"
+                },
+                "65-65": {
+                    "description": "Automatic"
+                },
+                "66-66": {
+                    "description": "Autonomous"
+                },
+                "67-67": {
+                    "description": "Available"
+                },
+                "68-68": {
+                    "description": "Average"
+                },
+                "69-69": {
+                    "description": "Awake"
+                },
+                "70-70": {
+                    "description": "Aware"
+                },
+                "71-71": {
+                    "description": "Awful"
+                },
+                "72-72": {
+                    "description": "Awkward"
+                },
+                "73-73": {
+                    "description": "Back"
+                },
+                "74-74": {
+                    "description": "Bad"
+                },
+                "75-75": {
+                    "description": "Balanced"
+                },
+                "76-76": {
+                    "description": "Bare"
+                },
+                "77-77": {
+                    "description": "Basic"
+                },
+                "78-78": {
+                    "description": "Beautiful"
+                },
+                "79-79": {
+                    "description": "Beneficial"
+                },
+                "80-80": {
+                    "description": "Better"
+                },
+                "81-81": {
+                    "description": "Bewildered"
+                },
+                "82-82": {
+                    "description": "Big"
+                },
+                "83-83": {
+                    "description": "Binding"
+                },
+                "84-84": {
+                    "description": "Biological"
+                },
+                "85-85": {
+                    "description": "Bitter"
+                },
+                "86-86": {
+                    "description": "Bizarre"
+                },
+                "87-87": {
+                    "description": "Blank"
+                },
+                "88-88": {
+                    "description": "Blind"
+                },
+                "89-89": {
+                    "description": "Blonde"
+                },
+                "90-90": {
+                    "description": "Bloody"
+                },
+                "91-91": {
+                    "description": "Blushing"
+                },
+                "92-92": {
+                    "description": "Boiling"
+                },
+                "93-93": {
+                    "description": "Bold"
+                },
+                "94-94": {
+                    "description": "Bored"
+                },
+                "95-95": {
+                    "description": "Boring"
+                },
+                "96-96": {
+                    "description": "Bottom"
+                },
+                "97-97": {
+                    "description": "Brainy"
+                },
+                "98-98": {
+                    "description": "Brave"
+                },
+                "99-99": {
+                    "description": "Breakable"
+                },
+                "100-100": {
+                    "description": "Breezy"
+                },
+                "101-101": {
+                    "description": "Brief"
+                },
+                "102-102": {
+                    "description": "Bright"
+                },
+                "103-103": {
+                    "description": "Brilliant"
+                },
+                "104-104": {
+                    "description": "Broad"
+                },
+                "105-105": {
+                    "description": "Broken"
+                },
+                "106-106": {
+                    "description": "Bumpy"
+                },
+                "107-107": {
+                    "description": "Burning"
+                },
+                "108-108": {
+                    "description": "Busy"
+                },
+                "109-109": {
+                    "description": "Calm"
+                },
+                "110-110": {
+                    "description": "Capable"
+                },
+                "111-111": {
+                    "description": "Capitalist"
+                },
+                "112-112": {
+                    "description": "Careful"
+                },
+                "113-113": {
+                    "description": "Casual"
+                },
+                "114-114": {
+                    "description": "Causal"
+                },
+                "115-115": {
+                    "description": "Cautious"
+                },
+                "116-116": {
+                    "description": "Central"
+                },
+                "117-117": {
+                    "description": "Certain"
+                },
+                "118-118": {
+                    "description": "Changing"
+                },
+                "119-119": {
+                    "description": "Characteristic"
+                },
+                "120-120": {
+                    "description": "Charming"
+                },
+                "121-121": {
+                    "description": "Cheap"
+                },
+                "122-122": {
+                    "description": "Cheerful"
+                },
+                "123-123": {
+                    "description": "Chemical"
+                },
+                "124-124": {
+                    "description": "Chief"
+                },
+                "125-125": {
+                    "description": "Chilly"
+                },
+                "126-126": {
+                    "description": "Chosen"
+                },
+                "127-127": {
+                    "description": "Christian"
+                },
+                "128-128": {
+                    "description": "Chronic"
+                },
+                "129-129": {
+                    "description": "Chubby"
+                },
+                "130-130": {
+                    "description": "Circular"
+                },
+                "131-131": {
+                    "description": "Civic"
+                },
+                "132-132": {
+                    "description": "Civil"
+                },
+                "133-133": {
+                    "description": "Civilian"
+                },
+                "134-134": {
+                    "description": "Classic"
+                },
+                "135-135": {
+                    "description": "Classical"
+                },
+                "136-136": {
+                    "description": "Clean"
+                },
+                "137-137": {
+                    "description": "Clear"
+                },
+                "138-138": {
+                    "description": "Clever"
+                },
+                "139-139": {
+                    "description": "Clinical"
+                },
+                "140-140": {
+                    "description": "Close"
+                },
+                "141-141": {
+                    "description": "Closed"
+                },
+                "142-142": {
+                    "description": "Cloudy"
+                },
+                "143-143": {
+                    "description": "Clumsy"
+                },
+                "144-144": {
+                    "description": "Coastal"
+                },
+                "145-145": {
+                    "description": "Cognitive"
+                },
+                "146-146": {
+                    "description": "Coherent"
+                },
+                "147-147": {
+                    "description": "Cold"
+                },
+                "148-148": {
+                    "description": "Collective"
+                },
+                "149-149": {
+                    "description": "Colonial"
+                },
+                "150-150": {
+                    "description": "Colorful"
+                },
+                "151-151": {
+                    "description": "Colossal"
+                },
+                "152-152": {
+                    "description": "Coloured"
+                },
+                "153-153": {
+                    "description": "Colourful"
+                },
+                "154-154": {
+                    "description": "Combative"
+                },
+                "155-155": {
+                    "description": "Combined"
+                },
+                "156-156": {
+                    "description": "Comfortable"
+                },
+                "157-157": {
+                    "description": "Coming"
+                },
+                "158-158": {
+                    "description": "Commercial"
+                },
+                "159-159": {
+                    "description": "Common"
+                },
+                "160-160": {
+                    "description": "Communist"
+                },
+                "161-161": {
+                    "description": "Compact"
+                },
+                "162-162": {
+                    "description": "Comparable"
+                },
+                "163-163": {
+                    "description": "Comparative"
+                },
+                "164-164": {
+                    "description": "Compatible"
+                },
+                "165-165": {
+                    "description": "Competent"
+                },
+                "166-166": {
+                    "description": "Competitive"
+                },
+                "167-167": {
+                    "description": "Complete"
+                },
+                "168-168": {
+                    "description": "Complex"
+                },
+                "169-169": {
+                    "description": "Complicated"
+                },
+                "170-170": {
+                    "description": "Comprehensive"
+                },
+                "171-171": {
+                    "description": "Compulsory"
+                },
+                "172-172": {
+                    "description": "Conceptual"
+                },
+                "173-173": {
+                    "description": "Concerned"
+                },
+                "174-174": {
+                    "description": "Concrete"
+                },
+                "175-175": {
+                    "description": "Condemned"
+                },
+                "176-176": {
+                    "description": "Confident"
+                },
+                "177-177": {
+                    "description": "Confidential"
+                },
+                "178-178": {
+                    "description": "Confused"
+                },
+                "179-179": {
+                    "description": "Conscious"
+                },
+                "180-180": {
+                    "description": "Conservation"
+                },
+                "181-181": {
+                    "description": "Conservative"
+                },
+                "182-182": {
+                    "description": "Considerable"
+                },
+                "183-183": {
+                    "description": "Consistent"
+                },
+                "184-184": {
+                    "description": "Constant"
+                },
+                "185-185": {
+                    "description": "Constitutional"
+                },
+                "186-186": {
+                    "description": "Contemporary"
+                },
+                "187-187": {
+                    "description": "Content"
+                },
+                "188-188": {
+                    "description": "Continental"
+                },
+                "189-189": {
+                    "description": "Continued"
+                },
+                "190-190": {
+                    "description": "Continuing"
+                },
+                "191-191": {
+                    "description": "Continuous"
+                },
+                "192-192": {
+                    "description": "Controlled"
+                },
+                "193-193": {
+                    "description": "Controversial"
+                },
+                "194-194": {
+                    "description": "Convenient"
+                },
+                "195-195": {
+                    "description": "Conventional"
+                },
+                "196-196": {
+                    "description": "Convinced"
+                },
+                "197-197": {
+                    "description": "Convincing"
+                },
+                "198-198": {
+                    "description": "Cooing"
+                },
+                "199-199": {
+                    "description": "Cool"
+                },
+                "200-200": {
+                    "description": "Cooperative"
+                },
+                "201-201": {
+                    "description": "Corporate"
+                },
+                "202-202": {
+                    "description": "Correct"
+                },
+                "203-203": {
+                    "description": "Corresponding"
+                },
+                "204-204": {
+                    "description": "Costly"
+                },
+                "205-205": {
+                    "description": "Courageous"
+                },
+                "206-206": {
+                    "description": "Crazy"
+                },
+                "207-207": {
+                    "description": "Creative"
+                },
+                "208-208": {
+                    "description": "Creepy"
+                },
+                "209-209": {
+                    "description": "Criminal"
+                },
+                "210-210": {
+                    "description": "Critical"
+                },
+                "211-211": {
+                    "description": "Crooked"
+                },
+                "212-212": {
+                    "description": "Crowded"
+                },
+                "213-213": {
+                    "description": "Crucial"
+                },
+                "214-214": {
+                    "description": "Crude"
+                },
+                "215-215": {
+                    "description": "Cruel"
+                },
+                "216-216": {
+                    "description": "Cuddly"
+                },
+                "217-217": {
+                    "description": "Cultural"
+                },
+                "218-218": {
+                    "description": "Curious"
+                },
+                "219-219": {
+                    "description": "Curly"
+                },
+                "220-220": {
+                    "description": "Current"
+                },
+                "221-221": {
+                    "description": "Curved"
+                },
+                "222-222": {
+                    "description": "Cute"
+                },
+                "223-223": {
+                    "description": "Daily"
+                },
+                "224-224": {
+                    "description": "Damaged"
+                },
+                "225-225": {
+                    "description": "Damp"
+                },
+                "226-226": {
+                    "description": "Dangerous"
+                },
+                "227-227": {
+                    "description": "Dark"
+                },
+                "228-228": {
+                    "description": "Dead"
+                },
+                "229-229": {
+                    "description": "Deaf"
+                },
+                "230-230": {
+                    "description": "Deafening"
+                },
+                "231-231": {
+                    "description": "Dear"
+                },
+                "232-232": {
+                    "description": "Decent"
+                },
+                "233-233": {
+                    "description": "Decisive"
+                },
+                "234-234": {
+                    "description": "Deep"
+                },
+                "235-235": {
+                    "description": "Defeated"
+                },
+                "236-236": {
+                    "description": "Defensive"
+                },
+                "237-237": {
+                    "description": "Defiant"
+                },
+                "238-238": {
+                    "description": "Definite"
+                },
+                "239-239": {
+                    "description": "Deliberate"
+                },
+                "240-240": {
+                    "description": "Delicate"
+                },
+                "241-241": {
+                    "description": "Delicious"
+                },
+                "242-242": {
+                    "description": "Delighted"
+                },
+                "243-243": {
+                    "description": "Delightful"
+                },
+                "244-244": {
+                    "description": "Democratic"
+                },
+                "245-245": {
+                    "description": "Dependent"
+                },
+                "246-246": {
+                    "description": "Depressed"
+                },
+                "247-247": {
+                    "description": "Desirable"
+                },
+                "248-248": {
+                    "description": "Desperate"
+                },
+                "249-249": {
+                    "description": "Detailed"
+                },
+                "250-250": {
+                    "description": "Determined"
+                },
+                "251-251": {
+                    "description": "Developed"
+                },
+                "252-252": {
+                    "description": "Developing"
+                },
+                "253-253": {
+                    "description": "Devoted"
+                },
+                "254-254": {
+                    "description": "Different"
+                },
+                "255-255": {
+                    "description": "Difficult"
+                },
+                "256-256": {
+                    "description": "Digital"
+                },
+                "257-257": {
+                    "description": "Diplomatic"
+                },
+                "258-258": {
+                    "description": "Direct"
+                },
+                "259-259": {
+                    "description": "Dirty"
+                },
+                "260-260": {
+                    "description": "Disabled"
+                },
+                "261-261": {
+                    "description": "Disappointed"
+                },
+                "262-262": {
+                    "description": "Disastrous"
+                },
+                "263-263": {
+                    "description": "Disciplinary"
+                },
+                "264-264": {
+                    "description": "Disgusted"
+                },
+                "265-265": {
+                    "description": "Distant"
+                },
+                "266-266": {
+                    "description": "Distinct"
+                },
+                "267-267": {
+                    "description": "Distinctive"
+                },
+                "268-268": {
+                    "description": "Distinguished"
+                },
+                "269-269": {
+                    "description": "Disturbed"
+                },
+                "270-270": {
+                    "description": "Disturbing"
+                },
+                "271-271": {
+                    "description": "Diverse"
+                },
+                "272-272": {
+                    "description": "Divine"
+                },
+                "273-273": {
+                    "description": "Dizzy"
+                },
+                "274-274": {
+                    "description": "Domestic"
+                },
+                "275-275": {
+                    "description": "Dominant"
+                },
+                "276-276": {
+                    "description": "Double"
+                },
+                "277-277": {
+                    "description": "Doubtful"
+                },
+                "278-278": {
+                    "description": "Drab"
+                },
+                "279-279": {
+                    "description": "Dramatic"
+                },
+                "280-280": {
+                    "description": "Dreadful"
+                },
+                "281-281": {
+                    "description": "Driving"
+                },
+                "282-282": {
+                    "description": "Drunk"
+                },
+                "283-283": {
+                    "description": "Dry"
+                },
+                "284-284": {
+                    "description": "Dual"
+                },
+                "285-285": {
+                    "description": "Due"
+                },
+                "286-286": {
+                    "description": "Dull"
+                },
+                "287-287": {
+                    "description": "Dusty"
+                },
+                "288-288": {
+                    "description": "Dutch"
+                },
+                "289-289": {
+                    "description": "Dying"
+                },
+                "290-290": {
+                    "description": "Dynamic"
+                },
+                "291-291": {
+                    "description": "Eager"
+                },
+                "292-292": {
+                    "description": "Early"
+                },
+                "293-293": {
+                    "description": "Eastern"
+                },
+                "294-294": {
+                    "description": "Easy"
+                },
+                "295-295": {
+                    "description": "Economic"
+                },
+                "296-296": {
+                    "description": "Educational"
+                },
+                "297-297": {
+                    "description": "Eerie"
+                },
+                "298-298": {
+                    "description": "Effective"
+                },
+                "299-299": {
+                    "description": "Efficient"
+                },
+                "300-300": {
+                    "description": "Elaborate"
+                },
+                "301-301": {
+                    "description": "Elated"
+                },
+                "302-302": {
+                    "description": "Elderly"
+                },
+                "303-303": {
+                    "description": "Eldest"
+                },
+                "304-304": {
+                    "description": "Electoral"
+                },
+                "305-305": {
+                    "description": "Electric"
+                },
+                "306-306": {
+                    "description": "Electrical"
+                },
+                "307-307": {
+                    "description": "Electronic"
+                },
+                "308-308": {
+                    "description": "Elegant"
+                },
+                "309-309": {
+                    "description": "Eligible"
+                },
+                "310-310": {
+                    "description": "Embarrassed"
+                },
+                "311-311": {
+                    "description": "Embarrassing"
+                },
+                "312-312": {
+                    "description": "Emotional"
+                },
+                "313-313": {
+                    "description": "Empirical"
+                },
+                "314-314": {
+                    "description": "Empty"
+                },
+                "315-315": {
+                    "description": "Enchanting"
+                },
+                "316-316": {
+                    "description": "Encouraging"
+                },
+                "317-317": {
+                    "description": "Endless"
+                },
+                "318-318": {
+                    "description": "Energetic"
+                },
+                "319-319": {
+                    "description": "Enormous"
+                },
+                "320-320": {
+                    "description": "Enthusiastic"
+                },
+                "321-321": {
+                    "description": "Entire"
+                },
+                "322-322": {
+                    "description": "Entitled"
+                },
+                "323-323": {
+                    "description": "Envious"
+                },
+                "324-324": {
+                    "description": "Environmental"
+                },
+                "325-325": {
+                    "description": "Equal"
+                },
+                "326-326": {
+                    "description": "Equivalent"
+                },
+                "327-327": {
+                    "description": "Essential"
+                },
+                "328-328": {
+                    "description": "Established"
+                },
+                "329-329": {
+                    "description": "Estimated"
+                },
+                "330-330": {
+                    "description": "Ethical"
+                },
+                "331-331": {
+                    "description": "Ethnic"
+                },
+                "332-332": {
+                    "description": "Eventual"
+                },
+                "333-333": {
+                    "description": "Everyday"
+                },
+                "334-334": {
+                    "description": "Evident"
+                },
+                "335-335": {
+                    "description": "Evil"
+                },
+                "336-336": {
+                    "description": "Evolutionary"
+                },
+                "337-337": {
+                    "description": "Exact"
+                },
+                "338-338": {
+                    "description": "Excellent"
+                },
+                "339-339": {
+                    "description": "Exceptional"
+                },
+                "340-340": {
+                    "description": "Excess"
+                },
+                "341-341": {
+                    "description": "Excessive"
+                },
+                "342-342": {
+                    "description": "Excited"
+                },
+                "343-343": {
+                    "description": "Exciting"
+                },
+                "344-344": {
+                    "description": "Exclusive"
+                },
+                "345-345": {
+                    "description": "Existing"
+                },
+                "346-346": {
+                    "description": "Exotic"
+                },
+                "347-347": {
+                    "description": "Expected"
+                },
+                "348-348": {
+                    "description": "Expensive"
+                },
+                "349-349": {
+                    "description": "Experienced"
+                },
+                "350-350": {
+                    "description": "Experimental"
+                },
+                "351-351": {
+                    "description": "Explicit"
+                },
+                "352-352": {
+                    "description": "Extended"
+                },
+                "353-353": {
+                    "description": "Extensive"
+                },
+                "354-354": {
+                    "description": "External"
+                },
+                "355-355": {
+                    "description": "Extra"
+                },
+                "356-356": {
+                    "description": "Extraordinary"
+                },
+                "357-357": {
+                    "description": "Extreme"
+                },
+                "358-358": {
+                    "description": "Exuberant"
+                },
+                "359-359": {
+                    "description": "Faint"
+                },
+                "360-360": {
+                    "description": "Fair"
+                },
+                "361-361": {
+                    "description": "Faithful"
+                },
+                "362-362": {
+                    "description": "Familiar"
+                },
+                "363-363": {
+                    "description": "Famous"
+                },
+                "364-364": {
+                    "description": "Fancy"
+                },
+                "365-365": {
+                    "description": "Fantastic"
+                },
+                "366-366": {
+                    "description": "Far"
+                },
+                "367-367": {
+                    "description": "Fascinating"
+                },
+                "368-368": {
+                    "description": "Fashionable"
+                },
+                "369-369": {
+                    "description": "Fast"
+                },
+                "370-370": {
+                    "description": "Fat"
+                },
+                "371-371": {
+                    "description": "Fatal"
+                },
+                "372-372": {
+                    "description": "Favourable"
+                },
+                "373-373": {
+                    "description": "Favourite"
+                },
+                "374-374": {
+                    "description": "Federal"
+                },
+                "375-375": {
+                    "description": "Fellow"
+                },
+                "376-376": {
+                    "description": "Female"
+                },
+                "377-377": {
+                    "description": "Feminist"
+                },
+                "378-378": {
+                    "description": "Few"
+                },
+                "379-379": {
+                    "description": "Fierce"
+                },
+                "380-380": {
+                    "description": "Filthy"
+                },
+                "381-381": {
+                    "description": "Final"
+                },
+                "382-382": {
+                    "description": "Financial"
+                },
+                "383-383": {
+                    "description": "Fine"
+                },
+                "384-384": {
+                    "description": "Firm"
+                },
+                "385-385": {
+                    "description": "Fiscal"
+                },
+                "386-386": {
+                    "description": "Fit"
+                },
+                "387-387": {
+                    "description": "Fixed"
+                },
+                "388-388": {
+                    "description": "Flaky"
+                },
+                "389-389": {
+                    "description": "Flat"
+                },
+                "390-390": {
+                    "description": "Flexible"
+                },
+                "391-391": {
+                    "description": "Fluffy"
+                },
+                "392-392": {
+                    "description": "Fluttering"
+                },
+                "393-393": {
+                    "description": "Flying"
+                },
+                "394-394": {
+                    "description": "Following"
+                },
+                "395-395": {
+                    "description": "Fond"
+                },
+                "396-396": {
+                    "description": "Foolish"
+                },
+                "397-397": {
+                    "description": "Foreign"
+                },
+                "398-398": {
+                    "description": "Formal"
+                },
+                "399-399": {
+                    "description": "Formidable"
+                },
+                "400-400": {
+                    "description": "Forthcoming"
+                },
+                "401-401": {
+                    "description": "Fortunate"
+                },
+                "402-402": {
+                    "description": "Forward"
+                },
+                "403-403": {
+                    "description": "Fragile"
+                },
+                "404-404": {
+                    "description": "Frail"
+                },
+                "405-405": {
+                    "description": "Frantic"
+                },
+                "406-406": {
+                    "description": "Free"
+                },
+                "407-407": {
+                    "description": "Frequent"
+                },
+                "408-408": {
+                    "description": "Fresh"
+                },
+                "409-409": {
+                    "description": "Friendly"
+                },
+                "410-410": {
+                    "description": "Frightened"
+                },
+                "411-411": {
+                    "description": "Front"
+                },
+                "412-412": {
+                    "description": "Frozen"
+                },
+                "413-413": {
+                    "description": "Full"
+                },
+                "414-414": {
+                    "description": "Fun"
+                },
+                "415-415": {
+                    "description": "Functional"
+                },
+                "416-416": {
+                    "description": "Fundamental"
+                },
+                "417-417": {
+                    "description": "Funny"
+                },
+                "418-418": {
+                    "description": "Furious"
+                },
+                "419-419": {
+                    "description": "Future"
+                },
+                "420-420": {
+                    "description": "Fuzzy"
+                },
+                "421-421": {
+                    "description": "Gastric"
+                },
+                "422-422": {
+                    "description": "Gay"
+                },
+                "423-423": {
+                    "description": "General"
+                },
+                "424-424": {
+                    "description": "Generous"
+                },
+                "425-425": {
+                    "description": "Genetic"
+                },
+                "426-426": {
+                    "description": "Gentle"
+                },
+                "427-427": {
+                    "description": "Genuine"
+                },
+                "428-428": {
+                    "description": "Geographical"
+                },
+                "429-429": {
+                    "description": "Giant"
+                },
+                "430-430": {
+                    "description": "Gigantic"
+                },
+                "431-431": {
+                    "description": "Given"
+                },
+                "432-432": {
+                    "description": "Glad"
+                },
+                "433-433": {
+                    "description": "Glamorous"
+                },
+                "434-434": {
+                    "description": "Gleaming"
+                },
+                "435-435": {
+                    "description": "Global"
+                },
+                "436-436": {
+                    "description": "Glorious"
+                },
+                "437-437": {
+                    "description": "Golden"
+                },
+                "438-438": {
+                    "description": "Good"
+                },
+                "439-439": {
+                    "description": "Gorgeous"
+                },
+                "440-440": {
+                    "description": "Gothic"
+                },
+                "441-441": {
+                    "description": "Governing"
+                },
+                "442-442": {
+                    "description": "Graceful"
+                },
+                "443-443": {
+                    "description": "Gradual"
+                },
+                "444-444": {
+                    "description": "Grand"
+                },
+                "445-445": {
+                    "description": "Grateful"
+                },
+                "446-446": {
+                    "description": "Greasy"
+                },
+                "447-447": {
+                    "description": "Great"
+                },
+                "448-448": {
+                    "description": "Grieving"
+                },
+                "449-449": {
+                    "description": "Grim"
+                },
+                "450-450": {
+                    "description": "Gross"
+                },
+                "451-451": {
+                    "description": "Grotesque"
+                },
+                "452-452": {
+                    "description": "Growing"
+                },
+                "453-453": {
+                    "description": "Grubby"
+                },
+                "454-454": {
+                    "description": "Grumpy"
+                },
+                "455-455": {
+                    "description": "Guilty"
+                },
+                "456-456": {
+                    "description": "Handicapped"
+                },
+                "457-457": {
+                    "description": "Handsome"
+                },
+                "458-458": {
+                    "description": "Happy"
+                },
+                "459-459": {
+                    "description": "Hard"
+                },
+                "460-460": {
+                    "description": "Harsh"
+                },
+                "461-461": {
+                    "description": "Head"
+                },
+                "462-462": {
+                    "description": "Healthy"
+                },
+                "463-463": {
+                    "description": "Heavy"
+                },
+                "464-464": {
+                    "description": "Helpful"
+                },
+                "465-465": {
+                    "description": "Helpless"
+                },
+                "466-466": {
+                    "description": "Hidden"
+                },
+                "467-467": {
+                    "description": "High"
+                },
+                "468-468": {
+                    "description": "Hilarious"
+                },
+                "469-469": {
+                    "description": "Hissing"
+                },
+                "470-470": {
+                    "description": "Historic"
+                },
+                "471-471": {
+                    "description": "Historical"
+                },
+                "472-472": {
+                    "description": "Hollow"
+                },
+                "473-473": {
+                    "description": "Holy"
+                },
+                "474-474": {
+                    "description": "Homeless"
+                },
+                "475-475": {
+                    "description": "Homely"
+                },
+                "476-476": {
+                    "description": "Hon"
+                },
+                "477-477": {
+                    "description": "Honest"
+                },
+                "478-478": {
+                    "description": "Horizontal"
+                },
+                "479-479": {
+                    "description": "Horrible"
+                },
+                "480-480": {
+                    "description": "Hostile"
+                },
+                "481-481": {
+                    "description": "Hot"
+                },
+                "482-482": {
+                    "description": "Huge"
+                },
+                "483-483": {
+                    "description": "Human"
+                },
+                "484-484": {
+                    "description": "Hungry"
+                },
+                "485-485": {
+                    "description": "Hurt"
+                },
+                "486-486": {
+                    "description": "Hushed"
+                },
+                "487-487": {
+                    "description": "Husky"
+                },
+                "488-488": {
+                    "description": "Icy"
+                },
+                "489-489": {
+                    "description": "Ideal"
+                },
+                "490-490": {
+                    "description": "Identical"
+                },
+                "491-491": {
+                    "description": "Ideological"
+                },
+                "492-492": {
+                    "description": "Ill"
+                },
+                "493-493": {
+                    "description": "Illegal"
+                },
+                "494-494": {
+                    "description": "Imaginative"
+                },
+                "495-495": {
+                    "description": "Immediate"
+                },
+                "496-496": {
+                    "description": "Immense"
+                },
+                "497-497": {
+                    "description": "Imperial"
+                },
+                "498-498": {
+                    "description": "Implicit"
+                },
+                "499-499": {
+                    "description": "Important"
+                },
+                "500-500": {
+                    "description": "Impossible"
+                },
+                "501-501": {
+                    "description": "Impressed"
+                },
+                "502-502": {
+                    "description": "Impressive"
+                },
+                "503-503": {
+                    "description": "Improved"
+                },
+                "504-504": {
+                    "description": "Inadequate"
+                },
+                "505-505": {
+                    "description": "Inappropriate"
+                },
+                "506-506": {
+                    "description": "Inc"
+                },
+                "507-507": {
+                    "description": "Inclined"
+                },
+                "508-508": {
+                    "description": "Increased"
+                },
+                "509-509": {
+                    "description": "Increasing"
+                },
+                "510-510": {
+                    "description": "Incredible"
+                },
+                "511-511": {
+                    "description": "Independent"
+                },
+                "512-512": {
+                    "description": "Indirect"
+                },
+                "513-513": {
+                    "description": "Individual"
+                },
+                "514-514": {
+                    "description": "Industrial"
+                },
+                "515-515": {
+                    "description": "Inevitable"
+                },
+                "516-516": {
+                    "description": "Influential"
+                },
+                "517-517": {
+                    "description": "Informal"
+                },
+                "518-518": {
+                    "description": "Inherent"
+                },
+                "519-519": {
+                    "description": "Initial"
+                },
+                "520-520": {
+                    "description": "Injured"
+                },
+                "521-521": {
+                    "description": "Inland"
+                },
+                "522-522": {
+                    "description": "Inner"
+                },
+                "523-523": {
+                    "description": "Innocent"
+                },
+                "524-524": {
+                    "description": "Innovative"
+                },
+                "525-525": {
+                    "description": "Inquisitive"
+                },
+                "526-526": {
+                    "description": "Instant"
+                },
+                "527-527": {
+                    "description": "Institutional"
+                },
+                "528-528": {
+                    "description": "Insufficient"
+                },
+                "529-529": {
+                    "description": "Intact"
+                },
+                "530-530": {
+                    "description": "Integral"
+                },
+                "531-531": {
+                    "description": "Integrated"
+                },
+                "532-532": {
+                    "description": "Intellectual"
+                },
+                "533-533": {
+                    "description": "Intelligent"
+                },
+                "534-534": {
+                    "description": "Intense"
+                },
+                "535-535": {
+                    "description": "Intensive"
+                },
+                "536-536": {
+                    "description": "Interested"
+                },
+                "537-537": {
+                    "description": "Interesting"
+                },
+                "538-538": {
+                    "description": "Interim"
+                },
+                "539-539": {
+                    "description": "Interior"
+                },
+                "540-540": {
+                    "description": "Intermediate"
+                },
+                "541-541": {
+                    "description": "Internal"
+                },
+                "542-542": {
+                    "description": "International"
+                },
+                "543-543": {
+                    "description": "Intimate"
+                },
+                "544-544": {
+                    "description": "Invisible"
+                },
+                "545-545": {
+                    "description": "Involved"
+                },
+                "546-546": {
+                    "description": "Irrelevant"
+                },
+                "547-547": {
+                    "description": "Isolated"
+                },
+                "548-548": {
+                    "description": "Itchy"
+                },
+                "549-549": {
+                    "description": "Jealous"
+                },
+                "550-550": {
+                    "description": "Jittery"
+                },
+                "551-551": {
+                    "description": "Joint"
+                },
+                "552-552": {
+                    "description": "Jolly"
+                },
+                "553-553": {
+                    "description": "Joyous"
+                },
+                "554-554": {
+                    "description": "Judicial"
+                },
+                "555-555": {
+                    "description": "Juicy"
+                },
+                "556-556": {
+                    "description": "Junior"
+                },
+                "557-557": {
+                    "description": "Just"
+                },
+                "558-558": {
+                    "description": "Keen"
+                },
+                "559-559": {
+                    "description": "Key"
+                },
+                "560-560": {
+                    "description": "Kind"
+                },
+                "561-561": {
+                    "description": "Known"
+                },
+                "562-562": {
+                    "description": "Labour"
+                },
+                "563-563": {
+                    "description": "Large"
+                },
+                "564-564": {
+                    "description": "Late"
+                },
+                "565-565": {
+                    "description": "Latin"
+                },
+                "566-566": {
+                    "description": "Lazy"
+                },
+                "567-567": {
+                    "description": "Leading"
+                },
+                "568-568": {
+                    "description": "Left"
+                },
+                "569-569": {
+                    "description": "Legal"
+                },
+                "570-570": {
+                    "description": "Legislative"
+                },
+                "571-571": {
+                    "description": "Legitimate"
+                },
+                "572-572": {
+                    "description": "Lengthy"
+                },
+                "573-573": {
+                    "description": "Lesser"
+                },
+                "574-574": {
+                    "description": "Level"
+                },
+                "575-575": {
+                    "description": "Lexical"
+                },
+                "576-576": {
+                    "description": "Liable"
+                },
+                "577-577": {
+                    "description": "Liberal"
+                },
+                "578-578": {
+                    "description": "Light"
+                },
+                "579-579": {
+                    "description": "Like"
+                },
+                "580-580": {
+                    "description": "Likely"
+                },
+                "581-581": {
+                    "description": "Limited"
+                },
+                "582-582": {
+                    "description": "Linear"
+                },
+                "583-583": {
+                    "description": "Linguistic"
+                },
+                "584-584": {
+                    "description": "Liquid"
+                },
+                "585-585": {
+                    "description": "Literary"
+                },
+                "586-586": {
+                    "description": "Little"
+                },
+                "587-587": {
+                    "description": "Live"
+                },
+                "588-588": {
+                    "description": "Lively"
+                },
+                "589-589": {
+                    "description": "Living"
+                },
+                "590-590": {
+                    "description": "Local"
+                },
+                "591-591": {
+                    "description": "Logical"
+                },
+                "592-592": {
+                    "description": "Lonely"
+                },
+                "593-593": {
+                    "description": "Long"
+                },
+                "594-594": {
+                    "description": "Loose"
+                },
+                "595-595": {
+                    "description": "Lost"
+                },
+                "596-596": {
+                    "description": "Loud"
+                },
+                "597-597": {
+                    "description": "Lovely"
+                },
+                "598-598": {
+                    "description": "Low"
+                },
+                "599-599": {
+                    "description": "Loyal"
+                },
+                "600-600": {
+                    "description": "Ltd"
+                },
+                "601-601": {
+                    "description": "Lucky"
+                },
+                "602-602": {
+                    "description": "Mad"
+                },
+                "603-603": {
+                    "description": "Magic"
+                },
+                "604-604": {
+                    "description": "Magnetic"
+                },
+                "605-605": {
+                    "description": "Magnificent"
+                },
+                "606-606": {
+                    "description": "Main"
+                },
+                "607-607": {
+                    "description": "Major"
+                },
+                "608-608": {
+                    "description": "Male"
+                },
+                "609-609": {
+                    "description": "Mammoth"
+                },
+                "610-610": {
+                    "description": "Managerial"
+                },
+                "611-611": {
+                    "description": "Managing"
+                },
+                "612-612": {
+                    "description": "Manual"
+                },
+                "613-613": {
+                    "description": "Many"
+                },
+                "614-614": {
+                    "description": "Marginal"
+                },
+                "615-615": {
+                    "description": "Marine"
+                },
+                "616-616": {
+                    "description": "Marked"
+                },
+                "617-617": {
+                    "description": "Married"
+                },
+                "618-618": {
+                    "description": "Marvellous"
+                },
+                "619-619": {
+                    "description": "Marxist"
+                },
+                "620-620": {
+                    "description": "Mass"
+                },
+                "621-621": {
+                    "description": "Massive"
+                },
+                "622-622": {
+                    "description": "Mathematical"
+                },
+                "623-623": {
+                    "description": "Mature"
+                },
+                "624-624": {
+                    "description": "Maximum"
+                },
+                "625-625": {
+                    "description": "Mean"
+                },
+                "626-626": {
+                    "description": "Meaningful"
+                },
+                "627-627": {
+                    "description": "Mechanical"
+                },
+                "628-628": {
+                    "description": "Medical"
+                },
+                "629-629": {
+                    "description": "Medieval"
+                },
+                "630-630": {
+                    "description": "Melodic"
+                },
+                "631-631": {
+                    "description": "Melted"
+                },
+                "632-632": {
+                    "description": "Mental"
+                },
+                "633-633": {
+                    "description": "Mere"
+                },
+                "634-634": {
+                    "description": "Metropolitan"
+                },
+                "635-635": {
+                    "description": "Mid"
+                },
+                "636-636": {
+                    "description": "Middle"
+                },
+                "637-637": {
+                    "description": "Mighty"
+                },
+                "638-638": {
+                    "description": "Mild"
+                },
+                "639-639": {
+                    "description": "Military"
+                },
+                "640-640": {
+                    "description": "Miniature"
+                },
+                "641-641": {
+                    "description": "Minimal"
+                },
+                "642-642": {
+                    "description": "Minimum"
+                },
+                "643-643": {
+                    "description": "Ministerial"
+                },
+                "644-644": {
+                    "description": "Minor"
+                },
+                "645-645": {
+                    "description": "Miserable"
+                },
+                "646-646": {
+                    "description": "Misleading"
+                },
+                "647-647": {
+                    "description": "Missing"
+                },
+                "648-648": {
+                    "description": "Misty"
+                },
+                "649-649": {
+                    "description": "Mixed"
+                },
+                "650-650": {
+                    "description": "Moaning"
+                },
+                "651-651": {
+                    "description": "Mobile"
+                },
+                "652-652": {
+                    "description": "Moderate"
+                },
+                "653-653": {
+                    "description": "Modern"
+                },
+                "654-654": {
+                    "description": "Modest"
+                },
+                "655-655": {
+                    "description": "Molecular"
+                },
+                "656-656": {
+                    "description": "Monetary"
+                },
+                "657-657": {
+                    "description": "Monthly"
+                },
+                "658-658": {
+                    "description": "Moral"
+                },
+                "659-659": {
+                    "description": "Motionless"
+                },
+                "660-660": {
+                    "description": "Muddy"
+                },
+                "661-661": {
+                    "description": "Multiple"
+                },
+                "662-662": {
+                    "description": "Mushy"
+                },
+                "663-663": {
+                    "description": "Musical"
+                },
+                "664-664": {
+                    "description": "Mute"
+                },
+                "665-665": {
+                    "description": "Mutual"
+                },
+                "666-666": {
+                    "description": "Mysterious"
+                },
+                "667-667": {
+                    "description": "Naked"
+                },
+                "668-668": {
+                    "description": "Narrow"
+                },
+                "669-669": {
+                    "description": "Nasty"
+                },
+                "670-670": {
+                    "description": "National"
+                },
+                "671-671": {
+                    "description": "Native"
+                },
+                "672-672": {
+                    "description": "Natural"
+                },
+                "673-673": {
+                    "description": "Naughty"
+                },
+                "674-674": {
+                    "description": "Naval"
+                },
+                "675-675": {
+                    "description": "Near"
+                },
+                "676-676": {
+                    "description": "Nearby"
+                },
+                "677-677": {
+                    "description": "Neat"
+                },
+                "678-678": {
+                    "description": "Necessary"
+                },
+                "679-679": {
+                    "description": "Negative"
+                },
+                "680-680": {
+                    "description": "Neighbouring"
+                },
+                "681-681": {
+                    "description": "Nervous"
+                },
+                "682-682": {
+                    "description": "Net"
+                },
+                "683-683": {
+                    "description": "Neutral"
+                },
+                "684-684": {
+                    "description": "New"
+                },
+                "685-685": {
+                    "description": "Nice"
+                },
+                "686-686": {
+                    "description": "Noble"
+                },
+                "687-687": {
+                    "description": "Noisy"
+                },
+                "688-688": {
+                    "description": "Normal"
+                },
+                "689-689": {
+                    "description": "Northern"
+                },
+                "690-690": {
+                    "description": "Nosy"
+                },
+                "691-691": {
+                    "description": "Notable"
+                },
+                "692-692": {
+                    "description": "Novel"
+                },
+                "693-693": {
+                    "description": "Nuclear"
+                },
+                "694-694": {
+                    "description": "Numerous"
+                },
+                "695-695": {
+                    "description": "Nursing"
+                },
+                "696-696": {
+                    "description": "Nutritious"
+                },
+                "697-697": {
+                    "description": "Nutty"
+                },
+                "698-698": {
+                    "description": "Obedient"
+                },
+                "699-699": {
+                    "description": "Objective"
+                },
+                "700-700": {
+                    "description": "Obliged"
+                },
+                "701-701": {
+                    "description": "Obnoxious"
+                },
+                "702-702": {
+                    "description": "Obvious"
+                },
+                "703-703": {
+                    "description": "Occasional"
+                },
+                "704-704": {
+                    "description": "Occupational"
+                },
+                "705-705": {
+                    "description": "Odd"
+                },
+                "706-706": {
+                    "description": "Official"
+                },
+                "707-707": {
+                    "description": "Ok"
+                },
+                "708-708": {
+                    "description": "Okay"
+                },
+                "709-709": {
+                    "description": "Old"
+                },
+                "710-710": {
+                    "description": "Olympic"
+                },
+                "711-711": {
+                    "description": "Only"
+                },
+                "712-712": {
+                    "description": "Open"
+                },
+                "713-713": {
+                    "description": "Operational"
+                },
+                "714-714": {
+                    "description": "Opposite"
+                },
+                "715-715": {
+                    "description": "Optimistic"
+                },
+                "716-716": {
+                    "description": "Oral"
+                },
+                "717-717": {
+                    "description": "Ordinary"
+                },
+                "718-718": {
+                    "description": "Organic"
+                },
+                "719-719": {
+                    "description": "Organisational"
+                },
+                "720-720": {
+                    "description": "Original"
+                },
+                "721-721": {
+                    "description": "Orthodox"
+                },
+                "722-722": {
+                    "description": "Other"
+                },
+                "723-723": {
+                    "description": "Outdoor"
+                },
+                "724-724": {
+                    "description": "Outer"
+                },
+                "725-725": {
+                    "description": "Outrageous"
+                },
+                "726-726": {
+                    "description": "Outside"
+                },
+                "727-727": {
+                    "description": "Outstanding"
+                },
+                "728-728": {
+                    "description": "Overall"
+                },
+                "729-729": {
+                    "description": "Overseas"
+                },
+                "730-730": {
+                    "description": "Overwhelming"
+                },
+                "731-731": {
+                    "description": "Painful"
+                },
+                "732-732": {
+                    "description": "Pale"
+                },
+                "733-733": {
+                    "description": "Panicky"
+                },
+                "734-734": {
+                    "description": "Parallel"
+                },
+                "735-735": {
+                    "description": "Parental"
+                },
+                "736-736": {
+                    "description": "Parliamentary"
+                },
+                "737-737": {
+                    "description": "Partial"
+                },
+                "738-738": {
+                    "description": "Particular"
+                },
+                "739-739": {
+                    "description": "Passing"
+                },
+                "740-740": {
+                    "description": "Passive"
+                },
+                "741-741": {
+                    "description": "Past"
+                },
+                "742-742": {
+                    "description": "Patient"
+                },
+                "743-743": {
+                    "description": "Payable"
+                },
+                "744-744": {
+                    "description": "Peaceful"
+                },
+                "745-745": {
+                    "description": "Peculiar"
+                },
+                "746-746": {
+                    "description": "Perfect"
+                },
+                "747-747": {
+                    "description": "Permanent"
+                },
+                "748-748": {
+                    "description": "Persistent"
+                },
+                "749-749": {
+                    "description": "Personal"
+                },
+                "750-750": {
+                    "description": "Petite"
+                },
+                "751-751": {
+                    "description": "Philosophical"
+                },
+                "752-752": {
+                    "description": "Physical"
+                },
+                "753-753": {
+                    "description": "Plain"
+                },
+                "754-754": {
+                    "description": "Planned"
+                },
+                "755-755": {
+                    "description": "Plastic"
+                },
+                "756-756": {
+                    "description": "Pleasant"
+                },
+                "757-757": {
+                    "description": "Pleased"
+                },
+                "758-758": {
+                    "description": "Poised"
+                },
+                "759-759": {
+                    "description": "Polite"
+                },
+                "760-760": {
+                    "description": "Political"
+                },
+                "761-761": {
+                    "description": "Poor"
+                },
+                "762-762": {
+                    "description": "Popular"
+                },
+                "763-763": {
+                    "description": "Positive"
+                },
+                "764-764": {
+                    "description": "Possible"
+                },
+                "765-765": {
+                    "description": "Potential"
+                },
+                "766-766": {
+                    "description": "Powerful"
+                },
+                "767-767": {
+                    "description": "Practical"
+                },
+                "768-768": {
+                    "description": "Precious"
+                },
+                "769-769": {
+                    "description": "Precise"
+                },
+                "770-770": {
+                    "description": "Preferred"
+                },
+                "771-771": {
+                    "description": "Pregnant"
+                },
+                "772-772": {
+                    "description": "Preliminary"
+                },
+                "773-773": {
+                    "description": "Premier"
+                },
+                "774-774": {
+                    "description": "Prepared"
+                },
+                "775-775": {
+                    "description": "Present"
+                },
+                "776-776": {
+                    "description": "Presidential"
+                },
+                "777-777": {
+                    "description": "Pretty"
+                },
+                "778-778": {
+                    "description": "Previous"
+                },
+                "779-779": {
+                    "description": "Prickly"
+                },
+                "780-780": {
+                    "description": "Primary"
+                },
+                "781-781": {
+                    "description": "Prime"
+                },
+                "782-782": {
+                    "description": "Primitive"
+                },
+                "783-783": {
+                    "description": "Principal"
+                },
+                "784-784": {
+                    "description": "Printed"
+                },
+                "785-785": {
+                    "description": "Prior"
+                },
+                "786-786": {
+                    "description": "Private"
+                },
+                "787-787": {
+                    "description": "Probable"
+                },
+                "788-788": {
+                    "description": "Productive"
+                },
+                "789-789": {
+                    "description": "Professional"
+                },
+                "790-790": {
+                    "description": "Profitable"
+                },
+                "791-791": {
+                    "description": "Profound"
+                },
+                "792-792": {
+                    "description": "Progressive"
+                },
+                "793-793": {
+                    "description": "Prominent"
+                },
+                "794-794": {
+                    "description": "Promising"
+                },
+                "795-795": {
+                    "description": "Proper"
+                },
+                "796-796": {
+                    "description": "Proposed"
+                },
+                "797-797": {
+                    "description": "Prospective"
+                },
+                "798-798": {
+                    "description": "Protective"
+                },
+                "799-799": {
+                    "description": "Protestant"
+                },
+                "800-800": {
+                    "description": "Proud"
+                },
+                "801-801": {
+                    "description": "Provincial"
+                },
+                "802-802": {
+                    "description": "Psychiatric"
+                },
+                "803-803": {
+                    "description": "Psychological"
+                },
+                "804-804": {
+                    "description": "Public"
+                },
+                "805-805": {
+                    "description": "Puny"
+                },
+                "806-806": {
+                    "description": "Pure"
+                },
+                "807-807": {
+                    "description": "Purring"
+                },
+                "808-808": {
+                    "description": "Puzzled"
+                },
+                "809-809": {
+                    "description": "Quaint"
+                },
+                "810-810": {
+                    "description": "Qualified"
+                },
+                "811-811": {
+                    "description": "Quarrelsome"
+                },
+                "812-812": {
+                    "description": "Querulous"
+                },
+                "813-813": {
+                    "description": "Quick"
+                },
+                "814-814": {
+                    "description": "Quickest"
+                },
+                "815-815": {
+                    "description": "Quiet"
+                },
+                "816-816": {
+                    "description": "Quintessential"
+                },
+                "817-817": {
+                    "description": "Quixotic"
+                },
+                "818-818": {
+                    "description": "Racial"
+                },
+                "819-819": {
+                    "description": "Radical"
+                },
+                "820-820": {
+                    "description": "Rainy"
+                },
+                "821-821": {
+                    "description": "Random"
+                },
+                "822-822": {
+                    "description": "Rapid"
+                },
+                "823-823": {
+                    "description": "Rare"
+                },
+                "824-824": {
+                    "description": "Raspy"
+                },
+                "825-825": {
+                    "description": "Rational"
+                },
+                "826-826": {
+                    "description": "Ratty"
+                },
+                "827-827": {
+                    "description": "Raw"
+                },
+                "828-828": {
+                    "description": "Ready"
+                },
+                "829-829": {
+                    "description": "Real"
+                },
+                "830-830": {
+                    "description": "Realistic"
+                },
+                "831-831": {
+                    "description": "Rear"
+                },
+                "832-832": {
+                    "description": "Reasonable"
+                },
+                "833-833": {
+                    "description": "Recent"
+                },
+                "834-834": {
+                    "description": "Reduced"
+                },
+                "835-835": {
+                    "description": "Redundant"
+                },
+                "836-836": {
+                    "description": "Regional"
+                },
+                "837-837": {
+                    "description": "Registered"
+                },
+                "838-838": {
+                    "description": "Regular"
+                },
+                "839-839": {
+                    "description": "Regulatory"
+                },
+                "840-840": {
+                    "description": "Related"
+                },
+                "841-841": {
+                    "description": "Relative"
+                },
+                "842-842": {
+                    "description": "Relaxed"
+                },
+                "843-843": {
+                    "description": "Relevant"
+                },
+                "844-844": {
+                    "description": "Reliable"
+                },
+                "845-845": {
+                    "description": "Relieved"
+                },
+                "846-846": {
+                    "description": "Religious"
+                },
+                "847-847": {
+                    "description": "Reluctant"
+                },
+                "848-848": {
+                    "description": "Remaining"
+                },
+                "849-849": {
+                    "description": "Remarkable"
+                },
+                "850-850": {
+                    "description": "Remote"
+                },
+                "851-851": {
+                    "description": "Renewed"
+                },
+                "852-852": {
+                    "description": "Representative"
+                },
+                "853-853": {
+                    "description": "Repulsive"
+                },
+                "854-854": {
+                    "description": "Required"
+                },
+                "855-855": {
+                    "description": "Resident"
+                },
+                "856-856": {
+                    "description": "Residential"
+                },
+                "857-857": {
+                    "description": "Resonant"
+                },
+                "858-858": {
+                    "description": "Respectable"
+                },
+                "859-859": {
+                    "description": "Respective"
+                },
+                "860-860": {
+                    "description": "Responsible"
+                },
+                "861-861": {
+                    "description": "Resulting"
+                },
+                "862-862": {
+                    "description": "Retail"
+                },
+                "863-863": {
+                    "description": "Retired"
+                },
+                "864-864": {
+                    "description": "Revolutionary"
+                },
+                "865-865": {
+                    "description": "Rich"
+                },
+                "866-866": {
+                    "description": "Ridiculous"
+                },
+                "867-867": {
+                    "description": "Right"
+                },
+                "868-868": {
+                    "description": "Rigid"
+                },
+                "869-869": {
+                    "description": "Ripe"
+                },
+                "870-870": {
+                    "description": "Rising"
+                },
+                "871-871": {
+                    "description": "Rival"
+                },
+                "872-872": {
+                    "description": "Roasted"
+                },
+                "873-873": {
+                    "description": "Robust"
+                },
+                "874-874": {
+                    "description": "Rolling"
+                },
+                "875-875": {
+                    "description": "Romantic"
+                },
+                "876-876": {
+                    "description": "Rotten"
+                },
+                "877-877": {
+                    "description": "Rough"
+                },
+                "878-878": {
+                    "description": "Round"
+                },
+                "879-879": {
+                    "description": "Royal"
+                },
+                "880-880": {
+                    "description": "Rubber"
+                },
+                "881-881": {
+                    "description": "Rude"
+                },
+                "882-882": {
+                    "description": "Ruling"
+                },
+                "883-883": {
+                    "description": "Running"
+                },
+                "884-884": {
+                    "description": "Rural"
+                },
+                "885-885": {
+                    "description": "Sacred"
+                },
+                "886-886": {
+                    "description": "Sad"
+                },
+                "887-887": {
+                    "description": "Safe"
+                },
+                "888-888": {
+                    "description": "Salty"
+                },
+                "889-889": {
+                    "description": "Satisfactory"
+                },
+                "890-890": {
+                    "description": "Satisfied"
+                },
+                "891-891": {
+                    "description": "Scared"
+                },
+                "892-892": {
+                    "description": "Scary"
+                },
+                "893-893": {
+                    "description": "Scattered"
+                },
+                "894-894": {
+                    "description": "Scientific"
+                },
+                "895-895": {
+                    "description": "Scornful"
+                },
+                "896-896": {
+                    "description": "Scrawny"
+                },
+                "897-897": {
+                    "description": "Screeching"
+                },
+                "898-898": {
+                    "description": "Secondary"
+                },
+                "899-899": {
+                    "description": "Secret"
+                },
+                "900-900": {
+                    "description": "Secure"
+                },
+                "901-901": {
+                    "description": "Select"
+                },
+                "902-902": {
+                    "description": "Selected"
+                },
+                "903-903": {
+                    "description": "Selective"
+                },
+                "904-904": {
+                    "description": "Selfish"
+                },
+                "905-905": {
+                    "description": "Semantic"
+                },
+                "906-906": {
+                    "description": "Senior"
+                },
+                "907-907": {
+                    "description": "Sensible"
+                },
+                "908-908": {
+                    "description": "Sensitive"
+                },
+                "909-909": {
+                    "description": "Separate"
+                },
+                "910-910": {
+                    "description": "Serious"
+                },
+                "911-911": {
+                    "description": "Severe"
+                },
+                "912-912": {
+                    "description": "Sexual"
+                },
+                "913-913": {
+                    "description": "Shaggy"
+                },
+                "914-914": {
+                    "description": "Shaky"
+                },
+                "915-915": {
+                    "description": "Shallow"
+                },
+                "916-916": {
+                    "description": "Shared"
+                },
+                "917-917": {
+                    "description": "Sharp"
+                },
+                "918-918": {
+                    "description": "Sheer"
+                },
+                "919-919": {
+                    "description": "Shiny"
+                },
+                "920-920": {
+                    "description": "Shivering"
+                },
+                "921-921": {
+                    "description": "Shocked"
+                },
+                "922-922": {
+                    "description": "Short"
+                },
+                "923-923": {
+                    "description": "Shrill"
+                },
+                "924-924": {
+                    "description": "Shy"
+                },
+                "925-925": {
+                    "description": "Sick"
+                },
+                "926-926": {
+                    "description": "Significant"
+                },
+                "927-927": {
+                    "description": "Silent"
+                },
+                "928-928": {
+                    "description": "Silky"
+                },
+                "929-929": {
+                    "description": "Silly"
+                },
+                "930-930": {
+                    "description": "Similar"
+                },
+                "931-931": {
+                    "description": "Simple"
+                },
+                "932-932": {
+                    "description": "Single"
+                },
+                "933-933": {
+                    "description": "Skilled"
+                },
+                "934-934": {
+                    "description": "Skinny"
+                },
+                "935-935": {
+                    "description": "Sleepy"
+                },
+                "936-936": {
+                    "description": "Slight"
+                },
+                "937-937": {
+                    "description": "Slim"
+                },
+                "938-938": {
+                    "description": "Slimy"
+                },
+                "939-939": {
+                    "description": "Slippery"
+                },
+                "940-940": {
+                    "description": "Slow"
+                },
+                "941-941": {
+                    "description": "Small"
+                },
+                "942-942": {
+                    "description": "Smart"
+                },
+                "943-943": {
+                    "description": "Smiling"
+                },
+                "944-944": {
+                    "description": "Smoggy"
+                },
+                "945-945": {
+                    "description": "Smooth"
+                },
+                "946-946": {
+                    "description": "Social"
+                },
+                "947-947": {
+                    "description": "Socialist"
+                },
+                "948-948": {
+                    "description": "Soft"
+                },
+                "949-949": {
+                    "description": "Solar"
+                },
+                "950-950": {
+                    "description": "Sole"
+                },
+                "951-951": {
+                    "description": "Solid"
+                },
+                "952-952": {
+                    "description": "Sophisticated"
+                },
+                "953-953": {
+                    "description": "Sore"
+                },
+                "954-954": {
+                    "description": "Sorry"
+                },
+                "955-955": {
+                    "description": "Sound"
+                },
+                "956-956": {
+                    "description": "Sour"
+                },
+                "957-957": {
+                    "description": "Southern"
+                },
+                "958-958": {
+                    "description": "Soviet"
+                },
+                "959-959": {
+                    "description": "Spare"
+                },
+                "960-960": {
+                    "description": "Sparkling"
+                },
+                "961-961": {
+                    "description": "Spatial"
+                },
+                "962-962": {
+                    "description": "Special"
+                },
+                "963-963": {
+                    "description": "Specific"
+                },
+                "964-964": {
+                    "description": "Specified"
+                },
+                "965-965": {
+                    "description": "Spectacular"
+                },
+                "966-966": {
+                    "description": "Spicy"
+                },
+                "967-967": {
+                    "description": "Spiritual"
+                },
+                "968-968": {
+                    "description": "Splendid"
+                },
+                "969-969": {
+                    "description": "Spontaneous"
+                },
+                "970-970": {
+                    "description": "Sporting"
+                },
+                "971-971": {
+                    "description": "Spotless"
+                },
+                "972-972": {
+                    "description": "Spotty"
+                },
+                "973-973": {
+                    "description": "Square"
+                },
+                "974-974": {
+                    "description": "Squealing"
+                },
+                "975-975": {
+                    "description": "Stable"
+                },
+                "976-976": {
+                    "description": "Stale"
+                },
+                "977-977": {
+                    "description": "Standard"
+                },
+                "978-978": {
+                    "description": "Static"
+                },
+                "979-979": {
+                    "description": "Statistical"
+                },
+                "980-980": {
+                    "description": "Statutory"
+                },
+                "981-981": {
+                    "description": "Steady"
+                },
+                "982-982": {
+                    "description": "Steep"
+                },
+                "983-983": {
+                    "description": "Sticky"
+                },
+                "984-984": {
+                    "description": "Stiff"
+                },
+                "985-985": {
+                    "description": "Still"
+                },
+                "986-986": {
+                    "description": "Stingy"
+                },
+                "987-987": {
+                    "description": "Stormy"
+                },
+                "988-988": {
+                    "description": "Straight"
+                },
+                "989-989": {
+                    "description": "Straightforward"
+                },
+                "990-990": {
+                    "description": "Strange"
+                },
+                "991-991": {
+                    "description": "Strategic"
+                },
+                "992-992": {
+                    "description": "Strict"
+                },
+                "993-993": {
+                    "description": "Striking"
+                },
+                "994-994": {
+                    "description": "Striped"
+                },
+                "995-995": {
+                    "description": "Strong"
+                },
+                "996-996": {
+                    "description": "Structural"
+                },
+                "997-997": {
+                    "description": "Stuck"
+                },
+                "998-998": {
+                    "description": "Stupid"
+                },
+                "999-999": {
+                    "description": "Subjective"
+                },
+                "1000-1000": {
+                    "description": "Subsequent"
+                },
+                "1001-1001": {
+                    "description": "Substantial"
+                },
+                "1002-1002": {
+                    "description": "Subtle"
+                },
+                "1003-1003": {
+                    "description": "Successful"
+                },
+                "1004-1004": {
+                    "description": "Successive"
+                },
+                "1005-1005": {
+                    "description": "Sudden"
+                },
+                "1006-1006": {
+                    "description": "Sufficient"
+                },
+                "1007-1007": {
+                    "description": "Suitable"
+                },
+                "1008-1008": {
+                    "description": "Sunny"
+                },
+                "1009-1009": {
+                    "description": "Super"
+                },
+                "1010-1010": {
+                    "description": "Superb"
+                },
+                "1011-1011": {
+                    "description": "Superior"
+                },
+                "1012-1012": {
+                    "description": "Supporting"
+                },
+                "1013-1013": {
+                    "description": "Supposed"
+                },
+                "1014-1014": {
+                    "description": "Supreme"
+                },
+                "1015-1015": {
+                    "description": "Sure"
+                },
+                "1016-1016": {
+                    "description": "Surprised"
+                },
+                "1017-1017": {
+                    "description": "Surprising"
+                },
+                "1018-1018": {
+                    "description": "Surrounding"
+                },
+                "1019-1019": {
+                    "description": "Surviving"
+                },
+                "1020-1020": {
+                    "description": "Suspicious"
+                },
+                "1021-1021": {
+                    "description": "Sweet"
+                },
+                "1022-1022": {
+                    "description": "Swift"
+                },
+                "1023-1023": {
+                    "description": "Symbolic"
+                },
+                "1024-1024": {
+                    "description": "Sympathetic"
+                },
+                "1025-1025": {
+                    "description": "Systematic"
+                },
+                "1026-1026": {
+                    "description": "Tall"
+                },
+                "1027-1027": {
+                    "description": "Tame"
+                },
+                "1028-1028": {
+                    "description": "Tart"
+                },
+                "1029-1029": {
+                    "description": "Tasteless"
+                },
+                "1030-1030": {
+                    "description": "Tasty"
+                },
+                "1031-1031": {
+                    "description": "Technical"
+                },
+                "1032-1032": {
+                    "description": "Technological"
+                },
+                "1033-1033": {
+                    "description": "Teenage"
+                },
+                "1034-1034": {
+                    "description": "Temporary"
+                },
+                "1035-1035": {
+                    "description": "Tender"
+                },
+                "1036-1036": {
+                    "description": "Tense"
+                },
+                "1037-1037": {
+                    "description": "Terrible"
+                },
+                "1038-1038": {
+                    "description": "Territorial"
+                },
+                "1039-1039": {
+                    "description": "Testy"
+                },
+                "1040-1040": {
+                    "description": "Then"
+                },
+                "1041-1041": {
+                    "description": "Theoretical"
+                },
+                "1042-1042": {
+                    "description": "Thick"
+                },
+                "1043-1043": {
+                    "description": "Thin"
+                },
+                "1044-1044": {
+                    "description": "Thirsty"
+                },
+                "1045-1045": {
+                    "description": "Thorough"
+                },
+                "1046-1046": {
+                    "description": "Thoughtful"
+                },
+                "1047-1047": {
+                    "description": "Thoughtless"
+                },
+                "1048-1048": {
+                    "description": "Thundering"
+                },
+                "1049-1049": {
+                    "description": "Tight"
+                },
+                "1050-1050": {
+                    "description": "Tiny"
+                },
+                "1051-1051": {
+                    "description": "Tired"
+                },
+                "1052-1052": {
+                    "description": "Top"
+                },
+                "1053-1053": {
+                    "description": "Tory"
+                },
+                "1054-1054": {
+                    "description": "Total"
+                },
+                "1055-1055": {
+                    "description": "Tough"
+                },
+                "1056-1056": {
+                    "description": "Toxic"
+                },
+                "1057-1057": {
+                    "description": "Traditional"
+                },
+                "1058-1058": {
+                    "description": "Tragic"
+                },
+                "1059-1059": {
+                    "description": "Tremendous"
+                },
+                "1060-1060": {
+                    "description": "Tricky"
+                },
+                "1061-1061": {
+                    "description": "Tropical"
+                },
+                "1062-1062": {
+                    "description": "Troubled"
+                },
+                "1063-1063": {
+                    "description": "Typical"
+                },
+                "1064-1064": {
+                    "description": "Ugliest"
+                },
+                "1065-1065": {
+                    "description": "Ugly"
+                },
+                "1066-1066": {
+                    "description": "Ultimate"
+                },
+                "1067-1067": {
+                    "description": "Unable"
+                },
+                "1068-1068": {
+                    "description": "Unacceptable"
+                },
+                "1069-1069": {
+                    "description": "Unaware"
+                },
+                "1070-1070": {
+                    "description": "Uncertain"
+                },
+                "1071-1071": {
+                    "description": "Unchanged"
+                },
+                "1072-1072": {
+                    "description": "Uncomfortable"
+                },
+                "1073-1073": {
+                    "description": "Unconscious"
+                },
+                "1074-1074": {
+                    "description": "Underground"
+                },
+                "1075-1075": {
+                    "description": "Underlying"
+                },
+                "1076-1076": {
+                    "description": "Unemployed"
+                },
+                "1077-1077": {
+                    "description": "Uneven"
+                },
+                "1078-1078": {
+                    "description": "Unexpected"
+                },
+                "1079-1079": {
+                    "description": "Unfair"
+                },
+                "1080-1080": {
+                    "description": "Unfortunate"
+                },
+                "1081-1081": {
+                    "description": "Unhappy"
+                },
+                "1082-1082": {
+                    "description": "Uniform"
+                },
+                "1083-1083": {
+                    "description": "Uninterested"
+                },
+                "1084-1084": {
+                    "description": "Unique"
+                },
+                "1085-1085": {
+                    "description": "United"
+                },
+                "1086-1086": {
+                    "description": "Universal"
+                },
+                "1087-1087": {
+                    "description": "Unknown"
+                },
+                "1088-1088": {
+                    "description": "Unlikely"
+                },
+                "1089-1089": {
+                    "description": "Unnecessary"
+                },
+                "1090-1090": {
+                    "description": "Unpleasant"
+                },
+                "1091-1091": {
+                    "description": "Unsightly"
+                },
+                "1092-1092": {
+                    "description": "Unusual"
+                },
+                "1093-1093": {
+                    "description": "Unwilling"
+                },
+                "1094-1094": {
+                    "description": "Upper"
+                },
+                "1095-1095": {
+                    "description": "Upset"
+                },
+                "1096-1096": {
+                    "description": "Uptight"
+                },
+                "1097-1097": {
+                    "description": "Urban"
+                },
+                "1098-1098": {
+                    "description": "Urgent"
+                },
+                "1099-1099": {
+                    "description": "Used"
+                },
+                "1100-1100": {
+                    "description": "Useful"
+                },
+                "1101-1101": {
+                    "description": "Useless"
+                },
+                "1102-1102": {
+                    "description": "Usual"
+                },
+                "1103-1103": {
+                    "description": "Vague"
+                },
+                "1104-1104": {
+                    "description": "Valid"
+                },
+                "1105-1105": {
+                    "description": "Valuable"
+                },
+                "1106-1106": {
+                    "description": "Variable"
+                },
+                "1107-1107": {
+                    "description": "Varied"
+                },
+                "1108-1108": {
+                    "description": "Various"
+                },
+                "1109-1109": {
+                    "description": "Varying"
+                },
+                "1110-1110": {
+                    "description": "Vast"
+                },
+                "1111-1111": {
+                    "description": "Verbal"
+                },
+                "1112-1112": {
+                    "description": "Vertical"
+                },
+                "1113-1113": {
+                    "description": "Very"
+                },
+                "1114-1114": {
+                    "description": "Vicarious"
+                },
+                "1115-1115": {
+                    "description": "Vicious"
+                },
+                "1116-1116": {
+                    "description": "Victorious"
+                },
+                "1117-1117": {
+                    "description": "Violent"
+                },
+                "1118-1118": {
+                    "description": "Visible"
+                },
+                "1119-1119": {
+                    "description": "Visiting"
+                },
+                "1120-1120": {
+                    "description": "Visual"
+                },
+                "1121-1121": {
+                    "description": "Vital"
+                },
+                "1122-1122": {
+                    "description": "Vitreous"
+                },
+                "1123-1123": {
+                    "description": "Vivacious"
+                },
+                "1124-1124": {
+                    "description": "Vivid"
+                },
+                "1125-1125": {
+                    "description": "Vocal"
+                },
+                "1126-1126": {
+                    "description": "Vocational"
+                },
+                "1127-1127": {
+                    "description": "Voiceless"
+                },
+                "1128-1128": {
+                    "description": "Voluminous"
+                },
+                "1129-1129": {
+                    "description": "Voluntary"
+                },
+                "1130-1130": {
+                    "description": "Vulnerable"
+                },
+                "1131-1131": {
+                    "description": "Wandering"
+                },
+                "1132-1132": {
+                    "description": "Warm"
+                },
+                "1133-1133": {
+                    "description": "Wasteful"
+                },
+                "1134-1134": {
+                    "description": "Watery"
+                },
+                "1135-1135": {
+                    "description": "Weak"
+                },
+                "1136-1136": {
+                    "description": "Wealthy"
+                },
+                "1137-1137": {
+                    "description": "Weary"
+                },
+                "1138-1138": {
+                    "description": "Wee"
+                },
+                "1139-1139": {
+                    "description": "Weekly"
+                },
+                "1140-1140": {
+                    "description": "Weird"
+                },
+                "1141-1141": {
+                    "description": "Welcome"
+                },
+                "1142-1142": {
+                    "description": "Well"
+                },
+                "1143-1143": {
+                    "description": "Western"
+                },
+                "1144-1144": {
+                    "description": "Wet"
+                },
+                "1145-1145": {
+                    "description": "Whispering"
+                },
+                "1146-1146": {
+                    "description": "Whole"
+                },
+                "1147-1147": {
+                    "description": "Wicked"
+                },
+                "1148-1148": {
+                    "description": "Wide"
+                },
+                "1149-1149": {
+                    "description": "Widespread"
+                },
+                "1150-1150": {
+                    "description": "Wild"
+                },
+                "1151-1151": {
+                    "description": "Wilful"
+                },
+                "1152-1152": {
+                    "description": "Willing"
+                },
+                "1153-1153": {
+                    "description": "Willowy"
+                },
+                "1154-1154": {
+                    "description": "Wily"
+                },
+                "1155-1155": {
+                    "description": "Wise"
+                },
+                "1156-1156": {
+                    "description": "Wispy"
+                },
+                "1157-1157": {
+                    "description": "Wittering"
+                },
+                "1158-1158": {
+                    "description": "Witty"
+                },
+                "1159-1159": {
+                    "description": "Wonderful"
+                },
+                "1160-1160": {
+                    "description": "Wooden"
+                },
+                "1161-1161": {
+                    "description": "Working"
+                },
+                "1162-1162": {
+                    "description": "Worldwide"
+                },
+                "1163-1163": {
+                    "description": "Worried"
+                },
+                "1164-1164": {
+                    "description": "Worrying"
+                },
+                "1165-1165": {
+                    "description": "Worthwhile"
+                },
+                "1166-1166": {
+                    "description": "Worthy"
+                },
+                "1167-1167": {
+                    "description": "Written"
+                },
+                "1168-1168": {
+                    "description": "Wrong"
+                },
+                "1169-1169": {
+                    "description": "Xenacious"
+                },
+                "1170-1170": {
+                    "description": "Xenial"
+                },
+                "1171-1171": {
+                    "description": "Xenogeneic"
+                },
+                "1172-1172": {
+                    "description": "Xenophobic"
+                },
+                "1173-1173": {
+                    "description": "Xeric"
+                },
+                "1174-1174": {
+                    "description": "Xerothermic"
+                },
+                "1175-1175": {
+                    "description": "Yabbering"
+                },
+                "1176-1176": {
+                    "description": "Yammering"
+                },
+                "1177-1177": {
+                    "description": "Yappiest"
+                },
+                "1178-1178": {
+                    "description": "Yappy"
+                },
+                "1179-1179": {
+                    "description": "Yawning"
+                },
+                "1180-1180": {
+                    "description": "Yearling"
+                },
+                "1181-1181": {
+                    "description": "Yearning"
+                },
+                "1182-1182": {
+                    "description": "Yeasty"
+                },
+                "1183-1183": {
+                    "description": "Yelling"
+                },
+                "1184-1184": {
+                    "description": "Yelping"
+                },
+                "1185-1185": {
+                    "description": "Yielding"
+                },
+                "1186-1186": {
+                    "description": "Yodelling"
+                },
+                "1187-1187": {
+                    "description": "Young"
+                },
+                "1188-1188": {
+                    "description": "Youngest"
+                },
+                "1189-1189": {
+                    "description": "Youthful"
+                },
+                "1190-1190": {
+                    "description": "Ytterbic"
+                },
+                "1191-1191": {
+                    "description": "Yucky"
+                },
+                "1192-1192": {
+                    "description": "Yummy"
+                },
+                "1193-1193": {
+                    "description": "Zany"
+                },
+                "1194-1194": {
+                    "description": "Zealous"
+                },
+                "1195-1195": {
+                    "description": "Zeroth"
+                },
+                "1196-1196": {
+                    "description": "Zestful"
+                },
+                "1197-1197": {
+                    "description": "Zesty"
+                },
+                "1198-1198": {
+                    "description": "Zippy"
+                },
+                "1199-1199": {
+                    "description": "Zonal"
+                },
+                "1200-1200": {
+                    "description": "Zoophagous"
+                },
+                "1201-1201": {
+                    "description": "Zygomorphic"
+                },
+                "1202-1202": {
+                    "description": "Zygotic"
+                }
+            }
         }
     }
 }

@@ -1,0 +1,26 @@
+{
+    "label": "PF2e RPG Numbers – Makra",
+    "folders": {
+        "From Software Popups": "Komunikaty w stylu gier FromSoftware"
+    },
+    "entries": {
+        "Elden Ring - Noun Verbed": {
+            "name": "Elden Ring – Własny komunikat"
+        },
+        "Elden Ring - You Died": {
+            "name": "Elden Ring – Nie żyjesz"
+        },
+        "Finishing Move Dialog": {
+            "name": "Okno ciosu kończącego"
+        },
+        "Trigger Crit Animation": {
+            "name": "Uruchom animację trafienia krytycznego"
+        },
+        "Turn To Target": {
+            "name": "Obróć się w stronę celu"
+        },
+        "VS Animation": {
+            "name": "Animacja pojedynku"
+        }
+    }
+}

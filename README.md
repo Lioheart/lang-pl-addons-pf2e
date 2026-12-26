@@ -6,9 +6,9 @@
 
 <a href="https://www.buymeacoffee.com/lioheart77" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-blue.png" alt="Wesprzyj mnie" style="height: 60px !important;width: 217px !important;" ></a>
 
-Jest to moduł zawierający tłumaczenia dodatkowych paczek do Pathfindera 2e.
+Moduł tłumaczy interfejsy i kompendia dodatków do Pathfindera 2e. Zawiera też opcje rozszerzające działanie systemu.
 
-Zawiera tłumaczenia kompendiów i kilka dodatkowych opcji, których nie obejmuje podstawowe tłumaczenie.
+[Lista 46 modułów, wersje i zgodność z Foundry 14.371 oraz PF2e 8.7.2](translation_addons/README.md)
 
 ## Dodatkowe opcje
 
@@ -90,9 +90,9 @@ Dodaje szybki podgląd na średnie obrażenia danej broni. Wliczone są tylko ru
 
 [Lista plików i postęp korekty](POSTEP.md)
 
-[Wykaz kompendiów, wersje źródeł i instrukcja aktualizacji](translation_addons/README.md) obejmują 78 kompendiów z 23 modułów. Babele wczytuje ich polskie wersje z `translation_addons/pl/compendium`. Odpowiedniki EN służą do kontroli zmian i przełączania języka. Moduł może działać bez zainstalowanego [tłumaczenia systemu](https://github.com/Lioheart/lang-pl-pf2e).
+Babele wczytuje **79 kompendiów z 24 modułów** (3452 dokumenty) i 18 plików z nazwami folderów z [katalogu PL](translation_addons/pl/compendium). Odpowiedniki EN służą do kontroli zmian i przełączania języka. Moduł może działać bez zainstalowanego [tłumaczenia systemu](https://github.com/Lioheart/lang-pl-pf2e).
 
-Foundry wczytuje osobno słowniki z `lang/pl/modules` po włączeniu odpowiednich dodatków. Tłumaczenia obejmują interfejsy Animist, Award XP, Harrow Deck, Kingmaker, Tokens Characters i Wayfinder. Ustawienie tłumaczeń Babele dotyczy tylko kompendiów.
+Foundry wczytuje [polskie słowniki](lang/pl/modules) po włączeniu odpowiednich dodatków w PF2e. Jest ich **31**, w tym 28 z bieżącym odpowiednikiem EN. Gdy moduł zawiera już plik PL, Foundry wczytuje nasze poprawki po nim. Ustawienie tłumaczeń Babele dotyczy tylko kompendiów. [Wykaz źródeł](translation_addons/README.md) podaje zakres przekładu każdego dodatku i opisuje aktualizację.
 
 ### Czas trwania efektów w PF2e Automations
 
@@ -110,7 +110,7 @@ W [polskim kompendium efektów](translation_addons/pl/compendium/pf2e-automation
 - **Kingmaker Tools** — w dzienniku przy krytycznej porażce podczas przygotowywania podstawowego posiłku brakuje nazwy stanu. Uzupełniono ją na podstawie karty efektu, która nakłada Mdłości 1.
 - **Specific Familiars** — w dwóch pierwszych naparach tapira i odpowiadających im efektach tekst `disease of poison` odczytano zgodnie z warunkami działania premii. Premia do rzutu obronnego dotyczy zarówno choroby, jak i trucizny.
 - **Thaumaturge Effects** — przy Korzyści Adepta dla Kielicha zachowano wzór dodatku na tymczasowe PW po łyku (`2 + modyfikator Charyzmy + poziom`). Różni się on od wersji systemowej.
-- **Workbench** — wprowadzenie do modyfikatora cienia w EN opisuje przemianę w mumię. W PL opisuje przemianę w cień zgodnie z dalszą częścią karty.
+- **Workbench** — wprowadzenie do modyfikatora cienia w EN opisuje przemianę w mumię. W PL opisuje przemianę w cień zgodnie z dalszą częścią karty. [Tabela przymiotników](translation_addons/pl/compendium/xdy-pf2e-workbench.xdy-internal-tables.json) zawiera 1202 polskie wyniki. Zachowano nazwę `Workbench Adjectives`, po której moduł wyszukuje tabelę.
 
 ### Terminologia i kontrola plików
 
@@ -118,7 +118,7 @@ Nazwy porównano z [glosariuszem PF2e](https://github.com/Lioheart/lang-pl-pf2e/
 
 W repozytorium brakuje angielskich odpowiedników słowników Harrow Deck, Kingmaker i Tokens Characters. Sprawdzono ich polskie teksty, klucze i zgodność z terminologią systemu. W oryginale zachowano treść licencji OGL i GNU AGPL w Kingmaker Tools, identyfikatory tłumaczeń oraz nazwy techniczne używane przez makra, m.in. w Workbench.
 
-[Test zgodności z EN](tests/test_translations.py) sprawdza strukturę plików, znaczniki, polecenia Foundry, identyfikatory UUID i zawartość nawiasów kwadratowych. W rzutach tłumaczony jest tylko podpis po `#`, np. `[[/r 1d4 #rounds]]` → `[[/r 1d4 #rundy]]`.
+[Test zgodności z EN](tests/test_translations.py) sprawdza strukturę plików, znaczniki, polecenia Foundry, identyfikatory UUID, warianty ICU oraz przykłady JSON. Etykiety interfejsu w nawiasach kwadratowych w Summons Assistant i RPG Numbers można tłumaczyć. W rzutach tłumaczony jest tylko podpis po `#`, np. `[[/r 1d4 #rounds]]` → `[[/r 1d4 #rundy]]`.
 
 Jedyny wyjątek dla UUID dotyczy pola `description` wpisu `Effect: Mongoose Support Benefit` w `pf2e-animal-companions.AC-effects.json`. Test wymaga odsyłacza do mangusty i sprawdza podpisy obu odsyłaczy między kartą a efektem. Na karcie kreta nadal obowiązuje identyfikator kreta. Porównanie odbywa się w pamięci, bez zapisu do plików EN.
 

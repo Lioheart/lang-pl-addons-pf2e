@@ -1,0 +1,462 @@
+{
+  "PF2E-SUBSYSTEM-HELPER": {
+    "title": "PF2e – Pomocnik podsystemów",
+    "Settings": {
+      "EditInJournal": {
+        "Name": "Edytuj strony w edytorze dziennika",
+        "Hint": "Przycisk edycji w oknie podsystemów otwiera stronę w standardowym edytorze dziennika zamiast w formularzu tworzenia stron."
+      },
+      "EnabledSubsystems": {
+        "Name": "Włączone podsystemy",
+        "Hint": "Wybierz zakładki widoczne w oknie podsystemów. Hakowanie wymaga umiejętności Komputery z systemu Starfinder 2e lub odpowiedniego modułu. Wyłączenie podsystemu ukrywa go i zachowuje jego dane."
+      }
+    },
+    "EditPage": {
+      "Form": "Edytuj w formularzu",
+      "Journal": "Edytuj w dzienniku"
+    },
+    "Empty": {
+      "Title": "Brak włączonych podsystemów",
+      "GMHint": "Wybierz podsystemy w sekcji „Włączone podsystemy” w ustawieniach modułu. Hakowanie wymaga też umiejętności Komputery.",
+      "PlayerHint": "MG nie włączył jeszcze żadnego podsystemu.",
+      "OpenSettings": "Otwórz ustawienia"
+    },
+    "Tabs": {
+      "research": "Badania",
+      "influence": "Wpływ",
+      "reputation": "Reputacja",
+      "chases": "Pościgi",
+      "infiltration": "Infiltracja",
+      "victory": "Punkty zwycięstwa",
+      "hacking": "Hakowanie"
+    },
+    "Research": {
+      "Instructions": "Śledź punkty badań (PB) zdobywane przez BG w każdym temacie. Znaczniki <i class=\"fa-solid fa-caret-up\"></i> wskazują progi. Możesz wysłać wyniki badań na czat. Notatki MG pozostaną ukryte.",
+      "Topic": {
+        "ToChat": "Wyślij wyniki na czat",
+        "Discovered": "Temat odkryty",
+        "Undiscovered": "Temat nieodkryty",
+        "Checks": "Szczegóły"
+      }
+    },
+    "Influence": {
+      "Instructions": "Śledź punkty wpływu (PW) zdobywane przez BG u każdego BN. Znaczniki <i class=\"fa-solid fa-caret-up\"></i> wskazują progi. Możesz wysłać wyniki na czat. Notatki MG pozostaną ukryte.",
+      "Topic": {
+        "ToChat": "Wyślij wyniki na czat",
+        "Discovered": "Poznany BN",
+        "Undiscovered": "Nieznany BN",
+        "Checks": "Dostępne testy"
+      },
+      "Modifier": {
+        "Weakness": "Słabości",
+        "Resistance": "Odporności"
+      },
+      "ToggleDiscovered": "Zmień stan odkrycia (ujawnia graczom)",
+      "Result": {
+        "Revealed": "Widoczne dla graczy (kliknij, aby ukryć)",
+        "Hidden": "Ukryte przed graczami (kliknij, aby ujawnić)"
+      }
+    },
+    "Reputation": {
+      "Instructions": "Śledź reputację w każdej frakcji. Poziomy zaznaczono na suwaku. Każda ukończona lokacja dodaje 1 punkt.",
+      "Level": "Poziom {level}",
+      "Topic": {
+        "Discovered": "Poznana frakcja",
+        "Undiscovered": "Nieznana frakcja",
+        "ToChat": "Wyślij na czat",
+        "Locations": "Lokacje"
+      },
+      "Tier": {
+        "Hunted": "Ścigani",
+        "Hated": "Znienawidzeni",
+        "Disliked": "Nielubiani",
+        "Ignored": "Ignorowani",
+        "Liked": "Lubiani",
+        "Admired": "Podziwiani",
+        "Revered": "Czczeni"
+      },
+      "Location": {
+        "Discovered": "Lokacja znana graczom",
+        "Undiscovered": "Lokacja ukryta przed graczami"
+      },
+      "Filters": {
+        "ByFaction": "Według frakcji",
+        "AllLocations": "Wszystkie lokacje",
+        "Faction": "Frakcja",
+        "Tag": "Tag",
+        "Level": "Poziom",
+        "Min": "Min.",
+        "Max": "Maks.",
+        "Search": "Szukaj",
+        "SearchPlaceholder": "Nazwa, numer lub tag…",
+        "Clear": "Wyczyść filtry",
+        "All": "Wszystkie",
+        "NoMatches": "Żadna lokacja nie spełnia tych kryteriów."
+      },
+      "Table": {
+        "number": "Nr",
+        "name": "Lokacja",
+        "level": "Poziom",
+        "faction": "Frakcja",
+        "tags": "Tagi",
+        "gained": "Zdobyta reputacja"
+      }
+    },
+    "Chases": {
+      "Instructions": "Każda strona opisuje jeden pościg. Nagłówki po tytule wyznaczają kolejne przeszkody.",
+      "Expand": "Pokaż pościg",
+      "Post": "Wyślij bieżącą przeszkodę na czat",
+      "Discovered": "Widoczne dla graczy",
+      "Undiscovered": "Ukryte przed graczami",
+      "Round": "Runda {round}",
+      "RoundOf": "Runda {round} z {limit}",
+      "Level": "Poziom {level}",
+      "Finish": "Meta",
+      "Party": "Drużyna",
+      "Opponent": "Przeciwnicy",
+      "ChasePoints": "Punkty pościgu",
+      "CritSuccess": "Krytyczny sukces +2",
+      "Success": "Sukces +1",
+      "CritFail": "Krytyczna porażka –1",
+      "PartyBack": "Cofnij drużynę",
+      "PartyForward": "Przesuń drużynę naprzód",
+      "OpponentBack": "Cofnij przeciwników",
+      "OpponentForward": "Przesuń przeciwników naprzód",
+      "RevealNext": "Pokaż graczom następną przeszkodę",
+      "NextRound": "Następna runda",
+      "PartySize": "Wielkość drużyny",
+      "LengthHint": "Liczba przeszkód w tym pościgu wynosi {count}. GM Core zaleca 6 dla krótkiego pościgu, 8 dla średniego i 10 dla długiego.",
+      "Reset": "Zresetuj",
+      "ResetConfirm": "Przywrócić początkowe pozycje, punkty pościgu i rundy dla tego rodzaju pościgu?",
+      "TypeLabel": "Rodzaj",
+      "Pace": "Tempo",
+      "Rounds": "Rundy",
+      "Type": {
+        "chaseDown": "Pościg za celem",
+        "runAway": "Ucieczka",
+        "beatTheClock": "Walka z czasem",
+        "competitive": "Wyścig"
+      },
+      "Status": {
+        "CaughtQuarry": "Dopadliście ich!",
+        "QuarryEscaped": "Uciekli wam",
+        "CaughtByPursuers": "Dopadli was!",
+        "Escaped": "Udało się uciec!",
+        "Won": "Wygraliście wyścig!",
+        "Lost": "Przegraliście wyścig",
+        "Even": "Łeb w łeb",
+        "Ahead": "Przewaga – {gap}",
+        "Behind": "Strata – {gap}",
+        "MadeIt": "Udało się!",
+        "OutOfTime": "Koniec czasu",
+        "RoundsLeft": "Pozostałe rundy – {rounds}",
+        "NoObstacles": "Brak przeszkód",
+        "TooFew": "Dodaj więcej przeszkód"
+      }
+    },
+    "Infiltration": {
+      "Instructions": "Każda strona opisuje jedną infiltrację. Nagłówki H2 ze słowem „Objective” rozpoczynają cele, a nagłówki H3 pod nimi wyznaczają przeszkody.",
+      "Expand": "Pokaż infiltrację",
+      "Discovered": "Widoczne dla graczy",
+      "Undiscovered": "Ukryte przed graczami",
+      "Round": "Runda {round}",
+      "Awareness": "Czujność",
+      "Edge": "Przewaga",
+      "SpendEdge": "Wydaj punkt przewagi",
+      "GainEdge": "Zyskaj punkt przewagi",
+      "EndRound": "Zakończ rundę",
+      "DcIncrease": "ST +{dc}",
+      "ThresholdReached": "Osiągnięto {ap} pkt czujności",
+      "Dismiss": "Zamknij",
+      "ObjectiveOf": "Cel {index} z {count}",
+      "Required": "Pokonaj {required}",
+      "PcDone": "{name} realizuje wszystkie cele.",
+      "NoPartyHint": "Brak członków drużyny. Dodaj BG do aktora drużyny.",
+      "InfiltrationPoints": "Punkty infiltracji",
+      "Trigger": "Wyzwalacz",
+      "Requirements": "Wymagania",
+      "Opportunities": "Okazje",
+      "Complications": "Komplikacje",
+      "ClearForAll": "Pokonaj w imieniu wszystkich realizujących ten cel",
+      "ClearGroup": "Pokonaj bez testów",
+      "MoveBack": "Cofnij do poprzedniego celu",
+      "MoveForward": "Przejdź do następnego celu",
+      "Undo": "Cofnij",
+      "Activate": "Aktywuj",
+      "Resolve": "Rozstrzygnij",
+      "ResetComplication": "Zresetuj",
+      "MarkUsed": "Oznacz jako wykorzystane",
+      "Used": "Wykorzystane",
+      "Post": "Wyślij na czat",
+      "Reset": "Zresetuj",
+      "ResetConfirm": "Zresetować cele, czujność, rundy i komplikacje? Punkty przewagi pozostaną bez zmian.",
+      "Type": {
+        "individual": "Indywidualnie",
+        "group": "Grupowo"
+      },
+      "Award": {
+        "critSuccessIP": "Kryt. sukces +2 PI",
+        "successIP": "Sukces +1 PI",
+        "critSuccess": "Kryt. sukces",
+        "success": "Sukces",
+        "failure": "Porażka +1 pkt czujności",
+        "critFailure": "Kryt. porażka +2 pkt czujności"
+      },
+      "Outcome": {
+        "criticalSuccess": "Krytyczny sukces",
+        "success": "Sukces",
+        "failure": "Porażka",
+        "criticalFailure": "Krytyczna porażka"
+      },
+      "ComplicationState": {
+        "Inactive": "Nieaktywna",
+        "Active": "Aktywna",
+        "Resolved": "Rozstrzygnięta"
+      },
+      "Threshold": {
+        "Complication": "Występuje komplikacja.",
+        "DcComplication": "ST przeszkód +{dc}. Występuje komplikacja.",
+        "Fail": "Infiltracja kończy się porażką."
+      },
+      "Status": {
+        "NoObjectives": "Brak celów",
+        "NoParty": "Brak drużyny",
+        "Discovered": "Wykryto was!",
+        "Infiltrated": "Infiltracja zakończona sukcesem!",
+        "Objective": "Cel {current} z {count}"
+      }
+    },
+    "Victory": {
+      "Instructions": "Każda strona opisuje jeden tor punktów zwycięstwa. Jego progi wyznaczają pogrubione nagłówki, np. <strong>5 Victory Points</strong>.",
+      "Topic": {
+        "Discovered": "Widoczne dla graczy",
+        "Undiscovered": "Ukryte przed graczami",
+        "ToChat": "Wyślij osiągnięte progi na czat",
+        "Checks": "Szczegóły"
+      }
+    },
+    "Hacking": {
+      "Instructions": "Każda strona opisuje jeden komputer. Nagłówki wyznaczają punkty dostępu. Użyj oznaczeń <strong>Access</strong>, <strong>Vulnerability</strong>, <strong>Countermeasure (X Failures)</strong>, <strong>Notice</strong>, <strong>Disable</strong>, <strong>Success</strong> i <strong>Critical Success</strong>.",
+      "Expand": "Pokaż komputer",
+      "Discovered": "Widoczne dla graczy",
+      "Undiscovered": "Ukryte przed graczami",
+      "Round": "Runda {round}",
+      "EndRound": "Zakończ rundę",
+      "AccessPointN": "Punkt dostępu {n}",
+      "VulnerabilityN": "Luka {n}",
+      "CountermeasureN": "Zabezpieczenie {n}",
+      "SuccessesOf": "Sukcesy {successes} / {required}",
+      "Failures": "Porażki – {failures}",
+      "FailuresOf": "Porażki {failures} / {max}",
+      "MinDC": "Min. ST {dc}",
+      "TriggersAgain": "Ponownie uruchamia się {name}",
+      "Hack": "Hakuj",
+      "Notice": "Wykryj",
+      "Disable": "Wyłącz",
+      "Vulnerabilities": "Luki",
+      "Countermeasures": "Zabezpieczenia",
+      "Outcomes": "Wyniki",
+      "Persistent": "Trwałe",
+      "Exploited": "Wykorzystano",
+      "MarkNoticed": "Zmień stan wykrycia (ujawnia graczom)",
+      "MarkDisabled": "Włącz lub wyłącz",
+      "AddSuccess": "Dodaj sukces",
+      "RemoveSuccess": "Odejmij sukces",
+      "AddFailure": "Dodaj porażkę",
+      "RemoveFailure": "Odejmij porażkę",
+      "Post": "Wyślij na czat",
+      "Dismiss": "Zamknij",
+      "Reset": "Zresetuj",
+      "ResetConfirm": "Zresetować sukcesy, porażki, luki, zabezpieczenia i rundy dla tego komputera?",
+      "Type": {
+        "physical": "Fizyczny",
+        "remote": "Zdalny"
+      },
+      "CmState": {
+        "hidden": "Niewykryte",
+        "noticed": "Wykryte",
+        "triggered": "Uruchomione",
+        "disabled": "Wyłączone"
+      },
+      "Status": {
+        "InProgress": "W toku",
+        "Countermeasures": "Aktywne zabezpieczenie",
+        "Hacked": "Uzyskano dostęp",
+        "CriticalSuccess": "Krytyczny sukces"
+      },
+      "Outcome": {
+        "success": "Sukces",
+        "criticalSuccess": "Krytyczny sukces"
+      },
+      "Award": {
+        "critSuccess": "Kryt. sukces +2",
+        "success": "Sukces +1",
+        "failure": "Porażka +1",
+        "critFailure": "Kryt. porażka +2",
+        "disabled": "Wyłączono"
+      },
+      "SuccessesNeeded": "Wymagana liczba sukcesów – {required}",
+      "FailuresThreshold": "Porażki – {failures}"
+    },
+    "Builder": {
+      "NewPage": "Nowa strona",
+      "EditWithForm": "Edytuj w formularzu",
+      "Create": "Utwórz stronę",
+      "Save": "Zapisz stronę",
+      "RewriteWarning": "Zapisanie zastąpi treść strony danymi z formularza. Nierozpoznany tekst trafi do notatek. Jego położenie i formatowanie mogą się zmienić.",
+      "NeedsName": "Przed zapisaniem nadaj stronie nazwę.",
+      "NoJournal": "Najpierw wybierz dziennik dla tego podsystemu.",
+      "Name": "Nazwa",
+      "Notes": "Notatki",
+      "Lore": "Wiedza…",
+      "LoreName": "Dziedzina Wiedzy",
+      "CheckLabel": "Etykieta (opcjonalna)",
+      "AllChecks": "Wszystkie testy",
+      "CheckGroups": "Grupy testów",
+      "CheckGroupsHint": "Każda grupa składa się z pogrubionej etykiety i listy testów. Na grupę oznaczoną jako „Discovery” nie wpływają słabości ani odporności.",
+      "GroupLabel": "Etykieta grupy (np. Influence Skills)",
+      "AddGroup": "Dodaj grupę",
+      "RemoveGroup": "Usuń grupę",
+      "AddCheck": "Dodaj test",
+      "RemoveCheck": "Usuń test",
+      "Modifiers": "Słabości i odporności",
+      "ModifiersHint": "Opisz każdą z nich jednym zdaniem po angielsku. Zwrot „by X” ustala wartość (domyślnie 2), a podanie testów umiejętności (np. „Diplomacy checks”) ogranicza działanie do tych testów. Poniżej zobaczysz, jak moduł odczyta każde zdanie.",
+      "ModifierPlaceholder": "Flattery lowers the DC of Diplomacy checks by 2.",
+      "AddModifier": "Dodaj słabość lub odporność",
+      "Thresholds": "Progi",
+      "InfluenceThresholdsHint": "Co zyskują BG po osiągnięciu kolejnych progów wpływu. Progi zostaną uporządkowane przy zapisie.",
+      "InfluenceUnit": "Wpływ",
+      "ThresholdPlaceholder": "Co się dzieje po osiągnięciu tego progu…",
+      "AddThreshold": "Dodaj próg",
+      "InfluenceNamePlaceholder": "Imię BN",
+      "MoveUp": "Przesuń w górę",
+      "MoveDown": "Przesuń w dół",
+      "Remove": "Usuń",
+      "ResearchNamePlaceholder": "Temat badań",
+      "ResearchGroupLabel": "Kategoria (np. Gather Information)",
+      "ResearchGroupsHint": "Każda kategoria składa się z pogrubionej etykiety i listy testów. Ustaw limit punktów, które można w niej zdobyć.",
+      "ResearchUnit": "Punkty badań",
+      "ResearchThresholdsHint": "Co odkrywają BG po zdobyciu określonej liczby punktów badań. Najwyższy próg wyznacza limit dla tematu.",
+      "Max": "Maks.",
+      "MaxHint": "Limit punktów dla tej kategorii (puste pole oznacza brak limitu)",
+      "GroupDescription": "Opcjonalny opis wyświetlany pod nazwą grupy",
+      "VictoryNamePlaceholder": "Nazwa toru",
+      "VictoryGroupsHint": "Grupy testów pozwalających zdobywać punkty zwycięstwa. Etykieta grupy jest opcjonalna.",
+      "VictoryUnit": "Punkty zwycięstwa",
+      "VictoryThresholdsHint": "Co się dzieje po zdobyciu określonej liczby punktów zwycięstwa. Najwyższy próg wyznacza koniec toru.",
+      "GroupLabelGeneric": "Etykieta grupy",
+      "ReputationNamePlaceholder": "Nazwa frakcji",
+      "ReputationThresholdsHint": "Znaczenie kolejnych poziomów reputacji. Przy zapisie zostaną ułożone od najwyższego („Czczeni”).",
+      "Locations": "Lokacje",
+      "LocationsHint": "Każdy wpis oznaczony przez MG jako ukończony zwiększa reputację o 1.",
+      "LocationPlaceholder": "Pomoc przy gaszeniu pożaru katedry",
+      "AddLocation": "Dodaj lokację",
+      "ChaseNamePlaceholder": "Nazwa pościgu",
+      "Obstacles": "Przeszkody",
+      "ObstaclesHint": "Podaj przeszkody w kolejności pościgu. Pozostaw puste pole punktów pościgu, aby użyć wartości zależnej od wielkości drużyny.",
+      "ObstacleName": "Nazwa przeszkody",
+      "Level": "Poziom",
+      "LevelHint": "Poziom przeszkody (opcjonalny)",
+      "ChasePoints": "PP",
+      "ChasePointsHint": "Wymagane punkty pościgu (domyślnie liczba członków drużyny minus 1)",
+      "Checks": "Testy",
+      "Options": "Opcje",
+      "OptionPlaceholder": "Sposób pokonania przeszkody bez testu…",
+      "AddOption": "Dodaj opcję",
+      "AddObstacle": "Dodaj przeszkodę",
+      "RemoveObstacle": "Usuń przeszkodę",
+      "InfiltrationNamePlaceholder": "Nazwa infiltracji",
+      "Objectives": "Cele",
+      "ObjectivesHint": "Podaj cele po kolei. Aby zrealizować cel, BG pokonują przypisane do niego przeszkody.",
+      "ObjectiveName": "Nazwa celu",
+      "Required": "Wym.",
+      "RequiredHint": "Liczba przeszkód do pokonania przez BG, aby przejść dalej (domyślnie 1)",
+      "InfiltrationPoints": "Wymagane punkty infiltracji",
+      "AddObjective": "Dodaj cel",
+      "RemoveObjective": "Usuń cel",
+      "ComplicationName": "Nazwa komplikacji",
+      "ComplicationPointsHint": "Punkty infiltracji potrzebne do jej pokonania (opcjonalnie)",
+      "TriggerPlaceholder": "Gdy BG po raz pierwszy osiągną 5 pkt czujności…",
+      "AddComplication": "Dodaj komplikację",
+      "OpportunityName": "Nazwa okazji",
+      "AddOpportunity": "Dodaj okazję",
+      "AwarenessHint": "Pozostaw puste, aby użyć domyślnych progów 5/10/15/20. Zwrot „DCs increase by X” lub wskazanie umiejętności podnosi ST testów. Wzmianka o porażce kończy infiltrację.",
+      "AwarenessPlaceholder": "Obstacle DCs increase by 1.",
+      "AddAwareness": "Dodaj próg",
+      "HackingNamePlaceholder": "Nazwa komputera",
+      "AccessPoints": "Punkty dostępu",
+      "AccessPointsHint": "Każdy punkt dostępu wymaga osobnego hakowania. Przejęcie kilku punktów lub uzyskanie podwójnej liczby sukcesów w jednym oznacza krytyczny sukces.",
+      "AccessPointName": "Nazwa punktu dostępu",
+      "Successes": "Sukc.",
+      "SuccessesHint": "Liczba sukcesów potrzebnych do przejęcia punktu dostępu",
+      "MinDC": "Min. ST",
+      "MinDCHint": "Luki nie mogą obniżyć ST Hakowania poniżej tej wartości (opcjonalnie)",
+      "HackChecks": "Testy Hakowania",
+      "VulnerabilityName": "Luka (np. karteczka pod klawiaturą)",
+      "ReductionHint": "O ile wykorzystanie luki obniża ST Hakowania",
+      "AddVulnerability": "Dodaj lukę",
+      "CountermeasureName": "Nazwa zabezpieczenia (opcjonalna)",
+      "FailuresShort": "Por.",
+      "FailuresHint": "Liczba porażek w tym punkcie dostępu, po której uruchamia się zabezpieczenie",
+      "PersistentHint": "Uruchamia się w każdej rundzie aż do wyłączenia",
+      "Effect": "Efekt",
+      "EffectPlaceholder": "Co się dzieje po uruchomieniu…",
+      "AddCountermeasure": "Dodaj zabezpieczenie",
+      "AddAccessPoint": "Dodaj punkt dostępu",
+      "DiscoveryHint": "Gracze zobaczą nieodkryte wpisy dopiero po ich ujawnieniu",
+      "Discovery": {
+        "known": "Zawsze znane",
+        "hidden": "Nieodkryte",
+        "revealed": "Odkryte"
+      }
+    },
+    "Sheets": {
+      "Chase": "Karta pościgu",
+      "Infiltration": "Karta infiltracji",
+      "Influence": "Karta wpływu",
+      "Reputation": "Karta reputacji",
+      "Research": "Karta badań",
+      "Victory": "Karta punktów zwycięstwa",
+      "Hacking": "Karta hakowania"
+    },
+    "Bastion": {
+      "Heading": "Bastion of Blasphemies",
+      "ReadOnly": "Zarządzanie w panelu kampanii Bastion of Blasphemies",
+      "Setting": {
+        "Name": "Pokaż badania z Bastion of Blasphemies",
+        "Hint": "Wyświetla w zakładce badań tematy z panelu kampanii Bastion of Blasphemies. Postępy i odkrycia pochodzą z przygody i można je zmieniać tylko w panelu kampanii. Gracze widzą odkryte tematy."
+      },
+      "Convert": {
+        "MenuLabel": "Przenieś badania z Bastionu do dziennika",
+        "Title": "Przenieś badania z Bastion of Blasphemies",
+        "Intro": "Utwórz strony badań dla tematów z panelu kampanii Bastion of Blasphemies (liczba tematów – {count}). Po przeniesieniu można je swobodnie edytować jak pozostałe strony badań.",
+        "Target": "Dodaj strony do",
+        "TargetNew": "Nowego dziennika",
+        "TargetCurrent": "Bieżącego dziennika badań ({name})",
+        "JournalName": "Nazwa nowego dziennika",
+        "JournalNameHint": "Dotyczy tylko dodawania stron do nowego dziennika.",
+        "DefaultName": "Badania w Bastionie",
+        "Existing": "Wcześniej przeniesione tematy",
+        "Skip": "Pomiń (zachowaj moje zmiany)",
+        "Replace": "Zastąp tekstem z przygody",
+        "ExistingHint": "Dotyczy dziennika, który zawiera już wcześniej przeniesione strony.",
+        "ImportProgress": "Przenieś postępy",
+        "ImportProgressHint": "Skopiuj z panelu kampanii stan odkrycia i punkty badań każdego tematu.",
+        "Convert": "Przenieś",
+        "LevelNote": "Poziom badań {level}",
+        "NoTopics": "Nie znaleziono tematów badań z Bastion of Blasphemies.",
+        "Done": "Przeniesiono badania do dziennika „{journal}”. Utworzono {created}, zastąpiono {replaced}, pominięto {skipped}."
+      },
+      "Revert": {
+        "MenuLabel": "Wróć do panelu kampanii Bastionu",
+        "Title": "Wróć do panelu kampanii Bastion of Blasphemies",
+        "Intro": "Ponownie wyświetlaj badania z panelu kampanii tylko do odczytu. Przeniesione strony zostaną ukryte. Aby je przywrócić wraz ze zmianami, ponownie przenieś badania i wybierz „Pomiń”.",
+        "SyncProgress": "Skopiuj postępy z powrotem",
+        "SyncProgressHint": "Zapisz w panelu kampanii stan odkrycia i punkty badań wszystkich przeniesionych tematów, aby zachować postępy poczynione od przeniesienia.",
+        "Revert": "Przywróć",
+        "Done": "Ponownie wyświetlane są badania z panelu kampanii Bastion of Blasphemies.",
+        "DoneSynced": "Ponownie wyświetlane są badania z panelu kampanii Bastion of Blasphemies. Liczba tematów ze skopiowanymi postępami – {synced}."
+      }
+    }
+  }
+}

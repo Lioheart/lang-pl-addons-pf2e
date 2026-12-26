@@ -1,12 +1,24 @@
 # Postęp tłumaczenia dodatków PF2e
 
+## Aktualizacja z 26 grudnia 2026 r.
+
+[Wykaz 46 dodatków](translation_addons/README.md) zawiera wersje, zakresy zgodności i odsyłacze do słowników. W bieżącej synchronizacji są 34 moduły.
+
+- **28 par słowników EN/PL** obejmuje 8322 pola tekstowe i jedną wartość innego typu. Dodano 25 par, w tym 8 dla nowych modułów. Zachowano trzy wcześniejsze słowniki PL bez bieżącego źródła EN.
+- **79 kompendiów zawiera 3452 dokumenty**, w tym [sześć makr RPG Numbers](translation_addons/pl/compendium/pf2e-rpg-numbers.pf2e-rpg-numbers-macros.json) oraz [Zwinną Postać (CC)](translation_addons/pl/compendium/pf2e-animal-companions.AC-Evolution-Feats.json). Przetłumaczono też 1202 wyniki [tabeli Workbench](translation_addons/pl/compendium/xdy-pf2e-workbench.xdy-internal-tables.json) i dodano 18 plików z nazwami folderów.
+- Sprawdzono strukturę par EN/PL, parametry, odsyłacze i ładowanie słowników przez mechanizm językowy Foundry 14.371. Próbna migracja 125 par odtworzyła wszystkie polskie wartości. Poprawiono m.in. opis obrażeń od min w Summons Assistant i opis progów rzadkości w Workbench.
+
+## Wcześniejsza korekta z grudnia 2026 r.
+
+Poniższe liczby i zaznaczenia dotyczą poprzedniego zestawu plików.
+
 Sprawdzono **85 z 85** plików. Zaznaczenie oznacza redakcję językową i kontrolę techniczną. Przy trzech słownikach bez angielskiego źródła w repozytorium podstawą korekty były klucze, polskie teksty i terminologia PF2e.
 
 W 78 kompendiach z 23 modułów sprawdzono łącznie 3445 dokumentów. Łączna liczba pól tekstowych w kompendiach i siedmiu plikach interfejsu wynosi 8622. Zmieniono 4417 z nich. Pole to pojedyncza wartość tekstowa, np. nazwa, opis lub tekst strony. Zliczenie pomija mapowania Babele.
 
 Zasady obsługi rozbieżności źródłowych i nazwy techniczne opisano w [README](README.md#tłumaczenia).
 
-## Interfejs modułu i słowniki dodatków (7 z 7)
+### Interfejs modułu i słowniki dodatków (7 z 7)
 
 - [x] [`pl.json`](lang/pl.json) · [EN](lang/en.json) · 67 pól · zmieniono 38 pól
 - [x] [`pf2e-animist.json`](lang/pl/modules/pf2e-animist.json) · [EN](lang/en/modules/pf2e-animist.json) · 19 pól · zmieniono 2 pola
@@ -16,7 +28,7 @@ Zasady obsługi rozbieżności źródłowych i nazwy techniczne opisano w [READM
 - [x] [`pf2e-tokens-characters.json`](lang/pl/modules/pf2e-tokens-characters.json) · brak źródła EN w repozytorium · 37 pól · zmieniono 21 pól
 - [x] [`wayfinder.json`](lang/pl/modules/wayfinder.json) · [EN](lang/en/modules/wayfinder.json) · 4 pola · zmieniono 4 pola
 
-## Kompendia modułów (78 z 78)
+### Kompendia modułów (78 z 78)
 
 - [x] [`kctg-2e.kctg-2e-armaments.json`](translation_addons/pl/compendium/kctg-2e.kctg-2e-armaments.json) · 109 dok. · zmieniono 128 pól
 - [x] [`kctg-2e.kctg-2e.json`](translation_addons/pl/compendium/kctg-2e.kctg-2e.json) · 1067 dok. · zmieniono 1202 pola

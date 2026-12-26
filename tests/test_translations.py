@@ -14,6 +14,17 @@ VARIABLE = re.compile(r"(?<!\])\{[\w][\w.:\-|]*\}")
 KEY = re.compile(r"(?:COMP|PF2E|PFPT|TRIGGERTROVE|pf2e-ranged-combat)\.[\w.-]+")
 ROLL = re.compile(r"(\[\[/(?:r|roll|gmr|gmroll|br|blindroll|sr|selfroll|pr|publicroll)\s+[^#\r\n]+#)([^\[\]{}<>@#\r\n]+)(\]\])")
 OPENING = re.compile(r"@\w+\[|\[")
+ICU = re.compile(r"\{([\w.-]+),\s*(plural|select),")
+BRANCH = re.compile(r"\s*(=?\w+)\s*\{")
+COMMAND = re.compile(r"@(?:gain|lose)[\w]+")
+LABEL_FILES = ("pf2e-summons-assistant.json", "pf2e-rpg-numbers.json")
+OPEN_PARAGRAPHS = {
+    "pf2e-alchemist-remaster-ducttape.json/ardt/healingVialChoiceDesc",
+    "pf2e-trigger-trove.json/TRIGGERTROVE/TrickstersMirrors/Trigger/Description",
+}
+TROVE_MESSAGE = ("pf2e-trigger-animations-trove.json/pf2e-trigger-animations-trove/"
+                 "module-settings/disable-trigger-enable-spam/message")
+JSON_OBJECT = re.compile(r'\{"[^{}]*(?:\{[^{}]*\}[^{}]*)*\}')
 
 
 MONGOOSE_DESCRIPTION = "pf2e-animal-companions.AC-effects.json/entries/Effect: Mongoose Support Benefit/description"
@@ -31,7 +42,38 @@ def data(path):
     return json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=unique_keys)
 
 
-def protected(text):
+def arguments(text):
+    """W ICU tekst po selektorze, np. =1 {Bridge}, jest tłumaczalny."""
+    if not ICU.search(text):
+        return Counter(VARIABLE.findall(text))
+    tokens, stack = [], []
+    for brace in re.finditer(r"[{}#]", text):
+        pos = brace.start()
+        if brace[0] == "#":
+            tokens.append("#")
+        elif brace[0] == "}":
+            stack.pop()
+            tokens.append("}")
+            start = pos + 1
+        elif stack and stack[-1] == "format":
+            branch = BRANCH.fullmatch(text, start, pos + 1)
+            if not branch:
+                raise ValueError(f"Niepoprawny wariant ICU w {text}")
+            tokens.append(branch[1])
+            stack.append("variant")
+        elif fmt := ICU.match(text, pos):
+            tokens.append(fmt.groups())
+            stack.append("format")
+            start = fmt.end()
+        else:
+            tokens.append(text[pos:text.index("}", pos)])
+            stack.append("variable")
+    if stack:
+        raise ValueError(f"Niedomknięta instrukcja ICU w {text}")
+    return tokens
+
+
+def protected(text, *, labels=False):
     """Zachowaj zagnieżdżone nawiasy, polecenia i obecność podpisu odsyłacza."""
     start = 0
     while match := OPENING.search(text, start):
@@ -46,6 +88,9 @@ def protected(text):
         if depth:
             raise ValueError(f"Niedomknięte nawiasy przy {text[match.start():match.start()+48]}")
         token = text[match.start():end]
+        # Etykiety opcji i opis progów trudności. Zachowaj składnię i liczby.
+        if labels and re.fullmatch(r"\[[^\W\d_][\w ,:<=]*\]", token):
+            token = re.sub(r"[^\W\d_]+", "_", token)
         yield ROLL.sub(r"\1\3", token), text.startswith("{", end)
         start = end
 
@@ -66,15 +111,24 @@ class TranslationTest(unittest.TestCase):
                 self.assertTrue(target.strip(), key)
             if KEY.fullmatch(source) or source.startswith("XDY DO_NOT_IMPORT "):
                 self.assertEqual(source, target, key)
+            # Błędy domknięcia w trzech komunikatach źródłowych.
+            if key in OPEN_PARAGRAPHS and source.count("<p>") == source.count("</p>") + 1:
+                source += "</p>"
+            if key == TROVE_MESSAGE:
+                source = source.replace("<b>[Trigger Animation Trove (PF2e)]<b>",
+                                        "<b>[Trigger Animation Trove (PF2e)]</b>")
             self.assertEqual(HTML.findall(source), HTML.findall(target), key)
             self.assertEqual(GLYPH.findall(source), GLYPH.findall(target), key)
-            self.assertEqual(Counter(VARIABLE.findall(source)), Counter(VARIABLE.findall(target)), key)
+            self.assertEqual(arguments(source), arguments(target), key)
+            self.assertEqual(Counter(COMMAND.findall(source)), Counter(COMMAND.findall(target)), key)
+            self.assertEqual(JSON_OBJECT.findall(source), JSON_OBJECT.findall(target), key)
             # W Companion Compendia 7.8 efekt mangusty odsyła do kreta.
             # Po poprawieniu źródła EN zwykłe porównanie nadal obowiązuje.
             if key == MONGOOSE_DESCRIPTION:
                 self.assertEqual(source.count(MOLE_SUPPORT) + source.count(MONGOOSE_SUPPORT), 1, key)
                 source = source.replace(MOLE_SUPPORT, MONGOOSE_SUPPORT, 1)
-            self.assertEqual(list(protected(source)), list(protected(target)), key)
+            labels = key.split("/", 1)[0] in LABEL_FILES
+            self.assertEqual(list(protected(source, labels=labels)), list(protected(target, labels=labels)), key)
             self.assertEqual(source.count("]"), target.count("]"), key)
             for old, new in zip(ROLL.finditer(source), ROLL.finditer(target), strict=True):
                 self.assertTrue(new[2].strip(), key)
@@ -124,11 +178,32 @@ class TranslationTest(unittest.TestCase):
             for field in ("name", "description"):
                 self.assertIn(duration, entries[key][field], f"{key}/{field}")
 
+    def test_workbench_table_keeps_lookup_name_and_translates_all_rolls(self):
+        filename = "xdy-pf2e-workbench.xdy-internal-tables.json"
+        en, pl = (data(ROOT / "translation_addons" / lang / "compendium" / filename)
+                  ["entries"]["Workbench Adjectives"] for lang in ("en", "pl"))
+        self.assertEqual(pl["name"], "Workbench Adjectives")
+        self.assertEqual(set(pl["results"]), {f"{i}-{i}" for i in range(1, 1203)})
+        for key, result in en["results"].items():
+            self.assertNotEqual(result["description"], pl["results"][key]["description"], key)
+
     def test_roll_labels_and_nested_brackets(self):
         self.assertEqual(list(protected("[[/r 1d4 #Recharge this activation]]")),
                          list(protected("[[/r 1d4 #Odnowienie tej aktywacji]]")))
         self.assertNotEqual(list(protected("@Damage[1d6[fire]]")),
                             list(protected("@Damage[1d6[ogień]]")))
+
+    def test_ui_labels_and_icu_preserve_commands(self):
+        key = "pf2e-summons-assistant.json/example"
+        self.check_pair("[House Rule] {actor}", "[Zasada domowa] {actor}", key)
+        plural = "{count, plural, =1 {Bridge} other {# Bridges}} {name}"
+        self.check_pair(plural, "{count, plural, =1 {most} other {# mostów}} {name}", key)
+        for src, dst in [("@Check[flat]", "@Check[płaski]"), ("@gain1Food", "@gain1Żywność"),
+                         ("{actor}", "{aktor}"), ("[DC: 40]", "[ST: 60]"),
+                         (plural, plural.replace("count", "ile")), (plural, plural.replace("=1", "=2")),
+                         (plural, plural.replace("#", "")), (plural, plural.replace("{name}", ""))]:
+            with self.subTest(dst=dst), self.assertRaises(AssertionError):
+                self.check_pair(src, dst, key)
 
 
 if __name__ == "__main__":

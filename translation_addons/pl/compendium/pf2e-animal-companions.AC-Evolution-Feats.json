@@ -127,6 +127,10 @@
                 }
             ]
         },
+        "Nimble Form (CC)": {
+            "name": "Zwinna Postać (CC)",
+            "description": "<p>Twój eidolon przybiera postać pełną wdzięku. Kara za wielokrotny atak przy zwinnych atakach bez broni twojego eidolona wynosi –3 przy drugim ataku i –6 przy kolejnych (zamiast –4 i –8).</p>"
+        },
         "Phase Out (CC)": {
             "name": "Fazowe Wycofanie (CC)",
             "description": "<p>Twój eidolon częściowo wysuwa się poza rzeczywistość. Zyskuje odporność na wszystkie obrażenia (poza obrażeniami od mocy i energii negatywnej) równą połowie twojego poziomu. Nie staje się bezcielesny, lecz nie może wykonywać Ataków ani akcji wymagających w pełni fizycznej postaci, takich jak @Compendium[pf2e.actionspf2e.PMbdMWc2QroouFGD]{Chwytanie}, @Compendium[pf2e.actionspf2e.7blmbDrQFNfdT731]{Pchnięcie} czy @Compendium[pf2e.actionspf2e.ge56Lu1xXVFYUnLP]{Przewracanie}.</p>\n<p>Eidolon może powrócić do zwykłej postaci w ramach pojedynczej akcji z cechą koncentracji.</p>",
