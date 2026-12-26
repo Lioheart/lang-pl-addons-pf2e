@@ -1,72 +1,72 @@
 {
   "lang-pl-addons-pf2e": {
-    "runeDescriptionsTitle": "Opisy Run Właściwości",
+    "runeDescriptionsTitle": "Opisy run właściwości",
     "attacksLabel": "Ataki",
     "round": "Runda",
     "combatStart": "Początek walki",
     "combatEnd": "Koniec walki",
     "DamageHeader": "Obr.",
-    "DamageDescription": "Wyświetla obrażenia broni wraz z Runami Uderzeń",
+    "DamageDescription": "Pokazuje obrażenia broni z uwzględnieniem run uderzeń.",
     "settings": {
       "enableRuneDescriptions": {
         "name": "Włącz opisy run",
-        "hint": "Włącza lub wyłącza automatyczne dodawanie opisów run do przedmiotów.\nW przypadku używania modułu 'Sundry: Small Tidbits for (Mostly) PF2e', ta opcja się nie pojawi."
+        "hint": "Automatycznie dodaje opisy run do przedmiotów.\nTa opcja jest ukryta, gdy działa moduł „Sundry: Small Tidbits for (Mostly) PF2e”."
       },
       "enableAddonTranslations": {
-        "name": "Włącz tłumaczenia modułów",
-        "hint": "Wczytuje dodatkowe tłumaczenia kompendiów."
+        "name": "Włącz tłumaczenia kompendiów dodatków",
+        "hint": "Wczytuje polskie tłumaczenia kompendiów dodatkowych modułów."
       },
       "firstTurn": {
-        "name": "Dodaj efekt 'Przed turą'",
-        "hint": "Na początku walki dodaje wszystkim poza pierwszym przeciwnikiem efekt uniemożliwiający reakcje do momentu ich tury.\nW przypadku używania modułu 'Sundry: Small Tidbits for (Mostly) PF2e', ta opcja się nie pojawi."
+        "name": "Dodaj efekt „Przed turą”",
+        "hint": "Na początku walki dodaje ten efekt wszystkim uczestnikom poza pierwszym w kolejności inicjatywy. Każdy z nich może używać reakcji dopiero od początku swojej tury.\nTa opcja jest ukryta, gdy działa moduł „Sundry: Small Tidbits for (Mostly) PF2e”."
       },
       "enableJournalStyle": {
-        "name": "Użyj stylu dzienników",
-        "hint": "Włącza alternatywny styl wyglądu dzienników."
+        "name": "Zmień wygląd dzienników",
+        "hint": "Nadaje dziennikom niestandardowy wygląd."
       },
       "nonlethalButton": {
-        "name": "Przycisk „Nieśmiercionośne”",
-        "hint": "Dodaje przycisk w sekcji Ataki, który nakłada efekt nieśmiercionośnego ataku."
+        "name": "Przycisk ataków nieśmiercionośnych",
+        "hint": "Dodaje w sekcji „Ataki” przycisk włączający efekt „Ataki nieśmiercionośne”."
       },
       "enableRealTimeClock": {
-        "name": "Włącz Zegar Czasu Rzeczywistego",
-        "hint": "Włącza automatyczne dostosowywanie czasu w grze do rzeczywistego czasu systemowego. Wyłączone, gdy uruchomiono moduł 'Calendaria'."
+        "name": "Włącz zegar czasu rzeczywistego",
+        "hint": "Czas w świecie gry płynie automatycznie zgodnie z zegarem systemowym. Opcja jest niedostępna, gdy działa moduł Calendaria."
       },
       "clockSection": {
         "label": "Ustawienia zegara",
-        "hint": "Opcje dotyczące działania zegara czasu rzeczywistego. Wyłączone, gdy uruchomiono moduł 'Calendaria'."
+        "hint": "Określ sposób działania zegara czasu rzeczywistego. Opcja jest niedostępna, gdy działa moduł Calendaria."
       },
       "showClockHUD": {
-        "name": "Pokaż HUD zegara",
-        "hint": "Wyświetla aktualny czas świata gry w górnej części ekranu. Wyłączone, gdy uruchomiono moduł 'Calendaria'."
+        "name": "Pokaż zegar na ekranie",
+        "hint": "Wyświetla u góry ekranu aktualny czas w świecie gry. Opcja jest niedostępna, gdy działa moduł Calendaria."
       },
       "secondsPerRealSecond": {
-        "name": "Sekundy gry na sekundę realnego czasu",
-        "hint": "Ile sekund upływa w świecie gry na każdą sekundę rzeczywistego czasu (poza walką). Wyłączone, gdy uruchomiono moduł 'Calendaria'."
+        "name": "Liczba sekund w grze na sekundę czasu rzeczywistego",
+        "hint": "Określa, ile sekund upływa w świecie gry w ciągu jednej rzeczywistej sekundy poza walką. Opcja jest niedostępna, gdy działa moduł Calendaria."
       },
       "enableSellToMerchant": {
-        "name": "Włącz sprzedaż do kupców",
-        "hint": "Jeśli wyłączone, moduł nie będzie przechwytywać i obsługiwać sprzedaży przedmiotów do Kupców (tylko MG).\nW przypadku używania modułu 'PF2e Toolbelt', ta opcja się nie pojawi."
+        "name": "Włącz sprzedaż przedmiotów kupcom",
+        "hint": "Gdy opcja jest wyłączona, moduł nie obsługuje sprzedaży przedmiotów kupcom. Ustawienie jest dostępne tylko dla MG.\nTa opcja jest ukryta, gdy działa moduł PF2e Toolbelt."
       },
       "enableUsedReactionEffect": {
-        "name": "Dodaj efekt 'Wykorzystano reakcję'",
-        "hint": "Po każdej użytej reakcji automatycznie dodaje do postaci efekt 'Wykorzystano reakcję', który znika na początku jej następnej tury.\nW przypadku używania modułu 'Sundry: Small Tidbits for (Mostly) PF2e', ta opcja się nie pojawi."
+        "name": "Dodaj efekt „Wykorzystano reakcję”",
+        "hint": "Po każdej reakcji automatycznie dodaje postaci efekt „Wykorzystano reakcję”. Efekt wygasa na początku następnej tury tej postaci.\nTa opcja jest ukryta, gdy działa moduł „Sundry: Small Tidbits for (Mostly) PF2e”."
       },
       "enableRoundMarkers": {
-        "name": "Dodaj znaczniki rund w czacie",
-        "hint": "Na początku każdej rundy walki dodaje specjalny komunikat w czacie, oddzielający rundy i ułatwiający czytelność."
+        "name": "Dodaj znaczniki rund na czacie",
+        "hint": "Na początku każdej rundy walki wstawia na czacie wiadomość oddzielającą ją od poprzedniej rundy."
       },
       "enableExplorationEffects": {
         "name": "Włącz efekty eksploracji",
-        "hint": "Jeżeli włączone, aktywacja akcji eksploracji utworzy efekt na postaci. Efekty zostaną usunięte przy rozpoczęciu walki."
+        "hint": "Akcje eksploracji dodają postaci odpowiednie efekty. Znikają one na początku walki."
       },
       "enableReadyEffect": {
         "name": "Dodaj efekt „Przygotowano akcję”",
-        "hint": "Po użyciu akcji „Przygotowanie” automatycznie dodaje efekt „Przygotowano akcję” do postaci, który wygasa na początku jej następnej tury."
+        "hint": "Po użyciu akcji „Przygotowanie Akcji” postać automatycznie zyskuje efekt „Przygotowano akcję”. Efekt wygasa na początku jej następnej tury."
       },
       "enableCustomTurnMarker": {
         "name": "Własny znacznik tury",
-        "hint": "Zastępuje domyślny znacznik tury tokenów świecącym magicznym kręgiem."
+        "hint": "Zastępuje domyślny znacznik tury żetonu świetlistym magicznym kręgiem."
       },
       "journalFont": {
         "name": "Czcionka",
@@ -77,30 +77,28 @@
       },
       "enableDamageColumn": {
         "name": "Kolumna obrażeń bazowych",
-        "hint": "Włącza nową kolumnę w sekcji 'Broń i Tarcze', wyświetlającą bazowe kości obrażeń. Wymaga przeładowania świata."
+        "hint": "Dodaje w sekcji „Broń i tarcze” kolumnę z podstawowymi kośćmi obrażeń broni. Zmiana wymaga ponownego wczytania świata."
       }
     },
     "effects": {
       "firstTurn": {
         "name": "Przed turą",
-        "description": "<p>Nie możesz użyć reakcji, do momentu rozpoczęcia Twojej tury.</p>"
+        "description": "<p>Do początku swojej tury nie możesz używać reakcji.</p>"
       },
       "nonlethal": {
         "name": "Efekt: Ataki nieśmiercionośne",
-        "desc": "<p>Otrzymujesz karę -2 do testów ataku.</p><hr /><p>Możesz wykonać nieśmiercionośny atak, aby znokautować kogoś zamiast go zabijać (patrz Znokautowanie i umieranie na stronie 410). Broń z cechą nieśmiercionośności (w tym pięści) robi to automatycznie. </p><p>Otrzymujesz karę okoliczności -2 do rzutu ataku, gdy wykonujesz nieśmiercionośny atak przy użyciu broni lub ataku bez broni, która nie posiada cechy nieśmiercionośności. Otrzymujesz również tę karę, gdy wykonujesz śmiertelny atak przy użyciu broni nieśmiercionośnej. Zaklęcia i inne efekty z cechą nieśmiercionośności, które redukują istotę do 0 punktów wytrzymałości, powalają ją zamiast zabijać.</p>",
-        "notifications":
-        {
-          "added": "Efekt „Ataki nieśmiercionośne” został włączony.",
-          "removed": "Efekt „Ataki nieśmiercionośne” został wyłączony."
+        "desc": "<p>Otrzymujesz karę –2 do rzutów na atak.</p><hr/><p>Możesz wykonać atak nieśmiercionośny, aby pozbawić przeciwnika przytomności zamiast go zabijać (zob. Utrata przytomności i umieranie). Broń z cechą „nieśmiercionośny”, w tym pięści, działa tak automatycznie. Jeśli twoja broń lub twój atak bez broni nie ma tej cechy, za wykonanie ataku nieśmiercionośnego otrzymujesz karę okolicznościową –2 do rzutu na atak. Ta sama kara obowiązuje, gdy wykonujesz śmiercionośny atak bronią nieśmiercionośną. Jeśli zaklęcie lub inny efekt z cechą „nieśmiercionośny” obniży liczbę PW stworzenia do 0, stworzenie traci przytomność i pozostaje przy życiu.</p>",
+        "notifications": {
+          "added": "Włączono efekt „Ataki nieśmiercionośne”.",
+          "removed": "Wyłączono efekt „Ataki nieśmiercionośne”."
         }
       },
       "lethal": {
         "name": "Efekt: Ataki śmiercionośne",
-        "desc": "<p>Otrzymujesz karę okoliczności -2 do testów ataku.</p><hr><p>Ataki z użyciem tej broni nie są śmiercionośne i służą do pozbawiania istot przytomności zamiast ich zabijania. Możesz użyć broni nieśmiercionośnej do wykonania śmiertelnego ataku z karą okoliczności -2.</p>",
-        "notifications":
-        {
-          "added": "Efekt „Ataki śmiercionośne” został włączony.",
-          "removed": "Efekt „Ataki śmiercionośne” został wyłączony."
+        "desc": "<p>Otrzymujesz karę okolicznościową –2 do rzutów na atak.</p><hr><p>Ataki tą bronią są nieśmiercionośne. Pozbawiają stworzenia przytomności zamiast je zabijać. Możesz wykonać śmiercionośny atak bronią nieśmiercionośną z karą okolicznościową –2 do rzutu na atak.</p>",
+        "notifications": {
+          "added": "Włączono efekt „Ataki śmiercionośne”.",
+          "removed": "Wyłączono efekt „Ataki śmiercionośne”."
         }
       },
       "usedReaction": {
@@ -109,14 +107,14 @@
       },
       "readyEffect": {
         "name": "Przygotowano akcję",
-        "description": "<p>Ta postać przygotowała akcję, którą wykona, gdy zostanie spełniony wyzwalacz. Efekt wygasa na początku jej następnej tury.</p>"
+        "description": "<p>Postać przygotowała akcję i wykona ją, gdy wystąpi wyzwalacz. Efekt wygasa na początku następnej tury tej postaci.</p>"
       }
     },
     "buttons": {
       "nonlethal": "Nieśmiercionośne",
       "lethal": "Śmiercionośne",
       "reset": "Zresetuj",
-      "pause": "Pauza / Odpauzowanie",
+      "pause": "Wstrzymaj lub wznów",
       "time": {
         "minutes": "min",
         "hours": "godz.",
@@ -127,7 +125,7 @@
       "warnNoPrice": "„{item}” nie ma ceny.",
       "confirmTitle": "Potwierdzenie sprzedaży",
       "confirmContent": "<p>Czy chcesz sprzedać <strong>{item}</strong> ×{quantity} za <strong>{coins}</strong>?</p>",
-      "chatMessage": "{seller} sprzedał {quantity}× {item} za {coins}."
+      "chatMessage": "{seller} – sprzedano {quantity} × {item} za {coins}."
     }
   }
 }

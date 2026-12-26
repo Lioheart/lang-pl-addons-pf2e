@@ -2,14 +2,14 @@
   "wayfinder": {
     "controls": {
       "pathfinding": {
-        "title": "Wyszukiwanie ścieżek",
-        "paragraph": "Podczas przeciągania żetonu Wayfinder spróbuje znaleźć najkrótszą trasę."
+        "title": "Wyznaczanie trasy",
+        "paragraph": "Gdy ta opcja jest włączona, Wayfinder próbuje wyznaczyć najkrótszą trasę podczas przeciągania żetonu."
       }
     },
     "settings": {
       "fogExploration": {
-        "name": "Ograniczenie eksploracji we mgle",
-        "hint": "Wayfinder wyznacza trasy tylko przez odkryte części mapy."
+        "name": "Ogranicz trasy do odkrytych obszarów",
+        "hint": "Po włączeniu tej opcji Wayfinder wyznacza trasy wyłącznie przez odkryte części mapy."
       }
     }
   }

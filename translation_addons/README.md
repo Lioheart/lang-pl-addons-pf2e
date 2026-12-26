@@ -65,7 +65,9 @@ Dodatkowo sprawdzono kandydaturę [RPG Numbers 14.1.8](https://github.com/Chasar
 
 [Lista plików i stan redakcji](../POSTEP.md) obejmują słowniki interfejsu i kompendia. Słowniki Animist, Award XP oraz Wayfinder mają pary EN/PL. Dla Harrow, Kingmaker i Tokens Characters zachowano wcześniejsze polskie słowniki bez aktualnych plików EN.
 
-W trakcie migracji do PF2e 8.7.2 uzupełniono 524 brakujące opisy. Przy tłumaczeniu wykorzystano glosariusz, powtarzające się fragmenty wcześniejszego przekładu i lokalny model [OPUS-MT EN–PL z projektu Tatoeba Translation Challenge](https://github.com/Helsinki-NLP/Tatoeba-Challenge/tree/master/models/eng-pol) zespołu Helsinki-NLP (opus-2021-02-19, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Wagi modelu nie wchodzą w skład modułu. Pełna korekta poszczególnych kompendiów nadal trwa.
+W trakcie migracji do PF2e 8.7.2 uzupełniono 524 brakujące opisy. Przy tłumaczeniu wykorzystano glosariusz, powtarzające się fragmenty wcześniejszego przekładu i lokalny model [OPUS-MT EN–PL z projektu Tatoeba Translation Challenge](https://github.com/Helsinki-NLP/Tatoeba-Challenge/tree/master/models/eng-pol) zespołu Helsinki-NLP (opus-2021-02-19, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). Wagi modelu nie wchodzą w skład modułu. Sprawdzono wszystkie 78 kompendiów i 7 plików interfejsu.
+
+[Uwagi do przekładu](../README.md#inne-różnice-w-źródłach) opisują poprawiony odsyłacz mangusty i dwa nowe opisy przedmiotów KCTG. Wspólne narzędzie `tools/localize.py` uwzględnia poprawkę odsyłacza podczas kontroli i przenoszenia tłumaczeń. Angielski plik źródłowy zachowuje oryginalny identyfikator.
 
 W dodatkach skorygowano omyłki w opisach *Unicorn*, *Sharpshooter* i *Effect: Iridescent Salamander Support Benefit*. W 15 opisach wyposażenia skrócono część techniczną, zachowując reguły gry. Dotyczy to wpisów *Blunderbuss*, *Boarding Pike*, *Boarding Poleaxe*, *Buccaneer Musket*, *Carronade*, *Dragon Pistol*, *Grappling Hook*, *Grenado*, *Halberd*, *Hand Mortar*, *Powder Keg*, *Sawback Cutlass*, *Sea Service Pistol*, *Throwing Knives* i *Ratter's Poison*. Pliki źródłowe EN pozostały bez zmian.
 

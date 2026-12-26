@@ -1,5 +1,5 @@
 {
-    "label": "Kingmaker Tools - Efekty posiłków",
+    "label": "Kingmaker Tools – Efekty posiłków",
     "mapping": {
         "name": "name",
         "description": "system.description.value",
@@ -10,32 +10,32 @@
     },
     "entries": {
         "Activate Black Linnorn Stew": {
-            "name": "Aktywacja Czarnego Gulaszu Linnorn",
-            "description": "<p>Kiedy następnym razem zjadacz odniesie obrażenia, zyskuje szybkie leczenie 10; szybkie leczenie trwa do momentu śmierci zjadacza, wyleczenia go do maksymalnej liczby punktów wytrzymałości lub przez 1 minutę, w zależności od tego, co nastąpi wcześniej, po czym efekt szybkiego leczenia wygasa.</p>\n<p>@UUID[Compendium.pf2e-kingmaker-tools.kingmaker-tools-meal-effects.Item.gVq8ObTjjElGUWGA]{Czarny gulasz Linnorn: Szybkie leczenie}</p>"
+            "name": "Aktywuj efekt Gulaszu z Czarnego Linnorma",
+            "description": "<p>Gdy następnym razem otrzymasz obrażenia, zyskujesz Szybkie Leczenie 10 na 1 minutę. Efekt kończy się wcześniej, jeśli umrzesz lub odzyskasz wszystkie PW.</p>\n<p>@UUID[Compendium.pf2e-kingmaker-tools.kingmaker-tools-meal-effects.Item.gVq8ObTjjElGUWGA]{Gulasz z Czarnego Linnorma – Szybkie Leczenie}</p>"
         },
         "Activate Grilled Silver Eel": {
-            "name": "Aktywacja Grillowanego Srebrnego Węgorza",
-            "description": "<p><strong>Aktywacja</strong> <span class=\"pf2-icon\">f</span> przewidywanie; <strong>Częstotliwość</strong> raz na posiłek; <strong>Efekt </strong>Twoja szybkość wzrasta o 5 stóp na 1 minutę. @UUID[Compendium.pf2e-kingmaker-tools.kingmaker-tools-meal-effects.cFxiQsxvPP31qJhB]{Grillowany srebrny węgorz: Szybkość}</p>"
+            "name": "Aktywuj efekt Grillowanego Srebrnego Węgorza",
+            "description": "<p><strong>Aktywacja</strong> <span class=\"pf2-icon\">f</span> wizualizacja <strong>Częstotliwość</strong> raz na posiłek <strong>Efekt </strong>Twoja Szybkość wzrasta o 5 stóp na 1 minutę. @UUID[Compendium.pf2e-kingmaker-tools.kingmaker-tools-meal-effects.cFxiQsxvPP31qJhB]{Grillowany Srebrny Węgorz – Szybkość}</p>"
         },
         "Activate Jeweled Rice (Critical Success)": {
-            "name": "Aktywacja Klejnotowego Ryżu (Krytyczny Sukces)",
-            "description": "<p>Dwa razy w ciągu następnych 24 godzin, gdy gracz wykonuje akcję Krok, ostrożnie porusza się o 10 stóp zamiast o 5 stóp.</p>"
+            "name": "Aktywuj efekt Klejnotowego Ryżu (Krytyczny Sukces)",
+            "description": "<p>Dwa razy w ciągu następnych 24 godzin, wykonując akcję Krok, możesz ostrożnie pokonać 10 stóp zamiast pięciu.</p>"
         },
         "Activate Jeweled Rice (Success)": {
-            "name": "Aktywacja Klejnotowego Ryżu (Sukces)",
-            "description": "<p>Raz w ciągu następnych 24 godzin, gdy gracz wykonuje akcję Krok, ostrożnie porusza się o 10 stóp zamiast o 5 stóp.</p>"
+            "name": "Aktywuj efekt Klejnotowego Ryżu (Sukces)",
+            "description": "<p>Raz w ciągu następnych 24 godzin, wykonując akcję Krok, możesz ostrożnie pokonać 10 stóp zamiast pięciu.</p>"
         },
         "Activate Rice-N-Nut Pudding": {
-            "name": "Aktywacja Budyniu Ryżowo-Orzechowego",
-            "description": "<p>Raz w ciągu następnych 24 godzin, kiedy zjadacz ponownie skupia się, aby odzyskać Punkty Skupienia, przywrócenie magii nasyca go i ożywia, przywracając liczbę Punktów Wytrzymałości równą<a class=\"inline-roll roll\" data-mode=\"roll\" data-flavor data-formula=\"1d8\">1k8</a> plus jego poziom.</p>"
+            "name": "Aktywuj efekt Budyniu Ryżowo-Orzechowego",
+            "description": "<p>Raz w ciągu następnych 24 godzin, gdy odzyskujesz Punkty Skupienia dzięki akcji Ponowne Skupienie, przypływ magii dodaje ci sił. Odzyskujesz tyle PW, ile wynosi <a class=\"inline-roll roll\" data-mode=\"roll\" data-flavor data-formula=\"1d8\">1d8</a> plus twój poziom.</p>"
         },
         "Activate Shepherd's Pie": {
-            "name": "Aktywacja Placka Pasterskiego",
-            "description": "<p>Przez następne 24 godziny zdolność leczenia osoby spożywającej jest wzmocniona. Za każdym razem, gdy odzyskuje ona punkty zdrowia dzięki efektowi leczenia, przywraca 1 dodatkowy punkt wytrzymałości. Jeśli efekt leczy ją więcej niż raz, np. szybkie leczenie, dodatkowy punkt wytrzymałości ma zastosowanie tylko przy pierwszym leczeniu.</p>"
+            "name": "Aktywuj efekt Zapiekanki Pasterskiej",
+            "description": "<p>Przez następne 24 godziny łatwiej odzyskujesz siły. Ilekroć efekt leczenia przywraca ci PW, odzyskujesz 1 dodatkowy PW. Jeśli ten sam efekt leczy cię wielokrotnie, jak w przypadku szybkiego leczenia, dodatkowy PW odzyskujesz tylko za pierwszym razem.</p>"
         },
         "Baked Spider Legs": {
             "name": "Pieczone Nogi Pająka",
-            "description": "<p><strong>Cena przepisu</strong> 8 sz</p><p><strong>Składniki</strong> 4 podstawowe, 1 specjalne</p><p><strong>Przygotowanie</strong> ST 20 Wiedza o Kucharstwie lub ST 22 Przetrwanie</p><p><strong>Ulubiony posiłek</strong> +1 premii statusu do testów Ukrycia.</p><hr /><p><strong>Krytyczny Sukces</strong> Posiłek zapewnia premię +1 do rzutów obronnych na Wytrwałość przez 24 godziny.</p><p><strong>Sukces</strong> Posiłek zapewnia premię +1 do rzutów obronnych na Wytrwałość przeciwko efektom trucizny przez 24 godziny.</p><p><strong>Krytyczna Porażka</strong> Posiłek jest toksyczny i powoduje karę -1 do rzutów obronnych na Wytrwałość przez 24 godziny. Jest to efekt zatrucia.</p>",
+            "description": "<p><strong>Cena przepisu</strong> 8 sz</p><p><strong>Składniki</strong> 4 podstawowe, 1 specjalny</p><p><strong>Przygotowanie</strong> Wiedza o Kucharstwie (ST 20) lub Przetrwanie (ST 22)</p><p><strong>Ulubiony Posiłek</strong> Premia statusowa +1 do testów Ukrycia.</p><hr /><p><strong>Krytyczny Sukces</strong> Przez 24 godziny zyskujesz premię statusową +1 do rzutów obronnych na Wytrwałość.</p><p><strong>Sukces</strong> Przez 24 godziny zyskujesz premię statusową +1 do rzutów obronnych na Wytrwałość przeciwko efektom trucizn.</p><p><strong>Krytyczna Porażka</strong> Posiłek jest toksyczny. Przez 24 godziny masz karę statusową –1 do rzutów obronnych na Wytrwałość. Jest to efekt trucizny.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -64,23 +64,23 @@
         },
         "Baked Spider Legs (Critical Failure)": {
             "name": "Pieczone Nogi Pająka (Krytyczna Porażka)",
-            "description": "<p>Posiłek jest toksyczny i powoduje karę -1 do rzutów obronnych na Wytrwałość przez 24 godziny. Jest to efekt zatrucia.</p>"
+            "description": "<p>Posiłek jest toksyczny. Przez 24 godziny masz karę statusową –1 do rzutów obronnych na Wytrwałość. Jest to efekt trucizny.</p>"
         },
         "Baked Spider Legs (Critical Success)": {
             "name": "Pieczone Nogi Pająka (Krytyczny Sukces)",
-            "description": "<p>Posiłek zapewnia premię +1 do rzutów obronnych na Wytrwałość przez 24 godziny.</p>"
+            "description": "<p>Przez 24 godziny zyskujesz premię statusową +1 do rzutów obronnych na Wytrwałość.</p>"
         },
         "Baked Spider Legs (Favorite Meal)": {
-            "name": "Pieczone Nogi Pająka (Ulubiony posiłek)",
-            "description": "<p>+1 premii statusu do testów Ukrycia.</p>"
+            "name": "Pieczone Nogi Pająka (Ulubiony Posiłek)",
+            "description": "<p>Premia statusowa +1 do testów Ukrycia.</p>"
         },
         "Baked Spider Legs (Success)": {
             "name": "Pieczone Nogi Pająka (Sukces)",
-            "description": "<p>Posiłek zapewnia premię +1 do rzutów obronnych na Wytrwałość przeciwko efektom trucizny przez 24 godziny.</p>"
+            "description": "<p>Przez 24 godziny zyskujesz premię statusową +1 do rzutów obronnych na Wytrwałość przeciwko efektom trucizn.</p>"
         },
         "Basic Meal": {
-            "name": "Podstawowy posiłek",
-            "description": "<p><strong>Składniki</strong> 2 podstawowe</p><p><strong>Przygotowanie</strong> ST 18 Wiedzy o gotowaniu lub ST 22 przetrwania</p><hr /><p><strong>Krytyczny sukces</strong> Przygotowujesz wyśmienity posiłek. Postać, która zje ten posiłek, podczas odpoczynku w trakcie tej sesji obozowania odzyskuje Punkty Wytrzymałości równe jej modyfikatorowi z Kondycji (minimum 1) pomnożonemu przez dwukrotność jej poziomu zamiast normalnej wartości. Dodatkowo otrzymuje premię statusu +1 do wszystkich rzutów obronnych, dopóki nie ukończy codziennych przygotowań albo ponownie nie wyruszy na przygodę.</p><p><strong>Sukces</strong> Przygotowujesz posiłek. Postać, która go zje, otrzymuje premię statusu +1<br />do wszystkich rzutów obronnych, dopóki nie ukończy codziennych przygotowań albo ponownie nie wyruszy na przygodę.</p><p><strong>Porażka</strong> Twój posiłek napełnia brzuchy, ale nie wywołuje żadnych innych efektów.</p><p><strong>Krytyczna porażka</strong> Twój posiłek sieje spustoszenie w układzie trawiennym. Postać, która zjadła ten posiłek, otrzymuje mdłości 1 do czasu, aż odpocznie i ukończy codzienne przygotowania.</p>",
+            "name": "Podstawowy Posiłek",
+            "description": "<p><strong>Składniki</strong> 2 podstawowe</p><p><strong>Przygotowanie</strong> Wiedza o Kucharstwie (ST 18) lub Przetrwanie (ST 22)</p><hr /><p><strong>Krytyczny Sukces</strong> Przygotowujesz wyśmienity posiłek. Postać, która go zje, podczas odpoczynku w trakcie tego obozowania odzyskuje zamiast zwykłej liczby PW tyle PW, ile wynosi jej modyfikator Kondycji (minimum 1) pomnożony przez dwukrotność jej poziomu. Ponadto do zakończenia codziennych przygotowań lub powrotu do przygód zyskuje premię statusową +1 do wszystkich rzutów obronnych.</p><p><strong>Sukces</strong> Przygotowujesz posiłek. Postać, która go zje, zyskuje premię statusową +1<br />do wszystkich rzutów obronnych do zakończenia codziennych przygotowań lub powrotu do przygód.</p><p><strong>Porażka</strong> Posiłek syci, ale nie ma innych efektów.</p><p><strong>Krytyczna Porażka</strong> Posiłek wywołuje dotkliwą niestrawność. Postać, która go zjadła, zyskuje stan Mdłości 1, dopóki nie odpocznie i nie zakończy codziennych przygotowań.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -98,20 +98,20 @@
             }
         },
         "Basic Meal (Critical Failure)": {
-            "name": "Posiłek podstawowy (Krytyczna Porażka)",
-            "description": "<p>Ten posiłek wywołuje poważne zaburzenia trawienia. Postać, która go spożyła, odczuwa mdłości 1, dopóki nie odpocznie i nie zakończy codziennych przygotowań.</p>"
+            "name": "Podstawowy Posiłek (Krytyczna Porażka)",
+            "description": "<p>Posiłek wywołuje dotkliwą niestrawność. Postać, która go zjadła, zyskuje stan Mdłości 1, dopóki nie odpocznie i nie zakończy codziennych przygotowań.</p>"
         },
         "Basic Meal (Critical Success)": {
-            "name": "Posiłek podstawowy (Krytyczny Sukces)",
-            "description": "<p>Przygotowujesz pyszny posiłek. Postać, która zje ten posiłek, odzyskuje podczas odpoczynku w ramach tej sesji obozowej punkty Wytrzymałości równe jej modyfikatorowi Kondycji (minimum 1) pomnożonym przez dwukrotność jej poziomu zamiast standardowej wartości, a także otrzymuje premię +1 do wszystkich rzutów obronnych do czasu zakończenia codziennych przygotowań lub wznowienia przygody.</p>"
+            "name": "Podstawowy Posiłek (Krytyczny Sukces)",
+            "description": "<p>Przygotowujesz wyśmienity posiłek. Postać, która go zje, podczas odpoczynku w trakcie tego obozowania odzyskuje zamiast zwykłej liczby PW tyle PW, ile wynosi jej modyfikator Kondycji (minimum 1) pomnożony przez dwukrotność jej poziomu. Ponadto do zakończenia codziennych przygotowań lub powrotu do przygód zyskuje premię statusową +1 do wszystkich rzutów obronnych.</p>"
         },
         "Basic Meal (Success)": {
-            "name": "Posiłek podstawowy (Sukces)",
-            "description": "<p>Przygotowujesz posiłek. Postać, która go zje, otrzymuje premię +1 do wszystkich rzutów obronnych, dopóki nie zakończy codziennych przygotowań lub nie wyruszy ponownie na przygodę.</p>"
+            "name": "Podstawowy Posiłek (Sukces)",
+            "description": "<p>Przygotowujesz posiłek. Postać, która go zje, zyskuje premię statusową +1 do wszystkich rzutów obronnych do zakończenia codziennych przygotowań lub powrotu do przygód.</p>"
         },
         "Black Linnorm Stew": {
-            "name": "Gulasz z czarnego linnorma",
-            "description": "<p><strong>Cena przepisu</strong> 1200 sz</p><p><strong>Składniki</strong> 8 podstawowych, 3 specjalne</p><p><strong>Przygotowanie</strong> ST 43 Wiedza o Kucharstwie lub ST 45 Przetrwanie</p><p><strong>Wymagania</strong> legendarna biegłość w Arkanach lub Naturze</p><p><strong>Ulubiony posiłek</strong> Premia statusu +2 do testów Percepcji.</p><hr /><p><strong>Krytyczny Sukces</strong> Posiłek zapewnia premię statusu +3 do rzutów obronnych przeciwko klątwom i truciznom. Gdy następnym razem otrzymasz obrażenia, zyskujesz szybkie leczenie 10. Działa ono przez 1 minutę lub do chwili, gdy umrzesz albo odzyskasz wszystkie Punkty Wytrzymałości, zależnie od tego, co nastąpi wcześniej.<br /><strong>Sukces</strong> Posiłek zapewnia premię statusu +3 do rzutów obronnych przeciwko klątwom i truciznom.<br /><strong>Krytyczna Porażka</strong> Posiłek przenosi na ciebie część śmiertelnej klątwy linnorma. Otrzymujesz stan Potępiony 1 na 24 godziny. Jest to efekt klątwy.</p>",
+            "name": "Gulasz z Czarnego Linnorma",
+            "description": "<p><strong>Cena przepisu</strong> 1 200 sz</p><p><strong>Składniki</strong> 8 podstawowych, 3 specjalne</p><p><strong>Przygotowanie</strong> Wiedza o Kucharstwie (ST 43) lub Przetrwanie (ST 45)</p><p><strong>Wymagania</strong> Legenda w Arkanach lub Naturze</p><p><strong>Ulubiony Posiłek</strong> Premia statusowa +2 do testów Percepcji.</p><hr /><p><strong>Krytyczny Sukces</strong> Zyskujesz premię statusową +3 do rzutów obronnych przeciwko efektom klątw i trucizn. Ponadto gdy następnym razem otrzymasz obrażenia, zyskujesz Szybkie Leczenie 10 na 1 minutę. Efekt kończy się wcześniej, jeśli umrzesz lub odzyskasz wszystkie PW.<br /><strong>Sukces</strong> Zyskujesz premię statusową +3 do rzutów obronnych przeciwko efektom klątw i trucizn.<br /><strong>Krytyczna Porażka</strong> Posiłek przenosi na ciebie część śmiertelnej klątwy linnorma. Zyskujesz stan Potępiony 1 na 24 godziny. Jest to efekt klątwy.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -139,28 +139,28 @@
             }
         },
         "Black Linnorm Stew (Critical Failure)": {
-            "name": "Gulasz z czarnego linnorma (krytyczna porażka)",
-            "description": "<p>Posiłek przenosi na ciebie część śmiertelnej klątwy linnorma. Otrzymujesz stan @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Potępiony} 1 na 24 godziny. Jest to efekt klątwy.</p>"
+            "name": "Gulasz z Czarnego Linnorma (Krytyczna Porażka)",
+            "description": "<p>Posiłek przenosi na ciebie część śmiertelnej klątwy linnorma. Zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Potępiony} 1 na 24 godziny. Jest to efekt klątwy.</p>"
         },
         "Black Linnorm Stew (Critical Success)": {
-            "name": "Gulasz z czarnego linnorma (krytyczny sukces)",
-            "description": "<p>Posiłek zapewnia premię statusu +3 do rzutów obronnych przeciwko klątwom i truciznom. Gdy następnym razem otrzymasz obrażenia, zyskujesz szybkie leczenie 10. Działa ono przez 1 minutę lub do chwili, gdy umrzesz albo odzyskasz wszystkie Punkty Wytrzymałości, zależnie od tego, co nastąpi wcześniej.</p>"
+            "name": "Gulasz z Czarnego Linnorma (Krytyczny Sukces)",
+            "description": "<p>Zyskujesz premię statusową +3 do rzutów obronnych przeciwko efektom klątw i trucizn. Ponadto gdy następnym razem otrzymasz obrażenia, zyskujesz Szybkie Leczenie 10 na 1 minutę. Efekt kończy się wcześniej, jeśli umrzesz lub odzyskasz wszystkie PW.</p>"
         },
         "Black Linnorm Stew (Favorite Meal)": {
-            "name": "Gulasz z czarnego linnorma (ulubiony posiłek)",
-            "description": "<p>Premia statusu +2 do testów Percepcji.</p>"
+            "name": "Gulasz z Czarnego Linnorma (Ulubiony Posiłek)",
+            "description": "<p>Premia statusowa +2 do testów Percepcji.</p>"
         },
         "Black Linnorm Stew (Success)": {
-            "name": "Gulasz z czarnego linnorma (sukces)",
-            "description": "<p>Posiłek zapewnia premię statusu +3 do rzutów obronnych przeciwko klątwom i truciznom.</p>"
+            "name": "Gulasz z Czarnego Linnorma (Sukces)",
+            "description": "<p>Zyskujesz premię statusową +3 do rzutów obronnych przeciwko efektom klątw i trucizn.</p>"
         },
         "Black Linnorn Stew - Fast Healing": {
-            "name": "Gulasz z czarnego linnorma – szybkie leczenie",
-            "description": "<p>Gdy następnym razem otrzymasz obrażenia, zyskujesz szybkie leczenie 10. Działa ono przez 1 minutę lub do chwili, gdy umrzesz albo odzyskasz wszystkie Punkty Wytrzymałości, zależnie od tego, co nastąpi wcześniej.</p>"
+            "name": "Gulasz z Czarnego Linnorma – Szybkie Leczenie",
+            "description": "<p>Gdy następnym razem otrzymasz obrażenia, zyskujesz Szybkie Leczenie 10 na 1 minutę. Efekt kończy się wcześniej, jeśli umrzesz lub odzyskasz wszystkie PW.</p>"
         },
         "Broiled Oysters": {
-            "name": "Zapiekane ostrygi",
-            "description": "<p><strong>Cena przepisu</strong> 3 sz</p><p><strong>Składniki</strong> 2 podstawowe, 1 specjalny</p><p><strong>Przygotowanie</strong> ST 20 Wiedza o Kucharstwie lub ST 22 Przetrwanie</p><p><strong>Ulubiony posiłek</strong> Premia statusu +1 do rzutów obronnych przeciwko zaklęciom okultystycznym.</p><hr /><p><strong>Krytyczny Sukces</strong> Przez 24 godziny zyskujesz premię statusu +1 do testów Okultyzmu przy Identyfikacji Magii, Nauce Zaklęcia i Przywołaniu Wiedzy.</p><p><strong>Sukces</strong> Do rozpoczęcia codziennych przygotowań zyskujesz premię statusu +1 do testów Okultyzmu przy Identyfikacji Magii, Nauce Zaklęcia i Przywołaniu Wiedzy.</p><p><strong>Krytyczna Porażka</strong> Źle przyrządzone ostrygi wywołują łagodne, lecz rozpraszające halucynacje. Na 24 godziny otrzymujesz karę statusu –1 do testów Percepcji. Jest to efekt trucizny.</p>",
+            "name": "Zapiekane Ostrygi",
+            "description": "<p><strong>Cena przepisu</strong> 3 sz</p><p><strong>Składniki</strong> 2 podstawowe, 1 specjalny</p><p><strong>Przygotowanie</strong> Wiedza o Kucharstwie (ST 20) lub Przetrwanie (ST 22)</p><p><strong>Ulubiony Posiłek</strong> Premia statusowa +1 do rzutów obronnych przeciwko zaklęciom okultystycznym.</p><hr /><p><strong>Krytyczny Sukces</strong> Przez 24 godziny zyskujesz premię statusową +1 do testów Okultyzmu wykonywanych w ramach akcji Identyfikacja Magii, Nauka Zaklęcia i Przywołanie Wiedzy.</p><p><strong>Sukces</strong> Do rozpoczęcia codziennych przygotowań zyskujesz premię statusową +1 do testów Okultyzmu wykonywanych w ramach akcji Identyfikacja Magii, Nauka Zaklęcia i Przywołanie Wiedzy.</p><p><strong>Krytyczna Porażka</strong> Źle przyrządzone ostrygi wywołują łagodne, lecz rozpraszające omamy. Przez 24 godziny masz karę statusową –1 do testów Percepcji. Jest to efekt trucizny.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -188,28 +188,28 @@
             }
         },
         "Broiled Oysters (Critical Failure)": {
-            "name": "Zapiekane ostrygi (krytyczna porażka)",
-            "description": "<p>Źle przyrządzone ostrygi wywołują łagodne, lecz rozpraszające halucynacje. Na 24 godziny otrzymujesz karę statusu –1 do testów Percepcji. Jest to efekt trucizny.</p>"
+            "name": "Zapiekane Ostrygi (Krytyczna Porażka)",
+            "description": "<p>Źle przyrządzone ostrygi wywołują łagodne, lecz rozpraszające omamy. Przez 24 godziny masz karę statusową –1 do testów Percepcji. Jest to efekt trucizny.</p>"
         },
         "Broiled Oysters (Critical Success)": {
-            "name": "Zapiekane ostrygi (krytyczny sukces)",
-            "description": "<p>Przez 24 godziny zyskujesz premię statusu +1 do testów Okultyzmu przy Identyfikacji Magii, Nauce Zaklęcia i Przywołaniu Wiedzy.</p>"
+            "name": "Zapiekane Ostrygi (Krytyczny Sukces)",
+            "description": "<p>Przez 24 godziny zyskujesz premię statusową +1 do testów Okultyzmu wykonywanych w ramach akcji Identyfikacja Magii, Nauka Zaklęcia i Przywołanie Wiedzy.</p>"
         },
         "Broiled Oysters (Favorite Meal)": {
-            "name": "Zapiekane ostrygi (ulubiony posiłek)",
-            "description": "<p data-pm-slice=\"1 1 []\">Premia statusu +1 do rzutów obronnych przeciwko zaklęciom okultystycznym.</p>"
+            "name": "Zapiekane Ostrygi (Ulubiony Posiłek)",
+            "description": "<p data-pm-slice=\"1 1 []\">Premia statusowa +1 do rzutów obronnych przeciwko zaklęciom okultystycznym.</p>"
         },
         "Broiled Oysters (Success)": {
-            "name": "Zapiekane ostrygi (sukces)",
-            "description": "<p>Do rozpoczęcia codziennych przygotowań zyskujesz premię statusu +1 do testów Okultyzmu przy Identyfikacji Magii, Nauce Zaklęcia i Przywołaniu Wiedzy.</p>"
+            "name": "Zapiekane Ostrygi (Sukces)",
+            "description": "<p>Do rozpoczęcia codziennych przygotowań zyskujesz premię statusową +1 do testów Okultyzmu wykonywanych w ramach akcji Identyfikacja Magii, Nauka Zaklęcia i Przywołanie Wiedzy.</p>"
         },
         "Careful Casting": {
-            "name": "Ostrożne rzucanie zaklęć",
-            "description": "<p><strong>Częstotliwość</strong> raz dziennie. <strong>Wyzwalacz</strong> reakcja przerywa twoje zaklęcie. <strong>Efekt</strong> Skupiasz się na rzucaniu zaklęcia, by nie utracić nad nim kontroli. Wykonaj <span class=\"with-repost\" data-pf2-traits data-pf2-label=\"Succulent Sausages DC\" data-pf2-repost-flavor=\"Succulent Sausages\" data-pf2-show-dc=\"owner\" data-pf2-adjustment data-pf2-check=\"flat\" data-pf2-dc=\"15\"><span data-visibility=\"owner\">ST 15</span> płaski test</span>. Sukces oznacza, że nikt nie przerywa ci rzucania zaklęcia i udaje ci się je rzucić.</p>"
+            "name": "Ostrożne Rzucanie Zaklęć",
+            "description": "<p><strong>Częstotliwość</strong> raz dziennie <strong>Wyzwalacz</strong> Reakcja przerywa rzucanie twojego zaklęcia. <strong>Efekt</strong> Skupiasz się, by utrzymać zaklęcie. Wykonaj płaski test o <span class=\"with-repost\" data-pf2-traits data-pf2-label=\"Succulent Sausages DC\" data-pf2-repost-flavor=\"Succulent Sausages\" data-pf2-show-dc=\"owner\" data-pf2-adjustment data-pf2-check=\"flat\" data-pf2-dc=\"15\"><span data-visibility=\"owner\">ST 15</span></span>. Przy sukcesie unikasz przerwania i skutecznie rzucasz zaklęcie.</p>"
         },
         "Cheese Crostata": {
-            "name": "Tarta serowa",
-            "description": "<p><strong>Przepis</strong> Cena 8 sz</p><p><strong>Składniki</strong> 4 podstawowe</p><p><strong>Przygotowanie</strong> ST 22 Wiedza o Kucharstwie lub ST 24 Przetrwanie</p><p><strong>Ulubiony posiłek</strong> Premia statusu +1 do testów Religii.</p><hr /><p><strong>Krytyczny Sukces</strong> Zyskujesz premię statusu +1 do rzutów obronnych przeciwko efektom wywołującym stan Osłabiony lub Zmęczony. Przez najbliższe 2 dni możesz obyć się bez snu do 20 godzin, zanim otrzymasz stan Zmęczony.</p><p><strong>Sukces</strong> Przez najbliższe 24 godziny możesz obyć się bez snu do 18 godzin, zanim otrzymasz stan Zmęczony.</p><p><strong>Krytyczna Porażka</strong> Ciężkostrawny posiłek ci zaszkodził. Otrzymujesz Mdłości 1, dopóki nie prześpisz całej nocy.</p><h2> </h2>",
+            "name": "Tarta Serowa",
+            "description": "<p><strong>Cena</strong> przepisu 8 sz</p><p><strong>Składniki</strong> 4 podstawowe</p><p><strong>Przygotowanie</strong> Wiedza o Kucharstwie (ST 22) lub Przetrwanie (ST 24)</p><p><strong>Ulubiony Posiłek</strong> Premia statusowa +1 do testów Religii.</p><hr /><p><strong>Krytyczny Sukces</strong> Zyskujesz premię statusową +1 do rzutów obronnych przeciwko efektom powodującym stan Osłabiony lub Zmęczony. Przez następne 2 dni możesz pozostawać bez snu do 20 godzin, zanim zyskasz stan Zmęczony.</p><p><strong>Sukces</strong> Przez następne 24 godziny możesz pozostawać bez snu do 18 godzin, zanim zyskasz stan Zmęczony.</p><p><strong>Krytyczna Porażka</strong> Ciężkostrawny posiłek ci nie służy. Zyskujesz stan Mdłości 1 do zakończenia pełnego nocnego odpoczynku.</p><h2> </h2>",
             "rules": {
                 "0": {
                     "choices": {
@@ -237,28 +237,28 @@
             }
         },
         "Cheese Crostata (Critical Failure)": {
-            "name": "Tarta serowa (krytyczna porażka)",
-            "description": "<p>Ciężkostrawny posiłek ci zaszkodził. Otrzymujesz Mdłości 1, dopóki nie prześpisz całej nocy.</p>"
+            "name": "Tarta Serowa (Krytyczna Porażka)",
+            "description": "<p>Ciężkostrawny posiłek ci nie służy. Zyskujesz stan Mdłości 1 do zakończenia pełnego nocnego odpoczynku.</p>"
         },
         "Cheese Crostata (Critical Success 1)": {
-            "name": "Tarta serowa (krytyczny sukces 1)",
-            "description": "<p>Zyskujesz premię statusu +1 do rzutów obronnych przeciwko efektom wywołującym stan Osłabiony lub Zmęczony.</p>"
+            "name": "Tarta Serowa (Krytyczny Sukces 1)",
+            "description": "<p>Zyskujesz premię statusową +1 do rzutów obronnych przeciwko efektom powodującym stan Osłabiony lub Zmęczony.</p>"
         },
         "Cheese Crostata (Critical Success 2)": {
-            "name": "Tarta serowa (krytyczny sukces 2)",
-            "description": "<p>Przez najbliższe 2 dni możesz obyć się bez snu do 20 godzin, zanim otrzymasz stan Zmęczony.</p>"
+            "name": "Tarta Serowa (Krytyczny Sukces 2)",
+            "description": "<p>Przez następne 2 dni możesz pozostawać bez snu do 20 godzin, zanim zyskasz stan Zmęczony.</p>"
         },
         "Cheese Crostata (Favorite Meal)": {
-            "name": "Tarta serowa (ulubiony posiłek)",
-            "description": "<p>Premia statusu +1 do testów Religii.</p>"
+            "name": "Tarta Serowa (Ulubiony Posiłek)",
+            "description": "<p>Premia statusowa +1 do testów Religii.</p>"
         },
         "Cheese Crostata (Success)": {
-            "name": "Tarta serowa (sukces)",
-            "description": "<p>Przez najbliższe 24 godziny możesz obyć się bez snu do 18 godzin, zanim otrzymasz stan Zmęczony.</p>"
+            "name": "Tarta Serowa (Sukces)",
+            "description": "<p>Przez następne 24 godziny możesz pozostawać bez snu do 18 godzin, zanim zyskasz stan Zmęczony.</p>"
         },
         "Chocolate Ice Cream": {
-            "name": "Lody czekoladowe",
-            "description": "<p><strong>Przepis</strong> Cena 5 sz</p><p><strong>Składniki</strong> 2 podstawowe, 1 specjalny</p><p><strong>Przygotowanie</strong> ST 19 Wiedza o Kucharstwie lub ST 21 Przetrwanie</p><p><strong>Wymagania</strong> zdolność rzucania zaklęć zimna lub magicznego wywoływania efektów zimna</p><p><strong>Ulubiony posiłek</strong> Premia statusu +1 do wszystkich testów Wiedzy przy Przywołaniu Wiedzy.</p><hr /><p><strong>Krytyczny Sukces</strong> Lody są idealne. Na 24 godziny zyskujesz premię statusu +1 do testów Występów.</p><p><strong>Sukces</strong> Jak przy krytycznym sukcesie, ale premia wygasa z chwilą rozpoczęcia codziennych przygotowań.</p><p><strong>Krytyczna Porażka</strong> Lody są zbyt zimne, zbyt słodkie albo jedno i drugie. Posiłek nie daje żadnych szczególnych korzyści. Z rozczarowania otrzymujesz karę statusu –1 do rzutów obronnych przeciwko efektom emocji na 24 godziny lub do pierwszego krytycznego sukcesu w takim rzucie, zależnie od tego, co nastąpi wcześniej.</p>",
+            "name": "Lody Czekoladowe",
+            "description": "<p><strong>Cena</strong> przepisu 5 sz</p><p><strong>Składniki</strong> 2 podstawowe, 1 specjalny</p><p><strong>Przygotowanie</strong> Wiedza o Kucharstwie (ST 19) lub Przetrwanie (ST 21)</p><p><strong>Wymagania</strong> możliwość rzucenia zaklęcia zimna lub magicznego wywołania efektu zimna</p><p><strong>Ulubiony Posiłek</strong> Premia statusowa +1 do wszystkich testów Wiedzy wykonywanych w ramach akcji Przywołanie Wiedzy.</p><hr /><p><strong>Krytyczny Sukces</strong> Lody są doskonałe. Przez 24 godziny zyskujesz premię statusową +1 do testów Występów.</p><p><strong>Sukces</strong> Jak przy krytycznym sukcesie, ale premia wygasa z chwilą rozpoczęcia codziennych przygotowań.</p><p><strong>Krytyczna Porażka</strong> Lody są zbyt zimne, zbyt słodkie albo jedno i drugie. Posiłek nie daje żadnych szczególnych korzyści, a rozczarowanie powoduje karę statusową –1 do rzutów obronnych przeciwko efektom emocji. Kara utrzymuje się przez 24 godziny lub do pierwszego krytycznego sukcesu w takim rzucie, zależnie od tego, co nastąpi wcześniej.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -286,24 +286,24 @@
             }
         },
         "Chocolate Ice Cream (Critical Failure)": {
-            "name": "Lody czekoladowe (krytyczna porażka)",
-            "description": "<p>Lody są zbyt zimne, zbyt słodkie albo jedno i drugie. Posiłek nie daje żadnych szczególnych korzyści. Z rozczarowania otrzymujesz karę statusu –1 do rzutów obronnych przeciwko efektom emocji na 24 godziny lub do pierwszego krytycznego sukcesu w takim rzucie, zależnie od tego, co nastąpi wcześniej.</p>"
+            "name": "Lody Czekoladowe (Krytyczna Porażka)",
+            "description": "<p>Lody są zbyt zimne, zbyt słodkie albo jedno i drugie. Posiłek nie daje żadnych szczególnych korzyści, a rozczarowanie powoduje karę statusową –1 do rzutów obronnych przeciwko efektom emocji. Kara utrzymuje się przez 24 godziny lub do pierwszego krytycznego sukcesu w takim rzucie, zależnie od tego, co nastąpi wcześniej.</p>"
         },
         "Chocolate Ice Cream (Critical Success)": {
-            "name": "Lody czekoladowe (krytyczny sukces)",
-            "description": "<p>Lody są idealne. Na 24 godziny zyskujesz premię statusu +1 do testów Występów.</p>"
+            "name": "Lody Czekoladowe (Krytyczny Sukces)",
+            "description": "<p>Lody są doskonałe. Przez 24 godziny zyskujesz premię statusową +1 do testów Występów.</p>"
         },
         "Chocolate Ice Cream (Favorite Meal)": {
-            "name": "Lody czekoladowe (ulubiony posiłek)",
-            "description": "<p>Premia statusu +1 do wszystkich testów Wiedzy przy Przywołaniu Wiedzy.</p>"
+            "name": "Lody Czekoladowe (Ulubiony Posiłek)",
+            "description": "<p>Premia statusowa +1 do wszystkich testów Wiedzy wykonywanych w ramach akcji Przywołanie Wiedzy.</p>"
         },
         "Chocolate Ice Cream (Success)": {
-            "name": "Lody czekoladowe (sukces)",
-            "description": "<p>Lody są idealne. Do czasu codziennych przygotowań zyskujesz premię statusu +1 do testów Występów.</p>"
+            "name": "Lody Czekoladowe (Sukces)",
+            "description": "<p>Lody są doskonałe. Do czasu codziennych przygotowań zyskujesz premię statusową +1 do testów Występów.</p>"
         },
         "Fish-On-A-Stick": {
-            "name": "Ryba na patyku",
-            "description": "<p><strong>Cena przepisu</strong> 1 sz</p><p><strong>Składniki</strong> 2 podstawowe</p><p><strong>Przygotowanie</strong> ST 17 Wiedza o Kucharstwie lub ST 19 Przetrwanie</p><p><strong>Ulubiony posiłek</strong> Jeśli w ciągu najbliższych 8 godzin rozpoczniesz odpoczynek, wystarczy ci 7 godzin snu przed rozpoczęciem codziennych przygotowań.</p><hr /><p><strong>Krytyczny Sukces</strong> Przez najbliższe 2 dni możesz obyć się bez snu do 18 godzin, zanim otrzymasz stan Zmęczony.</p><p><strong>Sukces</strong> Przez najbliższe 24 godziny możesz obyć się bez snu do 17 godzin, zanim otrzymasz stan Zmęczony.</p><p><strong>Krytyczna Porażka</strong> Nieświeża ryba utrudnia ci regenerację podczas snu. Przed codziennymi przygotowaniami musisz przespać 9 godzin zamiast 8.</p>",
+            "name": "Ryba na Patyku",
+            "description": "<p><strong>Cena przepisu</strong> 1 sz</p><p><strong>Składniki</strong> 2 podstawowe</p><p><strong>Przygotowanie</strong> Wiedza o Kucharstwie (ST 17) lub Przetrwanie (ST 19)</p><p><strong>Ulubiony Posiłek</strong> Jeśli w ciągu następnych 8 godzin rozpoczniesz odpoczynek, wystarczy ci 7 godzin snu, by przystąpić do codziennych przygotowań. Dotyczy to tylko najbliższego odpoczynku.</p><hr /><p><strong>Krytyczny Sukces</strong> Przez 2 dni możesz pozostawać bez snu do 18 godzin, zanim zyskasz stan Zmęczony.</p><p><strong>Sukces</strong> Przez następne 24 godziny możesz pozostawać bez snu do 17 godzin, zanim zyskasz stan Zmęczony.</p><p><strong>Krytyczna Porażka</strong> Nieświeża ryba utrudnia ci regenerację podczas snu. Aby przystąpić do codziennych przygotowań, musisz przespać 9 godzin zamiast 8.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -331,24 +331,24 @@
             }
         },
         "Fish-On-A-Stick (Critical Failure)": {
-            "name": "Ryba na patyku (krytyczna porażka)",
-            "description": "<p>Nieświeża ryba utrudnia ci regenerację podczas snu. Przed codziennymi przygotowaniami musisz przespać 9 godzin zamiast 8.</p>"
+            "name": "Ryba na Patyku (Krytyczna Porażka)",
+            "description": "<p>Nieświeża ryba utrudnia ci regenerację podczas snu. Aby przystąpić do codziennych przygotowań, musisz przespać 9 godzin zamiast 8.</p>"
         },
         "Fish-On-A-Stick (Critical Success)": {
-            "name": "Ryba na patyku (krytyczny sukces)",
-            "description": "<p data-pm-slice=\"1 1 []\">Przez najbliższe 2 dni możesz obyć się bez snu do 18 godzin, zanim otrzymasz stan Zmęczony.</p>"
+            "name": "Ryba na Patyku (Krytyczny Sukces)",
+            "description": "<p data-pm-slice=\"1 1 []\">Przez 2 dni możesz pozostawać bez snu do 18 godzin, zanim zyskasz stan Zmęczony.</p>"
         },
         "Fish-On-A-Stick (Favorite Meal)": {
-            "name": "Ryba na patyku (ulubiony posiłek)",
-            "description": "<p>Jeśli w ciągu najbliższych 8 godzin rozpoczniesz odpoczynek, wystarczy ci 7 godzin snu przed rozpoczęciem codziennych przygotowań.</p>"
+            "name": "Ryba na Patyku (Ulubiony Posiłek)",
+            "description": "<p>Jeśli w ciągu następnych 8 godzin rozpoczniesz odpoczynek, wystarczy ci 7 godzin snu, by przystąpić do codziennych przygotowań. Dotyczy to tylko najbliższego odpoczynku.</p>"
         },
         "Fish-On-A-Stick (Success)": {
-            "name": "Ryba na patyku (sukces)",
-            "description": "<p>Przez najbliższe 24 godziny możesz obyć się bez snu do 17 godzin, zanim otrzymasz stan Zmęczony.</p>"
+            "name": "Ryba na Patyku (Sukces)",
+            "description": "<p>Przez następne 24 godziny możesz pozostawać bez snu do 17 godzin, zanim zyskasz stan Zmęczony.</p>"
         },
         "Giant Scrambled Egg": {
-            "name": "Olbrzymia jajecznica",
-            "description": "<p><strong>Przepis</strong> Cena 150 sz</p><p><strong>Składniki</strong> 6 podstawowych, 2 specjalne</p><p><strong>Przygotowanie</strong> ST 33 Wiedza o Kucharstwie lub ST 35 Przetrwanie</p><p><strong>Ulubiony posiłek</strong> Premia statusu +1 do rzutów obrażeń od Ataków wręcz bronią wymagającą użycia obu rąk.</p><hr /><p><strong>Krytyczny Sukces</strong> Na 24 godziny zyskujesz premię statusu +2 do rzutów obronnych.</p><p><strong>Sukces</strong> Na 24 godziny zyskujesz premię statusu +1 do rzutów obronnych.</p><p><strong>Krytyczna Porażka</strong> Posiłek cię rozczarowuje. Otrzymujesz karę statusu –2 do rzutów obronnych przeciwko efektom emocji na 24 godziny lub do pierwszego krytycznego sukcesu w takim rzucie, zależnie od tego, co nastąpi wcześniej.</p>",
+            "name": "Jajecznica Olbrzyma",
+            "description": "<p><strong>Cena</strong> przepisu 150 sz</p><p><strong>Składniki</strong> 6 podstawowych, 2 specjalne</p><p><strong>Przygotowanie</strong> Wiedza o Kucharstwie (ST 33) lub Przetrwanie (ST 35)</p><p><strong>Ulubiony Posiłek</strong> Premia statusowa +1 do rzutów na obrażenia od Ataków wręcz bronią wymagającą użycia 2 rąk.</p><hr /><p><strong>Krytyczny Sukces</strong> Przez 24 godziny zyskujesz premię statusową +2 do rzutów obronnych.</p><p><strong>Sukces</strong> Przez 24 godziny zyskujesz premię statusową +1 do rzutów obronnych.</p><p><strong>Krytyczna Porażka</strong> Posiłek cię rozczarowuje. Masz karę statusową –2 do rzutów obronnych przeciwko efektom emocji przez 24 godziny lub do pierwszego krytycznego sukcesu w takim rzucie, zależnie od tego, co nastąpi wcześniej.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -376,24 +376,24 @@
             }
         },
         "Giant Scrambled Egg  (Critical Failure)": {
-            "name": "Olbrzymia jajecznica (krytyczna porażka)",
-            "description": "<p>Posiłek cię rozczarowuje. Otrzymujesz karę statusu –2 do rzutów obronnych przeciwko efektom emocji na 24 godziny lub do pierwszego krytycznego sukcesu w takim rzucie, zależnie od tego, co nastąpi wcześniej.</p>"
+            "name": "Jajecznica Olbrzyma (Krytyczna Porażka)",
+            "description": "<p>Posiłek cię rozczarowuje. Masz karę statusową –2 do rzutów obronnych przeciwko efektom emocji przez 24 godziny lub do pierwszego krytycznego sukcesu w takim rzucie, zależnie od tego, co nastąpi wcześniej.</p>"
         },
         "Giant Scrambled Egg (Critical Success)": {
-            "name": "Olbrzymia jajecznica (krytyczny sukces)",
-            "description": "<p>Na 24 godziny zyskujesz premię statusu +2 do rzutów obronnych.</p>"
+            "name": "Jajecznica Olbrzyma (Krytyczny Sukces)",
+            "description": "<p>Przez 24 godziny zyskujesz premię statusową +2 do rzutów obronnych.</p>"
         },
         "Giant Scrambled Egg (Favorite Meal)": {
-            "name": "Olbrzymia jajecznica (ulubiony posiłek)",
-            "description": "<p>Premia statusu +1 do rzutów obrażeń od Ataków wręcz bronią wymagającą użycia obu rąk.</p>"
+            "name": "Jajecznica Olbrzyma (Ulubiony Posiłek)",
+            "description": "<p>Premia statusowa +1 do rzutów na obrażenia od Ataków wręcz bronią wymagającą użycia 2 rąk.</p>"
         },
         "Giant Scrambled Egg (Success)": {
-            "name": "Olbrzymia jajecznica (sukces)",
-            "description": "<p>Na 24 godziny zyskujesz premię statusu +1 do rzutów obronnych.</p>"
+            "name": "Jajecznica Olbrzyma (Sukces)",
+            "description": "<p>Przez 24 godziny zyskujesz premię statusową +1 do rzutów obronnych.</p>"
         },
         "Grilled Silver Eel": {
-            "name": "Grillowany srebrny węgorz",
-            "description": "<p><strong>Przepis</strong> <strong>Cena</strong> 13 sz</p><p><strong>Składniki</strong> 4 podstawowe, 1 specjalny</p><p><strong>Przygotowanie</strong> ST 24 Wiedza o Kucharstwie lub ST 26 Przetrwanie</p><p><strong>Ulubiony posiłek</strong> Posiłek zapewnia poniższą akcję. Możesz jej użyć raz w ciągu najbliższych 24 godzin. </p><p><strong>Aktywacja</strong> <span class=\"pf2-icon\">f</span> wizualizacja. <strong>Częstotliwość</strong> raz na posiłek. <strong>Efekt </strong>Twoja Szybkość wzrasta o 5 stóp na 1 minutę. @UUID[Compendium.pf2e-kingmaker-tools.kingmaker-tools-meal-effects.Item.cFxiQsxvPP31qJhB]{Grillowany srebrny węgorz – szybkość}</p><hr /><p><strong>Krytyczny Sukces</strong> Na 24 godziny zyskujesz premię statusu +1 do Kłamstwa i Przedzierania się.</p><p><strong>Sukces</strong> Na 24 godziny zyskujesz premię statusu +1 do Przedzierania się.</p><p><strong>Krytyczna Porażka</strong> Węgorz ci zaszkodził. Skurcze żołądka i duszności utrudniają poruszanie się. Twoja Szybkość spada o 5 stóp do zakończenia codziennych przygotowań. Jest to efekt trucizny.</p>",
+            "name": "Grillowany Srebrny Węgorz",
+            "description": "<p><strong>Cena</strong> <strong>przepisu</strong> 13 sz</p><p><strong>Składniki</strong> 4 podstawowe, 1 specjalny</p><p><strong>Przygotowanie</strong> Wiedza o Kucharstwie (ST 24) lub Przetrwanie (ST 26)</p><p><strong>Ulubiony Posiłek</strong> Posiłek daje ci poniższą akcję. Możesz jej użyć raz w ciągu następnych 24 godzin. </p><p><strong>Aktywacja</strong> <span class=\"pf2-icon\">f</span> wizualizacja <strong>Częstotliwość</strong> raz na posiłek <strong>Efekt </strong>Twoja Szybkość wzrasta o 5 stóp na 1 minutę. @UUID[Compendium.pf2e-kingmaker-tools.kingmaker-tools-meal-effects.Item.cFxiQsxvPP31qJhB]{Grillowany Srebrny Węgorz – Szybkość}</p><hr /><p><strong>Krytyczny Sukces</strong> Przez 24 godziny zyskujesz premię statusową +1 do testów w ramach akcji Kłamstwo i Przedzieranie się.</p><p><strong>Sukces</strong> Przez 24 godziny zyskujesz premię statusową +1 do testów w ramach akcji Przedzieranie się.</p><p><strong>Krytyczna Porażka</strong> Węgorz ci nie służy. Skurcze żołądka i duszności utrudniają poruszanie się. Twoja Szybkość maleje o 5 stóp do zakończenia codziennych przygotowań. Jest to efekt trucizny.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -421,28 +421,28 @@
             }
         },
         "Grilled Silver Eel (Critical Failure)": {
-            "name": "Grillowany srebrny węgorz (krytyczna porażka)",
-            "description": "<p>Węgorz ci zaszkodził. Skurcze żołądka i duszności utrudniają poruszanie się. Twoja Szybkość spada o 5 stóp do zakończenia codziennych przygotowań. Jest to efekt trucizny.</p>"
+            "name": "Grillowany Srebrny Węgorz (Krytyczna Porażka)",
+            "description": "<p>Węgorz ci nie służy. Skurcze żołądka i duszności utrudniają poruszanie się. Twoja Szybkość maleje o 5 stóp do zakończenia codziennych przygotowań. Jest to efekt trucizny.</p>"
         },
         "Grilled Silver Eel (Critical Success)": {
-            "name": "Grillowany srebrny węgorz (krytyczny sukces)",
-            "description": "<p>Na 24 godziny zyskujesz premię statusu +1 do Kłamstwa i Przedzierania się.</p>"
+            "name": "Grillowany Srebrny Węgorz (Krytyczny Sukces)",
+            "description": "<p>Przez 24 godziny zyskujesz premię statusową +1 do testów w ramach akcji Kłamstwo i Przedzieranie się.</p>"
         },
         "Grilled Silver Eel (Favorite Meal)": {
-            "name": "Grillowany srebrny węgorz (ulubiony posiłek)",
-            "description": "<p>Posiłek zapewnia poniższą akcję. Możesz jej użyć raz w ciągu najbliższych 24 godzin. </p>\n<p><strong>Aktywacja</strong> <span class=\"pf2-icon\">f</span> wizualizacja. <strong>Częstotliwość</strong> raz na posiłek. <strong>Efekt </strong>Twoja Szybkość wzrasta o 5 stóp na 1 minutę. @UUID[Compendium.pf2e-kingmaker-tools.kingmaker-tools-meal-effects.Item.cFxiQsxvPP31qJhB]{Grillowany srebrny węgorz – szybkość}</p>"
+            "name": "Grillowany Srebrny Węgorz (Ulubiony Posiłek)",
+            "description": "<p>Posiłek daje ci poniższą akcję. Możesz jej użyć raz w ciągu następnych 24 godzin. </p>\n<p><strong>Aktywacja</strong> <span class=\"pf2-icon\">f</span> wizualizacja <strong>Częstotliwość</strong> raz na posiłek <strong>Efekt </strong>Twoja Szybkość wzrasta o 5 stóp na 1 minutę. @UUID[Compendium.pf2e-kingmaker-tools.kingmaker-tools-meal-effects.Item.cFxiQsxvPP31qJhB]{Grillowany Srebrny Węgorz – Szybkość}</p>"
         },
         "Grilled Silver Eel (Success)": {
-            "name": "Grillowany srebrny węgorz (sukces)",
-            "description": "<p>Na 24 godziny zyskujesz premię statusu +1 do Przedzierania się.</p>"
+            "name": "Grillowany Srebrny Węgorz (Sukces)",
+            "description": "<p>Przez 24 godziny zyskujesz premię statusową +1 do testów w ramach akcji Przedzieranie się.</p>"
         },
         "Grilled Silver Eel - Speed": {
-            "name": "Grillowany srebrny węgorz – szybkość",
-            "description": "<p><strong>Aktywacja</strong> <span class=\"pf2-icon\">f</span> wizualizacja. <strong>Częstotliwość</strong> raz na posiłek. <strong>Efekt </strong>Twoja Szybkość wzrasta o 5 stóp na 1 minutę.</p>"
+            "name": "Grillowany Srebrny Węgorz – Szybkość",
+            "description": "<p><strong>Aktywacja</strong> <span class=\"pf2-icon\">f</span> wizualizacja <strong>Częstotliwość</strong> raz na posiłek <strong>Efekt </strong>Twoja Szybkość wzrasta o 5 stóp na 1 minutę.</p>"
         },
         "Haggis": {
             "name": "Haggis",
-            "description": "<p><strong>Przepis</strong> Cena 1 sz</p><p><strong>Składniki</strong> 2 podstawowe</p><p><strong>Przygotowanie</strong> ST 15 Wiedza o Kucharstwie lub ST 17 Przetrwanie</p><p><strong>Ulubiony posiłek</strong> Premia statusu +1 do rzutów obronnych na Wolę przeciwko efektom strachu przez 24 godziny.</p><hr /><p><strong>Krytyczny Sukces</strong> Posiłek wzmacnia twoją odporność na choroby. Na 24 godziny zyskujesz premię statusu +1 do rzutów obronnych przeciwko efektom wywołującym choroby lub Mdłości.</p><p><strong>Sukces</strong> Posiłek chroni przed nudnościami. Na 24 godziny zyskujesz premię statusu +1 przeciwko efektom wywołującym Mdłości.</p><p><strong>Krytyczna Porażka</strong> Po posiłku czujesz się bardzo źle. Otrzymujesz Mdłości 1, dopóki nie prześpisz całej nocy. Jest to efekt trucizny.</p>",
+            "description": "<p><strong>Cena</strong> przepisu 1 sz</p><p><strong>Składniki</strong> 2 podstawowe</p><p><strong>Przygotowanie</strong> Wiedza o Kucharstwie (ST 15) lub Przetrwanie (ST 17)</p><p><strong>Ulubiony Posiłek</strong> Premia statusowa +1 do rzutów obronnych na Wolę przeciwko efektom strachu przez 24 godziny.</p><hr /><p><strong>Krytyczny Sukces</strong> Posiłek wzmacnia twoją odporność na choroby. Przez 24 godziny zyskujesz premię statusową +1 do rzutów obronnych przeciwko efektom wywołującym chorobę lub stan Mdłości.</p><p><strong>Sukces</strong> Posiłek uodparnia cię na nudności. Przez 24 godziny zyskujesz premię statusową +1 do rzutów obronnych przeciwko efektom wywołującym stan Mdłości.</p><p><strong>Krytyczna Porażka</strong> Po posiłku czujesz się bardzo źle. Zyskujesz stan Mdłości 1 do zakończenia pełnego nocnego odpoczynku. Jest to efekt trucizny.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -470,24 +470,24 @@
             }
         },
         "Haggis (Critical Failure)": {
-            "name": "Haggis (krytyczna porażka)",
-            "description": "<p>Po posiłku czujesz się bardzo źle. Otrzymujesz Mdłości 1, dopóki nie prześpisz całej nocy. Jest to efekt trucizny.</p>"
+            "name": "Haggis (Krytyczna Porażka)",
+            "description": "<p>Po posiłku czujesz się bardzo źle. Zyskujesz stan Mdłości 1 do zakończenia pełnego nocnego odpoczynku. Jest to efekt trucizny.</p>"
         },
         "Haggis (Critical Success)": {
-            "name": "Haggis (krytyczny sukces)",
-            "description": "<p>Posiłek wzmacnia twoją odporność na choroby. Na 24 godziny zyskujesz premię statusu +1 do rzutów obronnych przeciwko efektom wywołującym choroby lub Mdłości.</p>"
+            "name": "Haggis (Krytyczny Sukces)",
+            "description": "<p>Posiłek wzmacnia twoją odporność na choroby. Przez 24 godziny zyskujesz premię statusową +1 do rzutów obronnych przeciwko efektom wywołującym chorobę lub stan Mdłości.</p>"
         },
         "Haggis (Favorite Meal)": {
-            "name": "Haggis (ulubiony posiłek)",
-            "description": "<p>Premia statusu +1 do rzutów obronnych na Wolę przeciwko efektom strachu przez 24 godziny.</p>"
+            "name": "Haggis (Ulubiony Posiłek)",
+            "description": "<p>Premia statusowa +1 do rzutów obronnych na Wolę przeciwko efektom strachu przez 24 godziny.</p>"
         },
         "Haggis (Success)": {
-            "name": "Haggis (sukces)",
-            "description": "<p data-pm-slice=\"1 1 []\">Posiłek chroni przed nudnościami. Na 24 godziny zyskujesz premię statusu +1 przeciwko efektom wywołującym Mdłości.</p>"
+            "name": "Haggis (Sukces)",
+            "description": "<p data-pm-slice=\"1 1 []\">Posiłek uodparnia cię na nudności. Przez 24 godziny zyskujesz premię statusową +1 do rzutów obronnych przeciwko efektom wywołującym stan Mdłości.</p>"
         },
         "Hearty Meal": {
-            "name": "Obfity posiłek",
-            "description": "<p><strong>Cena przepisu</strong> - (ta receptura jest dostępna automatycznie)</p><p><strong>Składniki</strong> 4 podstawowe</p><p><strong>Przygotowanie</strong> ST 14 Wiedzy o gotowaniu lub ST 16 przetrwania</p><p><strong>Ulubiony posiłek</strong> Jedzący odzyskuje dodatkową liczbę Punktów Wytrzymałości równą swojemu poziomowi, gdy odpoczywa.</p><hr /><p><strong>Krytyczny sukces</strong> Posiłek zapewnia jedzącemu premię statusu +1 do następnych 3 rzutów obronnych, które wykona w ciągu kolejnych 24 godzin.</p><p><strong>Sukces</strong> Posiłek zapewnia jedzącemu premię statusu +1 do następnego rzutu obronnego, który wykona w ciągu kolejnych 24 godzin.</p><p><strong>Krytyczna porażka</strong> Sycący posiłek sprawia, że jedzący jest przejedzony. Doznaje kary statusu -1 do testów inicjatywy, dopóki nie odpocznie i nie rozpocznie codziennych przygotowań.</p>",
+            "name": "Obfity Posiłek",
+            "description": "<p><strong>Cena przepisu</strong> — (ten przepis jest dostępny od razu)</p><p><strong>Składniki</strong> 4 podstawowe</p><p><strong>Przygotowanie</strong> Wiedza o Kucharstwie (ST 14) lub Przetrwanie (ST 16)</p><p><strong>Ulubiony Posiłek</strong> Podczas odpoczynku odzyskujesz dodatkowe PW w liczbie równej twojemu poziomowi.</p><hr /><p><strong>Krytyczny Sukces</strong> Zyskujesz premię statusową +1 do kolejnych 3 rzutów obronnych wykonanych w ciągu następnych 24 godzin.</p><p><strong>Sukces</strong> Zyskujesz premię statusową +1 do pierwszego rzutu obronnego wykonanego w ciągu następnych 24 godzin.</p><p><strong>Krytyczna Porażka</strong> Po tak obfitym posiłku czujesz się przejedzony. Masz karę statusową –1 do testów inicjatywy, dopóki nie odpoczniesz i nie rozpoczniesz codziennych przygotowań.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -515,24 +515,24 @@
             }
         },
         "Hearty Meal (Critical Failure)": {
-            "name": "Obfity posiłek (Krytyczna Porażka)",
-            "description": "<p>Obfity posiłek sprawia, że zjadający czuje się przepełniony. Otrzymuje on karę -1 do testów inicjatywy, dopóki nie odpocznie i nie rozpocznie codziennych przygotowań</p>"
+            "name": "Obfity Posiłek (Krytyczna Porażka)",
+            "description": "<p>Po tak obfitym posiłku czujesz się przejedzony. Masz karę statusową –1 do testów inicjatywy, dopóki nie odpoczniesz i nie rozpoczniesz codziennych przygotowań.</p>"
         },
         "Hearty Meal (Critical Success)": {
-            "name": "Obfity posiłek (Krytyczny Sukces)",
-            "description": "<p data-pm-slice=\"1 1 []\">Posiłek daje spożywającemu premię statusu +1 do 3 następnych rzutów obronnych, które wykona w ciągu kolejnych 24 godzin.</p>"
+            "name": "Obfity Posiłek (Krytyczny Sukces)",
+            "description": "<p data-pm-slice=\"1 1 []\">Zyskujesz premię statusową +1 do kolejnych 3 rzutów obronnych wykonanych w ciągu następnych 24 godzin.</p>"
         },
         "Hearty Meal (Favorite Meal)": {
-            "name": "Obfity posiłek (Ulubiony posiłek)",
-            "description": "<p data-pm-slice=\"1 1 []\">Podczas odpoczynku postać odzyskuje dodatkową liczbę Punktów Wytrzymałości równą jej poziomowi.</p>"
+            "name": "Obfity Posiłek (Ulubiony Posiłek)",
+            "description": "<p data-pm-slice=\"1 1 []\">Podczas odpoczynku odzyskujesz dodatkowe PW w liczbie równej twojemu poziomowi.</p>"
         },
         "Hearty Meal (Success)": {
-            "name": "Obfity posiłek (Sukces)",
-            "description": "<p>Posiłek daje spożywającemu premię statusu +1 do następnego rzutu obronnego, który wykona w ciągu kolejnych 24 godzin.</p>"
+            "name": "Obfity Posiłek (Sukces)",
+            "description": "<p>Zyskujesz premię statusową +1 do pierwszego rzutu obronnego wykonanego w ciągu następnych 24 godzin.</p>"
         },
         "Hearty Purple Soup": {
-            "name": "Pożywna purpurowa zupa",
-            "description": "<p><strong>Cena przepisu</strong> 500 sz</p><p><strong>Składniki</strong> 6 podstawowych, 3 specjalne</p><p><strong>Przygotowanie</strong> ST 40 Wiedza o Kucharstwie lub ST 42 Przetrwanie</p><p><strong>Wymagania</strong> legendarna biegłość w Naturze</p><p><strong>Ulubiony posiłek</strong> Premia przeciwko truciznom i chorobom wzrasta do +4.</p><hr /><p><strong>Krytyczny Sukces</strong> Posiłek zapewnia niewrażliwość na choroby i trucizny do 15. poziomu oraz premię statusu +3 do rzutów obronnych przeciwko truciznom i chorobom. Wykonując rzut obronny przeciwko @UUID[Compendium.pf2e.equipment-srd.Item.iRDCa4OVSTGUD3vi] lub dowolnej truciźnie do 15. poziomu, rzuć dwa razy i przyjmij wyższy wynik. Jest to efekt szczęścia.</p><p><strong>Sukces</strong> Jak przy krytycznym sukcesie, ale efekt szczęścia działa tylko przeciwko @UUID[Compendium.pf2e.equipment-srd.Item.iRDCa4OVSTGUD3vi]. Nie obejmuje innych trucizn do 15. poziomu.</p><p><strong>Krytyczna Porażka</strong> Zupa sama okazuje się trucizną. Otrzymujesz stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony} 3. Co 24 godziny wartość tego stanu maleje o 1. Jest to efekt trucizny.</p>",
+            "name": "Pożywna Purpurowa Zupa",
+            "description": "<p><strong>Cena przepisu</strong> 500 sz</p><p><strong>Składniki</strong> 6 podstawowych, 3 specjalne</p><p><strong>Przygotowanie</strong> Wiedza o Kucharstwie (ST 40) lub Przetrwanie (ST 42)</p><p><strong>Wymagania</strong> Legenda w Naturze</p><p><strong>Ulubiony Posiłek</strong> Premia przeciwko efektom trucizn i chorób wzrasta do +4.</p><hr /><p><strong>Krytyczny Sukces</strong> Zyskujesz niewrażliwość na choroby i trucizny poziomu 15 lub niższego. Ponadto zyskujesz premię statusową +3 do rzutów obronnych przeciwko efektom trucizn i chorób. Rzuty obronne przeciwko @UUID[Compendium.pf2e.equipment-srd.Item.iRDCa4OVSTGUD3vi] lub dowolnej truciźnie poziomu 15 lub niższego wykonujesz dwukrotnie, wybierając wyższy wynik. Jest to efekt szczęścia.</p><p><strong>Sukces</strong> Jak przy krytycznym sukcesie, ale efekt szczęścia obejmuje tylko rzuty przeciwko @UUID[Compendium.pf2e.equipment-srd.Item.iRDCa4OVSTGUD3vi] i nie dotyczy innych trucizn poziomu 15 lub niższego.</p><p><strong>Krytyczna Porażka</strong> Zupa, która miała cię chronić przed trucizną, sama okazuje się trująca. Zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony} 3. Wartość tego stanu maleje o 1 co 24 godziny. Jest to efekt trucizny.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -560,32 +560,32 @@
             }
         },
         "Hearty Purple Soup (Critical Failure 1)": {
-            "name": "Pożywna purpurowa zupa (krytyczna porażka 1)",
-            "description": "<p>Zupa sama okazuje się trucizną. Otrzymujesz stan <span style=\"font-family:var(--font-primary);font-size:var(--font-size-14)\">@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 3}</span>. Co 24 godziny wartość tego stanu maleje o 1. Jest to efekt trucizny.</p>"
+            "name": "Pożywna Purpurowa Zupa (Krytyczna Porażka 1)",
+            "description": "<p>Zupa, która miała cię chronić przed trucizną, sama okazuje się trująca. Zyskujesz stan <span style=\"font-family:var(--font-primary);font-size:var(--font-size-14)\">@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony 3}</span>. Wartość tego stanu maleje o 1 co 24 godziny. Jest to efekt trucizny.</p>"
         },
         "Hearty Purple Soup (Critical Failure 2)": {
-            "name": "Pożywna purpurowa zupa (krytyczna porażka 2)",
-            "description": "<p>Zupa sama okazuje się trucizną. Otrzymujesz stan <span style=\"font-family:var(--font-primary);font-size:var(--font-size-14)\">@UUID[Compendium.pf2e.conditionitems.MIRkyAjyBeXivMa7]{Osłabiony 2}</span>. Co 24 godziny wartość tego stanu maleje o 1. Jest to efekt trucizny.</p>"
+            "name": "Pożywna Purpurowa Zupa (Krytyczna Porażka 2)",
+            "description": "<p>Zupa, która miała cię chronić przed trucizną, sama okazuje się trująca. Zyskujesz stan <span style=\"font-family:var(--font-primary);font-size:var(--font-size-14)\">@UUID[Compendium.pf2e.conditionitems.MIRkyAjyBeXivMa7]{Osłabiony 2}</span>. Wartość tego stanu maleje o 1 co 24 godziny. Jest to efekt trucizny.</p>"
         },
         "Hearty Purple Soup (Critical Failure 3)": {
-            "name": "Pożywna purpurowa zupa (krytyczna porażka 3)",
-            "description": "<p>Zupa sama okazuje się trucizną. Otrzymujesz stan <span style=\"font-family:var(--font-primary);font-size:var(--font-size-14)\">@UUID[Compendium.pf2e.conditionitems.MIRkyAjyBeXivMa7]{Osłabiony 1}</span>. Co 24 godziny wartość tego stanu maleje o 1. Jest to efekt trucizny.</p>"
+            "name": "Pożywna Purpurowa Zupa (Krytyczna Porażka 3)",
+            "description": "<p>Zupa, która miała cię chronić przed trucizną, sama okazuje się trująca. Zyskujesz stan <span style=\"font-family:var(--font-primary);font-size:var(--font-size-14)\">@UUID[Compendium.pf2e.conditionitems.MIRkyAjyBeXivMa7]{Osłabiony 1}</span>. Wartość tego stanu maleje o 1 co 24 godziny. Jest to efekt trucizny.</p>"
         },
         "Hearty Purple Soup (Critical Success)": {
-            "name": "Pożywna purpurowa zupa (krytyczny sukces)",
-            "description": "<p>Posiłek zapewnia niewrażliwość na choroby i trucizny do 15. poziomu oraz premię statusu +3 do rzutów obronnych przeciwko truciznom i chorobom. Wykonując rzut obronny przeciwko @UUID[Compendium.pf2e.equipment-srd.Item.iRDCa4OVSTGUD3vi] lub dowolnej truciźnie do 15. poziomu, rzuć dwa razy i przyjmij wyższy wynik. Jest to efekt szczęścia.</p>"
+            "name": "Pożywna Purpurowa Zupa (Krytyczny Sukces)",
+            "description": "<p>Zyskujesz niewrażliwość na choroby i trucizny poziomu 15 lub niższego. Ponadto zyskujesz premię statusową +3 do rzutów obronnych przeciwko efektom trucizn i chorób. Rzuty obronne przeciwko @UUID[Compendium.pf2e.equipment-srd.Item.iRDCa4OVSTGUD3vi] lub dowolnej truciźnie poziomu 15 lub niższego wykonujesz dwukrotnie, wybierając wyższy wynik. Jest to efekt szczęścia.</p>"
         },
         "Hearty Purple Soup (Favorite Meal)": {
-            "name": "Pożywna purpurowa zupa (ulubiony posiłek)",
-            "description": "<p>Premia przeciwko truciznom i chorobom wzrasta do +4.</p>"
+            "name": "Pożywna Purpurowa Zupa (Ulubiony Posiłek)",
+            "description": "<p>Premia przeciwko efektom trucizn i chorób wzrasta do +4.</p>"
         },
         "Hearty Purple Soup (Success)": {
-            "name": "Pożywna purpurowa zupa (sukces)",
-            "description": "<p>Posiłek zapewnia niewrażliwość na choroby i trucizny do 15. poziomu oraz premię statusu +3 do rzutów obronnych przeciwko truciznom i chorobom. Wykonując rzut obronny przeciwko @UUID[Compendium.pf2e.equipment-srd.Item.iRDCa4OVSTGUD3vi], rzuć dwa razy i przyjmij wyższy wynik. Jest to efekt szczęścia.</p>"
+            "name": "Pożywna Purpurowa Zupa (Sukces)",
+            "description": "<p>Zyskujesz niewrażliwość na choroby i trucizny poziomu 15 lub niższego. Ponadto zyskujesz premię statusową +3 do rzutów obronnych przeciwko efektom trucizn i chorób. Rzuty obronne przeciwko @UUID[Compendium.pf2e.equipment-srd.Item.iRDCa4OVSTGUD3vi] wykonujesz dwukrotnie, wybierając wyższy wynik. Jest to efekt szczęścia.</p>"
         },
         "Hunter's Roast": {
-            "name": "Pieczeń myśliwska",
-            "description": "<p><strong>Cena przepisu</strong> 13 sz</p><p><strong>Składniki</strong> 4 podstawowe</p><p><strong>Przygotowanie</strong> ST 22 Wiedza o Kucharstwie lub ST 24 Przetrwanie</p><p><strong>Ulubiony posiłek</strong> Premia statusu +1 do testów Natury.</p><hr /><p><strong>Krytyczny Sukces</strong> Na maksymalnie 24 godziny zyskujesz tymczasowe Punkty Wytrzymałości w liczbie równej twojemu poziomowi.</p><p><strong>Sukces</strong> Jak przy krytycznym sukcesie, ale tymczasowe Punkty Wytrzymałości utrzymują się tylko do rozpoczęcia codziennych przygotowań.</p><p><strong>Krytyczna Porażka</strong> Pieczeń myśliwska jest niesmaczna, a do tego trująca! Otrzymujesz [[/r 2d6]] obrażeń od trucizny oraz @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości} 1, dopóki nie prześpisz całej nocy. Jest to efekt trucizny.</p>",
+            "name": "Pieczeń Myśliwska",
+            "description": "<p><strong>Cena przepisu</strong> 13 sz</p><p><strong>Składniki</strong> 4 podstawowe</p><p><strong>Przygotowanie</strong> Wiedza o Kucharstwie (ST 22) lub Przetrwanie (ST 24)</p><p><strong>Ulubiony Posiłek</strong> Premia statusowa +1 do testów Natury.</p><hr /><p><strong>Krytyczny Sukces</strong> Zyskujesz tymczasowe PW w liczbie równej twojemu poziomowi. Utrzymują się do 24 godzin.</p><p><strong>Sukces</strong> Jak przy krytycznym sukcesie, ale tymczasowe PW utrzymują się tylko do rozpoczęcia codziennych przygotowań.</p><p><strong>Krytyczna Porażka</strong> Pieczeń myśliwska jest paskudna w smaku, a do tego trująca! Otrzymujesz [[/r 2d6]] obrażeń od trucizny i zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości} 1 do zakończenia pełnego nocnego odpoczynku. Jest to efekt trucizny.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -613,28 +613,28 @@
             }
         },
         "Hunter's Roast (Critical Failure)": {
-            "name": "Pieczeń myśliwska (krytyczna porażka)",
-            "description": "<p>Pieczeń myśliwska jest niesmaczna, a do tego trująca! Otrzymujesz [[/r 2d6[poison]]] obrażeń od trucizny oraz <a class=\"content-link\" draggable=\"true\" data-uuid=\"Compendium.pf2e.conditionitems.fesd1n5eVhpCSS18\" data-id=\"fesd1n5eVhpCSS18\" data-type=\"Item\" data-pack=\"pf2e.conditionitems\" data-tooltip=\"Condition Item\">Mdłości</a> 1, dopóki nie prześpisz całej nocy. Jest to efekt trucizny.</p>"
+            "name": "Pieczeń Myśliwska (Krytyczna Porażka)",
+            "description": "<p>Pieczeń myśliwska jest paskudna w smaku, a do tego trująca! Otrzymujesz [[/r 2d6[poison]]] obrażeń od trucizny i zyskujesz stan <a class=\"content-link\" draggable=\"true\" data-uuid=\"Compendium.pf2e.conditionitems.fesd1n5eVhpCSS18\" data-id=\"fesd1n5eVhpCSS18\" data-type=\"Item\" data-pack=\"pf2e.conditionitems\" data-tooltip=\"Condition Item\">Mdłości</a> 1 do zakończenia pełnego nocnego odpoczynku. Jest to efekt trucizny.</p>"
         },
         "Hunter's Roast (Critical Success)": {
-            "name": "Pieczeń myśliwska (krytyczny sukces)",
-            "description": "<p>Na maksymalnie 24 godziny zyskujesz tymczasowe Punkty Wytrzymałości w liczbie równej twojemu poziomowi.</p>"
+            "name": "Pieczeń Myśliwska (Krytyczny Sukces)",
+            "description": "<p>Zyskujesz tymczasowe PW w liczbie równej twojemu poziomowi. Utrzymują się do 24 godzin.</p>"
         },
         "Hunter's Roast (Favorite Meal)": {
-            "name": "Pieczeń myśliwska (ulubiony posiłek)",
-            "description": "<p>Premia statusu +1 do testów Natury.</p>"
+            "name": "Pieczeń Myśliwska (Ulubiony Posiłek)",
+            "description": "<p>Premia statusowa +1 do testów Natury.</p>"
         },
         "Hunter's Roast (Success)": {
-            "name": "Pieczeń myśliwska (sukces)",
-            "description": "<p>Do rozpoczęcia codziennych przygotowań zyskujesz tymczasowe Punkty Wytrzymałości w liczbie równej twojemu poziomowi.</p>"
+            "name": "Pieczeń Myśliwska (Sukces)",
+            "description": "<p>Zyskujesz tymczasowe PW w liczbie równej twojemu poziomowi. Utrzymują się do rozpoczęcia codziennych przygotowań.</p>"
         },
         "Ignite Magic": {
-            "name": "Rozpalenie magii",
-            "description": "<p><strong>Częstotliwość </strong>raz dziennie. <strong>Wyzwalacz</strong> stworzenie ponosi krytyczną porażkę przeciwko rzuconemu na nie zaklęciu, które ma tylko jeden cel. <strong>Efekt </strong>Podpalasz magię działającą na cel. Oprócz zwykłych skutków krytycznej porażki stworzenie otrzymuje [[/r 2d6[persistent,fire]]] obrażeń.</p>"
+            "name": "Rozpalenie Magii",
+            "description": "<p><strong>Częstotliwość </strong>raz dziennie <strong>Wyzwalacz</strong> Stworzenie uzyskuje krytyczną porażkę w rzucie obronnym przeciwko rzuconemu na nie zaklęciu, którego jest jedynym celem. <strong>Efekt </strong>Sprawiasz, że magia działająca na cel staje w płomieniach. Oprócz zwykłych skutków krytycznej porażki stworzenie otrzymuje [[/r 2d6[persistent,fire]]] obrażeń.</p>"
         },
         "Jeweled Rice": {
-            "name": "Klejnotowy ryż",
-            "description": "<p><strong>Cena przepisu</strong> 5 ss</p><p><strong>Składniki</strong> 1 podstawowych</p><p><strong>Przygotowanie</strong> ST 14 Wiedza o Kucharstwie lub ST 16 Przetrwanie</p><p><strong>Ulubiony posiłek</strong> Premia statusu +1 do testów Akrobatyki przy Uwolnieniu przez 24 godziny.</p><hr /><p><strong>Krytyczny Sukces</strong> Dwa razy w ciągu najbliższych 24 godzin, wykonując akcję Krok, możesz ostrożnie przemieścić się o 10 stóp zamiast o 5.</p><p><strong>Sukces</strong> Jak przy krytycznym sukcesie, ale Krok na 10 stóp możesz wykonać tylko raz w ciągu najbliższych 24 godzin.</p><p><strong>Krytyczna Porażka</strong> Posiłek był zbyt skromny. Aby uniknąć głodu, musisz zjeść jeszcze jeden.</p>",
+            "name": "Klejnotowy Ryż",
+            "description": "<p><strong>Cena przepisu</strong> 5 ss</p><p><strong>Składniki</strong> 1 podstawowy</p><p><strong>Przygotowanie</strong> Wiedza o Kucharstwie (ST 14) lub Przetrwanie (ST 16)</p><p><strong>Ulubiony Posiłek</strong> Premia statusowa +1 do testów Akrobatyki w ramach akcji Uwolnienie przez 24 godziny.</p><hr /><p><strong>Krytyczny Sukces</strong> Dwa razy w ciągu następnych 24 godzin, wykonując akcję Krok, możesz ostrożnie pokonać 10 stóp zamiast pięciu.</p><p><strong>Sukces</strong> Jak przy krytycznym sukcesie, ale w ciągu następnych 24 godzin możesz wykonać Krok na odległość 10 stóp tylko raz.</p><p><strong>Krytyczna Porażka</strong> Posiłek był zbyt skromny. Aby uniknąć głodu, musisz zjeść jeszcze jeden.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -662,24 +662,24 @@
             }
         },
         "Jeweled Rice (Critical Failure)": {
-            "name": "Klejnotowy ryż (krytyczna porażka)",
+            "name": "Klejnotowy Ryż (Krytyczna Porażka)",
             "description": "<p>Posiłek był zbyt skromny. Aby uniknąć głodu, musisz zjeść jeszcze jeden.</p>"
         },
         "Jeweled Rice (Critical Success)": {
-            "name": "Klejnotowy ryż (krytyczny sukces)",
-            "description": "<p>Dwa razy w ciągu następnych 24 godzin, gdy gracz wykonuje akcję Krok, ostrożnie porusza się o 10 stóp zamiast o 5 stóp.</p>"
+            "name": "Klejnotowy Ryż (Krytyczny Sukces)",
+            "description": "<p>Dwa razy w ciągu następnych 24 godzin, wykonując akcję Krok, możesz ostrożnie pokonać 10 stóp zamiast pięciu.</p>"
         },
         "Jeweled Rice (Favorite Meal)": {
-            "name": "Klejnotowy ryż (ulubiony posiłek)",
-            "description": "<p data-pm-slice=\"1 1 []\">Premia statusu +1 do testów Akrobatyki przy Uwolnieniu przez 24 godziny.</p>"
+            "name": "Klejnotowy Ryż (Ulubiony Posiłek)",
+            "description": "<p data-pm-slice=\"1 1 []\">Premia statusowa +1 do testów Akrobatyki w ramach akcji Uwolnienie przez 24 godziny.</p>"
         },
         "Jeweled Rice (Success)": {
-            "name": "Klejnotowy ryż (sukces)",
-            "description": "<p>Raz w ciągu następnych 24 godzin, gdy gracz wykonuje akcję Krok, ostrożnie porusza się o 10 stóp zamiast o 5 stóp.</p>"
+            "name": "Klejnotowy Ryż (Sukces)",
+            "description": "<p>Raz w ciągu następnych 24 godzin, wykonując akcję Krok, możesz ostrożnie pokonać 10 stóp zamiast pięciu.</p>"
         },
         "Mastodon Steak": {
-            "name": "Stek z mastodonta",
-            "description": "<p><strong>Cena przepisu </strong>225 sz</p><p><strong>Składniki</strong> 4 podstawowe, 3 specjalne</p><p><strong>Przygotowanie</strong> ST 34 Wiedza o Kucharstwie lub ST 36 Przetrwanie</p><p><strong>Ulubiony posiłek</strong> Premia statusu +1 do rzutów obronnych na Wytrwałość przez najbliższe 24 godziny.</p><hr /><p><strong>Krytyczny Sukces</strong> Posiłek przywraca [[/r 7d8]] PW i zmniejsza o 2 wartości stanów Niezdarny, Wysączony, Osłabiony i Ogłupiony.</p><p><strong>Sukces</strong> Posiłek przywraca [[/r 4d8]] PW i zmniejsza o 2 wartość jednego ze stanów Niezdarny, Wysączony, Osłabiony lub Ogłupiony. Jeśli masz kilka z nich, wylosuj jeden.</p><p><strong>Krytyczna Porażka</strong> Posiłek trawi się w nieskończoność. Otrzymujesz stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny} 2. Wartość tego stanu spada do @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny} 1 po nocnym odpoczynku i codziennych przygotowaniach. Po 24 godzinach stan znika. Jest to efekt trucizny.</p>",
+            "name": "Stek z Mastodonta",
+            "description": "<p><strong>Cena przepisu </strong>225 sz</p><p><strong>Składniki</strong> 4 podstawowe, 3 specjalne</p><p><strong>Przygotowanie</strong> Wiedza o Kucharstwie (ST 34) lub Przetrwanie (ST 36)</p><p><strong>Ulubiony Posiłek</strong> Premia statusowa +1 do rzutów obronnych na Wytrwałość przez następne 24 godziny.</p><hr /><p><strong>Krytyczny Sukces</strong> Posiłek przywraca [[/r 7d8]] PW i obniża o 2 wartość każdego z twoich stanów Niezdarny, Wysączony, Osłabiony i Ogłupiony.</p><p><strong>Sukces</strong> Posiłek przywraca [[/r 4d8]] PW i obniża o 2 wartość jednego z twoich stanów Niezdarny, Wysączony, Osłabiony lub Ogłupiony. Jeśli masz kilka z nich, wylosuj, który zostanie osłabiony.</p><p><strong>Krytyczna Porażka</strong> Trawienie tego posiłku zdaje się nie mieć końca. Zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny} 2. Po nocnym odpoczynku i zakończeniu codziennych przygotowań jego wartość spada do @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny} 1, a po 24 godzinach stan całkowicie ustępuje. Jest to efekt trucizny.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -707,24 +707,24 @@
             }
         },
         "Mastodon Steak (Critical Failure)": {
-            "name": "Stek z mastodonta (krytyczna porażka)",
-            "description": "<p>Posiłek trawi się w nieskończoność. Otrzymujesz stan <a class=\"content-link\" draggable=\"true\" data-uuid=\"Compendium.pf2e.conditionitems.i3OJZU2nk64Df3xm\" data-id=\"i3OJZU2nk64Df3xm\" data-type=\"Item\" data-pack=\"pf2e.conditionitems\" data-tooltip=\"Condition Item\">Niezdarny</a> 2. Wartość tego stanu spada do <a class=\"content-link\" draggable=\"true\" data-uuid=\"Compendium.pf2e.conditionitems.i3OJZU2nk64Df3xm\" data-id=\"i3OJZU2nk64Df3xm\" data-type=\"Item\" data-pack=\"pf2e.conditionitems\" data-tooltip=\"Condition Item\">Niezdarny</a> 1 po nocnym odpoczynku i codziennych przygotowaniach. Po 24 godzinach stan znika. Jest to efekt trucizny.</p>"
+            "name": "Stek z Mastodonta (Krytyczna Porażka)",
+            "description": "<p>Trawienie tego posiłku zdaje się nie mieć końca. Zyskujesz stan <a class=\"content-link\" draggable=\"true\" data-uuid=\"Compendium.pf2e.conditionitems.i3OJZU2nk64Df3xm\" data-id=\"i3OJZU2nk64Df3xm\" data-type=\"Item\" data-pack=\"pf2e.conditionitems\" data-tooltip=\"Condition Item\">Niezdarny</a> 2. Po nocnym odpoczynku i zakończeniu codziennych przygotowań jego wartość spada do <a class=\"content-link\" draggable=\"true\" data-uuid=\"Compendium.pf2e.conditionitems.i3OJZU2nk64Df3xm\" data-id=\"i3OJZU2nk64Df3xm\" data-type=\"Item\" data-pack=\"pf2e.conditionitems\" data-tooltip=\"Condition Item\">Niezdarny</a> 1, a po 24 godzinach stan całkowicie ustępuje. Jest to efekt trucizny.</p>"
         },
         "Mastodon Steak (Critical Success)": {
-            "name": "Stek z mastodonta (krytyczny sukces)",
-            "description": "<p>Posiłek przywraca <a class=\"inline-roll roll\" data-mode=\"roll\" data-flavor data-formula=\"7d8\">7k8</a> PW i zmniejsza o 2 wartości stanów Niezdarny, Wysączony, Osłabiony i Ogłupiony.</p>"
+            "name": "Stek z Mastodonta (Krytyczny Sukces)",
+            "description": "<p>Posiłek przywraca <a class=\"inline-roll roll\" data-mode=\"roll\" data-flavor data-formula=\"7d8\">7d8</a> PW i obniża o 2 wartość każdego z twoich stanów Niezdarny, Wysączony, Osłabiony i Ogłupiony.</p>"
         },
         "Mastodon Steak (Favorite Meal)": {
-            "name": "Stek z mastodonta (ulubiony posiłek)",
-            "description": "<p>Premia statusu +1 do rzutów obronnych na Wytrwałość przez najbliższe 24 godziny.</p>"
+            "name": "Stek z Mastodonta (Ulubiony Posiłek)",
+            "description": "<p>Premia statusowa +1 do rzutów obronnych na Wytrwałość przez następne 24 godziny.</p>"
         },
         "Mastodon Steak (Success)": {
-            "name": "Stek z mastodonta (sukces)",
-            "description": "<p>Posiłek przywraca <a class=\"inline-roll roll\" data-mode=\"roll\" data-flavor data-formula=\"4d8\">4k8</a> PW i zmniejsza o 2 wartość jednego ze stanów Niezdarny, Wysączony, Osłabiony lub Ogłupiony. Jeśli masz kilka z nich, wylosuj jeden.</p>"
+            "name": "Stek z Mastodonta (Sukces)",
+            "description": "<p>Posiłek przywraca <a class=\"inline-roll roll\" data-mode=\"roll\" data-flavor data-formula=\"4d8\">4d8</a> PW i obniża o 2 wartość jednego z twoich stanów Niezdarny, Wysączony, Osłabiony lub Ogłupiony. Jeśli masz kilka z nich, wylosuj, który zostanie osłabiony.</p>"
         },
         "Monster Casserole": {
-            "name": "Zapiekanka z potwora",
-            "description": "<p><strong>Cena przepisu</strong> 70 sz</p><p><strong>Składniki</strong> 7 podstawowych, 2 specjalne</p><p><strong>Przygotowanie</strong> ST 28 Wiedza o Kucharstwie lub ST 30 Przetrwanie</p><p><strong>Ulubiony posiłek</strong> Premia statusu +1 do testów Atletyki przez najbliższe 24 godziny.</p><hr /><p><strong>Krytyczny Sukces</strong> Na 24 godziny zyskujesz premię statusu +2 do rzutów obrażeń od Ataków wręcz przeciwko aberracjom, bestiom i smokom.</p><p><strong>Sukces</strong> Do końca obozowania zyskujesz premię statusu +2 do rzutów obrażeń od Ataków wręcz przeciwko aberracjom, bestiom i smokom.</p><p><strong>Krytyczna Porażka</strong> Posiłek nie służy ani żołądkowi, ani umysłowi. Otrzymujesz karę statusu –2 do rzutów obronnych przeciwko efektom strachu na 24 godziny lub do pierwszego krytycznego sukcesu w takim rzucie, zależnie od tego, co nastąpi wcześniej.</p>",
+            "name": "Zapiekanka z Potwora",
+            "description": "<p><strong>Cena przepisu</strong> 70 sz</p><p><strong>Składniki</strong> 7 podstawowych, 2 specjalne</p><p><strong>Przygotowanie</strong> Wiedza o Kucharstwie (ST 28) lub Przetrwanie (ST 30)</p><p><strong>Ulubiony Posiłek</strong> Premia statusowa +1 do testów Atletyki przez następne 24 godziny.</p><hr /><p><strong>Krytyczny Sukces</strong> Przez następne 24 godziny zyskujesz premię statusową +2 do rzutów na obrażenia od Ataków wręcz przeciwko aberracjom, bestiom i smokom.</p><p><strong>Sukces</strong> Do końca tego obozowania zyskujesz premię statusową +2 do rzutów na obrażenia od Ataków wręcz przeciwko aberracjom, bestiom i smokom.</p><p><strong>Krytyczna Porażka</strong> Posiłek wywołuje niepokój i rozstrój żołądka. Masz karę statusową –2 do rzutów obronnych przeciwko efektom strachu przez następne 24 godziny lub do pierwszego krytycznego sukcesu w takim rzucie, zależnie od tego, co nastąpi wcześniej.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -752,24 +752,24 @@
             }
         },
         "Monster Casserole (Critical Failure)": {
-            "name": "Zapiekanka z potwora (krytyczna porażka)",
-            "description": "<p>Posiłek nie służy ani żołądkowi, ani umysłowi. Otrzymujesz karę statusu –2 do rzutów obronnych przeciwko efektom strachu na 24 godziny lub do pierwszego krytycznego sukcesu w takim rzucie, zależnie od tego, co nastąpi wcześniej.</p>"
+            "name": "Zapiekanka z Potwora (Krytyczna Porażka)",
+            "description": "<p>Posiłek wywołuje niepokój i rozstrój żołądka. Masz karę statusową –2 do rzutów obronnych przeciwko efektom strachu przez następne 24 godziny lub do pierwszego krytycznego sukcesu w takim rzucie, zależnie od tego, co nastąpi wcześniej.</p>"
         },
         "Monster Casserole (Critical Success)": {
-            "name": "Zapiekanka z potwora (krytyczny sukces)",
-            "description": "<p>Na 24 godziny zyskujesz premię statusu +2 do rzutów obrażeń od Ataków wręcz przeciwko aberracjom, bestiom i smokom.</p>"
+            "name": "Zapiekanka z Potwora (Krytyczny Sukces)",
+            "description": "<p>Przez następne 24 godziny zyskujesz premię statusową +2 do rzutów na obrażenia od Ataków wręcz przeciwko aberracjom, bestiom i smokom.</p>"
         },
         "Monster Casserole (Favorite Meal)": {
-            "name": "Zapiekanka z potwora (ulubiony posiłek)",
-            "description": "<p>Premia statusu +1 do testów Atletyki przez najbliższe 24 godziny.</p>"
+            "name": "Zapiekanka z Potwora (Ulubiony Posiłek)",
+            "description": "<p>Premia statusowa +1 do testów Atletyki przez następne 24 godziny.</p>"
         },
         "Monster Casserole (Success)": {
-            "name": "Zapiekanka z potwora (sukces)",
-            "description": "<p>Do końca obozowania zyskujesz premię statusu +2 do rzutów obrażeń od Ataków wręcz przeciwko aberracjom, bestiom i smokom.</p>"
+            "name": "Zapiekanka z Potwora (Sukces)",
+            "description": "<p>Do końca tego obozowania zyskujesz premię statusową +2 do rzutów na obrażenia od Ataków wręcz przeciwko aberracjom, bestiom i smokom.</p>"
         },
         "Omelet": {
             "name": "Omlet",
-            "description": "<p><strong>Cena przepisu</strong> 18 sz</p><p><strong>Składniki</strong> 4 podstawowe, 1 specjalny</p><p><strong>Przygotowanie</strong> ST 25 Wiedza o Kucharstwie lub ST 27 Przetrwanie</p><p><strong>Ulubiony posiłek</strong> Premia statusu +1 do testów Natury.</p><hr /><p><strong>Krytyczny Sukces</strong> Na 24 godziny zyskujesz premię statusu +1 do rzutów obrażeń od jednoręcznych Ataków wręcz.</p><p><strong>Sukces</strong> Do końca obozowania zyskujesz premię statusu +1 do rzutów obrażeń od jednoręcznych Ataków wręcz.</p><p><strong>Krytyczna Porażka</strong> Omlet nawet w twoim brzuchu walczy niczym potwór. Otrzymujesz karę statusu –1 do Ataków wręcz na 24 godziny. Jest to efekt trucizny.</p>",
+            "description": "<p><strong>Cena przepisu</strong> 18 sz</p><p><strong>Składniki</strong> 4 podstawowe, 1 specjalny</p><p><strong>Przygotowanie</strong> Wiedza o Kucharstwie (ST 25) lub Przetrwanie (ST 27)</p><p><strong>Ulubiony Posiłek</strong> Premia statusowa +1 do testów Natury.</p><hr /><p><strong>Krytyczny Sukces</strong> Przez 24 godziny zyskujesz premię statusową +1 do rzutów na obrażenia od jednoręcznych Ataków wręcz.</p><p><strong>Sukces</strong> Do końca tego obozowania zyskujesz premię statusową +1 do rzutów na obrażenia od jednoręcznych Ataków wręcz.</p><p><strong>Krytyczna Porażka</strong> Omlet walczy niczym potwór nawet w twoim żołądku. Przez następne 24 godziny masz karę statusową –1 do Ataków wręcz. Jest to efekt trucizny.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -797,24 +797,24 @@
             }
         },
         "Omelet (Critical Failure)": {
-            "name": "Omlet (krytyczna porażka)",
-            "description": "<p>Omlet nawet w twoim brzuchu walczy niczym potwór. Otrzymujesz karę statusu –1 do Ataków wręcz na 24 godziny. Jest to efekt trucizny.</p>"
+            "name": "Omlet (Krytyczna Porażka)",
+            "description": "<p>Omlet walczy niczym potwór nawet w twoim żołądku. Przez następne 24 godziny masz karę statusową –1 do Ataków wręcz. Jest to efekt trucizny.</p>"
         },
         "Omelet (Critical Success)": {
-            "name": "Omlet (krytyczny sukces)",
-            "description": "<p>Na 24 godziny zyskujesz premię statusu +1 do rzutów obrażeń od jednoręcznych Ataków wręcz.</p>"
+            "name": "Omlet (Krytyczny Sukces)",
+            "description": "<p>Przez 24 godziny zyskujesz premię statusową +1 do rzutów na obrażenia od jednoręcznych Ataków wręcz.</p>"
         },
         "Omelet (Favorite Meal)": {
-            "name": "Omlet (ulubiony posiłek)",
-            "description": "<p>Premia statusu +1 do testów Natury.</p>"
+            "name": "Omlet (Ulubiony Posiłek)",
+            "description": "<p>Premia statusowa +1 do testów Natury.</p>"
         },
         "Omelet (Success)": {
-            "name": "Omlet (sukces)",
-            "description": "<p>Do końca obozowania zyskujesz premię statusu +1 do rzutów obrażeń od jednoręcznych Ataków wręcz.</p>"
+            "name": "Omlet (Sukces)",
+            "description": "<p>Do końca tego obozowania zyskujesz premię statusową +1 do rzutów na obrażenia od jednoręcznych Ataków wręcz.</p>"
         },
         "Onion Soup": {
-            "name": "Zupa cebulowa",
-            "description": "<p><strong>Cena przepisu</strong> 25 sz</p><p><strong>Składniki</strong> 2 podstawowe, 1 specjalny</p><p><strong>Przygotowanie</strong> ST 24 Wiedza o Kucharstwie lub ST 26 Przetrwanie</p><p><strong>Ulubiony posiłek</strong> Premia statusu +1 do testów Arkanów.</p><hr /><p><strong>Krytyczny Sukces</strong> Na 24 godziny zyskujesz premię statusu +1 do rzutów obronnych na Wolę.</p><p><strong>Sukces</strong> Do końca obozowania zyskujesz premię statusu +1 do rzutów obronnych na Wolę.</p><p><strong>Krytyczna Porażka</strong> Posiłek pozostawia wyjątkowo nieprzyjemny, uporczywy zapach z ust. Na 24 godziny otrzymujesz karę statusu –1 do testów umiejętności opartych na Charyzmie. Jest to efekt trucizny.</p>",
+            "name": "Zupa Cebulowa",
+            "description": "<p><strong>Cena przepisu</strong> 25 sz</p><p><strong>Składniki</strong> 2 podstawowe, 1 specjalny</p><p><strong>Przygotowanie</strong> Wiedza o Kucharstwie (ST 24) lub Przetrwanie (ST 26)</p><p><strong>Ulubiony Posiłek</strong> Premia statusowa +1 do testów Arkanów.</p><hr /><p><strong>Krytyczny Sukces</strong> Przez 24 godziny zyskujesz premię statusową +1 do rzutów obronnych na Wolę.</p><p><strong>Sukces</strong> Do końca tego obozowania zyskujesz premię statusową +1 do rzutów obronnych na Wolę.</p><p><strong>Krytyczna Porażka</strong> Po posiłku pozostaje wyjątkowo przykry i uporczywy zapach z ust. Przez następne 24 godziny masz karę statusową –1 do testów umiejętności opartych na Charyzmie. Jest to efekt trucizny.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -842,24 +842,24 @@
             }
         },
         "Onion Soup (Critical Failure)": {
-            "name": "Zupa cebulowa (krytyczna porażka)",
-            "description": "<p>Posiłek pozostawia wyjątkowo nieprzyjemny, uporczywy zapach z ust. Na 24 godziny otrzymujesz karę statusu –1 do testów umiejętności opartych na Charyzmie. Jest to efekt trucizny.</p>"
+            "name": "Zupa Cebulowa (Krytyczna Porażka)",
+            "description": "<p>Po posiłku pozostaje wyjątkowo przykry i uporczywy zapach z ust. Przez następne 24 godziny masz karę statusową –1 do testów umiejętności opartych na Charyzmie. Jest to efekt trucizny.</p>"
         },
         "Onion Soup (Critical Success)": {
-            "name": "Zupa cebulowa (krytyczny sukces)",
-            "description": "<p>Na 24 godziny zyskujesz premię statusu +1 do rzutów obronnych na Wolę.</p>"
+            "name": "Zupa Cebulowa (Krytyczny Sukces)",
+            "description": "<p>Przez 24 godziny zyskujesz premię statusową +1 do rzutów obronnych na Wolę.</p>"
         },
         "Onion Soup (Favorite Meal)": {
-            "name": "Zupa cebulowa (ulubiony posiłek)",
-            "description": "<p>Premia statusu +1 do testów Arkanów.</p>"
+            "name": "Zupa Cebulowa (Ulubiony Posiłek)",
+            "description": "<p>Premia statusowa +1 do testów Arkanów.</p>"
         },
         "Onion Soup (Success)": {
-            "name": "Zupa cebulowa (sukces)",
-            "description": "<p>Do końca obozowania zyskujesz premię statusu +1 do rzutów obronnych na Wolę.</p>"
+            "name": "Zupa Cebulowa (Sukces)",
+            "description": "<p>Do końca tego obozowania zyskujesz premię statusową +1 do rzutów obronnych na Wolę.</p>"
         },
         "Oysters": {
             "name": "Ostrygi",
-            "description": "<p><strong>Cena przepisu</strong> 35 sz</p><p><strong>Składniki</strong> 3 podstawowe, 2 specjalne</p><p><strong>Przygotowanie</strong> ST 26 Wiedza o Kucharstwie lub ST 28 Przetrwanie</p><p><strong>Ulubiony posiłek</strong> Posiłek wzmacnia siłę twojego oddziaływania i rozszerza korzyści na inne zastosowania Dyplomacji i Zastraszania. Do końca obozowania zyskujesz premię statusu +2 do testów Zastraszania przy Demoralizacji, a na 24 godziny premię statusu +2 do testów Dyplomacji przy Wywieraniu wrażenia.</p><hr /><p><strong>Krytyczny Sukces</strong> Na 24 godziny zyskujesz premię statusu +2 do testów Dyplomacji przy Prośbie i Zastraszania przy Przymuszeniu.</p><p><strong>Sukces</strong> Jak przy krytycznym sukcesie, ale efekty utrzymują się do końca obozowania.</p><p><strong>Krytyczna Porażka</strong> Ostrygi zostały źle przyrządzone. Otrzymujesz stan @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony} 1.</p>",
+            "description": "<p><strong>Cena przepisu</strong> 35 sz</p><p><strong>Składniki</strong> 3 podstawowe, 2 specjalne</p><p><strong>Przygotowanie</strong> Wiedza o Kucharstwie (ST 26) lub Przetrwanie (ST 28)</p><p><strong>Ulubiony Posiłek</strong> Po posiłku wywierasz silniejsze wrażenie na innych, a korzyści obejmują dodatkowe zastosowania Dyplomacji i Zastraszania. Do końca tego obozowania zyskujesz premię statusową +2 do testów Zastraszania w ramach Demoralizacji, a przez 24 godziny premię statusową +2 do testów Dyplomacji w ramach akcji Wywarcie wrażenia.</p><hr /><p><strong>Krytyczny Sukces</strong> Przez następne 24 godziny zyskujesz premię statusową +2 do testów Dyplomacji w ramach Prośby i testów Zastraszania w ramach Przymuszenia.</p><p><strong>Sukces</strong> Jak przy krytycznym sukcesie, ale efekty utrzymują się do końca tego obozowania.</p><p><strong>Krytyczna Porażka</strong> Ostrygi były źle przyrządzone. Zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony} 1.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -887,28 +887,28 @@
             }
         },
         "Oysters (Critical Failure)": {
-            "name": "Ostrygi (krytyczna porażka)",
-            "description": "<p>Ostrygi zostały źle przyrządzone. Otrzymujesz stan @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony} 1.</p>"
+            "name": "Ostrygi (Krytyczna Porażka)",
+            "description": "<p>Ostrygi były źle przyrządzone. Zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony} 1.</p>"
         },
         "Oysters (Critical Success)": {
-            "name": "Ostrygi (krytyczny sukces)",
-            "description": "<p>Na 24 godziny zyskujesz premię statusu +2 do testów Dyplomacji przy Prośbie i Zastraszania przy Przymuszeniu.</p>"
+            "name": "Ostrygi (Krytyczny Sukces)",
+            "description": "<p>Przez następne 24 godziny zyskujesz premię statusową +2 do testów Dyplomacji w ramach Prośby i testów Zastraszania w ramach Przymuszenia.</p>"
         },
         "Oysters (Favorite Meal 1)": {
-            "name": "Ostrygi (ulubiony posiłek 1)",
-            "description": "<p>Posiłek wzmacnia siłę twojego oddziaływania i rozszerza korzyści na inne zastosowania Dyplomacji i Zastraszania. Na 24 godziny zyskujesz premię statusu +2 do testów Dyplomacji przy Wywieraniu wrażenia.</p>"
+            "name": "Ostrygi (Ulubiony Posiłek 1)",
+            "description": "<p>Po posiłku wywierasz silniejsze wrażenie na innych, a korzyści obejmują dodatkowe zastosowania Dyplomacji i Zastraszania. Przez 24 godziny zyskujesz premię statusową +2 do testów Dyplomacji w ramach akcji Wywarcie wrażenia.</p>"
         },
         "Oysters (Favorite Meal 2)": {
-            "name": "Ostrygi (ulubiony posiłek 2)",
-            "description": "<p>Posiłek wzmacnia siłę twojego oddziaływania i rozszerza korzyści na inne zastosowania Dyplomacji i Zastraszania. Do końca obozowania zyskujesz premię statusu +2 do testów Zastraszania przy Demoralizacji.</p>"
+            "name": "Ostrygi (Ulubiony Posiłek 2)",
+            "description": "<p>Po posiłku wywierasz silniejsze wrażenie na innych, a korzyści obejmują dodatkowe zastosowania Dyplomacji i Zastraszania. Do końca tego obozowania zyskujesz premię statusową +2 do testów Zastraszania w ramach Demoralizacji.</p>"
         },
         "Oysters (Success)": {
-            "name": "Ostrygi (sukces)",
-            "description": "<p>Do końca obozowania zyskujesz premię statusu +2 do testów Dyplomacji przy Prośbie i Zastraszania przy Przymuszeniu.</p>"
+            "name": "Ostrygi (Sukces)",
+            "description": "<p>Do końca tego obozowania zyskujesz premię statusową +2 do testów Dyplomacji w ramach Prośby i testów Zastraszania w ramach Przymuszenia.</p>"
         },
         "Pie": {
             "name": "Placek",
-            "description": "<p><strong>Cena przepisu</strong> 50 sz</p><p><strong>Składniki</strong> 3 podstawowe, 2 specjalne</p><p><strong>Przygotowanie</strong> ST 27 Wiedza o Kucharstwie lub ST 29 Przetrwanie</p><p><strong>Wymagania</strong> mistrzowska biegłość w Religii</p><p><strong>Ulubiony posiłek</strong> Premia statusu +1 do testów Religii przez 24 godziny.</p><hr /><p><strong>Krytyczny Sukces</strong> Posiłek przywraca [[/r 6d8]] PW od razu po spożyciu i dodatkowe [[/r 6d8]] PW po przebudzeniu po nocnym odpoczynku.</p><p><strong>Sukces</strong> Posiłek przywraca [[/r 3d8]] PW od razu po spożyciu i dodatkowe [[/r 3d8]] PW po przebudzeniu po nocnym odpoczynku.<br /><strong>Krytyczna Porażka</strong> Posiłek jest zdecydowanie zbyt słodki albo zbyt kwaśny. Nieprzyjemny smak utrzymuje się przez 8 godzin i rozprasza cię do tego stopnia, że otrzymujesz stan @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony} 1 na ten czas.</p>",
+            "description": "<p><strong>Cena przepisu</strong> 50 sz</p><p><strong>Składniki</strong> 3 podstawowe, 2 specjalne</p><p><strong>Przygotowanie</strong> Wiedza o Kucharstwie (ST 27) lub Przetrwanie (ST 29)</p><p><strong>Wymagania</strong> Mistrz w Religii</p><p><strong>Ulubiony Posiłek</strong> Premia statusowa +1 do testów Religii przez 24 godziny.</p><hr /><p><strong>Krytyczny Sukces</strong> Posiłek przywraca [[/r 6d8]] PW zaraz po zjedzeniu oraz dodatkowe [[/r 6d8]] PW po przebudzeniu się z nocnego snu.</p><p><strong>Sukces</strong> Posiłek przywraca [[/r 3d8]] PW zaraz po zjedzeniu oraz dodatkowe [[/r 3d8]] PW po przebudzeniu się z nocnego snu.<br /><strong>Krytyczna Porażka</strong> Posiłek jest zdecydowanie za słodki albo za kwaśny. Co gorsza, nieprzyjemny posmak utrzymuje się przez 8 godzin. Rozprasza cię na tyle, że zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony} 1 na ten czas.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -936,24 +936,24 @@
             }
         },
         "Pie (Critical Failure)": {
-            "name": "Placek (krytyczna porażka)",
-            "description": "<p>Posiłek jest zdecydowanie zbyt słodki albo zbyt kwaśny. Nieprzyjemny smak utrzymuje się przez 8 godzin i rozprasza cię do tego stopnia, że otrzymujesz stan <a class=\"content-link\" draggable=\"true\" data-uuid=\"Compendium.pf2e.conditionitems.e1XGnhKNSQIm5IXg\" data-id=\"e1XGnhKNSQIm5IXg\" data-type=\"Item\" data-pack=\"pf2e.conditionitems\" data-tooltip=\"Condition Item\">Ogłupiony</a> 1 na ten czas.</p>"
+            "name": "Placek (Krytyczna Porażka)",
+            "description": "<p>Posiłek jest zdecydowanie za słodki albo za kwaśny. Co gorsza, nieprzyjemny posmak utrzymuje się przez 8 godzin. Rozprasza cię na tyle, że zyskujesz stan <a class=\"content-link\" draggable=\"true\" data-uuid=\"Compendium.pf2e.conditionitems.e1XGnhKNSQIm5IXg\" data-id=\"e1XGnhKNSQIm5IXg\" data-type=\"Item\" data-pack=\"pf2e.conditionitems\" data-tooltip=\"Condition Item\">Ogłupiony</a> 1 na ten czas.</p>"
         },
         "Pie (Critical Success)": {
-            "name": "Placek (krytyczny sukces)",
-            "description": "<p>Posiłek przywraca <a class=\"inline-roll roll\" data-mode=\"roll\" data-flavor data-formula=\"6d8\">6k8</a> PW od razu po spożyciu i dodatkowe <a class=\"inline-roll roll\" data-mode=\"roll\" data-flavor data-formula=\"6d8\">6k8</a> PW po przebudzeniu po nocnym odpoczynku.</p>"
+            "name": "Placek (Krytyczny Sukces)",
+            "description": "<p>Posiłek przywraca <a class=\"inline-roll roll\" data-mode=\"roll\" data-flavor data-formula=\"6d8\">6d8</a> PW zaraz po zjedzeniu oraz dodatkowe <a class=\"inline-roll roll\" data-mode=\"roll\" data-flavor data-formula=\"6d8\">6d8</a> PW po przebudzeniu się z nocnego snu.</p>"
         },
         "Pie (Favorite Meal)": {
-            "name": "Placek (ulubiony posiłek)",
-            "description": "<p>Premia statusu +1 do testów Religii przez 24 godziny.</p>"
+            "name": "Placek (Ulubiony Posiłek)",
+            "description": "<p>Premia statusowa +1 do testów Religii przez 24 godziny.</p>"
         },
         "Pie (Success)": {
-            "name": "Placek (sukces)",
-            "description": "<p>Posiłek przywraca <a class=\"inline-roll roll\" data-mode=\"roll\" data-flavor data-formula=\"3d8\">3k8</a> PW od razu po spożyciu i dodatkowe <a class=\"inline-roll roll\" data-mode=\"roll\" data-flavor data-formula=\"3d8\">3k8</a> PW po przebudzeniu.</p>"
+            "name": "Placek (Sukces)",
+            "description": "<p>Posiłek przywraca <a class=\"inline-roll roll\" data-mode=\"roll\" data-flavor data-formula=\"3d8\">3d8</a> PW zaraz po zjedzeniu oraz dodatkowe <a class=\"inline-roll roll\" data-mode=\"roll\" data-flavor data-formula=\"3d8\">3d8</a> PW po przebudzeniu.</p>"
         },
         "Ragout": {
             "name": "Ragout",
-            "description": "<p><strong>Cena przepisu</strong> 5 sz</p><p><strong>Składniki</strong> 4 podstawowe</p><p><strong>Przygotowanie</strong> ST 20 Wiedza o Kucharstwie lub ST 22 Przetrwanie</p><p><strong>Ulubiony posiłek</strong> Premia statusu +1 do testów Akrobatyki przy Przedzieraniu się.</p><hr /><p><strong>Krytyczny Sukces</strong> Zyskujesz premię statusu +1 do rzutów obronnych przeciwko efektom wywołującym stan Niezdarny lub Zmęczony. Przez najbliższe 2 dni możesz obyć się bez snu do 18 godzin, zanim otrzymasz stan Zmęczony.</p><p><strong>Sukces</strong> Przez najbliższe 24 godziny możesz obyć się bez snu do 18 godzin, zanim otrzymasz stan Zmęczony.</p><p><strong>Krytyczna Porażka</strong> Ostry posiłek ci zaszkodził. Otrzymujesz Mdłości 1, dopóki nie prześpisz całej nocy.</p>",
+            "description": "<p><strong>Cena przepisu</strong> 5 sz</p><p><strong>Składniki</strong> 4 podstawowe</p><p><strong>Przygotowanie</strong> Wiedza o Kucharstwie (ST 20) lub Przetrwanie (ST 22)</p><p><strong>Ulubiony Posiłek</strong> Premia statusowa +1 do testów Akrobatyki w ramach akcji Przedzieranie się.</p><hr /><p><strong>Krytyczny Sukces</strong> Zyskujesz premię statusową +1 do rzutów obronnych przeciwko efektom powodującym stan Niezdarny lub Zmęczony. Przez 2 dni możesz pozostawać bez snu do 18 godzin, zanim zyskasz stan Zmęczony.</p><p><strong>Sukces</strong> Przez następne 24 godziny możesz pozostawać bez snu do 18 godzin, zanim zyskasz stan Zmęczony.</p><p><strong>Krytyczna Porażka</strong> Pikantny posiłek ci nie służy. Zyskujesz stan Mdłości 1 do zakończenia pełnego nocnego odpoczynku.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -981,28 +981,28 @@
             }
         },
         "Ragout (Critical Failure)": {
-            "name": "Ragout (krytyczna porażka)",
-            "description": "<p>Ostry posiłek ci zaszkodził. Otrzymujesz Mdłości 1, dopóki nie prześpisz całej nocy.</p>"
+            "name": "Ragout (Krytyczna Porażka)",
+            "description": "<p>Pikantny posiłek ci nie służy. Zyskujesz stan Mdłości 1 do zakończenia pełnego nocnego odpoczynku.</p>"
         },
         "Ragout (Critical Success 1)": {
-            "name": "Ragout (krytyczny sukces 1)",
-            "description": "<p>Zyskujesz premię statusu +1 do rzutów obronnych przeciwko efektom wywołującym stan Niezdarny lub Zmęczony.</p>"
+            "name": "Ragout (Krytyczny Sukces 1)",
+            "description": "<p>Zyskujesz premię statusową +1 do rzutów obronnych przeciwko efektom powodującym stan Niezdarny lub Zmęczony.</p>"
         },
         "Ragout (Critical Success 2)": {
-            "name": "Ragout (krytyczny sukces 2)",
-            "description": "<p>Przez najbliższe 2 dni możesz obyć się bez snu do 18 godzin, zanim otrzymasz stan Zmęczony.</p>"
+            "name": "Ragout (Krytyczny Sukces 2)",
+            "description": "<p>Przez 2 dni możesz pozostawać bez snu do 18 godzin, zanim zyskasz stan Zmęczony.</p>"
         },
         "Ragout (Favorite Meal)": {
-            "name": "Ragout (ulubiony posiłek)",
-            "description": "<p>Premia statusu +1 do testów Akrobatyki przy Przedzieraniu się.</p>"
+            "name": "Ragout (Ulubiony Posiłek)",
+            "description": "<p>Premia statusowa +1 do testów Akrobatyki w ramach akcji Przedzieranie się.</p>"
         },
         "Ragout (Success)": {
-            "name": "Ragout (sukces)",
-            "description": "<p>Przez najbliższe 24 godziny możesz obyć się bez snu do 18 godzin, zanim otrzymasz stan Zmęczony.</p>"
+            "name": "Ragout (Sukces)",
+            "description": "<p>Przez następne 24 godziny możesz pozostawać bez snu do 18 godzin, zanim zyskasz stan Zmęczony.</p>"
         },
         "Rice-N-Nut Pudding": {
-            "name": "Budyń ryżowo-orzechowy",
-            "description": "<p><strong>Cena przepisu</strong> 2 sz</p><p><strong>Składniki</strong> 2 podstawowe, 1 specjalny</p><p><strong>Przygotowanie</strong> ST 16 Wiedza o Kucharstwie lub ST 18 Przetrwanie</p><p><strong>Wymagania</strong> wyszkolenie w Arkanach</p><p><strong>Ulubiony posiłek</strong> Raz w ciągu najbliższych 24 godzin, gdy wykonujesz Ponowne Skupienie, by odzyskać Punkty Skupienia, powracająca magia cię ożywia. Odzyskujesz [[/r 1d8]] PW plus dodatkowe PW w liczbie równej twojemu poziomowi.</p><hr /><p><strong>Krytyczny Sukces</strong> Na 24 godziny zyskujesz premię statusu +1 do testów Arkanów przy Identyfikacji Magii i Nauce Zaklęcia.</p><p><strong>Sukces</strong> Do końca obozowania zyskujesz premię statusu +1 do testów Arkanów przy Identyfikacji Magii i Nauce Zaklęcia.</p><p><strong>Krytyczna Porażka</strong> Posiłek jest sycący, lecz pod wpływem jego magii niektóre magiczne efekty lgną do ciebie jak opiłki żelaza do magnesu. Na 24 godziny otrzymujesz karę statusu –1 do rzutów obronnych na Refleks przeciwko zaklęciom. Jest to efekt klątwy.</p>",
+            "name": "Budyń Ryżowo-Orzechowy",
+            "description": "<p><strong>Cena przepisu</strong> 2 sz</p><p><strong>Składniki</strong> 2 podstawowe, 1 specjalny</p><p><strong>Przygotowanie</strong> Wiedza o Kucharstwie (ST 16) lub Przetrwanie (ST 18)</p><p><strong>Wymagania</strong> Trening w Arkanach</p><p><strong>Ulubiony Posiłek</strong> Raz w ciągu następnych 24 godzin, gdy odzyskujesz Punkty Skupienia dzięki akcji Ponowne Skupienie, przypływ magii dodaje ci sił. Odzyskujesz tyle PW, ile wynosi [[/r 1d8]] plus twój poziom.</p><hr /><p><strong>Krytyczny Sukces</strong> Przez następne 24 godziny zyskujesz premię statusową +1 do testów Arkanów w ramach akcji Identyfikacja Magii i Nauka Zaklęcia.</p><p><strong>Sukces</strong> Do końca tego obozowania zyskujesz premię statusową +1 do testów Arkanów w ramach akcji Identyfikacja Magii i Nauka Zaklęcia.</p><p><strong>Krytyczna Porażka</strong> Posiłek jest sycący, ale za sprawą jego magii niechcący przyciągasz pewne efekty magiczne niczym magnes opiłki żelaza. Przez następne 24 godziny masz karę statusową –1 do rzutów obronnych na Refleks przeciwko zaklęciom. Jest to efekt klątwy.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -1030,24 +1030,24 @@
             }
         },
         "Rice-N-Nut Pudding (Critical Failure)": {
-            "name": "Budyń ryżowo-orzechowy (krytyczna porażka)",
-            "description": "<p>Posiłek jest sycący, lecz pod wpływem jego magii niektóre magiczne efekty lgną do ciebie jak opiłki żelaza do magnesu. Na 24 godziny otrzymujesz karę statusu –1 do rzutów obronnych na Refleks przeciwko zaklęciom. Jest to efekt klątwy.</p>"
+            "name": "Budyń Ryżowo-Orzechowy (Krytyczna Porażka)",
+            "description": "<p>Posiłek jest sycący, ale za sprawą jego magii niechcący przyciągasz pewne efekty magiczne niczym magnes opiłki żelaza. Przez następne 24 godziny masz karę statusową –1 do rzutów obronnych na Refleks przeciwko zaklęciom. Jest to efekt klątwy.</p>"
         },
         "Rice-N-Nut Pudding (Critical Success)": {
-            "name": "Budyń ryżowo-orzechowy (krytyczny sukces)",
-            "description": "<p>Na 24 godziny zyskujesz premię statusu +1 do testów Arkanów przy Identyfikacji Magii i Nauce Zaklęcia.</p>"
+            "name": "Budyń Ryżowo-Orzechowy (Krytyczny Sukces)",
+            "description": "<p>Przez następne 24 godziny zyskujesz premię statusową +1 do testów Arkanów w ramach akcji Identyfikacja Magii i Nauka Zaklęcia.</p>"
         },
         "Rice-N-Nut Pudding (Favorite Meal)": {
-            "name": "Budyń ryżowo-orzechowy (ulubiony posiłek)",
-            "description": "<p>Raz w ciągu następnych 24 godzin, kiedy zjadacz ponownie skupia się, aby odzyskać Punkty Skupienia, przywrócenie magii nasyca go i ożywia, przywracając liczbę Punktów Wytrzymałości równą<a class=\"inline-roll roll\" data-mode=\"roll\" data-flavor data-formula=\"1d8\">1k8</a> plus jego poziom.</p>"
+            "name": "Budyń Ryżowo-Orzechowy (Ulubiony Posiłek)",
+            "description": "<p>Raz w ciągu następnych 24 godzin, gdy odzyskujesz Punkty Skupienia dzięki akcji Ponowne Skupienie, przypływ magii dodaje ci sił. Odzyskujesz tyle PW, ile wynosi <a class=\"inline-roll roll\" data-mode=\"roll\" data-flavor data-formula=\"1d8\">1d8</a> plus twój poziom.</p>"
         },
         "Rice-N-Nut Pudding (Success)": {
-            "name": "Budyń ryżowo-orzechowy (sukces)",
-            "description": "<p>Do końca obozowania zyskujesz premię statusu +1 do testów Arkanów przy Identyfikacji Magii i Nauce Zaklęcia.</p>"
+            "name": "Budyń Ryżowo-Orzechowy (Sukces)",
+            "description": "<p>Do końca tego obozowania zyskujesz premię statusową +1 do testów Arkanów w ramach akcji Identyfikacja Magii i Nauka Zaklęcia.</p>"
         },
         "Seasoned Wings And Thighs": {
-            "name": "Przyprawione skrzydełka i udka",
-            "description": "<p><strong>Cena przepisu</strong> 100 sz</p><p><strong>Składniki</strong> 4 podstawowe, 2 specjalne</p><p><strong>Przygotowanie</strong> ST 30 Wiedza o Kucharstwie lub ST 32 Przetrwanie</p><p><strong>Wymagania</strong> zdolność rzucania zaklęć ognia lub wywoływania efektów ognia</p><p><strong>Ulubiony posiłek</strong> Zyskujesz poniższą reakcję. Możesz jej użyć raz w ciągu najbliższych 24 godzin.</p><p><strong>Rozpalenie Magii</strong> <span class=\"pf2-icon\">r</span> (wywoływanie, ogień, pierwotny) <strong>Częstotliwość </strong>raz dziennie. <strong>Wyzwalacz</strong> stworzenie ponosi krytyczną porażkę przeciwko rzuconemu na nie zaklęciu, które ma tylko jeden cel. <strong>Efekt </strong>Podpalasz magię działającą na cel. Oprócz zwykłych skutków krytycznej porażki stworzenie otrzymuje [[/r 2d6[persistent,fire]]] obrażeń.</p><hr /><p><strong>Krytyczny Sukces</strong> Do końca obozowania zyskujesz odporność na ogień 10, a na następne 24 godziny odporność na ogień 5.</p><p><strong>Sukces</strong> Do końca obozowania zyskujesz odporność na ogień 10.</p><p><strong>Krytyczna Porażka</strong> Skrzydełka i udka są za ostre! Musisz je wypluć, więc posiłek nie dostarcza ci żadnych składników odżywczych. Dodatkowo otrzymujesz @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości} 2, dopóki nie prześpisz całej nocy. Wartość tego stanu nie może spaść samoistnie. Jest to efekt trucizny.</p>",
+            "name": "Przyprawione Skrzydełka i Udka",
+            "description": "<p><strong>Cena przepisu</strong> 100 sz</p><p><strong>Składniki</strong> 4 podstawowe, 2 specjalne</p><p><strong>Przygotowanie</strong> Wiedza o Kucharstwie (ST 30) lub Przetrwanie (ST 32)</p><p><strong>Wymagania</strong> możliwość rzucenia zaklęcia ognia lub wywołania efektu ognia</p><p><strong>Ulubiony Posiłek</strong> Zyskujesz poniższą reakcję. Możesz jej użyć raz w ciągu następnych 24 godzin.</p><p><strong>Rozpalenie Magii</strong> <span class=\"pf2-icon\">r</span> (wywoływanie, ogień, pierwotny) <strong>Częstotliwość </strong>raz dziennie <strong>Wyzwalacz</strong> Stworzenie uzyskuje krytyczną porażkę w rzucie obronnym przeciwko rzuconemu na nie zaklęciu, którego jest jedynym celem. <strong>Efekt </strong>Sprawiasz, że magia działająca na cel staje w płomieniach. Oprócz zwykłych skutków krytycznej porażki stworzenie otrzymuje [[/r 2d6[persistent,fire]]] obrażeń.</p><hr /><p><strong>Krytyczny Sukces</strong> Do końca tego obozowania zyskujesz odporność na ogień 10, a przez następne 24 godziny odporność na ogień 5.</p><p><strong>Sukces</strong> Do końca tego obozowania zyskujesz odporność na ogień 10.</p><p><strong>Krytyczna Porażka</strong> Skrzydełka i udka są zbyt ostre! Musisz je wypluć, więc posiłek cię nie odżywia. Ponadto zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości} 2 do zakończenia pełnego nocnego odpoczynku. Nie możesz obniżyć wartości tego stanu w naturalny sposób. Jest to jednak efekt trucizny.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -1075,28 +1075,28 @@
             }
         },
         "Seasoned Wings And Thighs (Critical Failure)": {
-            "name": "Przyprawione skrzydełka i udka (krytyczna porażka)",
-            "description": "<p>Skrzydełka i udka są za ostre! Musisz je wypluć, więc posiłek nie dostarcza ci żadnych składników odżywczych. Dodatkowo otrzymujesz <a class=\"content-link\" draggable=\"true\" data-uuid=\"Compendium.pf2e.conditionitems.fesd1n5eVhpCSS18\" data-id=\"fesd1n5eVhpCSS18\" data-type=\"Item\" data-pack=\"pf2e.conditionitems\" data-tooltip=\"Condition Item\">Mdłości</a> 2, dopóki nie prześpisz całej nocy. Wartość tego stanu nie może spaść samoistnie. Jest to efekt trucizny.</p>"
+            "name": "Przyprawione Skrzydełka i Udka (Krytyczna Porażka)",
+            "description": "<p>Skrzydełka i udka są zbyt ostre! Musisz je wypluć, więc posiłek cię nie odżywia. Ponadto zyskujesz stan <a class=\"content-link\" draggable=\"true\" data-uuid=\"Compendium.pf2e.conditionitems.fesd1n5eVhpCSS18\" data-id=\"fesd1n5eVhpCSS18\" data-type=\"Item\" data-pack=\"pf2e.conditionitems\" data-tooltip=\"Condition Item\">Mdłości</a> 2 do zakończenia pełnego nocnego odpoczynku. Nie możesz obniżyć wartości tego stanu w naturalny sposób. Jest to jednak efekt trucizny.</p>"
         },
         "Seasoned Wings And Thighs (Critical Success 1)": {
-            "name": "Przyprawione skrzydełka i udka (krytyczny sukces 1)",
-            "description": "<p>Do końca obozowania zyskujesz odporność na ogień 10.</p>"
+            "name": "Przyprawione Skrzydełka i Udka (Krytyczny Sukces 1)",
+            "description": "<p>Do końca tego obozowania zyskujesz odporność na ogień 10.</p>"
         },
         "Seasoned Wings And Thighs (Critical Success 2)": {
-            "name": "Przyprawione skrzydełka i udka (krytyczny sukces 2)",
-            "description": "<p>Na najbliższe 24 godziny zyskujesz odporność na ogień 5.</p>"
+            "name": "Przyprawione Skrzydełka i Udka (Krytyczny Sukces 2)",
+            "description": "<p>Przez następne 24 godziny zyskujesz odporność na ogień 5.</p>"
         },
         "Seasoned Wings And Thighs (Favorite Meal)": {
-            "name": "Przyprawione skrzydełka i udka (ulubiony posiłek)",
-            "description": "<p>Zyskujesz poniższą reakcję. Możesz jej użyć raz w ciągu najbliższych 24 godzin.</p>\n<p><strong>Rozpalenie Magii</strong> <span class=\"pf2-icon\">r</span> (wywoływanie, ogień, pierwotny) <strong>Częstotliwość </strong>raz dziennie. <strong>Wyzwalacz</strong> stworzenie ponosi krytyczną porażkę przeciwko rzuconemu na nie zaklęciu, które ma tylko jeden cel. <strong>Efekt </strong>Podpalasz magię działającą na cel. Oprócz zwykłych skutków krytycznej porażki stworzenie otrzymuje [[/r 2d6[persistent,fire]]] obrażeń.</p>\n<hr />"
+            "name": "Przyprawione Skrzydełka i Udka (Ulubiony Posiłek)",
+            "description": "<p>Zyskujesz poniższą reakcję. Możesz jej użyć raz w ciągu następnych 24 godzin.</p>\n<p><strong>Rozpalenie Magii</strong> <span class=\"pf2-icon\">r</span> (wywoływanie, ogień, pierwotny) <strong>Częstotliwość </strong>raz dziennie <strong>Wyzwalacz</strong> Stworzenie uzyskuje krytyczną porażkę w rzucie obronnym przeciwko rzuconemu na nie zaklęciu, którego jest jedynym celem. <strong>Efekt </strong>Sprawiasz, że magia działająca na cel staje w płomieniach. Oprócz zwykłych skutków krytycznej porażki stworzenie otrzymuje [[/r 2d6[persistent,fire]]] obrażeń.</p>\n<hr />"
         },
         "Seasoned Wings And Thighs (Success)": {
-            "name": "Przyprawione skrzydełka i udka (sukces)",
-            "description": "<p>Do końca obozowania zyskujesz odporność na ogień 10.</p>"
+            "name": "Przyprawione Skrzydełka i Udka (Sukces)",
+            "description": "<p>Do końca tego obozowania zyskujesz odporność na ogień 10.</p>"
         },
         "Shepherd's Pie": {
-            "name": "Zapiekanka pasterska",
-            "description": "<p><strong>Cena przepisu</strong> 2 sz</p><p><strong>Składniki</strong> 4 podstawowe</p><p><strong>Przygotowanie</strong> ST 18 Wiedza o Kucharstwie lub ST 20 Przetrwanie</p><p><strong>Ulubiony posiłek</strong> Przez 24 godziny sprawniej odzyskujesz siły. Za każdym razem, gdy efekt leczenia przywraca ci Punkty Wytrzymałości, odzyskujesz 1 dodatkowy PW. Jeśli ten sam efekt leczy wielokrotnie, jak w przypadku szybkiego leczenia, dodatkowy PW odzyskujesz tylko przy pierwszym leczeniu.</p><hr /><p><strong>Krytyczny Sukces</strong> Posiłek przyspiesza regenerację. Podczas odpoczynku na tym obozowisku odzyskujesz dodatkowo [[/r 4d6]] PW. Jeśli masz stan Wysączony, zmniejsz jego wartość o 2 zamiast o 1.</p><p><strong>Sukces</strong> Posiłek przyspiesza regenerację. Podczas odpoczynku na tym obozowisku odzyskujesz dodatkowo [[/r 2d6]] PW.</p><p><strong>Krytyczna Porażka</strong> Posiłek ci zaszkodził. Podczas odpoczynku na tym obozowisku odzyskujesz tylko połowę zwykłej liczby Punktów Wytrzymałości.</p>",
+            "name": "Zapiekanka Pasterska",
+            "description": "<p><strong>Cena przepisu</strong> 2 sz</p><p><strong>Składniki</strong> 4 podstawowe</p><p><strong>Przygotowanie</strong> Wiedza o Kucharstwie (ST 18) lub Przetrwanie (ST 20)</p><p><strong>Ulubiony Posiłek</strong> Przez następne 24 godziny łatwiej odzyskujesz siły. Ilekroć efekt leczenia przywraca ci PW, odzyskujesz 1 dodatkowy PW. Jeśli ten sam efekt leczy cię wielokrotnie, jak w przypadku szybkiego leczenia, dodatkowy PW odzyskujesz tylko za pierwszym razem.</p><hr /><p><strong>Krytyczny Sukces</strong> Posiłek przyspiesza regenerację. Podczas odpoczynku w trakcie tego obozowania odzyskujesz dodatkowo [[/r 4d6]] PW. Jeśli masz stan Wysączony, obniżasz jego wartość o 2 zamiast o 1.</p><p><strong>Sukces</strong> Posiłek przyspiesza regenerację. Podczas odpoczynku w trakcie tego obozowania odzyskujesz dodatkowo [[/r 2d6]] PW.</p><p><strong>Krytyczna Porażka</strong> Posiłek ci nie służy. Podczas odpoczynku w trakcie tego obozowania odzyskujesz tylko połowę zwykłej liczby PW.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -1124,24 +1124,24 @@
             }
         },
         "Shepherd's Pie (Critical Failure)": {
-            "name": "Zapiekanka pasterska (krytyczna porażka)",
-            "description": "<p>Posiłek ci zaszkodził. Podczas odpoczynku na tym obozowisku odzyskujesz tylko połowę zwykłej liczby Punktów Wytrzymałości.</p>"
+            "name": "Zapiekanka Pasterska (Krytyczna Porażka)",
+            "description": "<p>Posiłek ci nie służy. Podczas odpoczynku w trakcie tego obozowania odzyskujesz tylko połowę zwykłej liczby PW.</p>"
         },
         "Shepherd's Pie (Critical Success)": {
-            "name": "Zapiekanka pasterska (krytyczny sukces)",
-            "description": "<p>Posiłek przyspiesza regenerację. Podczas odpoczynku na tym obozowisku odzyskujesz dodatkowo <a class=\"inline-roll roll\" data-mode=\"roll\" data-flavor data-formula=\"4d6\">4k6</a> PW. Jeśli masz stan Wysączony, zmniejsz jego wartość o 2 zamiast o 1.</p>"
+            "name": "Zapiekanka Pasterska (Krytyczny Sukces)",
+            "description": "<p>Posiłek przyspiesza regenerację. Podczas odpoczynku w trakcie tego obozowania odzyskujesz dodatkowo <a class=\"inline-roll roll\" data-mode=\"roll\" data-flavor data-formula=\"4d6\">4d6</a> PW. Jeśli masz stan Wysączony, obniżasz jego wartość o 2 zamiast o 1.</p>"
         },
         "Shepherd's Pie (Favorite Meal)": {
-            "name": "Zapiekanka pasterska (ulubiony posiłek)",
-            "description": "<p>Przez następne 24 godziny zdolność leczenia osoby spożywającej jest wzmocniona. Za każdym razem, gdy odzyskuje ona punkty zdrowia dzięki efektowi leczenia, przywraca 1 dodatkowy punkt wytrzymałości. Jeśli efekt leczy ją więcej niż raz, np. szybkie leczenie, dodatkowy punkt wytrzymałości ma zastosowanie tylko przy pierwszym leczeniu.</p>"
+            "name": "Zapiekanka Pasterska (Ulubiony Posiłek)",
+            "description": "<p>Przez następne 24 godziny łatwiej odzyskujesz siły. Ilekroć efekt leczenia przywraca ci PW, odzyskujesz 1 dodatkowy PW. Jeśli ten sam efekt leczy cię wielokrotnie, jak w przypadku szybkiego leczenia, dodatkowy PW odzyskujesz tylko za pierwszym razem.</p>"
         },
         "Shepherd's Pie (Success)": {
-            "name": "Zapiekanka pasterska (sukces)",
-            "description": "<p>Posiłek przyspiesza regenerację. Podczas odpoczynku na tym obozowisku odzyskujesz dodatkowo <a class=\"inline-roll roll\" data-mode=\"roll\" data-flavor data-formula=\"2d6\">2k6</a> PW.</p>"
+            "name": "Zapiekanka Pasterska (Sukces)",
+            "description": "<p>Posiłek przyspiesza regenerację. Podczas odpoczynku w trakcie tego obozowania odzyskujesz dodatkowo <a class=\"inline-roll roll\" data-mode=\"roll\" data-flavor data-formula=\"2d6\">2d6</a> PW.</p>"
         },
         "Smoked Trout And Hydra Pate": {
-            "name": "Pasztet z wędzonego pstrąga i hydry",
-            "description": "<p><strong>Cena przepisu</strong> 25 sz</p><p><strong>Składniki</strong> 6 podstawowych, 2 specjalne</p><p><strong>Przygotowanie</strong> ST 26 Wiedza o Kucharstwie lub ST 28 Przetrwanie</p><p><strong>Ulubiony posiłek</strong> Premia statusu +1 do testów Atletyki przez najbliższe 24 godziny.</p><hr /><p><strong>Krytyczny Sukces</strong> Przez najbliższe 24 godziny traktujesz lekki pancerz, w którego używaniu masz co najmniej wyszkolenie, jakby miał cechę Wygodny. Zyskujesz też premię statusu +1 do rzutów obronnych na Wytrwałość.</p><p><strong>Sukces</strong> Jak przy sukcesie, ale korzyści utrzymują się tylko do końca obozowania.</p><p><strong>Krytyczna Porażka</strong> Źle przyrządzony posiłek nie dostarcza ci żadnych składników odżywczych. Co gorsza, wskutek bólu otrzymujesz stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony} 1, dopóki nie prześpisz całej nocy. Jest to efekt trucizny.</p>",
+            "name": "Pasztet z Wędzonego Pstrąga i Hydry",
+            "description": "<p><strong>Cena przepisu</strong> 25 sz</p><p><strong>Składniki</strong> 6 podstawowych, 2 specjalne</p><p><strong>Przygotowanie</strong> Wiedza o Kucharstwie (ST 26) lub Przetrwanie (ST 28)</p><p><strong>Ulubiony Posiłek</strong> Premia statusowa +1 do testów Atletyki przez 24 godziny.</p><hr /><p><strong>Krytyczny Sukces</strong> Przez następne 24 godziny traktujesz lekki pancerz, w którego używaniu masz co najmniej Trening, jakby miał cechę Komfortowa. Zyskujesz też premię statusową +1 do rzutów obronnych na Wytrwałość.</p><p><strong>Sukces</strong> Zyskujesz te same korzyści co przy krytycznym sukcesie, ale tylko do końca tego obozowania.</p><p><strong>Krytyczna Porażka</strong> Źle przyrządzony posiłek nie ma dla ciebie żadnej wartości odżywczej. Co gorsza, z powodu dokuczliwego bólu zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony} 1 do zakończenia pełnego nocnego odpoczynku. Jest to efekt trucizny.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -1169,24 +1169,24 @@
             }
         },
         "Smoked Trout And Hydra Pate (Critical Failure)": {
-            "name": "Pasztet z wędzonego pstrąga i hydry (krytyczna porażka)",
-            "description": "<p>Źle przyrządzony posiłek nie dostarcza ci żadnych składników odżywczych. Co gorsza, wskutek bólu otrzymujesz stan <a class=\"content-link\" draggable=\"true\" data-uuid=\"Compendium.pf2e.conditionitems.MIRkyAjyBeXivMa7\" data-id=\"MIRkyAjyBeXivMa7\" data-type=\"Item\" data-pack=\"pf2e.conditionitems\" data-tooltip=\"Condition Item\">Osłabiony</a> 1, dopóki nie prześpisz całej nocy. Jest to efekt trucizny.</p>"
+            "name": "Pasztet z Wędzonego Pstrąga i Hydry (Krytyczna Porażka)",
+            "description": "<p>Źle przyrządzony posiłek nie ma dla ciebie żadnej wartości odżywczej. Co gorsza, z powodu dokuczliwego bólu zyskujesz stan <a class=\"content-link\" draggable=\"true\" data-uuid=\"Compendium.pf2e.conditionitems.MIRkyAjyBeXivMa7\" data-id=\"MIRkyAjyBeXivMa7\" data-type=\"Item\" data-pack=\"pf2e.conditionitems\" data-tooltip=\"Condition Item\">Osłabiony</a> 1 do zakończenia pełnego nocnego odpoczynku. Jest to efekt trucizny.</p>"
         },
         "Smoked Trout And Hydra Pate (Critical Success)": {
-            "name": "Pasztet z wędzonego pstrąga i hydry (krytyczny sukces)",
-            "description": "<p>Przez najbliższe 24 godziny traktujesz lekki pancerz, w którego używaniu masz co najmniej wyszkolenie, jakby miał cechę Wygodny. Zyskujesz też premię statusu +1 do rzutów obronnych na Wytrwałość.</p>"
+            "name": "Pasztet z Wędzonego Pstrąga i Hydry (Krytyczny Sukces)",
+            "description": "<p>Przez następne 24 godziny traktujesz lekki pancerz, w którego używaniu masz co najmniej Trening, jakby miał cechę Komfortowa. Zyskujesz też premię statusową +1 do rzutów obronnych na Wytrwałość.</p>"
         },
         "Smoked Trout And Hydra Pate (Favorite Meal)": {
-            "name": "Pasztet z wędzonego pstrąga i hydry (ulubiony posiłek)",
-            "description": "<p>Premia statusu +1 do testów Atletyki przez najbliższe 24 godziny.</p>"
+            "name": "Pasztet z Wędzonego Pstrąga i Hydry (Ulubiony Posiłek)",
+            "description": "<p>Premia statusowa +1 do testów Atletyki przez 24 godziny.</p>"
         },
         "Smoked Trout And Hydra Pate (Success)": {
-            "name": "Pasztet z wędzonego pstrąga i hydry (sukces)",
-            "description": "<p>Do końca obozowania traktujesz lekki pancerz, w którego używaniu masz co najmniej wyszkolenie, jakby miał cechę Wygodny. Zyskujesz też premię statusu +1 do rzutów obronnych na Wytrwałość.</p>"
+            "name": "Pasztet z Wędzonego Pstrąga i Hydry (Sukces)",
+            "description": "<p>Do końca tego obozowania traktujesz lekki pancerz, w którego używaniu masz co najmniej Trening, jakby miał cechę Komfortowa. Zyskujesz też premię statusową +1 do rzutów obronnych na Wytrwałość.</p>"
         },
         "Succulent Sausages": {
-            "name": "Soczyste kiełbaski",
-            "description": "<p><strong>Cena przepisu</strong> 3 sz</p><p><strong>Składniki</strong> 3 podstawowe, 1 specjalny</p><p><strong>Przygotowanie</strong> ST 18 Wiedza o Kucharstwie lub ST 20 Przetrwanie</p><p><strong>Ulubiony posiłek</strong> Zyskujesz poniższą reakcję. Możesz jej użyć raz w ciągu najbliższych 24 godzin.</p><p><strong>Ostrożne Rzucanie Zaklęć</strong> <span class=\"pf2-icon\">f</span> <strong>Częstotliwość</strong> raz dziennie. <strong>Wyzwalacz</strong> reakcja przerywa twoje zaklęcie. <strong>Efekt</strong> Skupiasz się na rzucaniu zaklęcia, by nie utracić nad nim kontroli. Wykonaj @Check[type:flat|dc:15|showDC:all]. Sukces oznacza, że nikt nie przerywa ci rzucania zaklęcia i udaje ci się je rzucić.</p><hr /><p><strong>Krytyczny Sukces</strong> Posiłek pomaga ci radzić sobie z oparzeniami, krwawieniem i innymi trwałymi obrażeniami. Przez 24 godziny ST płaskich testów zakończenia trwałych obrażeń spada o 4.<br /><strong>Sukces</strong> Jak przy krytycznym sukcesie, ale efekty trwają tylko do rozpoczęcia codziennych przygotowań.</p><p><strong>Krytyczna Porażka</strong> Po kiełbaskach dokuczają ci wzdęcia i dyskomfort. Otrzymujesz stan Niezdarny 1, dopóki nie prześpisz całej nocy. Jest to efekt trucizny.</p>",
+            "name": "Soczyste Kiełbaski",
+            "description": "<p><strong>Cena przepisu</strong> 3 sz</p><p><strong>Składniki</strong> 3 podstawowe, 1 specjalny</p><p><strong>Przygotowanie</strong> Wiedza o Kucharstwie (ST 18) lub Przetrwanie (ST 20)</p><p><strong>Ulubiony Posiłek</strong> Zyskujesz poniższą reakcję. Możesz jej użyć raz w ciągu następnych 24 godzin.</p><p><strong>Ostrożne Rzucanie Zaklęć</strong> <span class=\"pf2-icon\">f</span> <strong>Częstotliwość</strong> raz dziennie <strong>Wyzwalacz</strong> Reakcja przerywa rzucanie twojego zaklęcia. <strong>Efekt</strong> Skupiasz się, by utrzymać zaklęcie. Wykonaj @Check[type:flat|dc:15|showDC:all]. Przy sukcesie unikasz przerwania i skutecznie rzucasz zaklęcie.</p><hr /><p><strong>Krytyczny Sukces</strong> Po posiłku łatwiej dochodzisz do siebie po oparzeniach, krwawieniu i innych trwałych obrażeniach. Przez następne 24 godziny ST płaskich testów na zakończenie trwałych obrażeń jest niższy o 4.<br /><strong>Sukces</strong> Jak przy krytycznym sukcesie, ale efekty utrzymują się tylko do rozpoczęcia codziennych przygotowań.</p><p><strong>Krytyczna Porażka</strong> Po kiełbaskach dokuczają ci wzdęcia i uczucie pełności. Zyskujesz stan Niezdarny 1 do zakończenia pełnego nocnego odpoczynku. Jest to efekt trucizny.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -1214,24 +1214,24 @@
             }
         },
         "Succulent Sausages (Critical Failure)": {
-            "name": "Soczyste kiełbaski (krytyczna porażka)",
-            "description": "<p>Po kiełbaskach dokuczają ci wzdęcia i dyskomfort. Otrzymujesz stan Niezdarny 1, dopóki nie prześpisz całej nocy. Jest to efekt trucizny.</p>"
+            "name": "Soczyste Kiełbaski (Krytyczna Porażka)",
+            "description": "<p>Po kiełbaskach dokuczają ci wzdęcia i uczucie pełności. Zyskujesz stan Niezdarny 1 do zakończenia pełnego nocnego odpoczynku. Jest to efekt trucizny.</p>"
         },
         "Succulent Sausages (Critical Success)": {
-            "name": "Soczyste kiełbaski (krytyczny sukces)",
-            "description": "<p>Posiłek pomaga ci radzić sobie z oparzeniami, krwawieniem i innymi trwałymi obrażeniami. Przez 24 godziny ST płaskich testów zakończenia trwałych obrażeń spada o 4.</p>"
+            "name": "Soczyste Kiełbaski (Krytyczny Sukces)",
+            "description": "<p>Po posiłku łatwiej dochodzisz do siebie po oparzeniach, krwawieniu i innych trwałych obrażeniach. Przez następne 24 godziny ST płaskich testów na zakończenie trwałych obrażeń jest niższy o 4.</p>"
         },
         "Succulent Sausages (Favorite Meal)": {
-            "name": "Soczyste kiełbaski (ulubiony posiłek)",
-            "description": "<p data-pm-slice=\"1 1 []\">Zyskujesz poniższą reakcję. Możesz jej użyć raz w ciągu najbliższych 24 godzin.</p>\n<p data-pm-slice=\"1 1 []\"><strong>Ostrożne Rzucanie Zaklęć</strong> <span class=\"pf2-icon\">f</span> <strong>Częstotliwość</strong> raz dziennie. <strong>Wyzwalacz</strong> reakcja przerywa twoje zaklęcie. <strong>Efekt</strong> Skupiasz się na rzucaniu zaklęcia, by nie utracić nad nim kontroli. Wykonaj <span class=\"with-repost\" data-pf2-traits data-pf2-label=\"Succulent Sausages DC\" data-pf2-repost-flavor=\"Succulent Sausages\" data-pf2-show-dc=\"owner\" data-pf2-adjustment data-pf2-check=\"flat\" data-pf2-dc=\"15\"><span data-visibility=\"owner\">ST 15</span> płaski test</span>. Sukces oznacza, że nikt nie przerywa ci rzucania zaklęcia i udaje ci się je rzucić.</p>"
+            "name": "Soczyste Kiełbaski (Ulubiony Posiłek)",
+            "description": "<p data-pm-slice=\"1 1 []\">Zyskujesz poniższą reakcję. Możesz jej użyć raz w ciągu następnych 24 godzin.</p>\n<p data-pm-slice=\"1 1 []\"><strong>Ostrożne Rzucanie Zaklęć</strong> <span class=\"pf2-icon\">f</span> <strong>Częstotliwość</strong> raz dziennie <strong>Wyzwalacz</strong> Reakcja przerywa rzucanie twojego zaklęcia. <strong>Efekt</strong> Skupiasz się, by utrzymać zaklęcie. Wykonaj płaski test o <span class=\"with-repost\" data-pf2-traits data-pf2-label=\"Succulent Sausages DC\" data-pf2-repost-flavor=\"Succulent Sausages\" data-pf2-show-dc=\"owner\" data-pf2-adjustment data-pf2-check=\"flat\" data-pf2-dc=\"15\"><span data-visibility=\"owner\">ST 15</span></span>. Przy sukcesie unikasz przerwania i skutecznie rzucasz zaklęcie.</p>"
         },
         "Succulent Sausages (Success)": {
-            "name": "Soczyste kiełbaski (sukces)",
-            "description": "<p>Posiłek pomaga ci radzić sobie z oparzeniami, krwawieniem i innymi trwałymi obrażeniami. Do rozpoczęcia codziennych przygotowań ST płaskich testów zakończenia trwałych obrażeń spada o 4.</p>"
+            "name": "Soczyste Kiełbaski (Sukces)",
+            "description": "<p>Po posiłku łatwiej dochodzisz do siebie po oparzeniach, krwawieniu i innych trwałych obrażeniach. Do rozpoczęcia codziennych przygotowań ST płaskich testów na zakończenie trwałych obrażeń jest niższy o 4.</p>"
         },
         "Supernatural Mince Pie": {
-            "name": "Nadnaturalny placek z bakaliami",
-            "description": "<p><strong>Cena przepisu</strong> 3500 sz</p><p><strong>Składniki</strong> 8 podstawowych, 4 specjalne</p><p><strong>Przygotowanie</strong> ST 45 Wiedza o Kucharstwie lub ST 47 Przetrwanie</p><p><strong>Wymagania</strong> przygotowanie wymaga obozowania w nadnaturalnym miejscu</p><p><strong>Ulubiony posiłek</strong> Premia statusu +3 do testów wszystkich umiejętności powiązanych z losowo zwiększoną cechą.</p><hr /><p><strong>Krytyczny Sukces</strong> Zwiększ wartość losowej cechy o 2 lub do 18, zależnie od tego, co daje wyższy wynik. Efekt trwa, dopóki przebywasz w nadnaturalnym miejscu lub powiązanym z nim półplanie albo do uzyskania efektu innego specjalnego posiłku, zależnie od tego, co nastąpi wcześniej.</p><p><strong>Sukces</strong> Jak przy krytycznym sukcesie, ale efekt trwa najwyżej 24 godziny.</p><p><strong>Krytyczna Porażka</strong> Jakiś składnik posiłku kłóci się z twoim ciałem, umysłem i duszą. Gdy na początku każdej walki rzucasz na inicjatywę, wykonaj @Check[type:flat|dc:11|showDC:all]. W razie porażki otrzymujesz stan @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany} na 1 minutę. Efekt trwa przez cały pobyt w nadnaturalnym miejscu (lub powiązanym półplanie) albo przez 24 godziny, zależnie od tego, co trwa dłużej. Jest to efekt klątwy.</p>",
+            "name": "Nadnaturalny Placek z Bakaliami",
+            "description": "<p><strong>Cena przepisu</strong> 3 500 sz</p><p><strong>Składniki</strong> 8 podstawowych, 4 specjalne</p><p><strong>Przygotowanie</strong> Wiedza o Kucharstwie (ST 45) lub Przetrwanie (ST 47)</p><p><strong>Wymagania</strong> posiłek trzeba przygotować podczas obozowania w miejscu o nadprzyrodzonych właściwościach</p><p><strong>Ulubiony Posiłek</strong> Premia statusowa +3 do testów wszystkich umiejętności związanych z losowo wybranym atrybutem, którego wartość wzrasta.</p><hr /><p><strong>Krytyczny Sukces</strong> Zwiększ wartość losowego atrybutu o 2 lub do 18, wybierając wyższą z uzyskanych wartości. Efekt utrzymuje się do chwili, gdy opuścisz nadprzyrodzone miejsce lub powiązany z nim półplan albo zyskasz efekt innego specjalnego posiłku, zależnie od tego, co nastąpi wcześniej.</p><p><strong>Sukces</strong> Jak przy krytycznym sukcesie, ale efekt utrzymuje się najwyżej 24 godziny.</p><p><strong>Krytyczna Porażka</strong> Coś w posiłku zaburza harmonię twojego ciała, umysłu i duszy. Ilekroć rzucasz na inicjatywę na początku walki, wykonaj @Check[type:flat|dc:11|showDC:all]. W razie porażki zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany} na 1 minutę. Efekt posiłku utrzymuje się przez 24 godziny lub przez cały twój pobyt w nadprzyrodzonym miejscu albo powiązanym z nim półplanie, zależnie od tego, który okres jest dłuższy. Jest to efekt klątwy.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -1259,12 +1259,12 @@
             }
         },
         "Supernatural Mince Pie (Critical Failure)": {
-            "name": "Nadnaturalny placek z bakaliami (krytyczna porażka)",
-            "description": "<p>Jakiś składnik posiłku kłóci się z twoim ciałem, umysłem i duszą. Gdy na początku każdej walki rzucasz na inicjatywę, wykonaj płaski test o <span data-visibility=\"owner\">ST 11</span>. W razie porażki otrzymujesz stan <a class=\"content-link\" draggable=\"true\" data-uuid=\"Compendium.pf2e.conditionitems.yblD8fOR1J8rDwEQ\" data-id=\"yblD8fOR1J8rDwEQ\" data-type=\"Item\" data-pack=\"pf2e.conditionitems\" data-tooltip=\"Condition Item\">Zdezorientowany</a> na 1 minutę. Efekt trwa przez cały pobyt w nadnaturalnym miejscu (lub powiązanym półplanie) albo przez 24 godziny, zależnie od tego, co trwa dłużej. Jest to efekt klątwy.</p>"
+            "name": "Nadnaturalny Placek z Bakaliami (Krytyczna Porażka)",
+            "description": "<p>Coś w posiłku zaburza harmonię twojego ciała, umysłu i duszy. Ilekroć rzucasz na inicjatywę na początku walki, wykonaj płaski test o <span data-visibility=\"owner\">ST 11</span>. W razie porażki zyskujesz stan <a class=\"content-link\" draggable=\"true\" data-uuid=\"Compendium.pf2e.conditionitems.yblD8fOR1J8rDwEQ\" data-id=\"yblD8fOR1J8rDwEQ\" data-type=\"Item\" data-pack=\"pf2e.conditionitems\" data-tooltip=\"Condition Item\">Zdezorientowany</a> na 1 minutę. Efekt posiłku utrzymuje się przez 24 godziny lub przez cały twój pobyt w nadprzyrodzonym miejscu albo powiązanym z nim półplanie, zależnie od tego, który okres jest dłuższy. Jest to efekt klątwy.</p>"
         },
         "Supernatural Mince Pie (Critical Success)": {
-            "name": "Nadnaturalny placek z bakaliami (krytyczny sukces)",
-            "description": "<p>Zwiększ wartość losowej cechy o 2 lub do 18, zależnie od tego, co daje wyższy wynik. Efekt trwa, dopóki przebywasz w nadnaturalnym miejscu lub powiązanym z nim półplanie albo do uzyskania efektu innego specjalnego posiłku, zależnie od tego, co nastąpi wcześniej.</p>",
+            "name": "Nadnaturalny Placek z Bakaliami (Krytyczny Sukces)",
+            "description": "<p>Zwiększ wartość losowego atrybutu o 2 lub do 18, wybierając wyższą z uzyskanych wartości. Efekt utrzymuje się do chwili, gdy opuścisz nadprzyrodzone miejsce lub powiązany z nim półplan albo zyskasz efekt innego specjalnego posiłku, zależnie od tego, co nastąpi wcześniej.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -1291,36 +1291,36 @@
             }
         },
         "Supernatural Mince Pie (Critical Success, Charisma)": {
-            "name": "Nadnaturalny placek z bakaliami (krytyczny sukces, Charyzma)",
-            "description": "<p>Zwiększ wartość losowej cechy o 2 lub do 18, zależnie od tego, co daje wyższy wynik. Efekt trwa, dopóki przebywasz w nadnaturalnym miejscu lub powiązanym z nim półplanie albo do uzyskania efektu innego specjalnego posiłku, zależnie od tego, co nastąpi wcześniej.</p>"
+            "name": "Nadnaturalny Placek z Bakaliami (Krytyczny Sukces, Charyzma)",
+            "description": "<p>Zwiększ wartość losowego atrybutu o 2 lub do 18, wybierając wyższą z uzyskanych wartości. Efekt utrzymuje się do chwili, gdy opuścisz nadprzyrodzone miejsce lub powiązany z nim półplan albo zyskasz efekt innego specjalnego posiłku, zależnie od tego, co nastąpi wcześniej.</p>"
         },
         "Supernatural Mince Pie (Critical Success, Constitution)": {
-            "name": "Nadnaturalny placek z bakaliami (krytyczny sukces, Budowa)",
-            "description": "<p>Zwiększ wartość losowej cechy o 2 lub do 18, zależnie od tego, co daje wyższy wynik. Efekt trwa, dopóki przebywasz w nadnaturalnym miejscu lub powiązanym z nim półplanie albo do uzyskania efektu innego specjalnego posiłku, zależnie od tego, co nastąpi wcześniej.</p>"
+            "name": "Nadnaturalny Placek z Bakaliami (Krytyczny Sukces, Kondycja)",
+            "description": "<p>Zwiększ wartość losowego atrybutu o 2 lub do 18, wybierając wyższą z uzyskanych wartości. Efekt utrzymuje się do chwili, gdy opuścisz nadprzyrodzone miejsce lub powiązany z nim półplan albo zyskasz efekt innego specjalnego posiłku, zależnie od tego, co nastąpi wcześniej.</p>"
         },
         "Supernatural Mince Pie (Critical Success, Dexterity)": {
-            "name": "Nadnaturalny placek z bakaliami (krytyczny sukces, Zręczność)",
-            "description": "<p>Zwiększ wartość losowej cechy o 2 lub do 18, zależnie od tego, co daje wyższy wynik. Efekt trwa, dopóki przebywasz w nadnaturalnym miejscu lub powiązanym z nim półplanie albo do uzyskania efektu innego specjalnego posiłku, zależnie od tego, co nastąpi wcześniej.</p>"
+            "name": "Nadnaturalny Placek z Bakaliami (Krytyczny Sukces, Zręczność)",
+            "description": "<p>Zwiększ wartość losowego atrybutu o 2 lub do 18, wybierając wyższą z uzyskanych wartości. Efekt utrzymuje się do chwili, gdy opuścisz nadprzyrodzone miejsce lub powiązany z nim półplan albo zyskasz efekt innego specjalnego posiłku, zależnie od tego, co nastąpi wcześniej.</p>"
         },
         "Supernatural Mince Pie (Critical Success, Intelligence)": {
-            "name": "Nadnaturalny placek z bakaliami (krytyczny sukces, Inteligencja)",
-            "description": "<p>Zwiększ wartość losowej cechy o 2 lub do 18, zależnie od tego, co daje wyższy wynik. Efekt trwa, dopóki przebywasz w nadnaturalnym miejscu lub powiązanym z nim półplanie albo do uzyskania efektu innego specjalnego posiłku, zależnie od tego, co nastąpi wcześniej.</p>"
+            "name": "Nadnaturalny Placek z Bakaliami (Krytyczny Sukces, Inteligencja)",
+            "description": "<p>Zwiększ wartość losowego atrybutu o 2 lub do 18, wybierając wyższą z uzyskanych wartości. Efekt utrzymuje się do chwili, gdy opuścisz nadprzyrodzone miejsce lub powiązany z nim półplan albo zyskasz efekt innego specjalnego posiłku, zależnie od tego, co nastąpi wcześniej.</p>"
         },
         "Supernatural Mince Pie (Critical Success, Strength)": {
-            "name": "Nadnaturalny placek z bakaliami (krytyczny sukces, Siła)",
-            "description": "<p>Zwiększ wartość losowej cechy o 2 lub do 18, zależnie od tego, co daje wyższy wynik. Efekt trwa, dopóki przebywasz w nadnaturalnym miejscu lub powiązanym z nim półplanie albo do uzyskania efektu innego specjalnego posiłku, zależnie od tego, co nastąpi wcześniej.</p>"
+            "name": "Nadnaturalny Placek z Bakaliami (Krytyczny Sukces, Siła)",
+            "description": "<p>Zwiększ wartość losowego atrybutu o 2 lub do 18, wybierając wyższą z uzyskanych wartości. Efekt utrzymuje się do chwili, gdy opuścisz nadprzyrodzone miejsce lub powiązany z nim półplan albo zyskasz efekt innego specjalnego posiłku, zależnie od tego, co nastąpi wcześniej.</p>"
         },
         "Supernatural Mince Pie (Critical Success, Wisdom)": {
-            "name": "Nadnaturalny placek z bakaliami (krytyczny sukces, Mądrość)",
-            "description": "<p>Zwiększ wartość losowej cechy o 2 lub do 18, zależnie od tego, co daje wyższy wynik. Efekt trwa, dopóki przebywasz w nadnaturalnym miejscu lub powiązanym z nim półplanie albo do uzyskania efektu innego specjalnego posiłku, zależnie od tego, co nastąpi wcześniej.</p>"
+            "name": "Nadnaturalny Placek z Bakaliami (Krytyczny Sukces, Mądrość)",
+            "description": "<p>Zwiększ wartość losowego atrybutu o 2 lub do 18, wybierając wyższą z uzyskanych wartości. Efekt utrzymuje się do chwili, gdy opuścisz nadprzyrodzone miejsce lub powiązany z nim półplan albo zyskasz efekt innego specjalnego posiłku, zależnie od tego, co nastąpi wcześniej.</p>"
         },
         "Supernatural Mince Pie (Favorite Meal)": {
-            "name": "Nadnaturalny placek z bakaliami (ulubiony posiłek)",
-            "description": "<p>Premia statusu +3 do testów wszystkich umiejętności powiązanych z losowo zwiększoną cechą.</p>"
+            "name": "Nadnaturalny Placek z Bakaliami (Ulubiony Posiłek)",
+            "description": "<p>Premia statusowa +3 do testów wszystkich umiejętności związanych z losowo wybranym atrybutem, którego wartość wzrasta.</p>"
         },
         "Supernatural Mince Pie (Success)": {
-            "name": "Nadnaturalny placek z bakaliami (sukces)",
-            "description": "<p>Zwiększ wartość losowej cechy o 2 lub do 18, zależnie od tego, co daje wyższy wynik. Efekt trwa najwyżej 24 godziny, dopóki przebywasz w nadnaturalnym miejscu lub powiązanym z nim półplanie albo do uzyskania efektu innego specjalnego posiłku, zależnie od tego, co nastąpi wcześniej.</p>",
+            "name": "Nadnaturalny Placek z Bakaliami (Sukces)",
+            "description": "<p>Zwiększ wartość losowego atrybutu o 2 lub do 18, wybierając wyższą z uzyskanych wartości. Efekt utrzymuje się przez 24 godziny, o ile pozostajesz w nadprzyrodzonym miejscu lub powiązanym z nim półplanie. Kończy się wcześniej, jeśli zyskasz efekt innego specjalnego posiłku.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -1347,32 +1347,32 @@
             }
         },
         "Supernatural Mince Pie (Success, Charisma)": {
-            "name": "Nadnaturalny placek z bakaliami (sukces, Charyzma)",
-            "description": "<p>Zwiększ wartość losowej cechy o 2 lub do 18, zależnie od tego, co daje wyższy wynik. Efekt trwa, dopóki przebywasz w nadnaturalnym miejscu lub powiązanym z nim półplanie albo do uzyskania efektu innego specjalnego posiłku, zależnie od tego, co nastąpi wcześniej.</p>"
+            "name": "Nadnaturalny Placek z Bakaliami (Sukces, Charyzma)",
+            "description": "<p>Zwiększ wartość losowego atrybutu o 2 lub do 18, wybierając wyższą z uzyskanych wartości. Efekt utrzymuje się do chwili, gdy opuścisz nadprzyrodzone miejsce lub powiązany z nim półplan albo zyskasz efekt innego specjalnego posiłku, zależnie od tego, co nastąpi wcześniej.</p>"
         },
         "Supernatural Mince Pie (Success, Constitution)": {
-            "name": "Nadnaturalny placek z bakaliami (sukces, Budowa)",
-            "description": "<p>Zwiększ wartość losowej cechy o 2 lub do 18, zależnie od tego, co daje wyższy wynik. Efekt trwa, dopóki przebywasz w nadnaturalnym miejscu lub powiązanym z nim półplanie albo do uzyskania efektu innego specjalnego posiłku, zależnie od tego, co nastąpi wcześniej.</p>"
+            "name": "Nadnaturalny Placek z Bakaliami (Sukces, Kondycja)",
+            "description": "<p>Zwiększ wartość losowego atrybutu o 2 lub do 18, wybierając wyższą z uzyskanych wartości. Efekt utrzymuje się do chwili, gdy opuścisz nadprzyrodzone miejsce lub powiązany z nim półplan albo zyskasz efekt innego specjalnego posiłku, zależnie od tego, co nastąpi wcześniej.</p>"
         },
         "Supernatural Mince Pie (Success, Dexterity)": {
-            "name": "Nadnaturalny placek z bakaliami (sukces, Zręczność)",
-            "description": "<p>Zwiększ wartość losowej cechy o 2 lub do 18, zależnie od tego, co daje wyższy wynik. Efekt trwa, dopóki przebywasz w nadnaturalnym miejscu lub powiązanym z nim półplanie albo do uzyskania efektu innego specjalnego posiłku, zależnie od tego, co nastąpi wcześniej.</p>"
+            "name": "Nadnaturalny Placek z Bakaliami (Sukces, Zręczność)",
+            "description": "<p>Zwiększ wartość losowego atrybutu o 2 lub do 18, wybierając wyższą z uzyskanych wartości. Efekt utrzymuje się do chwili, gdy opuścisz nadprzyrodzone miejsce lub powiązany z nim półplan albo zyskasz efekt innego specjalnego posiłku, zależnie od tego, co nastąpi wcześniej.</p>"
         },
         "Supernatural Mince Pie (Success, Intelligence)": {
-            "name": "Nadnaturalny placek z bakaliami (sukces, Inteligencja)",
-            "description": "<p>Zwiększ wartość losowej cechy o 2 lub do 18, zależnie od tego, co daje wyższy wynik. Efekt trwa, dopóki przebywasz w nadnaturalnym miejscu lub powiązanym z nim półplanie albo do uzyskania efektu innego specjalnego posiłku, zależnie od tego, co nastąpi wcześniej.</p>"
+            "name": "Nadnaturalny Placek z Bakaliami (Sukces, Inteligencja)",
+            "description": "<p>Zwiększ wartość losowego atrybutu o 2 lub do 18, wybierając wyższą z uzyskanych wartości. Efekt utrzymuje się do chwili, gdy opuścisz nadprzyrodzone miejsce lub powiązany z nim półplan albo zyskasz efekt innego specjalnego posiłku, zależnie od tego, co nastąpi wcześniej.</p>"
         },
         "Supernatural Mince Pie (Success, Strength)": {
-            "name": "Nadnaturalny placek z bakaliami (sukces, Siła)",
-            "description": "<p>Zwiększ wartość losowej cechy o 2 lub do 18, zależnie od tego, co daje wyższy wynik. Efekt trwa, dopóki przebywasz w nadnaturalnym miejscu lub powiązanym z nim półplanie albo do uzyskania efektu innego specjalnego posiłku, zależnie od tego, co nastąpi wcześniej.</p>"
+            "name": "Nadnaturalny Placek z Bakaliami (Sukces, Siła)",
+            "description": "<p>Zwiększ wartość losowego atrybutu o 2 lub do 18, wybierając wyższą z uzyskanych wartości. Efekt utrzymuje się do chwili, gdy opuścisz nadprzyrodzone miejsce lub powiązany z nim półplan albo zyskasz efekt innego specjalnego posiłku, zależnie od tego, co nastąpi wcześniej.</p>"
         },
         "Supernatural Mince Pie (Success, Wisdom)": {
-            "name": "Nadnaturalny placek z bakaliami (sukces, Mądrość)",
-            "description": "<p>Zwiększ wartość losowej cechy o 2 lub do 18, zależnie od tego, co daje wyższy wynik. Efekt trwa, dopóki przebywasz w nadnaturalnym miejscu lub powiązanym z nim półplanie albo do uzyskania efektu innego specjalnego posiłku, zależnie od tego, co nastąpi wcześniej.</p>"
+            "name": "Nadnaturalny Placek z Bakaliami (Sukces, Mądrość)",
+            "description": "<p>Zwiększ wartość losowego atrybutu o 2 lub do 18, wybierając wyższą z uzyskanych wartości. Efekt utrzymuje się do chwili, gdy opuścisz nadprzyrodzone miejsce lub powiązany z nim półplan albo zyskasz efekt innego specjalnego posiłku, zależnie od tego, co nastąpi wcześniej.</p>"
         },
         "Sweet Pancakes": {
-            "name": "Słodkie naleśniki",
-            "description": "<p><strong>Cena przepisu</strong> 18 sz</p><p><strong>Składniki</strong> 2 podstawowe, 2 specjalne</p><p><strong>Przygotowanie</strong> ST 23 Wiedza o Kucharstwie lub ST 25 Przetrwanie</p><p><strong>Ulubiony posiłek</strong> Na początku walki zyskujesz nagły przypływ szybkości. Przez najbliższe 24 godziny w swojej pierwszej turze każdej walki zwiększasz Szybkość o 5 stóp.</p><hr /><p><strong>Krytyczny Sukces</strong> Na 24 godziny zyskujesz premię statusu +1 do rzutów obronnych na Refleks.</p><p><strong>Sukces</strong> Do końca obozowania zyskujesz premię statusu +1 do rzutów obronnych na Refleks.</p><p><strong>Krytyczna Porażka</strong> Naleśniki są zdecydowanie za słodkie! Z powodu roztrzęsienia na 24 godziny otrzymujesz karę statusu –1 do rzutów obronnych na Refleks. Jest to efekt trucizny.</p>",
+            "name": "Słodkie Naleśniki",
+            "description": "<p><strong>Cena przepisu</strong> 18 sz</p><p><strong>Składniki</strong> 2 podstawowe, 2 specjalne</p><p><strong>Przygotowanie</strong> Wiedza o Kucharstwie (ST 23) lub Przetrwanie (ST 25)</p><p><strong>Ulubiony Posiłek</strong> Na początku walki na chwilę przyspieszasz. Przez następne 24 godziny w swojej pierwszej turze każdej walki zwiększasz Szybkość o 5 stóp.</p><hr /><p><strong>Krytyczny Sukces</strong> Przez 24 godziny zyskujesz premię statusową +1 do rzutów obronnych na Refleks.</p><p><strong>Sukces</strong> Do końca tego obozowania zyskujesz premię statusową +1 do rzutów obronnych na Refleks.</p><p><strong>Krytyczna Porażka</strong> Naleśniki są stanowczo za słodkie! Z powodu roztrzęsienia przez 24 godziny masz karę statusową –1 do rzutów obronnych na Refleks. Jest to efekt trucizny.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -1400,20 +1400,20 @@
             }
         },
         "Sweet Pancakes (Critical Failure)": {
-            "name": "Słodkie naleśniki (krytyczna porażka)",
-            "description": "<p>Naleśniki są zdecydowanie za słodkie! Z powodu roztrzęsienia na 24 godziny otrzymujesz karę statusu –1 do rzutów obronnych na Refleks. Jest to efekt trucizny.</p>"
+            "name": "Słodkie Naleśniki (Krytyczna Porażka)",
+            "description": "<p>Naleśniki są stanowczo za słodkie! Z powodu roztrzęsienia przez 24 godziny masz karę statusową –1 do rzutów obronnych na Refleks. Jest to efekt trucizny.</p>"
         },
         "Sweet Pancakes (Critical Success)": {
-            "name": "Słodkie naleśniki (krytyczny sukces)",
-            "description": "<p>Na 24 godziny zyskujesz premię statusu +1 do rzutów obronnych na Refleks.</p>"
+            "name": "Słodkie Naleśniki (Krytyczny Sukces)",
+            "description": "<p>Przez 24 godziny zyskujesz premię statusową +1 do rzutów obronnych na Refleks.</p>"
         },
         "Sweet Pancakes (Favorite Meal)": {
-            "name": "Słodkie naleśniki (ulubiony posiłek)",
-            "description": "<p>Na początku walki zyskujesz nagły przypływ szybkości. Przez najbliższe 24 godziny w swojej pierwszej turze każdej walki zwiększasz Szybkość o 5 stóp.</p>"
+            "name": "Słodkie Naleśniki (Ulubiony Posiłek)",
+            "description": "<p>Na początku walki na chwilę przyspieszasz. Przez następne 24 godziny w swojej pierwszej turze każdej walki zwiększasz Szybkość o 5 stóp.</p>"
         },
         "Sweet Pancakes (Success)": {
-            "name": "Słodkie naleśniki (sukces)",
-            "description": "<p>Do końca obozowania zyskujesz premię statusu +1 do rzutów obronnych na Refleks.</p>"
+            "name": "Słodkie Naleśniki (Sukces)",
+            "description": "<p>Do końca tego obozowania zyskujesz premię statusową +1 do rzutów obronnych na Refleks.</p>"
         }
     }
 }

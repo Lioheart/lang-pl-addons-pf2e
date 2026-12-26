@@ -1,5 +1,5 @@
 {
-    "label": "Testy PF2e – Klasy",
+    "label": "Materiały testowe – Klasy",
     "mapping": {
         "name": "name",
         "description": "system.description.value"
@@ -7,11 +7,11 @@
     "entries": {
         "Daredevil": {
             "name": "Śmiałek",
-            "description": "<p><em>Pędzisz na oślep tam, gdzie inni boją się postawić stopę, nie bacząc na zagrożenia. Najlepiej czujesz się pod ścianą, gdy wszystko przemawia przeciwko tobie. Pędzisz przez pole bitwy, z pozoru prosto na wroga, by nagle zaskoczyć go zdumiewającą sztuczką, po której ledwo utrzymuje się na nogach. A przez cały ten czas w twoich żyłach buzuje adrenalina, podsycając apetyt na ryzyko.</em></p><p>@UUID[Compendium.pf2e-playtest-data.rr-playtest-journals.JournalEntry.ySXKYCwTMwG7xpmk.JournalEntryPage.9ZLYbyo7uf9xnmF9]{Śmiałek}</p>"
+            "description": "<p><em>Rzucasz się na oślep tam, gdzie inni boją się postawić stopę, nie bacząc na niebezpieczeństwo. Najlepiej czujesz się pod ścianą, gdy wszystko przemawia przeciwko tobie. Pędzisz przez pole bitwy, z pozoru prosto na wroga, by nagle zaskoczyć go zdumiewającą sztuczką, po której ledwo utrzymuje się na nogach. Przez cały ten czas w twoich żyłach buzuje adrenalina, podsycając apetyt na ryzyko.</em></p><p>@UUID[Compendium.pf2e-playtest-data.rr-playtest-journals.JournalEntry.ySXKYCwTMwG7xpmk.JournalEntryPage.9ZLYbyo7uf9xnmF9]{Śmiałek}</p>"
         },
         "Slayer": {
             "name": "Pogromca",
-            "description": "<p><em>Świat jest pełen groźnych, potężnych istot, ale pogromcy wiedzą, że każde zagrożenie można pokonać. Być może jesteś traperem poszukującym coraz rzadszej zwierzyny, dzielnym obrońcą słabszych lub zawzięcie ścigasz znienawidzonego wroga. Niezależnie od pobudek niewielu może ci dorównać w polowaniu na wyjątkowych i zabójczych przeciwników. Dzięki arsenałowi specjalistycznych narzędzi, łupom z poprzednich łowów i niezłomnemu duchowi do każdej kolejnej zdobyczy podchodzisz lepiej przygotowany niż do poprzedniej.</em></p><p>@UUID[Compendium.pf2e-playtest-data.rr-playtest-journals.JournalEntry.ySXKYCwTMwG7xpmk.JournalEntryPage.50V7VJjmpl8Q4yia]{Pogromca}</p>"
+            "description": "<p><em>Świat jest pełen groźnych, potężnych istot, ale pogromcy wiedzą, że każdą z nich można pokonać. Być może polujesz na coraz rzadszą zwierzynę, odważnie bronisz słabszych albo zawzięcie ścigasz znienawidzonego wroga. Niezależnie od pobudek niewielu może ci dorównać w tropieniu wyjątkowo groźnych przeciwników. Dzięki specjalistycznym narzędziom, trofeom z poprzednich łowów i niezłomności ducha do każdego kolejnego polowania przystępujesz lepiej przygotowany.</em></p><p>@UUID[Compendium.pf2e-playtest-data.rr-playtest-journals.JournalEntry.ySXKYCwTMwG7xpmk.JournalEntryPage.50V7VJjmpl8Q4yia]{Pogromca}</p>"
         }
     }
 }

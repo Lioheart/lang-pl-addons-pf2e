@@ -5,16 +5,16 @@
             "name": "Strefa 01",
             "results": {
                 "1-5": {
-                    "description": "3 @UUID[Compendium.pf2e.kingmaker-bestiary.7bWjM5e9sKxaYbOw]{Bandyta Ciernistej Rzeki}, zob. „Bandits”, s. 52 (zagrożenie niskie, poziom 1)"
+                    "description": "3 @UUID[Compendium.pf2e.kingmaker-bestiary.7bWjM5e9sKxaYbOw]{Bandyta znad Ciernistej Rzeki}, zob. „Bandyci”, s. 52 (zagrożenie niskie, poziom 1)"
                 },
                 "6-8": {
-                    "description": "2 @UUID[Compendium.pf2e.kingmaker-bestiary.Wyqsf3qDt7PqQ8OM]{Wilczak Szczotkowy} (zagrożenie niskie, poziom 1)"
+                    "description": "2 @UUID[Compendium.pf2e.kingmaker-bestiary.Wyqsf3qDt7PqQ8OM]{Wilkowór Zaroślowy} (zagrożenie niskie, poziom 1)"
                 },
                 "9-11": {
-                    "description": "1 @UUID[Compendium.pf2e.npc-gallery.X1cSs1jhTtx1zTI4]{Kłusownik}, zob. „Hunter”, s. 52 (zagrożenie niskie, poziom 1)"
+                    "description": "1 @UUID[Compendium.pf2e.npc-gallery.X1cSs1jhTtx1zTI4]{Kłusownik}, zob. „Łowca”, s. 52 (zagrożenie niskie, poziom 1)"
                 },
                 "12-13": {
-                    "description": "2 @UUID[Compendium.pf2e.quest-for-the-frozen-flame-bestiary.Actor.IP3fGAEz3Nw1TzDD]{Łoś} (zagrożenie umiarkowane, poziom 1)"
+                    "description": "2 @UUID[Compendium.pf2e.quest-for-the-frozen-flame-bestiary.Actor.IP3fGAEz3Nw1TzDD]{Jeleń Wapiti} (zagrożenie umiarkowane, poziom 1)"
                 },
                 "14-15": {
                     "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary.Oilfs8Atv2LjAsUS]{Wilk} (zagrożenie umiarkowane, poziom 1)"
@@ -23,7 +23,7 @@
                     "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary.4MwjCsa5O9aAjxSm]{Dzik} (zagrożenie umiarkowane, poziom 1)"
                 },
                 "18-19": {
-                    "description": "3 @UUID[Compendium.pf2e.kingmaker-bestiary.TLoNfIIhS7YGdV54]{Wilczak} (zagrożenie umiarkowane, poziom 1)"
+                    "description": "3 @UUID[Compendium.pf2e.kingmaker-bestiary.TLoNfIIhS7YGdV54]{Wilkowór} (zagrożenie umiarkowane, poziom 1)"
                 },
                 "20-20": {
                     "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary.CJP3GGBXuGgkaj6C]{Niedźwiedź Grizzly} (zagrożenie poważne, poziom 1)"
@@ -40,22 +40,22 @@
                     "description": "4 @UUID[Compendium.pf2e.pathfinder-bestiary.E0LCMHVp4sxAbQYa]{Mitflit} (zagrożenie niskie, poziom 2)"
                 },
                 "9-11": {
-                    "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary.E4ctF7Fvi3cdkgQq]{Pająk Myśliwy} (zagrożenie niskie, poziom 2)"
+                    "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary.E4ctF7Fvi3cdkgQq]{Pająk Myśliwski} (zagrożenie niskie, poziom 2)"
                 },
                 "12-13": {
-                    "description": "4 @UUID[Compendium.pf2e.kingmaker-bestiary.Ea0Edd9XNA17yj9n]{Bandyta Lorda Jeleni}, zob. „Stag Lord Bandits”, s. 58 (zagrożenie umiarkowane, poziom 2)"
+                    "description": "4 @UUID[Compendium.pf2e.kingmaker-bestiary.Ea0Edd9XNA17yj9n]{Bandyta Władcy Jeleni}, zob. „Bandyci Władcy Jeleni”, s. 58 (zagrożenie umiarkowane, poziom 2)"
                 },
                 "14-15": {
-                    "description": "2 @UUID[Compendium.pf2e.kingmaker-bestiary.Wyqsf3qDt7PqQ8OM]{Wilczak Szczotkowy} (zagrożenie umiarkowane, poziom 2)"
+                    "description": "2 @UUID[Compendium.pf2e.kingmaker-bestiary.Wyqsf3qDt7PqQ8OM]{Wilkowór Zaroślowy} (zagrożenie umiarkowane, poziom 2)"
                 },
                 "16-17": {
-                    "description": "4 @UUID[Compendium.pf2e.pathfinder-bestiary.r9w1n85mp9Ip4QiS]{Kobold Wojownik}, 1 @UUID[Compendium.pf2e.pathfinder-bestiary.rPaHIh0ICnTLnRO6]{Kobold Zwiadowca}, zob. „Kobolds”, s. 58 (zagrożenie umiarkowane, poziom 2)"
+                    "description": "4 @UUID[Compendium.pf2e.pathfinder-bestiary.r9w1n85mp9Ip4QiS]{Kobold Wojownik}, 1 @UUID[Compendium.pf2e.pathfinder-bestiary.rPaHIh0ICnTLnRO6]{Kobold Zwiadowca}, zob. „Koboldy”, s. 58 (zagrożenie umiarkowane, poziom 2)"
                 },
                 "18-19": {
                     "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary.X03vq2RWi2jiA6Ri]{Sowoniedźwiedź} (zagrożenie umiarkowane, poziom 2)"
                 },
                 "20-20": {
-                    "description": "3 @UUID[Compendium.pf2e.npc-gallery.DFurZlcpcNrUmmER]{Zbir}, zob. „Ruffians”, s. 58 (zagrożenie poważne, poziom 2)"
+                    "description": "3 @UUID[Compendium.pf2e.npc-gallery.DFurZlcpcNrUmmER]{Zbój}, zob. „Zbóje”, s. 58 (zagrożenie poważne, poziom 2)"
                 }
             }
         },
@@ -66,16 +66,16 @@
                     "name": "Strefa 02"
                 },
                 "6-8": {
-                    "description": "2 @UUID[Compendium.pf2e.kingmaker-bestiary.Wyqsf3qDt7PqQ8OM]{Wilczak Szczotkowy} (zagrożenie niskie, poziom 3)"
+                    "description": "2 @UUID[Compendium.pf2e.kingmaker-bestiary.Wyqsf3qDt7PqQ8OM]{Wilkowór Zaroślowy} (zagrożenie niskie, poziom 3)"
                 },
                 "9-11": {
                     "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary.X03vq2RWi2jiA6Ri]{Sowoniedźwiedź} (zagrożenie niskie, poziom 3)"
                 },
                 "12-13": {
-                    "description": "6 @UUID[Compendium.pf2e.kingmaker-bestiary.Ea0Edd9XNA17yj9n]{Bandyta Lorda Jeleni}, zob. „Stag Lord Bandits”, s. 70 (zagrożenie umiarkowane, poziom 3)"
+                    "description": "6 @UUID[Compendium.pf2e.kingmaker-bestiary.Ea0Edd9XNA17yj9n]{Bandyta Władcy Jeleni}, zob. „Bandyci Władcy Jeleni”, s. 70 (zagrożenie umiarkowane, poziom 3)"
                 },
                 "14-15": {
-                    "description": "3 @UUID[Compendium.pf2e.npc-gallery.DFurZlcpcNrUmmER]{Zbir}, zob. „Ruffians”, s. 70 (zagrożenie umiarkowane, poziom 3)"
+                    "description": "3 @UUID[Compendium.pf2e.npc-gallery.DFurZlcpcNrUmmER]{Zbój}, zob. „Zbóje”, s. 70 (zagrożenie umiarkowane, poziom 3)"
                 },
                 "16-17": {
                     "description": "3 @UUID[Compendium.pf2e.pathfinder-bestiary.Sft7n3LMmnTxhhYn]{Warg} (zagrożenie umiarkowane, poziom 3)"
@@ -84,7 +84,7 @@
                     "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary.gvCCATlH9mPGWbsp]{Troll} (zagrożenie umiarkowane, poziom 3)"
                 },
                 "20-20": {
-                    "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary.6XlGTt3RveX49YbC]{Szwędacz} (zagrożenie poważne, poziom 3)"
+                    "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary.6XlGTt3RveX49YbC]{Człapak} (zagrożenie poważne, poziom 3)"
                 }
             }
         },
@@ -95,13 +95,13 @@
                     "name": "Strefa 03"
                 },
                 "6-8": {
-                    "description": "4 @UUID[Compendium.pf2e.pathfinder-bestiary.jGzVwekcRX5aQpbT]{Gobliński Komandos}, 2 @UUID[Compendium.pf2e.pathfinder-bestiary.z0l0lHc79NbMxiqZ]{Gobliński Podpalacz}, zob. „Goblins”, s. 78 (zagrożenie niskie, poziom 4)"
+                    "description": "4 @UUID[Compendium.pf2e.pathfinder-bestiary.jGzVwekcRX5aQpbT]{Goblin Komandos}, 2 @UUID[Compendium.pf2e.pathfinder-bestiary.z0l0lHc79NbMxiqZ]{Goblin Piroman}, zob. „Gobliny”, s. 78 (zagrożenie niskie, poziom 4)"
                 },
                 "9-11": {
                     "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary.gvCCATlH9mPGWbsp]{Troll} (zagrożenie niskie, poziom 4)"
                 },
                 "12-13": {
-                    "description": "3 @UUID[Compendium.pf2e.pathfinder-bestiary-2.H8KNSMb9uo2mJF3P]{Twigjack} (zagrożenie umiarkowane, poziom 4)"
+                    "description": "3 @UUID[Compendium.pf2e.pathfinder-bestiary-2.H8KNSMb9uo2mJF3P]{Drzewna Skaza} (zagrożenie umiarkowane, poziom 4)"
                 },
                 "14-15": {
                     "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.nzLGh9GKCk7imto3]{Blodeuwedd} (zagrożenie umiarkowane, poziom 4)"
@@ -113,7 +113,7 @@
                     "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary.wuaSG22lLjQ6yali]{Wiwerna} (zagrożenie umiarkowane, poziom 4)"
                 },
                 "20-20": {
-                    "description": "4 @UUID[Compendium.pf2e.pathfinder-bestiary.qHqhUWeNUZRET9xV]{Pradawny Wilk} (zagrożenie poważne, poziom 4)"
+                    "description": "4 @UUID[Compendium.pf2e.pathfinder-bestiary.qHqhUWeNUZRET9xV]{Wilkor} (zagrożenie poważne, poziom 4)"
                 }
             }
         },
@@ -127,22 +127,22 @@
                     "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary.RiKjpztTt7tZbOeo]{Hydra} (zagrożenie niskie, poziom 5)"
                 },
                 "9-11": {
-                    "description": "3 @UUID[Compendium.pf2e.pathfinder-bestiary-2.H8KNSMb9uo2mJF3P]{Twigjack} (zagrożenie niskie, poziom 5)"
+                    "description": "3 @UUID[Compendium.pf2e.pathfinder-bestiary-2.H8KNSMb9uo2mJF3P]{Drzewna Skaza} (zagrożenie niskie, poziom 5)"
                 },
                 "12-13": {
-                    "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary.gvCCATlH9mPGWbsp]{Troll}, zob. „Trolls”, s. 82 (zagrożenie umiarkowane, poziom 5)"
+                    "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary.gvCCATlH9mPGWbsp]{Troll}, zob. „Trolle”, s. 82 (zagrożenie umiarkowane, poziom 5)"
                 },
                 "14-15": {
-                    "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.n6cv7eCzPSs4dbHn]{Czarokot} (zagrożenie umiarkowane, poziom 5)"
+                    "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.n6cv7eCzPSs4dbHn]{Kuglokot} (zagrożenie umiarkowane, poziom 5)"
                 },
                 "16-17": {
                     "description": "4 @UUID[Compendium.pf2e.pathfinder-bestiary-2.fwjDIGzmuEJN81Qq]{Ogar Trolli} (zagrożenie umiarkowane, poziom 5)"
                 },
                 "18-19": {
-                    "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary-2.Kr5LtF0bqZJAC2Wn]{Ogrzy Pająk} (zagrożenie umiarkowane, poziom 5)"
+                    "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary-2.Kr5LtF0bqZJAC2Wn]{Ogrowy Pająk} (zagrożenie umiarkowane, poziom 5)"
                 },
                 "20-20": {
-                    "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary-2.zXZrUTQSI0WxAsF5]{Zielony Śluz} (zagrożenie poważne, poziom 5)"
+                    "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary-2.zXZrUTQSI0WxAsF5]{Zielony Szlam} (zagrożenie poważne, poziom 5)"
                 }
             }
         },
@@ -156,22 +156,22 @@
                     "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary.RiKjpztTt7tZbOeo]{Hydra} (zagrożenie niskie, poziom 5)"
                 },
                 "9-11": {
-                    "description": "3 @UUID[Compendium.pf2e.pathfinder-bestiary-2.H8KNSMb9uo2mJF3P]{Twigjack} (zagrożenie niskie, poziom 5)"
+                    "description": "3 @UUID[Compendium.pf2e.pathfinder-bestiary-2.H8KNSMb9uo2mJF3P]{Drzewna Skaza} (zagrożenie niskie, poziom 5)"
                 },
                 "12-13": {
-                    "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary.gvCCATlH9mPGWbsp]{Troll}, zob. „Trolls”, s. 82 (zagrożenie umiarkowane, poziom 5)"
+                    "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary.gvCCATlH9mPGWbsp]{Troll}, zob. „Trolle”, s. 82 (zagrożenie umiarkowane, poziom 5)"
                 },
                 "14-15": {
-                    "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.n6cv7eCzPSs4dbHn]{Czarokot} (zagrożenie umiarkowane, poziom 5)"
+                    "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.n6cv7eCzPSs4dbHn]{Kuglokot} (zagrożenie umiarkowane, poziom 5)"
                 },
                 "16-17": {
                     "description": "4 @UUID[Compendium.pf2e.pathfinder-bestiary-2.fwjDIGzmuEJN81Qq]{Ogar Trolli} (zagrożenie umiarkowane, poziom 5)"
                 },
                 "18-19": {
-                    "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary-2.Kr5LtF0bqZJAC2Wn]{Ogrzy Pająk} (zagrożenie umiarkowane, poziom 5)"
+                    "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary-2.Kr5LtF0bqZJAC2Wn]{Ogrowy Pająk} (zagrożenie umiarkowane, poziom 5)"
                 },
                 "20-20": {
-                    "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary-2.zXZrUTQSI0WxAsF5]{Zielony Śluz} (zagrożenie poważne, poziom 5)"
+                    "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary-2.zXZrUTQSI0WxAsF5]{Zielony Szlam} (zagrożenie poważne, poziom 5)"
                 }
             }
         },
@@ -185,7 +185,7 @@
                     "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary.gvCCATlH9mPGWbsp]{Troll} (zagrożenie niskie, poziom 6)"
                 },
                 "9-11": {
-                    "description": "3 @UUID[Compendium.pf2e.kingmaker-bestiary.oS5LmqYW6vzpFZJU]{Megaloceros} (zagrożenie niskie, poziom 6)"
+                    "description": "3 @UUID[Compendium.pf2e.kingmaker-bestiary.oS5LmqYW6vzpFZJU]{Jeleń Olbrzymi} (zagrożenie niskie, poziom 6)"
                 },
                 "12-13": {
                     "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary.qpRJOzx3bJ7rolHp]{Mantykora} (zagrożenie umiarkowane, poziom 6)"
@@ -194,7 +194,7 @@
                     "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary.wuaSG22lLjQ6yali]{Wiwerna} (zagrożenie umiarkowane, poziom 6)"
                 },
                 "16-17": {
-                    "description": "5 @UUID[Compendium.pf2e.npc-gallery.DFurZlcpcNrUmmER]{Zbir}, 1 @UUID[Compendium.pf2e.npc-gallery.K2STan8izudm9eEn]{Antypaladyn}, zob. „Cultists”, s. 84 (zagrożenie umiarkowane, poziom 6)"
+                    "description": "5 @UUID[Compendium.pf2e.npc-gallery.DFurZlcpcNrUmmER]{Zbój}, 1 @UUID[Compendium.pf2e.npc-gallery.K2STan8izudm9eEn]{Antypaladyn}, zob. „Kultyści”, s. 84 (zagrożenie umiarkowane, poziom 6)"
                 },
                 "18-19": {
                     "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary.CzxQpB3p0d9hwPeR]{Buletta} (zagrożenie umiarkowane, poziom 6)"
@@ -208,22 +208,22 @@
             "name": "Strefa 07",
             "results": {
                 "1-5": {
-                    "description": "6 @UUID[Compendium.pf2e.pathfinder-bestiary.l05LjJTXvFS4tYTE]{Centaur}, zob. „Centaurs”, s. 87 (zagrożenie niskie, poziom 7)"
+                    "description": "6 @UUID[Compendium.pf2e.pathfinder-bestiary.l05LjJTXvFS4tYTE]{Centaur}, zob. „Centaury”, s. 87 (zagrożenie niskie, poziom 7)"
                 },
                 "6-8": {
-                    "description": "3 @UUID[Compendium.pf2e.pathfinder-bestiary-2.Kr5LtF0bqZJAC2Wn]{Ogrzy Pająk} (zagrożenie niskie, poziom 7)"
+                    "description": "3 @UUID[Compendium.pf2e.pathfinder-bestiary-2.Kr5LtF0bqZJAC2Wn]{Ogrowy Pająk} (zagrożenie niskie, poziom 7)"
                 },
                 "9-11": {
                     "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary.CzxQpB3p0d9hwPeR]{Buletta} (zagrożenie niskie, poziom 7)"
                 },
                 "12-15": {
-                    "description": "4 @UUID[Compendium.pf2e.pathfinder-bestiary-2.qdlP3qTZtjzZXpmQ]{Spriggan Osiłek}, 1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.MDdbC8XDUPFg4FCv]{Spriggan Wódz}, zob. „Spriggans”, s. 87 (zagrożenie niskie, poziom 7)"
+                    "description": "4 @UUID[Compendium.pf2e.pathfinder-bestiary-2.qdlP3qTZtjzZXpmQ]{Spriggan Osiłek}, 1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.MDdbC8XDUPFg4FCv]{Spriggan Watażka}, zob. „Spriggany”, s. 87 (zagrożenie niskie, poziom 7)"
                 },
                 "16-17": {
                     "description": "4 @UUID[Compendium.pf2e.pathfinder-bestiary.Dwgl1DzJAYE3ienu]{Cyklop} (zagrożenie umiarkowane, poziom 7)"
                 },
                 "18-19": {
-                    "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary.2HvXtedQziTTfI0S]{Roc} (zagrożenie umiarkowane, poziom 7)"
+                    "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary.2HvXtedQziTTfI0S]{Rok} (zagrożenie umiarkowane, poziom 7)"
                 },
                 "20-20": {
                     "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.drtCZDDoESPSUqH7]{Peluda} (zagrożenie poważne, poziom 7)"
@@ -237,7 +237,7 @@
                     "name": "Strefa 07"
                 },
                 "6-8": {
-                    "description": "6 @UUID[Compendium.pf2e.pathfinder-bestiary.l05LjJTXvFS4tYTE]{Centaur}, zob. „Centaurs”, s. 90 (zagrożenie znikome, poziom 8)"
+                    "description": "6 @UUID[Compendium.pf2e.pathfinder-bestiary.l05LjJTXvFS4tYTE]{Centaur}, zob. „Centaury”, s. 90 (zagrożenie trywialne, poziom 8)"
                 },
                 "9-11": {
                     "description": "4 @UUID[Compendium.pf2e.pathfinder-bestiary.Dwgl1DzJAYE3ienu]{Cyklop} (zagrożenie niskie, poziom 8)"
@@ -249,13 +249,13 @@
                     "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.drtCZDDoESPSUqH7]{Peluda} (zagrożenie umiarkowane, poziom 8)"
                 },
                 "16-17": {
-                    "description": "4 @UUID[Compendium.pf2e.pathfinder-bestiary.FJo8VkrM7kLkHa5D]{Olbrzymi Zombie}, zob. „Zombie Hulks”, s. 90 (zagrożenie umiarkowane, poziom 8)"
+                    "description": "4 @UUID[Compendium.pf2e.pathfinder-bestiary.FJo8VkrM7kLkHa5D]{Zombie Kolos}, zob. „Zombie kolosy”, s. 90 (zagrożenie umiarkowane, poziom 8)"
                 },
                 "18-19": {
                     "description": "4 @UUID[Compendium.pf2e.pathfinder-bestiary.wuaSG22lLjQ6yali]{Wiwerna} (zagrożenie umiarkowane, poziom 8)"
                 },
                 "20-20": {
-                    "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary-2.ZBTqN3DNjdreXCu7]{Mastodon} (zagrożenie poważne, poziom 8)"
+                    "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary-2.ZBTqN3DNjdreXCu7]{Mastodont} (zagrożenie poważne, poziom 8)"
                 }
             }
         },
@@ -266,19 +266,19 @@
                     "name": "Strefa 08"
                 },
                 "6-8": {
-                    "description": "4 @UUID[Compendium.pf2e.pathfinder-bestiary.FJo8VkrM7kLkHa5D]{Olbrzymi Zombie} (zagrożenie niskie, poziom 9)"
+                    "description": "4 @UUID[Compendium.pf2e.pathfinder-bestiary.FJo8VkrM7kLkHa5D]{Zombie Kolos} (zagrożenie niskie, poziom 9)"
                 },
                 "9-11": {
                     "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary.RTUp97xNDutzYpuY]{Chimera (Czarny Smok)} (zagrożenie niskie, poziom 9)"
                 },
                 "12-13": {
-                    "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary.N62zM3aTelygWIt2]{Leukodaemon}, zob. „Daemons”, s. 91 (zagrożenie umiarkowane, poziom 9)"
+                    "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary.N62zM3aTelygWIt2]{Leukodaemon}, zob. „Daemony”, s. 91 (zagrożenie umiarkowane, poziom 9)"
                 },
                 "14-15": {
-                    "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.ytsHNgRwLzabsrZt]{Meladaemon}, zob. „Daemons”, s. 91 (zagrożenie umiarkowane, poziom 9)"
+                    "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.ytsHNgRwLzabsrZt]{Meladaemon}, zob. „Daemony”, s. 91 (zagrożenie umiarkowane, poziom 9)"
                 },
                 "16-17": {
-                    "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.fpBJiCOoHDlefgpO]{Gromowładny} (zagrożenie umiarkowane, poziom 9)"
+                    "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.fpBJiCOoHDlefgpO]{Ptak Gromu} (zagrożenie umiarkowane, poziom 9)"
                 },
                 "18-19": {
                     "description": "6 @UUID[Compendium.pf2e.pathfinder-bestiary.wuaSG22lLjQ6yali]{Wiwerna} (zagrożenie umiarkowane, poziom 9)"
@@ -292,10 +292,10 @@
             "name": "Strefa 10",
             "results": {
                 "1-3": {
-                    "description": "6 @UUID[Compendium.pf2e.pathfinder-bestiary-2.SG8fOxo4SS7bXpav]{Bagienny Wędrowiec}, zob. „Bog Striders”, s. 95 (zagrożenie znikome, poziom 10)"
+                    "description": "6 @UUID[Compendium.pf2e.pathfinder-bestiary-2.SG8fOxo4SS7bXpav]{Bagienny Nartnik}, zob. „Bagienne nartniki”, s. 95 (zagrożenie trywialne, poziom 10)"
                 },
                 "4-8": {
-                    "description": "2 @UUID[Compendium.pf2e.kingmaker-bestiary.I8IPTHEU1zF5KmAB]{Boggard Strażnik}, zob. „Boggard Wardens”, s. 95 (zagrożenie niskie, poziom 10)"
+                    "description": "2 @UUID[Compendium.pf2e.kingmaker-bestiary.I8IPTHEU1zF5KmAB]{Boggard Strażnik}, zob. „Strażnicy boggardów”, s. 95 (zagrożenie niskie, poziom 10)"
                 },
                 "9-11": {
                     "description": "6 @UUID[Compendium.pf2e.pathfinder-bestiary.wRQ7TZdd0n5UIIao]{Błędny Ognik} (zagrożenie niskie, poziom 10)"
@@ -304,7 +304,7 @@
                     "description": "3 @UUID[Compendium.pf2e.pathfinder-bestiary-2.fRLrlY25qXkOMBNG]{Nuckelavee} (zagrożenie umiarkowane, poziom 10)"
                 },
                 "14-15": {
-                    "description": "4 @UUID[Compendium.pf2e.pathfinder-bestiary-2.W2gd0emEVbD8EGmf]{Bagienny Olbrzym}, zob. „Marsh Giants”, s. 95 (zagrożenie umiarkowane, poziom 10)"
+                    "description": "4 @UUID[Compendium.pf2e.pathfinder-bestiary-2.W2gd0emEVbD8EGmf]{Bagienny Olbrzym}, zob. „Bagienne olbrzymy”, s. 95 (zagrożenie umiarkowane, poziom 10)"
                 },
                 "16-17": {
                     "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary.5pk6bfodgnllSIOy]{Olbrzymia Muchołówka} (zagrożenie umiarkowane, poziom 10)"
@@ -324,10 +324,10 @@
                     "name": "Strefa 10"
                 },
                 "6-8": {
-                    "description": "6 @UUID[Compendium.pf2e.pathfinder-bestiary.aqW5sp9HPgZgpXxs]{Gigant Wzgórzowy}, zob. „Hill Giants”, s. 104 (zagrożenie niskie, poziom 11)"
+                    "description": "6 @UUID[Compendium.pf2e.pathfinder-bestiary.aqW5sp9HPgZgpXxs]{Olbrzym Wzgórzowy}, zob. „Olbrzymy wzgórzowe”, s. 104 (zagrożenie niskie, poziom 11)"
                 },
                 "9-11": {
-                    "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary.FHfrIJCdKTzy2rrR]{Cauthooj} (zagrożenie niskie, poziom 11)"
+                    "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary.FHfrIJCdKTzy2rrR]{Kauthooj} (zagrożenie niskie, poziom 11)"
                 },
                 "12-13": {
                     "description": "3 @UUID[Compendium.pf2e.pathfinder-bestiary.5pk6bfodgnllSIOy]{Olbrzymia Muchołówka} (zagrożenie umiarkowane, poziom 11)"
@@ -339,7 +339,7 @@
                     "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.10JbkieWjqKA5Hzc]{Irlgaunt} (zagrożenie umiarkowane, poziom 11)"
                 },
                 "18-19": {
-                    "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.duaHanGHvRGhUtB5]{Żmijowe Pnącze} (zagrożenie umiarkowane, poziom 11)"
+                    "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.duaHanGHvRGhUtB5]{Żmijowa Winorośl} (zagrożenie umiarkowane, poziom 11)"
                 },
                 "20-20": {
                     "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.DxV2vH17H789bJ6y]{Ankou}, zob. „Ankou”, s. 103 (zagrożenie poważne, poziom 11)"
@@ -356,10 +356,10 @@
                     "description": "4 @UUID[Compendium.pf2e.pathfinder-bestiary-2.zjPdqdQGNjO3Kto7]{Aurumvorax} (zagrożenie niskie, poziom 12)"
                 },
                 "9-11": {
-                    "description": "4 @UUID[Compendium.pf2e.pathfinder-bestiary-2.ZBTqN3DNjdreXCu7]{Mastodon} (zagrożenie niskie, poziom 12)"
+                    "description": "4 @UUID[Compendium.pf2e.pathfinder-bestiary-2.ZBTqN3DNjdreXCu7]{Mastodont} (zagrożenie niskie, poziom 12)"
                 },
                 "12-13": {
-                    "description": "4 @UUID[Compendium.pf2e.kingmaker-bestiary.HkdsqQLNb9XwzYIH]{Władca Tygrysów}, zob. „Tiger Lords”, s. 105 (zagrożenie umiarkowane, poziom 12)"
+                    "description": "4 @UUID[Compendium.pf2e.kingmaker-bestiary.HkdsqQLNb9XwzYIH]{Władca Tygrysów}, zob. „Władcy Tygrysów”, s. 105 (zagrożenie umiarkowane, poziom 12)"
                 },
                 "14-15": {
                     "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.DxV2vH17H789bJ6y]{Ankou}, zob. „Ankou”, s. 103 (zagrożenie umiarkowane, poziom 12)"
@@ -371,7 +371,7 @@
                     "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.prNJZOU8tdRIZITT]{Doprillu} (zagrożenie umiarkowane, poziom 12)"
                 },
                 "20-20": {
-                    "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.kKH3uMHbVZQmEtxj]{Troll Jotund} (zagrożenie poważne, poziom 12)"
+                    "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.kKH3uMHbVZQmEtxj]{Dziewięciogłowy Troll} (zagrożenie poważne, poziom 12)"
                 }
             }
         },
@@ -382,13 +382,13 @@
                     "name": "Strefa 12"
                 },
                 "6-8": {
-                    "description": "6 @UUID[Compendium.pf2e.pathfinder-bestiary-2.ZBTqN3DNjdreXCu7]{Mastodon} (zagrożenie niskie, poziom 13)"
+                    "description": "6 @UUID[Compendium.pf2e.pathfinder-bestiary-2.ZBTqN3DNjdreXCu7]{Mastodont} (zagrożenie niskie, poziom 13)"
                 },
                 "9-11": {
                     "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.DxV2vH17H789bJ6y]{Ankou}, zob. „Ankou”, s. 103 (zagrożenie niskie, poziom 13)"
                 },
                 "12-13": {
-                    "description": "3 @UUID[Compendium.pf2e.pathfinder-bestiary.FHfrIJCdKTzy2rrR]{Cauthooj} (zagrożenie umiarkowane, poziom 13)"
+                    "description": "3 @UUID[Compendium.pf2e.pathfinder-bestiary.FHfrIJCdKTzy2rrR]{Kauthooj} (zagrożenie umiarkowane, poziom 13)"
                 },
                 "14-15": {
                     "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary-2.10JbkieWjqKA5Hzc]{Irlgaunt} (zagrożenie umiarkowane, poziom 13)"
@@ -397,10 +397,10 @@
                     "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary.NTXm3ee7WZJ92Sww]{Wemmuth} (zagrożenie umiarkowane, poziom 13)"
                 },
                 "18-19": {
-                    "description": "3 @UUID[Compendium.pf2e.kingmaker-bestiary.SaSXYUpSWIFHIzET]{Strażnik Pitax}, zob. „Pitax Wardens”, s. 107 (zagrożenie umiarkowane, poziom 13)"
+                    "description": "3 @UUID[Compendium.pf2e.kingmaker-bestiary.SaSXYUpSWIFHIzET]{Strażnik Pitaxu}, zob. „Strażnicy Pitaxu”, s. 107 (zagrożenie umiarkowane, poziom 13)"
                 },
                 "20-20": {
-                    "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary.NpcS7iocNNsno6lE]{Warsworn}, zob. „Warsworn”, s. 107 (zagrożenie poważne, poziom 13)"
+                    "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary.NpcS7iocNNsno6lE]{Zaprzysiężony}, zob. „Zaprzysiężony”, s. 107 (zagrożenie poważne, poziom 13)"
                 }
             }
         },
@@ -414,7 +414,7 @@
                     "description": "6 @UUID[Compendium.pf2e.pathfinder-bestiary.yIXRooXdsKtbcw2D]{Mamut} (zagrożenie niskie, poziom 14)"
                 },
                 "9-11": {
-                    "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.kKH3uMHbVZQmEtxj]{Troll Jotund} (zagrożenie niskie, poziom 14)"
+                    "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.kKH3uMHbVZQmEtxj]{Dziewięciogłowy Troll} (zagrożenie niskie, poziom 14)"
                 },
                 "12-13": {
                     "description": "3 @UUID[Compendium.pf2e.pathfinder-bestiary-2.10JbkieWjqKA5Hzc]{Irlgaunt} (zagrożenie umiarkowane, poziom 14)"
@@ -426,10 +426,10 @@
                     "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary-2.DxV2vH17H789bJ6y]{Ankou}, zob. „Ankou”, s. 103 (zagrożenie umiarkowane, poziom 14)"
                 },
                 "18-19": {
-                    "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary.NpcS7iocNNsno6lE]{Warsworn}, zob. „Warsworn”, s. 107 (zagrożenie umiarkowane, poziom 14)"
+                    "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary.NpcS7iocNNsno6lE]{Zaprzysiężony}, zob. „Zaprzysiężony”, s. 107 (zagrożenie umiarkowane, poziom 14)"
                 },
                 "20-20": {
-                    "description": "1 @UUID[Compendium.pf2e.kingmaker-bestiary.3gtQv6Mkr7CUlG7W]{Łucznik Dzikiego Gonu}, 1 @UUID[Compendium.pf2e.kingmaker-bestiary.OnHIutiVLt1czwWL]{Ogar Dzikiego Gonu}, zob. „Wild Hunt”, s. 107 (zagrożenie poważne, poziom 14)"
+                    "description": "1 @UUID[Compendium.pf2e.kingmaker-bestiary.3gtQv6Mkr7CUlG7W]{Łucznik Dzikiego Gonu}, 1 @UUID[Compendium.pf2e.kingmaker-bestiary.OnHIutiVLt1czwWL]{Ogar Dzikiego Gonu}, zob. „Dziki Gon”, s. 107 (zagrożenie poważne, poziom 14)"
                 }
             }
         },
@@ -437,16 +437,16 @@
             "name": "Strefa 15",
             "results": {
                 "1-12": {
-                    "description": "4 @UUID[Compendium.pf2e.kingmaker-bestiary.SaSXYUpSWIFHIzET]{Strażnik Pitax}, zob. „Pitax Wardens”, s. 109 (zagrożenie niskie, poziom 15)"
+                    "description": "4 @UUID[Compendium.pf2e.kingmaker-bestiary.SaSXYUpSWIFHIzET]{Strażnik Pitaxu}, zob. „Strażnicy Pitaxu”, s. 109 (zagrożenie niskie, poziom 15)"
                 },
                 "13-16": {
                     "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary-2.DxV2vH17H789bJ6y]{Ankou}, zob. „Ankou”, s. 103 (zagrożenie niskie, poziom 15)"
                 },
                 "17-19": {
-                    "description": "1 @UUID[Compendium.pf2e.kingmaker-bestiary.3gtQv6Mkr7CUlG7W]{Łucznik Dzikiego Gonu}, 1 @UUID[Compendium.pf2e.kingmaker-bestiary.OnHIutiVLt1czwWL]{Ogar Dzikiego Gonu}, zob. „Wild Hunt”, s. 109 (zagrożenie umiarkowane, poziom 15)"
+                    "description": "1 @UUID[Compendium.pf2e.kingmaker-bestiary.3gtQv6Mkr7CUlG7W]{Łucznik Dzikiego Gonu}, 1 @UUID[Compendium.pf2e.kingmaker-bestiary.OnHIutiVLt1czwWL]{Ogar Dzikiego Gonu}, zob. „Dziki Gon”, s. 109 (zagrożenie umiarkowane, poziom 15)"
                 },
                 "20-20": {
-                    "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary.NpcS7iocNNsno6lE]{Warsworn}, zob. „Warsworn”, s. 107 (zagrożenie poważne, poziom 15)"
+                    "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary.NpcS7iocNNsno6lE]{Zaprzysiężony}, zob. „Zaprzysiężony”, s. 107 (zagrożenie poważne, poziom 15)"
                 }
             }
         },
@@ -463,16 +463,16 @@
                     "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary.NTXm3ee7WZJ92Sww]{Wemmuth} (zagrożenie niskie, poziom 16)"
                 },
                 "12-13": {
-                    "description": "1 @UUID[Compendium.pf2e.kingmaker-bestiary.3gtQv6Mkr7CUlG7W]{Łucznik Dzikiego Gonu}, 1 @UUID[Compendium.pf2e.kingmaker-bestiary.7os3GIj69tIqXTGl]{Koń Dzikiego Gonu}, 1 @UUID[Compendium.pf2e.kingmaker-bestiary.OnHIutiVLt1czwWL]{Ogar Dzikiego Gonu}, zob. „Wild Hunt”, s. 110 (zagrożenie umiarkowane, poziom 16)"
+                    "description": "1 @UUID[Compendium.pf2e.kingmaker-bestiary.3gtQv6Mkr7CUlG7W]{Łucznik Dzikiego Gonu}, 1 @UUID[Compendium.pf2e.kingmaker-bestiary.7os3GIj69tIqXTGl]{Ogier Dzikiego Gonu}, 1 @UUID[Compendium.pf2e.kingmaker-bestiary.OnHIutiVLt1czwWL]{Ogar Dzikiego Gonu}, zob. „Dziki Gon”, s. 110 (zagrożenie umiarkowane, poziom 16)"
                 },
                 "14-15": {
-                    "description": "6 (elita) @UUID[Compendium.pf2e.pathfinder-bestiary-2.CwrVQsRAeqlr1Vh0]{Athach} (zagrożenie umiarkowane, poziom 16)"
+                    "description": "6 (wariant elitarny) @UUID[Compendium.pf2e.pathfinder-bestiary-2.CwrVQsRAeqlr1Vh0]{Athach} (zagrożenie umiarkowane, poziom 16)"
                 },
                 "16-17": {
-                    "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary.myEeYWWAgnkLwtIb]{Łowca Czaszek} (zagrożenie umiarkowane, poziom 16)"
+                    "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary.myEeYWWAgnkLwtIb]{Czaszkowiec} (zagrożenie umiarkowane, poziom 16)"
                 },
                 "18-19": {
-                    "description": "4 @UUID[Compendium.pf2e.kingmaker-bestiary.bF0FHdZMWl1OuRae]{Rzeźnik Gigant Wzgórzowy}, zob. „Hill Giant Butchers”, s. 110 (zagrożenie umiarkowane, poziom 16)"
+                    "description": "4 @UUID[Compendium.pf2e.kingmaker-bestiary.bF0FHdZMWl1OuRae]{Olbrzym Wzgórzowy Rzeźnik}, zob. „Rzeźnicy olbrzymów wzgórzowych”, s. 110 (zagrożenie umiarkowane, poziom 16)"
                 },
                 "20-20": {
                     "description": "1 @UUID[Compendium.pf2e.kingmaker-bestiary.SjU0oB6pOk0XY8VN]{Minognos-Ushad}, zob. „Minognos-Ushad”, s. 110 (zagrożenie poważne, poziom 16)"
@@ -486,10 +486,10 @@
                     "name": "Strefa 16"
                 },
                 "4-6": {
-                    "description": "12 @UUID[Compendium.pf2e.pathfinder-bestiary.yIXRooXdsKtbcw2D]{Mamut}, zob. „Mammoth Herd”, s. 113 (zagrożenie znikome, poziom 17)"
+                    "description": "12 @UUID[Compendium.pf2e.pathfinder-bestiary.yIXRooXdsKtbcw2D]{Mamut}, zob. „Stado mamutów”, s. 113 (zagrożenie trywialne, poziom 17)"
                 },
                 "7-9": {
-                    "description": "4 @UUID[Compendium.pf2e.kingmaker-bestiary.bF0FHdZMWl1OuRae]{Rzeźnik Gigant Wzgórzowy}, zob. „Hill Giant Butchers”, s. 110 (zagrożenie umiarkowane, poziom 17)"
+                    "description": "4 @UUID[Compendium.pf2e.kingmaker-bestiary.bF0FHdZMWl1OuRae]{Olbrzym Wzgórzowy Rzeźnik}, zob. „Rzeźnicy olbrzymów wzgórzowych”, s. 110 (zagrożenie umiarkowane, poziom 17)"
                 },
                 "10-11": {
                     "description": "4 @UUID[Compendium.pf2e.pathfinder-bestiary-2.DxV2vH17H789bJ6y]{Ankou}, zob. „Ankou”, s. 103 (zagrożenie niskie, poziom 17)"
@@ -498,16 +498,16 @@
                     "description": "1 @UUID[Compendium.pf2e.kingmaker-bestiary.SjU0oB6pOk0XY8VN]{Minognos-Ushad}, zob. „Minognos-Ushad”, s. 110 (zagrożenie umiarkowane, poziom 17)"
                 },
                 "14-15": {
-                    "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary-2.Nk3Inn5jel1VQMLt]{Promienny Strażnik}, zob. „Constructs”, s. 113 (zagrożenie umiarkowane, poziom 17)"
+                    "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary-2.Nk3Inn5jel1VQMLt]{Świetlisty Strażnik}, zob. „Konstrukty”, s. 113 (zagrożenie umiarkowane, poziom 17)"
                 },
                 "16-17": {
-                    "description": "1 (elita) @UUID[Compendium.pf2e.pathfinder-bestiary.keCgklXcy4HZgQIL]{Adamantynowy Golem}, zob. „Constructs”, s. 113 (zagrożenie umiarkowane, poziom 17)"
+                    "description": "1 (wariant elitarny) @UUID[Compendium.pf2e.pathfinder-bestiary.keCgklXcy4HZgQIL]{Golem z Adamantyny}, zob. „Konstrukty”, s. 113 (zagrożenie umiarkowane, poziom 17)"
                 },
                 "18-19": {
-                    "description": "1 @UUID[Compendium.pf2e.kingmaker-bestiary.fQ9FuovHuRt6vtcq]{Zwiadowca Dzikiego Gonu}, 2 @UUID[Compendium.pf2e.kingmaker-bestiary.OnHIutiVLt1czwWL]{Ogar Dzikiego Gonu}, zob. „Wild Hunt”, s. 113 (zagrożenie umiarkowane, poziom 17)"
+                    "description": "1 @UUID[Compendium.pf2e.kingmaker-bestiary.fQ9FuovHuRt6vtcq]{Zwiadowca Dzikiego Gonu}, 2 @UUID[Compendium.pf2e.kingmaker-bestiary.OnHIutiVLt1czwWL]{Ogar Dzikiego Gonu}, zob. „Dziki Gon”, s. 113 (zagrożenie umiarkowane, poziom 17)"
                 },
                 "20-20": {
-                    "description": "1 (elita) @UUID[Compendium.pf2e.pathfinder-bestiary.m3x8q5rZ6zh9x82s]{Guthallath}, zob. „Constructs”, s. 113 (zagrożenie poważne, poziom 17)"
+                    "description": "1 (wariant elitarny) @UUID[Compendium.pf2e.pathfinder-bestiary.m3x8q5rZ6zh9x82s]{Guthallath}, zob. „Konstrukty”, s. 113 (zagrożenie poważne, poziom 17)"
                 }
             }
         },
@@ -524,16 +524,16 @@
                     "description": "1 @UUID[Compendium.pf2e.kingmaker-bestiary.hLBHFloWuXLjCQYH]{Pierwotny Bandersnatch} (zagrożenie niskie, poziom 18)"
                 },
                 "12-13": {
-                    "description": "6 (elita) @UUID[Compendium.pf2e.pathfinder-bestiary-2.DxV2vH17H789bJ6y]{Ankou}, zob. „Ankou”, s. 103 (zagrożenie umiarkowane, poziom 18)"
+                    "description": "6 (wariant elitarny) @UUID[Compendium.pf2e.pathfinder-bestiary-2.DxV2vH17H789bJ6y]{Ankou}, zob. „Ankou”, s. 103 (zagrożenie umiarkowane, poziom 18)"
                 },
                 "14-15": {
                     "description": "3 @UUID[Compendium.pf2e.kingmaker-bestiary.SfFMqKTUQ1Dwu5lT]{Kaprysmok} (zagrożenie umiarkowane, poziom 18)"
                 },
                 "16-17": {
-                    "description": "2 @UUID[Compendium.pf2e.kingmaker-bestiary.3gtQv6Mkr7CUlG7W]{Łucznik Dzikiego Gonu}, 4 @UUID[Compendium.pf2e.kingmaker-bestiary.OnHIutiVLt1czwWL]{Ogar Dzikiego Gonu}, zob. „Wild Hunt”, s. 116 (zagrożenie umiarkowane, poziom 18)"
+                    "description": "2 @UUID[Compendium.pf2e.kingmaker-bestiary.3gtQv6Mkr7CUlG7W]{Łucznik Dzikiego Gonu}, 4 @UUID[Compendium.pf2e.kingmaker-bestiary.OnHIutiVLt1czwWL]{Ogar Dzikiego Gonu}, zob. „Dziki Gon”, s. 116 (zagrożenie umiarkowane, poziom 18)"
                 },
                 "18-19": {
-                    "description": "1 @UUID[Compendium.pf2e.kingmaker-bestiary.UXXEOnvp2MDaS9Sc]{Herold Vilderavnu}, 1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.Ge5Q5I7TTksf7QyN]{Zomok}, zob. „Lantern King's Emissary”, s. 115 (zagrożenie umiarkowane, poziom 18)"
+                    "description": "1 @UUID[Compendium.pf2e.kingmaker-bestiary.UXXEOnvp2MDaS9Sc]{Herold Vilderavn}, 1 @UUID[Compendium.pf2e.pathfinder-bestiary-2.Ge5Q5I7TTksf7QyN]{Zomok}, zob. „Emisariusz Króla Latarni”, s. 115 (zagrożenie umiarkowane, poziom 18)"
                 },
                 "20-20": {
                     "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary.VUJrPHKOjYkIQnWn]{Zarodnik Mu} (zagrożenie poważne, poziom 18)"
@@ -547,16 +547,16 @@
                     "name": "Strefa 18"
                 },
                 "6-8": {
-                    "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary.myEeYWWAgnkLwtIb]{Łowca Czaszek} (zagrożenie niskie, poziom 19)"
+                    "description": "2 @UUID[Compendium.pf2e.pathfinder-bestiary.myEeYWWAgnkLwtIb]{Czaszkowiec} (zagrożenie niskie, poziom 19)"
                 },
                 "9-11": {
-                    "description": "2 @UUID[Compendium.pf2e.kingmaker-bestiary.fQ9FuovHuRt6vtcq]{Zwiadowca Dzikiego Gonu}, zob. „Wild Hunt”, s. 117 (zagrożenie niskie, poziom 19)"
+                    "description": "2 @UUID[Compendium.pf2e.kingmaker-bestiary.fQ9FuovHuRt6vtcq]{Zwiadowca Dzikiego Gonu}, zob. „Dziki Gon”, s. 117 (zagrożenie niskie, poziom 19)"
                 },
                 "12-13": {
                     "description": "2 @UUID[Compendium.pf2e.kingmaker-bestiary.hLBHFloWuXLjCQYH]{Pierwotny Bandersnatch} (zagrożenie umiarkowane, poziom 19)"
                 },
                 "14-15": {
-                    "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary.x6wfK4UCJ6wYok9t]{Linnorm Skalny} (zagrożenie umiarkowane, poziom 19)"
+                    "description": "1 @UUID[Compendium.pf2e.pathfinder-bestiary.x6wfK4UCJ6wYok9t]{Wulkaniczny Linnorm} (zagrożenie umiarkowane, poziom 19)"
                 },
                 "16-17": {
                     "description": "1 @UUID[Compendium.pf2e.kingmaker-bestiary.n82GZhM6joceE91v]{Ilthuliak}, zob. „Ilthuliak”, s. 117 (zagrożenie umiarkowane, poziom 19)"
@@ -565,7 +565,7 @@
                     "description": "4 @UUID[Compendium.pf2e.kingmaker-bestiary.SfFMqKTUQ1Dwu5lT]{Kaprysmok} (zagrożenie umiarkowane, poziom 19)"
                 },
                 "20-20": {
-                    "description": "1 (elita) @UUID[Compendium.pf2e.pathfinder-bestiary-2.xfcFXLbadD3KdlHW]{Lerritan} (zagrożenie poważne, poziom 19)"
+                    "description": "1 (wariant elitarny) @UUID[Compendium.pf2e.pathfinder-bestiary-2.xfcFXLbadD3KdlHW]{Lerritan} (zagrożenie poważne, poziom 19)"
                 }
             }
         }

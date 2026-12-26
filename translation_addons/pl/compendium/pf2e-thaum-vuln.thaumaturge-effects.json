@@ -1,5 +1,5 @@
 {
-    "label": "Efekty Taumaturga",
+    "label": "Efekty taumaturga",
     "mapping": {
         "name": "name",
         "description": "system.description.value",
@@ -11,7 +11,7 @@
     "folders": {
         "Amulet": "Amulet",
         "Chalice": "Kielich",
-        "Implement Effects": "Efekty Utensylium",
+        "Implement Effects": "Efekty utensyliów",
         "Lantern": "Latarnia",
         "Regalia": "Insygnia",
         "Shield": "Tarcza",
@@ -27,65 +27,65 @@
         },
         "Cursed Effigy": {
             "name": "Przeklęta Kukła",
-            "description": "<p><strong>Wymagania</strong> Twoją ostatnią akcją było udany Atak na cel twojej Wykorzystania Podatności, który zadał obrażenia fizyczne.</p>\n<hr />\n<p>Po ataku chwytasz odrobinę krwi, obcięte włosy lub inny fragment ciała stwora. Wcielasz ten materiał w gotową lalkę, papierową figurkę lub inną podobiznę, aby stworzyć sympatyczną więź, która utrudnia oparcie się twoim umiejętnościom. Tak długo jak wykorzystujesz Podatność przeciwko tej istocie, otrzymuje ona karę -2 do rzutów obronnych przeciwko zdolnościom taumaturga lub przedmiotom, które używają twojego ST klasy taumaturga.</p>"
+            "description": "<p><strong>Wymagania</strong> Twoją ostatnią akcją był udany Atak przeciwko celowi akcji Wykorzystanie Podatności. Atak zadał obrażenia fizyczne.</p>\n<hr />\n<p>Po ataku zbierasz odrobinę krwi, odcięte włosy lub inny fragment ciała stworzenia. Wplatasz go w przygotowaną wcześniej lalkę, papierową figurkę lub inną podobiznę, tworząc magiczną więź, przez którą trudniej oprzeć się twoim zdolnościom. Dopóki Wykorzystujesz Podatność tego stworzenia, otrzymuje ono karę statusową –2 do rzutów obronnych przeciwko zdolnościom taumaturga lub przedmiotom wykorzystującym twój ST klasy taumaturga.</p>"
         },
         "Effect: Amulet's Abeyance": {
             "name": "Efekt: Powstrzymanie Amuletem",
-            "description": "<p>Siłą prezentujesz swój amulet, aby odwrócić od siebie obrażenia. Ty lub sojusznik znajdujący się w promieniu 15 stóp zyskujecie odporność na wszystkie obrażenia przeciwko obrażeniom wyzwalającym. Odporność jest równa 2 + twój poziom.</p>"
+            "description": "<p>Zdecydowanym gestem unosisz amulet, by zażegnać niebezpieczeństwo. Wybierz siebie lub sojusznika w promieniu 15 stóp. Wybrana postać zyskuje odporność na wszystkie rodzaje obrażeń wyzwalających tę reakcję. Wartość odporności wynosi 2 + twój poziom.</p>"
         },
         "Effect: Amulet's Abeyance Lingering Resistance": {
-            "name": "Efekt: Powstrzymanie Amuletem Długotrwała Odporność",
-            "description": "<p>Twój amulet zapewnia stałą ochronę. Kiedy używasz Powstrzymania Amuletem, ty lub twój sojusznik wybieracie jeden rodzaj obrażeń zadanych przez atak wyzwalający i zyskujecie odporność 5 na ten rodzaj obrażeń do początku swojej następnej tury. Na 15. poziomie ta utrzymująca się odporność wzrasta z 5 do 10.</p>"
+            "name": "Efekt: Powstrzymanie Amuletem (utrzymująca się odporność)",
+            "description": "<p>Ochrona amuletu utrzymuje się dłużej. Kiedy używasz Powstrzymania Amuletem, chroniona osoba (ty lub twój sojusznik) wybiera jeden rodzaj obrażeń zadanych przez atak wyzwalający i zyskuje odporność 5 na te obrażenia do początku twojej następnej tury. Na 15. poziomie ta dodatkowa odporność wzrasta z 5 do 10.</p>"
         },
         "Effect: Chalice Adept Enabled": {
-            "name": "Efekt: Adept Kielicha aktywowany",
-            "description": "<p>Esencja życiowa przelana z krwi wzmacnia twój kielich. Jeśli ty lub sojusznik w promieniu 30 stóp otrzyma obrażenia kłute lub cięte od trafienia krytycznego wroga lub otrzyma trwałe obrażenia od krwawienia, picie z Kielicha przed końcem następnej tury zapewnia tej rannej istocie większą odnowę, aby nadrobić utracone siły witalne. Po wypiciu, tymczasowe Punkty Wytrzymałości przyznane stworzeniu wzrastają do 2 + twój modyfikator Charyzmy + twój poziom. Po opróżnieniu kielich leczy stworzenie o 5 Punktów Wytrzymałości za każdy posiadany poziom.</p>"
+            "name": "Efekt: Kielich (aktywna Korzyść Adepta)",
+            "description": "<p>Siła życiowa zawarta w przelanej krwi wzmacnia twój kielich. Jeśli ty lub sojusznik w promieniu 30 stóp otrzymacie obrażenia kłute lub cięte w wyniku trafienia krytycznego wroga albo trwałe obrażenia od krwawienia, ranna istota może odzyskać więcej utraconych sił, korzystając z akcji Napij się z Kielicha przed końcem twojej następnej tury. Po jednym łyku liczba tymczasowych PW przyznawanych istocie wzrasta do 2 + twój modyfikator Charyzmy + twój poziom. Po opróżnieniu kielicha istota odzyskuje 5 PW za każdy twój poziom.</p>"
         },
         "Effect: Chalice Drained": {
-            "name": "Efekt: Wypicie Kielicha do dna"
+            "name": "Efekt: Opróżniony Kielich"
         },
         "Effect: Chalice Intensify Enabled": {
-            "name": "Efekt: Intensyfikacja Kielicha aktywowana",
-            "description": "<p>Twój wzmocniony kielich może zebrać siłę życiową istoty, aby ją wzmocnić. Jeśli uda ci się Atak przeciwko celowi twojego Wykorzystania Podatności, zwiększasz efekt, jeśli ktoś Napije się z Kielicha przed końcem tej tury. Dodaj dodatkową połowę swojego poziomu do tymczasowych PW, jeśli pijący wypije, lub dodaj swój poziom do odzyskanych PW, jeśli pijący opróżni kielich. Ten efekt nie kumuluje się, jeśli trafisz więcej niż jednym Atakiem.</p>"
+            "name": "Efekt: Kielich (aktywna Intensyfikacja Podatności)",
+            "description": "<p>Twój wzmocniony kielich może czerpać siłę życiową stworzenia, by zwiększyć swoją moc. Jeśli trafisz Atakiem cel Wykorzystania Podatności, wzmacniasz działanie akcji Napij się z Kielicha dla osoby, która skorzysta z niej przed końcem tej tury. Jeśli pijący upije łyk, dodaj połowę swojego poziomu do liczby tymczasowych PW. Jeśli opróżni kielich, dodaj swój poziom do liczby odzyskanych PW. Efekt nie kumuluje się, nawet jeśli trafisz więcej niż jednym Atakiem.</p>"
         },
         "Effect: Chalice Temp HP": {
-            "name": "Efekt: Tymcz. PW Kielicha"
+            "name": "Efekt: Tymczasowe PW z Kielicha"
         },
         "Effect: Divine Disharmony": {
             "name": "Efekt: Boska Dysharmonia",
-            "description": "<p>Ze swojej kolekcji religijnych bibelotów wyciągasz przeciwstawne boskie przedmioty - takie jak symbole religijne dwóch bóstw, które są znienawidzonymi wrogami - i łączysz je w pokazie, który powoduje niezgodne starcia boskiej energii, które są szczególnie rozpraszające dla wiernych.</p><p><strong>Krytyczny Sukces</strong> Do końca następnej tury ta istota jest odsłonięta wobec twoich ataków.</p><p><strong>Sukces</strong> Stworzenie jest odsłonięte wobec twoich ataków do końca twojej obecnej tury.</p>"
+            "description": "<p>Z kolekcji religijnych drobiazgów wyciągasz i zestawiasz ze sobą przeciwstawne boskie przedmioty, na przykład symbole dwóch zaciekle wrogich sobie bóstw. Zderzenia niezgodnych boskich energii szczególnie rozpraszają uwagę wiernych.</p><p><strong>Krytyczny Sukces</strong> Stworzenie ma stan Odsłonięty wobec twoich ataków do końca twojej następnej tury.</p><p><strong>Sukces</strong> Stworzenie ma stan Odsłonięty wobec twoich ataków do końca twojej bieżącej tury.</p>"
         },
         "Effect: Divine Disharmony (Critical Success)": {
             "name": "Efekt: Boska Dysharmonia (Krytyczny Sukces)",
-            "description": "<p>Ze swojej kolekcji religijnych bibelotów wyciągasz przeciwstawne boskie przedmioty - takie jak symbole religijne dwóch bóstw, które są znienawidzonymi wrogami - i łączysz je w pokazie, który powoduje niezgodne starcia boskiej energii, które są szczególnie rozpraszające dla wiernych.</p><p><strong>Krytyczny Sukces</strong> Do końca następnej tury ta istota jest odsłonięta wobec twoich ataków.</p><p><strong>Sukces</strong> Stworzenie jest odsłonięte wobec twoich ataków do końca twojej obecnej tury.</p>"
+            "description": "<p>Z kolekcji religijnych drobiazgów wyciągasz i zestawiasz ze sobą przeciwstawne boskie przedmioty, na przykład symbole dwóch zaciekle wrogich sobie bóstw. Zderzenia niezgodnych boskich energii szczególnie rozpraszają uwagę wiernych.</p><p><strong>Krytyczny Sukces</strong> Stworzenie ma stan Odsłonięty wobec twoich ataków do końca twojej następnej tury.</p><p><strong>Sukces</strong> Stworzenie ma stan Odsłonięty wobec twoich ataków do końca twojej bieżącej tury.</p>"
         },
         "Effect: Exploit Vulnerability DC": {
             "name": "Efekt: ST Wykorzystania Podatności",
-            "description": "<p>Podaj ST Wykorzystania Podatności, aby wykonać przeciwstawny test.</p>",
+            "description": "<p>Określa ST testu wykonywanego w ramach akcji Wykorzystanie Podatności.</p>",
             "rules": {
                 "0": {
                     "label": "ST Wykorzystania Podatności"
                 },
                 "1": {
-                    "label": "Standardowe ST Poziomu"
+                    "label": "Standardowy ST dla poziomu"
                 }
             }
         },
         "Effect: Exploit Vulnerability DC (PwoL)": {
             "name": "Efekt: ST Wykorzystania Podatności (Biegłość bez poziomu)",
-            "description": "<p>Podaj ST Wykorzystania Podatności, aby wykonać przeciwstawny test.</p><p>Dla wariantu Biegłości bez poziomu</p>",
+            "description": "<p>Określa ST testu wykonywanego w ramach akcji Wykorzystanie Podatności.</p><p>Do użycia w wariancie Biegłość bez poziomu.</p>",
             "rules": {
                 "0": {
                     "label": "ST Wykorzystania Podatności"
                 },
                 "1": {
-                    "label": "Standardowe ST Poziomu"
+                    "label": "Standardowy ST dla poziomu"
                 }
             }
         },
         "Effect: In Lantern Light (Ally)": {
-            "name": "Efekt: W świetle latarni (Sojusznik)",
-            "description": "<p>Magiczne światło latarni próbuje ujawnić to, co niewidoczne. Ty i twoi sojusznicy znajdujący się w obszarze jasnego światła latarni zyskujecie premię +1 do testów Percepcji wzrokowej, aby zauważyć wszystko, co również znajduje się w jasnym świetle, oraz premię +1 do testów Przywoływania Wiedzy przeciwko istotom znajdującym się w jasnym świetle, ponieważ światło ujawnia ich prawdziwą naturę.</p>",
+            "name": "Efekt: W świetle latarni (sojusznik)",
+            "description": "<p>Magiczne światło latarni próbuje ujawnić to, czego nie widać. Ty i twoi sojusznicy w obszarze jasnego światła latarni zyskujecie premię statusową +1 do testów Percepcji opartych na wzroku, by dostrzec to, co również znajduje się w tym obszarze. Światło ujawnia prawdziwą naturę oświetlonych stworzeń, więc zyskujecie też premię statusową +1 do testów Przywołania Wiedzy o nich.</p>",
             "rules": {
                 "0": {
                     "label": "W świetle latarni"
@@ -96,111 +96,111 @@
             }
         },
         "Effect: In Lantern Light (Enemy)": {
-            "name": "Efekt: W świetle latarni (Wróg)"
+            "name": "Efekt: W świetle latarni (wróg)"
         },
         "Effect: Intensify Vulnerability (Amulet)": {
-            "name": "Efekt: Zwiększenie Podatności (Amulet)",
-            "description": "<p>Twój amulet odpiera próby skrzywdzenia cię przez to stworzenie. Zyskujesz premię +2 do KP i rzutów obronnych przeciwko celowi twojego Wykorzystania Podatności.</p>"
+            "name": "Efekt: Intensyfikacja Podatności (Amulet)",
+            "description": "<p>Amulet chroni cię przed próbami wyrządzenia ci krzywdy. Zyskujesz premię statusową +2 do KP i rzutów obronnych przeciwko celowi Wykorzystania Podatności.</p>"
         },
         "Effect: Intensify Vulnerability (Chalice)": {
-            "name": "Efekt: Zwiększenie Podatności (Kielich)",
-            "description": "<p>Twój wzmocniony kielich może zebrać siłę życiową istoty, aby ją wzmocnić. Jeśli uda ci się Atak przeciwko celowi twojego Wykorzystania Podatności, zwiększasz efekt, jeśli ktoś Napije się z Kielicha przed końcem tej tury. Dodaj dodatkową połowę swojego poziomu do tymczasowych PW, jeśli pijący wypije, lub dodaj swój poziom do odzyskanych PW, jeśli pijący opróżni kielich. Ten efekt nie kumuluje się, jeśli trafisz więcej niż jednym Atakiem.</p>"
+            "name": "Efekt: Intensyfikacja Podatności (Kielich)",
+            "description": "<p>Twój wzmocniony kielich może czerpać siłę życiową stworzenia, by zwiększyć swoją moc. Jeśli trafisz Atakiem cel Wykorzystania Podatności, wzmacniasz działanie akcji Napij się z Kielicha dla osoby, która skorzysta z niej przed końcem tej tury. Jeśli pijący upije łyk, dodaj połowę swojego poziomu do liczby tymczasowych PW. Jeśli opróżni kielich, dodaj swój poziom do liczby odzyskanych PW. Efekt nie kumuluje się, nawet jeśli trafisz więcej niż jednym Atakiem.</p>"
         },
         "Effect: Intensify Vulnerability (Lantern)": {
-            "name": "Efekt: Zwiększenie Podatności (Latarnia)",
-            "description": "<p>Światło twojej latarni rozbłyska i płonie jasno, nie pozostawiając cieni, w których mogą ukrywać się sekrety i wrogowie. Przeciwko celowi twojej umiejętności Wykorzystania Podatności, premie statusowe z korzyści inicjacji latarni wzrastają do +2. Stworzenie otrzymuje karę -2 do testów Oszustwa i Ukrycia, dopóki znajduje się w świetle latarni. Stworzenie nie może być @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W], gdy znajduje się w świetle latarni, choć nadal może potencjalnie stać się @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC] lub @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf] przy użyciu osłony lub środków innych niż stan przysłonięty.</p>",
+            "name": "Efekt: Intensyfikacja Podatności (Latarnia)",
+            "description": "<p>Twoja latarnia rozbłyska tak jasno, że nie pozostawia cienia, w którym mogliby się skryć wrogowie i ich tajemnice. Przeciwko celowi twojego Wykorzystania Podatności premie statusowe z Korzyści Nowicjusza latarni wzrastają do +2. Dopóki stworzenie pozostaje w świetle latarni, ma karę statusową –2 do testów Oszustwa i Ukrycia. W świetle latarni nie może mieć stanu @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]. Nadal może jednak zyskać stan @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC] lub @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf] dzięki osłonie albo innym sposobom niewymagającym stanu Przysłonięty.</p>",
             "rules": {
                 "0": {
-                    "text": "Przeciwko celowi twojej umiejętności Wykorzystania Podatności, premie statusowe z korzyści inicjacji latarni wzrastają do +2. Stworzenie otrzymuje karę -2 do testów Oszustwa i Ukrycia, dopóki znajduje się w świetle latarni. Stworzenie nie może być @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W], gdy znajduje się w świetle latarni, choć nadal może potencjalnie stać się @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC] lub @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf] przy użyciu osłony lub środków innych niż stan przysłonięty.",
-                    "title": "Latarnia – Wzmocnienie Podatności"
+                    "text": "Przeciwko celowi twojego Wykorzystania Podatności premie statusowe z Korzyści Nowicjusza latarni wzrastają do +2. Dopóki stworzenie pozostaje w świetle latarni, ma karę statusową –2 do testów Oszustwa i Ukrycia. W świetle latarni nie może mieć stanu @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]. Nadal może jednak zyskać stan @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC] lub @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf] dzięki osłonie albo innym sposobom niewymagającym stanu Przysłonięty.",
+                    "title": "Intensyfikacja Podatności (Latarnia)"
                 },
                 "1": {
-                    "relabel": "W świetle latarni (wzmocnione)"
+                    "relabel": "W świetle latarni (Intensyfikacja Podatności)"
                 },
                 "2": {
-                    "relabel": "W świetle latarni (wzmocnione)"
+                    "relabel": "W świetle latarni (Intensyfikacja Podatności)"
                 }
             }
         },
         "Effect: Intensify Vulnerability (Regalia)": {
-            "name": "Efekt: Zwiększenie Podatności (Insygnia)",
-            "description": "<p>Twoje utensylium insygni sprawiają, że z każdym sukcesem wydajesz się bardziej pewny siebie i inspirujący. Za każdym razem, gdy pomyślnie Atakujesz cel swojego Wykorzystania Podatności, wybierz sojusznika, którego widzisz. Sojusznik ten otrzymuje premię +1 do rzutów ataku przeciwko tej istocie do początku twojej następnej tury. Jeśli rzut ataku był trafieniem krytycznym, premia okoliczności wzrasta do +2.</p>",
+            "name": "Efekt: Intensyfikacja Podatności (Insygnia)",
+            "description": "<p>Dzięki insygniom z każdym sukcesem wydajesz się pewniejszy siebie i coraz bardziej inspirujesz innych. Ilekroć trafisz Atakiem cel swojego Wykorzystania Podatności, wybierz sojusznika, którego widzisz. Do początku twojej następnej tury zyskuje on premię okolicznościową +1 do rzutów na atak przeciwko temu stworzeniu. Przy trafieniu krytycznym premia okolicznościowa wzrasta do +2.</p>",
             "rules": {
                 "0": {
-                    "text": "Wybierz sojusznika, którego widzisz, aby zyskać premię okoliczności +1 do rzutów ataku przeciwko celowi do początku swojej następnej tury.\n\n@UUID[Compendium.pf2e-thaum-vuln.thaumaturge-effects.Item.gEfHdas8he98C9rR]{Intensyfikacja Insygni: Sukces}",
-                    "title": "Regalia – Wzmocnienie Podatności"
+                    "text": "Wybierz sojusznika, którego widzisz. Do początku twojej następnej tury zyskuje on premię okolicznościową +1 do rzutów na atak przeciwko twojemu celowi.\n\n@UUID[Compendium.pf2e-thaum-vuln.thaumaturge-effects.Item.gEfHdas8he98C9rR]{Intensyfikacja Podatności (Insygnia) – Sukces}",
+                    "title": "Intensyfikacja Podatności (Insygnia)"
                 },
                 "1": {
-                    "text": "Wybierz sojusznika, którego widzisz, aby zyskać premię okoliczności +2 do rzutów ataku przeciwko celowi do początku swojej następnej tury.\n\n@UUID[Compendium.pf2e-thaum-vuln.thaumaturge-effects.Item.CGANYKdu4lVXj0nk]{Intensyfikacja Insygnii: Krytyczny sukces}",
-                    "title": "Regalia – Wzmocnienie Podatności"
+                    "text": "Wybierz sojusznika, którego widzisz. Do początku twojej następnej tury zyskuje on premię okolicznościową +2 do rzutów na atak przeciwko twojemu celowi.\n\n@UUID[Compendium.pf2e-thaum-vuln.thaumaturge-effects.Item.CGANYKdu4lVXj0nk]{Intensyfikacja Podatności (Insygnia) – Krytyczny Sukces}",
+                    "title": "Intensyfikacja Podatności (Insygnia)"
                 }
             }
         },
         "Effect: Intensify Vulnerability (Regalia) (critical success)": {
-            "name": "Efekt: Zwiększenie Podatności (Insygnia) (krytyczny sukces)",
-            "description": "<p>premia okoliczności +2 do rzutów ataku przeciwko celowi Taumaturga.</p>",
+            "name": "Efekt: Intensyfikacja Podatności (Insygnia) – Krytyczny Sukces",
+            "description": "<p>Premia okolicznościowa +2 do rzutów na atak przeciwko celowi taumaturga.</p>",
             "rules": {
                 "0": {
-                    "label": "Insygnia Zwiększenie Podatności Krytyczny Sukces"
+                    "label": "Intensyfikacja Podatności (Insygnia) – Krytyczny Sukces"
                 }
             }
         },
         "Effect: Intensify Vulnerability (Regalia) (success)": {
-            "name": "Efekt: Zwiększenie Podatności (Insygnia) (sukces)",
-            "description": "<p>premia okoliczności +1 do rzutów ataku przeciwko celowi Taumaturga.</p>",
+            "name": "Efekt: Intensyfikacja Podatności (Insygnia) – Sukces",
+            "description": "<p>Premia okolicznościowa +1 do rzutów na atak przeciwko celowi taumaturga.</p>",
             "rules": {
                 "0": {
-                    "label": "Insygnia Zwiększenie Podatności Sukces"
+                    "label": "Intensyfikacja Podatności (Insygnia) – Sukces"
                 }
             }
         },
         "Effect: Intensify Vulnerability (Shield)": {
-            "name": "Efekt: Wzmocnienie Podatności (Tarcza)",
-            "description": "<p>Każda przelana przez ciebie kropla krwi wzmacnia twoją tarczę. Jeśli wykonasz udany Atak przeciwko celowi Wykorzystania Podatności, tarcza odzyskuje Punkty Wytrzymałości w liczbie równej połowie twojego poziomu. Jeśli tarcza ma już komplet Punktów Wytrzymałości, zamiast tego zwiększasz jej Twardość o swój modyfikator Charyzmy do początku swojej następnej tury. Efekty te nie sumują się, jeśli trafisz więcej niż jednym Atakiem.</p>",
+            "name": "Efekt: Intensyfikacja Podatności (Tarcza)",
+            "description": "<p>Każda przelana przez ciebie kropla krwi wzmacnia twoją tarczę. Jeśli twój Atak przeciwko celowi Wykorzystania Podatności zakończy się sukcesem, tarcza odzyskuje PW w liczbie równej połowie twojego poziomu. Jeśli tarcza ma już pełną liczbę PW, zamiast tego zwiększasz jej Twardość o swój modyfikator Charyzmy do początku swojej następnej tury. Efekty te nie kumulują się, nawet jeśli trafisz więcej niż jednym Atakiem.</p>",
             "rules": {
                 "0": {
-                    "text": "If you succeed at a Strike against the target of your Exploit Vulnerability, your shield regains a number of Hit Points equal to half your level. If your shield is already at full Hit Points, you instead increase your shield’s Hardness by your Charisma modifier until the beginning of your next turn. These effects aren’t cumulative if you hit with more than one Strike.",
-                    "title": "Wzmocnienie Podatności (Tarcza)"
+                    "text": "Jeśli twój Atak przeciwko celowi Wykorzystania Podatności zakończy się sukcesem, tarcza odzyskuje PW w liczbie równej połowie twojego poziomu. Jeśli tarcza ma już pełną liczbę PW, zamiast tego zwiększasz jej Twardość o swój modyfikator Charyzmy do początku swojej następnej tury. Efekty te nie kumulują się, nawet jeśli trafisz więcej niż jednym Atakiem.",
+                    "title": "Intensyfikacja Podatności (Tarcza)"
                 },
                 "1": {
-                    "text": "If you succeed at a Strike against the target of your Exploit Vulnerability, your shield regains a number of Hit Points equal to half your level. If your shield is already at full Hit Points, you instead increase your shield’s Hardness by your Charisma modifier until the beginning of your next turn. These effects aren’t cumulative if you hit with more than one Strike.\n@UUID[Compendium.pf2e-thaum-vuln.thaumaturge-effects.Item.DQSD4KUhieZmqPWr]",
-                    "title": "Wzmocnienie Podatności (Tarcza)"
+                    "text": "Jeśli twój Atak przeciwko celowi Wykorzystania Podatności zakończy się sukcesem, tarcza odzyskuje PW w liczbie równej połowie twojego poziomu. Jeśli tarcza ma już pełną liczbę PW, zamiast tego zwiększasz jej Twardość o swój modyfikator Charyzmy do początku swojej następnej tury. Efekty te nie kumulują się, nawet jeśli trafisz więcej niż jednym Atakiem.\n@UUID[Compendium.pf2e-thaum-vuln.thaumaturge-effects.Item.DQSD4KUhieZmqPWr]",
+                    "title": "Intensyfikacja Podatności (Tarcza)"
                 }
             }
         },
         "Effect: Intensify Vulnerability (Tome)": {
-            "name": "Efekt: Zwiększenie Podatności (Tom)",
-            "description": "<p>Moc twojego tomu nie tylko odczytuje teraźniejszość stworzenia, ale nawet zapisuje jego przyszłe działania. Kiedy używasz Zwiększenia Podatności, rzuć kostką k20 i odłóż jej wynik na bok. W dowolnym momencie do początku swojej następnej tury możesz użyć odłożonego wyniku k20 do rzutu ataku, aby Atakować cel swojego Wykorzystania Podatności, zamiast rzucać nowym k20; jest to efekt fortuny.</p>",
+            "name": "Efekt: Intensyfikacja Podatności (Tom)",
+            "description": "<p>Moc twojego tomu pozwala odczytać teraźniejszość stworzenia, a nawet spisać jego przyszłe poczynania. Gdy używasz Intensyfikacji Podatności, rzuć k20 i zanotuj wynik. W dowolnej chwili do początku twojej następnej tury, gdy wykonujesz Atak przeciwko celowi Wykorzystania Podatności, możesz w rzucie na atak użyć zanotowanego wyniku k20 zamiast ponownie rzucać k20. To efekt fortuny.</p>",
             "rules": {
                 "0": {
-                    "label": "Zwiększenie Podatności Utensylium Tomu"
+                    "label": "Intensyfikacja Podatności (Tom)"
                 }
             }
         },
         "Effect: Intensify Vulnerability (Weapon)": {
-            "name": "Efekt: Zwiększenie Podatności (Broń)",
-            "description": "<p>Broń zostaje przyciągnięta do punktów witalnych przeciwnika niemal z własnej woli. Zyskujesz premię +2 do rzutów ataku przeciwko celowi twojej umiejętności Wykorzystania Podatności.</p>",
+            "name": "Efekt: Intensyfikacja Podatności (Broń)",
+            "description": "<p>Twoja broń niemal sama kieruje się ku wrażliwym miejscom wroga. Zyskujesz premię statusową +2 do rzutów na atak przeciwko celowi Wykorzystania Podatności.</p>",
             "rules": {
                 "0": {
-                    "label": "Zwiększenie Podatności Broń"
+                    "label": "Intensyfikacja Podatności (Broń)"
                 }
             }
         },
         "Effect: Primary EV Target": {
             "name": "Efekt: Główny cel Wykorzystania Podatności",
-            "description": "<p>Oznacza cel Wykorzystania Podatności</p>"
+            "description": "<p>Oznacza cel akcji Wykorzystanie Podatności.</p>"
         },
         "Effect: Regalia Aura - Adept": {
-            "name": "Efekt: Aura Insygnii - Adept",
-            "description": "<p>+1 premia statusowa do rzutów obronnych przeciwko zdolnościom mentalnym i +2 premie statusowe do rzutów na obrażenia. +3 do rzutów na obrażenia na 11. poziomie, +4 na 17. poziomie.</p>"
+            "name": "Efekt: Aura Insygniów (Adept)",
+            "description": "<p>Premia statusowa +1 do rzutów obronnych przeciwko efektom mentalnym i premia statusowa +2 do rzutów na obrażenia. Premia do rzutów na obrażenia wzrasta do +3 na 11. poziomie i do +4 na 17. poziomie.</p>"
         },
         "Effect: Regalia Aura - Initiate": {
-            "name": "Efekt: Aura Insygnii - Inicjacja",
-            "description": "<p>+1 premia do rzutów obronnych przeciwko strachowi.</p>"
+            "name": "Efekt: Aura Insygniów (Nowicjusz)",
+            "description": "<p>Premia statusowa +1 do rzutów obronnych przeciwko efektom strachu.</p>"
         },
         "Effect: Regalia Aura - Paragon": {
-            "name": "Efekt: Aura Insygnii - Wzorzec",
-            "description": "<p>+1 premia statusowa do rzutów obronnych przeciwko zdolnościom mentalnym i +2 premie statusowe do rzutów na obrażenia. +3 do rzutów na obrażenia na 11. poziomie, +4 na 17. poziomie.</p>\n<p>Sojusznicy w twojej inspirującej aurze nie są flankowani, chyba że ty również jesteś flankowany. Jeśli jeden z twoich sojuszników w aurze jest niezdarny, osłabiony, przestraszony, ogłupiony lub ma mdłości, kara za stan, jaką otrzymuje twój sojusznik, jest o 1 niższa od wartości stanu, dopóki sojusznik pozostaje w aurze, chyba że ty również jesteś dotknięty tym samym stanem.</p>",
+            "name": "Efekt: Aura Insygniów (Wzorzec)",
+            "description": "<p>Premia statusowa +1 do rzutów obronnych przeciwko efektom mentalnym i premia statusowa +2 do rzutów na obrażenia. Premia do rzutów na obrażenia wzrasta do +3 na 11. poziomie i do +4 na 17. poziomie.</p>\n<p>Sojusznicy w twojej inspirującej aurze nie zyskują stanu Odsłonięty wskutek flankowania, chyba że wrogowie flankują również ciebie. Jeśli sojusznik w aurze ma jeden ze stanów Niezdarny, Osłabiony, Przestraszony, Mdłości lub Ogłupiony, wynikająca z niego kara statusowa jest o 1 niższa od wartości stanu, dopóki sojusznik pozostaje w aurze. Ta korzyść nie działa, jeśli ty też masz ten sam stan.</p>",
             "rules": {
                 "2": {
                     "label": "Taumaturg nie jest flankowany"
@@ -212,11 +212,11 @@
         },
         "Effect: Tome Implement": {
             "name": "Efekt: Utensylium Tomu",
-            "description": "<p>Utensylia księgi uosabiają utraconą wiedzę i nieziemskią przenikliwość. Choć najczęściej spotykana jest zwietrzała księga, utensylium w postaci księgi mogą mieć tak wiele różnych form, jak wiele jest sposobów na przechowywanie wiedzy, od rzeźbionych glinianych tabliczek po wiązki zawiązanych sznurków. Utensylia ksiąg są powiązane z wróżbiarską talią ksiąg oraz astrologicznymi znakami patrzącego w gwiazdy i podziemnego smoka.</p>\n<h3><strong>Korzyść Nowicjusza</strong></h3>\n<p>Gdy trzymasz tom, na otwartych stronach pojawiają się linijki tekstu, ujawniające przydatne informacje. Gdy trzymasz swoją księgę, zyskujesz premię okoliczności +1 do wszystkich testów umiejętności Przywoływania Wiedzy.</p>\n<p>Podczas codziennych przygotowań możesz zyskać wyszkoloną rangę biegłości w dwóch wybranych przez siebie umiejętnościach, dopóki nie przygotujesz się ponownie. Zachowujesz tę korzyść tak długo, jak księga znajduje się przy tobie, nawet jeśli jej nie trzymasz. Na 3. poziomie stajesz się ekspertem w jednej z umiejętności i wyszkolony w drugiej, a na 5. poziomie stajesz się ekspertem w obu umiejętnościach. Ponieważ te biegłości są tymczasowe, nie można ich użyć jako warunku wstępnego do zwiększenia umiejętności lub stałej opcji postaci, takiej jak atut.</p>\n<h3><strong>Korzyść Adepta</strong></h3>\n<p>Poza korzyściami związanymi z inicjacją, księga zawiera informacje o stworzeniach, które można wykorzystać do ich pokonania. Trzymając tom, na początku swojej tury w każdej rundzie, wykonaj test Przywołania Wiedzy o wybranym stworzeniu, które obserwujesz. Jeśli test się powiedzie, otrzymasz premię okoliczności +1 do następnego rzutu ataku przeciwko tej istocie przed rozpoczęciem następnej tury.</p>\n<p>Kiedy zdobywasz tymczasowe biegłości w umiejętnościach podczas codziennych przygotowań, jedna z nich jest na poziomie biegłości eksperckiej, a druga na poziomie biegłości mistrzowskiej. Na 9. poziomie posiadasz biegłość mistrzowską w obu umiejętnościach.</p>\n<h3><strong>Zwiększenie Podatności</strong></h3>\n<p>Moc twojego tomu nie tylko odczytuje teraźniejszość stworzenia, ale nawet zapisuje jego przyszłe działania. Kiedy używasz Intensyfikacji Podatności, rzuć kostką k20 i odłóż jej wynik na bok. W dowolnym momencie do początku swojej następnej tury możesz użyć odłożonego wyniku k20 do rzutu na atak, aby Atakować cel swojego Wykorzystania Podatności, zamiast rzucać nową k20; jest to efekt szczęścia.</p>\n<h3><strong>Korzyść Wzorca</strong></h3>\n<p>Oprócz innych korzyści, informacje zawarte w tomie ostrzegają o zasadzkach i atakach wrogów. Gdy trzymasz księgę, zawsze możesz wykonać rzut na inicjatywę przeciwko stworzeniom lub nawiedzeniom korzystającym z Wiedzy Ezoterycznej. Jeśli to zrobisz, zyskasz premię +3 do rzutu inicjatywy.</p>\n<p>Premia okoliczności do Przywołania Wiedzy Archiwalnej wynikająca z posiadania tomu wzrasta z +1 do +2. Gdy uda ci się wykonać test Przywołania Wiedzy przyznawany przez korzyść adepta, premia ta ma zastosowanie do wszystkich rzutów na atak, które wykonasz przed rozpoczęciem swojej następnej tury, a nie tylko do następnej. Wreszcie, gdy zdobywasz tymczasowe biegłości w umiejętnościach, obie są legendarne.</p>"
+            "description": "<p>Tom to utensylium uosabiające utraconą wiedzę i nadprzyrodzoną przenikliwość. Najczęściej ma postać wysłużonej księgi, lecz może przybrać tyle form, ile istnieje sposobów przechowywania wiedzy, od zapisanych glinianych tabliczek po wiązki sznurków z węzłami. Tom wiąże się z kolorem Ksiąg w talii Harrow oraz znakami astrologicznymi Gwiezdnego Obserwatora i Smoka Podziemi.</p>\n<h3><strong>Korzyść Nowicjusza</strong></h3>\n<p>Gdy trzymasz tom, na otwartych stronach pojawiają się wiersze tekstu zawierające przydatne informacje. Dopóki trzymasz tom, zyskujesz premię okolicznościową +1 do wszystkich testów umiejętności w ramach Przywołania Wiedzy.</p>\n<p>Podczas codziennych przygotowań możesz zyskać trening w dwóch wybranych umiejętnościach do czasu kolejnych przygotowań. Zachowujesz tę korzyść, o ile masz tom przy sobie, nawet jeśli nie trzymasz go w dłoni. Na 3. poziomie masz stopień eksperta w jednej z tych umiejętności i trening w drugiej, a na 5. poziomie masz stopień eksperta w obu. Te biegłości są tymczasowe, więc nie możesz za ich pomocą spełniać wymagań zwiększenia umiejętności ani trwałych opcji rozwoju postaci, takich jak atuty.</p>\n<h3><strong>Korzyść Adepta</strong></h3>\n<p>Oprócz korzyści nowicjusza twój tom zapewnia ci informacje o istotach, które pomogą ci je pokonać. Jeśli trzymasz tom, na początku swojej tury w każdej rundzie wykonaj test Przywołania Wiedzy o wybranej istocie, którą obserwujesz. Jeśli odniesiesz sukces, zyskujesz premię okolicznościową +1 do następnego rzutu na atak przeciwko tej istocie przed początkiem swojej następnej tury.</p>\n<p>Gdy podczas codziennych przygotowań zyskujesz tymczasową biegłość w dwóch umiejętnościach, w jednej z nich stajesz się ekspertem, a w drugiej mistrzem. Od 9. poziomu jesteś mistrzem w obu.</p>\n<h3><strong>Korzyść Wzorca</strong></h3>\n<p>Oprócz pozostałych korzyści zawarte w tomie informacje ostrzegają cię przed zasadzkami i atakami wrogów. Gdy trzymasz tom, możesz zawsze rzucać na inicjatywę przeciwko stworzeniom lub nawiedzeniom, wykonując test Wiedzy Ezoterycznej. Zyskujesz wówczas premię okolicznościową +3 do rzutu na inicjatywę.</p>\n<p>Premia okolicznościowa do Przywołania Wiedzy, którą za trzymanie tomu zapewnia Korzyść Nowicjusza, wzrasta z +1 do +2. Po sukcesie w teście Przywołania Wiedzy, na który pozwala Korzyść Adepta, premię do następnego rzutu na atak stosujesz do wszystkich rzutów na atak wykonanych przed początkiem swojej następnej tury. Ponadto obie tymczasowo uzyskane biegłości w umiejętnościach osiągają poziom legendy.</p>"
         },
         "Esoteric Warden Effect": {
-            "name": "Efekt Ezoterycznego Strażnika",
-            "description": "<p>Kiedy pomyślnie zastosujesz przeciwstawny materiał przeciwko stworzeniu, zabezpieczasz się również przed jego kolejnymi atakami. Gdy powiedzie ci się test na Wykorzystanie Podatności, zyskujesz premię +1 do KP przeciwko następnemu atakowi danej istoty oraz premię +1 do następnego rzutu obronnego przeciwko tej istocie; jeśli odniesiesz krytyczny sukces, premie te wynoszą +2. Możesz uzyskać te bonusy tylko raz na dzień przeciwko konkretnej istocie, a korzyść kończy się, jeśli ponownie Wykorzystasz Podatność.</p>"
+            "name": "Efekt: Ezoteryczny Strażnik",
+            "description": "<p>Gdy skutecznie zastosujesz przeciwko stworzeniu materiał będący jego przeciwieństwem, chronisz się też przed jego kolejnymi atakami. Przy sukcesie w teście w ramach akcji Wykorzystanie Podatności zyskujesz premię statusową +1 do KP przeciwko następnemu atakowi tego stworzenia i premię statusową +1 do następnego rzutu obronnego przeciwko niemu. Przy krytycznym sukcesie obie premie wynoszą zamiast tego +2. Przeciwko danemu stworzeniu możesz zyskać te premie tylko raz dziennie. Korzyść kończy się, gdy ponownie użyjesz Wykorzystania Podatności.</p>"
         },
         "Exploit Mortal Weakness": {
             "name": "Wykorzystaj Śmiertelną Słabość"
@@ -234,8 +234,8 @@
             "name": "Cel Śmiertelnej Słabości"
         },
         "Off-Guard (EV Critical Failure)": {
-            "name": "Odsłonięty (Krytyczna Porażka Wykorzystania Podatności)",
-            "description": "<p>Krytyczna porażka spowodowana akcją Wykorzystania Podatności Taumaturga.</p>"
+            "name": "Odsłonięty (krytyczna porażka przy Wykorzystaniu Podatności)",
+            "description": "<p>Krytyczna porażka taumaturga w teście akcji Wykorzystanie Podatności.</p>"
         },
         "Personal Antithesis Target": {
             "name": "Cel Osobistej Antytezy",
@@ -246,12 +246,12 @@
             }
         },
         "Thaumaturge Recall Knowledge": {
-            "name": "Przywołanie Wiedzy Taumaturga",
-            "description": "<p>Dodaje przełączaną opcję rzutu dla akcji Przywołania Wiedzy o Wykorzystaniu Podatności.</p>"
+            "name": "Przywołanie Wiedzy taumaturga",
+            "description": "<p>Dodaje przełączaną opcję rzutu do testów Przywołania Wiedzy związanych z akcją Wykorzystanie Podatności.</p>"
         },
         "Tome Adept RK": {
-            "name": "Adept Tomu Przywołanie Wiedzy",
-            "description": "<p>Wykonano test Przywołania Wiedzy Adepta Tomu. W przypadku sukcesu, zaznacza token, który był celem testu.</p>"
+            "name": "Przywołanie Wiedzy – Korzyść Adepta Tomu",
+            "description": "<p>Wykonano test Przywołania Wiedzy w ramach Korzyści Adepta Tomu. Przy sukcesie efekt oznacza token, którego dotyczył test.</p>"
         }
     }
 }

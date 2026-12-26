@@ -1,5 +1,5 @@
 {
-    "label": "Relikty - Efekty",
+    "label": "Relikty – Efekty",
     "mapping": {
         "name": "name",
         "description": "system.description.value",
@@ -20,11 +20,11 @@
         },
         "Effect: Angelic Vessel": {
             "name": "Efekt: Anielskie Naczynie",
-            "description": "<p>Zyskujesz 50 dodatkowych Punktów Wytrzymałości, zwiększając zarówno maksymalną, jak i aktualną liczbę Punktów Wytrzymałości, a także podatność na nieświęte na 10.</p>"
+            "description": "<p>Zyskujesz 50 dodatkowych Punktów Wytrzymałości. Zwiększ o tę wartość zarówno maksymalną, jak i bieżącą liczbę PW. Zyskujesz też podatność 10 na nieświęte obrażenia.</p>"
         },
         "Effect: Beginner's Luck": {
             "name": "Efekt: Szczęście Początkującego",
-            "description": "<p>Traktujesz swoją premię za biegłość jako równą połowie twojego poziomu lub, jeśli relikt jest 7. lub wyższego poziomu, jako równą twojemu poziomowi. Następnie rzucasz dwukrotnie, wybierając lepszy wynik. Nie pozwala to na użycie akcji umiejętności wymagających wytrenowanej biegłości.</p>",
+            "description": "<p>Przyjmij premię z biegłości równą połowie twojego poziomu. Jeśli relikt jest co najmniej 7. poziomu, premia jest równa twojemu poziomowi. Następnie rzuć dwa razy i przyjmij lepszy wynik. Ten efekt nie pozwala ci wykonywać akcji umiejętności wymagających treningu.</p>",
             "rules": {
                 "0": {
                     "label": "Szczęście Początkującego"
@@ -33,11 +33,11 @@
         },
         "Effect: Dancing Shadow": {
             "name": "Efekt: Tańczący Cień",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-relics.relic-gifts.BVQLXeCmX70EsXtq]{Tańczący Cień}</p><hr /><p>Cień reliktu odłącza się od reliktu i tańczy w powietrzu, atakując wroga. Kiedy aktywujesz relikt, wskaż cel. Cień reliktu leci na odległość do 60 stóp, aż znajdzie się w pobliżu wroga, a następnie wykonuje Atak, zadając @Damage[5d8[untyped]] obrażeń w przypadku powodzenia lub podwójne obrażenia w przypadku powodzenia krytycznego; typ obrażeń jest dowolny z typów normalnie zadawanych przez relikt. Cień używa twojej premii do ataku z reliktem, a także używa i przyczynia się do twojej kary za wielokrotny atak. Podczas trwania tej aktywacji możesz użyć pojedynczej akcji, która ma cechy ataku i koncentracji, aby mentalnie skierować cień do wykonania kolejnego Ataku przeciwko temu samemu celowi. Cień utrzymuje się do momentu, w którym liczba Punktów Wytrzymałości celu spadnie do 0, cel przemieści się na odległość większą niż 400 stóp od ciebie lub cel przemieści się do obszaru, na który nie można rzucić cienia, takiego jak obszar całkowitej ciemności, w zależności od tego, co nastąpi wcześniej.</p><p>Cień nie zajmuje miejsca, nie daje możliwości flankowania ani nie posiada żadnych innych atrybutów, które posiada istota i automatycznie podąża za wybranym przeciwnikiem. Cień nie może wykonywać ataków innych niż Atak, a atuty i zaklęcia wpływające na broń nie mają do niego zastosowania.</p>"
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-relics.relic-gifts.BVQLXeCmX70EsXtq]{Tańczący Cień}.</p><hr /><p>Cień odrywa się od reliktu i wiruje w powietrzu, by zaatakować wroga. Podczas aktywacji reliktu wybierz cel. Cień przelatuje do 60 stóp, by znaleźć się obok wskazanego wroga, po czym wykonuje przeciwko niemu Atak. W razie sukcesu zadaje @Damage[5d8[untyped]] obrażeń, a w razie krytycznego sukcesu dwa razy tyle. Wybierz jeden z rodzajów obrażeń, które zwykle zadaje relikt. Cień korzysta z twojej premii do ataku reliktem. Obowiązuje go twoja kara za wielokrotny atak, a jego Ataki zwiększają tę karę. W czasie działania aktywacji możesz poświęcić pojedynczą akcję z cechami atak i koncentracja, by myślą nakazać cieniowi kolejny Atak przeciwko temu samemu celowi. Cień znika, gdy PW celu spadną do 0, cel oddali się od ciebie na ponad 400 stóp lub znajdzie się tam, gdzie nic nie rzuca cienia, na przykład w całkowitej ciemności. Decyduje pierwsze z tych zdarzeń.</p><p>Cień nie zajmuje przestrzeni, nie umożliwia Flankowania ani nie ma żadnych innych właściwości istoty. Automatycznie podąża za wybranym wrogiem. Może atakować wyłącznie za pomocą opisanego wyżej Ataku. Nie działają na niego atuty ani zaklęcia wpływające na broń.</p>"
         },
         "Effect: Dragon Strike": {
             "name": "Efekt: Atak Smoka",
-            "description": "<p>Przez 1 minutę, gdy wykonasz udany atak wręcz bez broni, zadajesz dodatkowe obrażenia cięte równe 1k6.</p>",
+            "description": "<p>Przez 1 minutę każdy twój udany atak wręcz bez broni zadaje dodatkowe 1k6 obrażeń ciętych.</p>",
             "rules": {
                 "0": {
                     "label": "Atak Smoka"
@@ -45,41 +45,41 @@
             }
         },
         "Effect: Emotion Surge": {
-            "name": "Efekt: Przypływ Emocji",
-            "description": "<p>Na 1 minutę zyskujesz premię statusu +1 do testów umiejętności określonych przez emocję reliktu.</p>"
+            "name": "Efekt: Fala Emocji",
+            "description": "<p>Na 1 minutę zyskujesz premię statusową +1 do testów umiejętności określonych przez emocję reliktu.</p>"
         },
         "Effect: Feral Claws": {
-            "name": "Efekt: Zdziczały Pazury",
+            "name": "Efekt: Dzikie Pazury",
             "description": "<p>Twoje dłonie zamieniają się w parę pazurów. Dzięki nim zyskujesz atak bez broni, który zadaje 1k6 obrażeń ciętych i ma cechy zwinny i finezja.</p>",
             "rules": {
                 "0": {
-                    "label": "Zdziczałe Pazury"
+                    "label": "Dzikie Pazury"
                 }
             }
         },
         "Effect: Fiendish Bargain (Attack Bonus)": {
             "name": "Efekt: Diabelski Układ (premia do ataku)",
-            "description": "<p>Otrzymujesz premię statusową +2 do rzutów ataku przez 1 minutę.</p>"
+            "description": "<p>Przez 1 minutę zyskujesz premię statusową +2 do rzutów na atak.</p>"
         },
         "Effect: Fiendish Bargain (Damage Penalty)": {
             "name": "Efekt: Diabelski Układ (kara do obrażeń)",
-            "description": "<p>Otrzymujesz -1 do rzutów na obrażenia przez 1 minutę.</p>"
+            "description": "<p>Przez 1 minutę otrzymujesz karę –1 do rzutów na obrażenia.</p>"
         },
         "Effect: Grim Specter": {
             "name": "Efekt: Ponure Widmo",
-            "description": "<p>Stajesz się niematerialny, nie masz fizycznego ciała. Jesteś odporny na efekty wymagające fizycznego ciała, w tym obrażenia precyzyjne, a także na większość chorób i trucizn. Masz również odporność na wszystkie obrażenia równe połowie poziomu relikwii; obrażenia od mocy, ataki @UUID[Compendium.pf2e.equipment-srd.Item.JQdwHECogcTzdd8R]{Niematerialnego Dotyku}, obrażenia duchowe, obrażenia od pustki i obrażenia witalności ignorują tę odporność, a odporność podwaja się w przypadku obrażeń niemagicznych.</p>\n<p>Możesz przenikać przez obiekty stałe. Znajdując się wewnątrz obiektu, nie możesz postrzegać, atakować ani wchodzić w interakcje z niczym na zewnątrz i zawsze masz stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} w turach, które rozpoczynasz w obiekcie. Istoty materialne mogą przechodzić przez ciebie, ale nie mogą zakończyć ruchu w twojej przestrzeni. Nie możesz wykonywać testów Siły przeciwko istotom materialnym lub obiektom, chyba że obiekty te mają runę właściwości niematerialnego dotyku. Podobnie, istoty materialne nie mogą wykonywać testów Siły przeciwko tobie.</p>\n<p>Aktywację można utrzymać do 1 minuty.</p>"
+            "description": "<p>Stajesz się bezcielesny. Zyskujesz niewrażliwość na efekty wymagające fizycznego ciała, w tym obrażenia precyzyjne, a także na większość chorób i trucizn. Zyskujesz też odporność na wszystkie obrażenia równą połowie poziomu reliktu. Obrażenia od mocy, ataki bronią z runą @UUID[Compendium.pf2e.equipment-srd.Item.JQdwHECogcTzdd8R]{Niematerialnego Dotyku}, obrażenia duchowe oraz obrażenia od pustki i witalności ignorują tę odporność. Przeciwko obrażeniom niemagicznym odporność jest podwojona.</p>\n<p>Możesz przenikać przez stałe obiekty. Gdy jesteś wewnątrz obiektu, nie dostrzegasz niczego na zewnątrz, nie możesz też atakować niczego poza nim ani wchodzić z tym w Interakcję. W turach, które zaczynasz wewnątrz obiektu, masz stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1}. Cielesne stworzenia mogą przez ciebie przechodzić, ale nie mogą zakończyć ruchu na twoim polu. Nie możesz wykonywać testów opartych na Sile przeciwko cielesnym stworzeniom ani obiektom, chyba że na danym obiekcie widnieje Runa Niematerialnego Dotyku. Cielesne stworzenia również nie mogą wykonywać przeciwko tobie testów opartych na Sile.</p>\n<p>Możesz Podtrzymywać tę aktywację przez maksymalnie 1 minutę.</p>"
         },
         "Effect: Heat Haze": {
-            "name": "Efekt: Cieplne Opary",
-            "description": "<p>Twoja relikwia w nieregularny sposób podnosi temperaturę powietrza wokół ciebie, tworząc migotania, które zniekształcają twój wygląd i nadają ci stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} na 1 minutę. Ponieważ natura tego efektu nadal sprawia, że twoja lokalizacja jest oczywista, nie możesz użyć tego przysłonięcia, aby @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Ukryć się} lub @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Skradać się}.</p>"
+            "name": "Efekt: Falowanie Powietrza",
+            "description": "<p>Relikt nierównomiernie ogrzewa powietrze wokół ciebie. Rozgrzane powietrze faluje, zniekształcając zarysy twojej sylwetki. Na 1 minutę zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}. Ponieważ nadal wyraźnie widać, gdzie się znajdujesz, nie możesz wykorzystać tego przysłonięcia do wykonania akcji @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{Ukrywanie} ani @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Skradanie się}.</p>"
         },
         "Effect: Incandescent Sight": {
-            "name": "Efekt: Widzenie w stanie Rozżarzenia",
-            "description": "<p>Twoje oczy dostosowują się do sygnatur cieplnych, gdy twój wzrok rozszerza się na podczerwień, zapewniając ci precyzyjny zmysł cieplny przez 1 minutę. Twój zmysł cieplny pozwala dostrzegać gradienty temperatury w zasięgu do 30 stóp, umożliwiając wykrywanie żywych stworzeń i ciepłych obiektów nawet w ciemności. Ciepłe obiekty blokują twój zmysł cieplny, nawet jeśli są przezroczyste, np. gorąca woda.</p>"
+            "name": "Efekt: Żarzące się Spojrzenie",
+            "description": "<p>Zaczynasz widzieć w podczerwieni. Na 1 minutę zyskujesz termowizję jako zmysł precyzyjny. Pozwala ci ona dostrzegać różnice temperatur w zasięgu 30 stóp i wykrywać żywe istoty oraz ciepłe przedmioty nawet w ciemności. Ciepłe obiekty przesłaniają ci widok w podczerwieni, nawet gdy są przezroczyste jak gorąca woda.</p>"
         },
         "Effect: Jet Propulsion": {
             "name": "Efekt: Napęd Odrzutowy",
-            "description": "<p>Płomienie z twojej relikwii przepływają przez twoje ciało, wybuchając z twoich stóp, dłoni lub innych kończyn z wystarczającą mocą, aby wyrzucić cię w powietrze i wyrzucić w powietrze. Przez 1 minutę zyskujesz premię statusu do szybkości wynoszącą +10 stóp oraz szybkość lotu równą twojej nowej szybkości lub 20 stóp, w zależności od tego, która z tych wartości jest większa. Musisz zakończyć swoją turę na twardym podłożu, w przeciwnym razie upadniesz.</p>",
+            "description": "<p>Płomienie reliktu przepływają przez twoje ciało i buchają ze stóp, dłoni lub innych kończyn z siłą, która pozwala ci pędzić po ziemi i wzbijać się w powietrze. Na 1 minutę zyskujesz premię statusową +10 stóp do Szybkości oraz Szybkość latania równą twojej nowej Szybkości (co najmniej 20 stóp). Jeśli nie zakończysz tury na stałym podłożu, spadasz.</p>",
             "rules": {
                 "1": {
                     "label": "Napęd Odrzutowy"
@@ -88,7 +88,7 @@
         },
         "Effect: Life Everlasting": {
             "name": "Efekt: Życie Wieczne",
-            "description": "<p>Ogromne ilości energii witalnej wybuchają. Przez 1 minutę emitujesz energię witalną w promieniu 10 stóp wokół siebie. Na koniec swojej tury ty (jeśli żyjesz) i sprzymierzone żywe stworzenia w promieniu emanacji odzyskujecie [[/r 10[healing]]] punktów wytrzymałości. Jeśli ty lub sprzymierzone stworzenie umrze z powodu zwiększonej wartości śmierci, możesz odwołać aktywację jako akcję darmową, aby zapobiec śmierci; jeśli to zrobisz, wartość śmierci nie wzrośnie.</p>"
+            "description": "<p>Wyzwalasz potężny strumień energii witalnej. Przez 1 minutę energia promieniuje od ciebie w emanacji o promieniu 10 stóp. Na koniec swojej tury ty (jeśli żyjesz) oraz żywi sojusznicy w obrębie emanacji odzyskujecie [[/r 10[healing]]] PW. Jeśli wzrost wartości stanu Umierający miałby spowodować śmierć twoją lub sojusznika, możesz Odwołać aktywację w ramach darmowej akcji, by zapobiec śmierci. Wartość stanu Umierający wtedy nie wzrasta.</p>"
         },
         "Effect: Lightning Storm": {
             "name": "Efekt: Burza z Piorunami",
@@ -96,31 +96,31 @@
         },
         "Effect: Perception Filter (Success)": {
             "name": "Efekt: Filtr Percepcji (Sukces)",
-            "description": "<p>Stworzenie otrzymuje karę statusu -2 do testów Percepcji, aby cię Znaleźć lub wykryć w inny sposób.</p>"
+            "description": "<p>Stworzenie otrzymuje karę statusową –2 do testów Percepcji, gdy próbuje cię wykryć za pomocą akcji Szukanie lub w inny sposób.</p>"
         },
         "Effect: Petal Dance": {
             "name": "Efekt: Taniec Płatków",
             "description": "<p>Rozpadasz się w chmurę płatków i liści. Otrzymujesz cechę roju, niewrażliwość na obrażenia od upadku, odporność 5 na obrażenia obuchowe i kłute oraz podatność 5 na obrażenia obszarowe i rozpryskowe. Możesz zmieścić się w przestrzeniach o szerokości zaledwie kilku cali, przesuwając swoje płatki przez szczelinę. Nie zyskujesz zdolności umysłu roju, więc nadal działają na ciebie efekty umysłowe. Jako rój nie możesz mówić, rzucać zaklęć, wykonywać akcji wymagających użycia rąk, aktywować magicznych przedmiotów ani wykonywać ataków swoim normalnym ciałem. Pozostajesz w tej postaci przez 1 minutę lub do momentu, aż anulujesz aktywację. Na 13. poziomie relikt zyskuje reakcję, która uruchamia się, gdy upadniesz lub otrzymasz obrażenia, nakładając odporności, podatności i niewrażliwość na obrażenia od upadku na efekt, który ją wywołał.</p>"
         },
         "Effect: Profane Fervor": {
-            "name": "Efekt: Obłędna Żądza",
+            "name": "Efekt: Bluźnierczy Zapał",
             "description": "<p>Ataki sojuszników znajdujących się w promieniu 30 stóp od ciebie zyskują cechę nieświętość.</p>"
         },
         "Effect: Righteous Call": {
-            "name": "Efekt: Wezwanie Prawych",
+            "name": "Efekt: Sprawiedliwy Zew",
             "description": "<p>Ataki sojuszników znajdujących się w promieniu 30 stóp od ciebie zyskują cechę świętość.</p>"
         },
         "Effect: Ripples and Waves": {
             "name": "Efekt: Kręgi i Fale",
-            "description": "<p>Woda sięgająca kostek zalewa obszar wokół ciebie, wypełniając obszar @Template[type:emanation|distance:60] skupiony wokół ciebie przez 1 minutę. Wrogowie w tym obszarze, którzy nie mają szybkości pływania, traktują ten obszar jako trudny teren do poruszania się na lądzie. Podczas trwania efektu możesz generować efekty związane z wodą z dowolnego punktu w obszarze emanacji, niezależnie od ich normalnego zasięgu i obszaru działania.</p>"
+            "description": "<p>Na 1 minutę teren wokół ciebie zalewa sięgająca kostek woda, która wypełnia @Template[type:emanation|distance:60] ze środkiem w twoim polu. Wrogowie bez Szybkości pływania traktują ten obszar jako trudny teren podczas ruchu na lądzie. Dopóki efekt trwa, oprócz zwykłego zasięgu i obszaru swoich efektów wodnych możesz też wybrać jako ich punkt początkowy dowolny punkt w obrębie emanacji.</p>"
         },
         "Effect: Sacred Glow": {
             "name": "Efekt: Święta Poświata",
-            "description": "<p>Niegodziwe stworzenia w okolicy mają stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1} i nie mogą obniżyć swojej wartości przestraszenia poniżej 1, dopóki pozostają w świetle. Potwory w okolicy zwiększają swoją podatność na obrażenia od świętości o 5.</p>"
+            "description": "<p>Nieświęte stworzenia na tym obszarze zyskują stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}. Dopóki pozostają w świetle, wartość tego stanu nie może spaść poniżej 1. Jeśli czarty na tym obszarze mają podatność na święte obrażenia, jej wartość wzrasta o 5.</p>"
         },
         "Effect: Shroud of the Afterlife": {
             "name": "Efekt: Całun z Zaświatów",
-            "description": "<p>Na 1 minutę otulasz się mocą pochodzącą z zaświatów. Podczas działania tej zasłony przybierasz bladą postać i zyskujesz odporność na truciznę równą połowie poziomu relikwii oraz premię statusową +1 do rzutów obronnych przeciwko efektom śmierci, chorobom, efektom powodującym paraliż, zatrucie i efektom usypiającym. Ponadto ST twoich testów na umieranie wynosi 9 + twoja wartość umierająca zamiast 10 + twoja wartość umierająca.</p>",
+            "description": "<p>Na 1 minutę spowija cię moc zaświatów. Bledniesz, zyskujesz odporność na truciznę równą połowie poziomu reliktu oraz premię statusową +1 do rzutów obronnych przeciwko efektom śmierci, chorobom, efektom powodującym paraliż, truciznom i efektom snu. Ponadto ST twoich testów stabilizacji wynosi 9 + wartość stanu Umierający zamiast 10 + wartość stanu Umierający.</p>",
             "rules": {
                 "1": {
                     "label": "Całun z Zaświatów"
@@ -129,31 +129,31 @@
         },
         "Effect: Wind Barrier": {
             "name": "Efekt: Bariera Wiatru",
-            "description": "<p>Niewidzialna bariera powietrzna odbija ataki z dystansu, zapewniając ci premię okoliczności +2 do KP przeciwko atakom z dystansu do początku twojej następnej tury. Na 13. poziomie wzrasta ona do premii +3 do KP przeciwko atakom z dystansu.</p>",
+            "description": "<p>Niewidzialna bariera powietrza odbija ataki dystansowe. Do początku swojej następnej tury zyskujesz premię okolicznościową +2 do KP przeciwko takim atakom. Na 13. poziomie premia ta wzrasta do +3.</p>",
             "rules": {
                 "0": {
-                    "label": "Bariera Wiatru (przeciw atakom Dystansowym)"
+                    "label": "Bariera Wiatru (przeciwko atakom dystansowym)"
                 },
                 "1": {
-                    "label": "Bariera Wiatru (przeciw atakom Dystansowym)"
+                    "label": "Bariera Wiatru (przeciwko atakom dystansowym)"
                 }
             }
         },
         "Effect: Work Harden (Armor)": {
-            "name": "Efekt: Utwardzanie (Zbroja)",
-            "description": "<p>Atakujesz reliktem metalową zbroję, a z niej wydobywa się para, jakby została schłodzona. Cel ataku twardnieje na 10 minut, zwiększając swoją premię przedmiotu do KP o 1.</p>"
+            "name": "Efekt: Utwardzanie (pancerz)",
+            "description": "<p>Uderzasz reliktem w metalowy pancerz. Bije z niego para jak podczas hartowania. Na 10 minut pancerz twardnieje, a zapewniana przez niego premia z przedmiotu do KP wzrasta o 1.</p>"
         },
         "Effect: Work Harden (Shield)": {
-            "name": "Efekt: Utwardzanie (Tarcza)",
-            "description": "<p>Atakujesz reliktem metalową tarczą, z której wydobywa się para, jakby została schłodzona. Cel staje się twardszy na 10 minut, a jego twardość wzrasta o 5.</p>"
+            "name": "Efekt: Utwardzanie (tarcza)",
+            "description": "<p>Uderzasz reliktem w metalową tarczę. Bije z niej para jak podczas hartowania. Na 10 minut Twardość tarczy wzrasta o 5.</p>"
         },
         "Effect: Wyrm's Flight": {
-            "name": "Efekt: Pęd Żmija",
-            "description": "<p>Widmowe skrzydła smoka zapewniają ci szybkość lotu równą twojej szybkości lub 20 stóp, w zależności od tego, która z tych wartości jest większa. Trwa to przez 10 minut lub do momentu, aż odrzucisz ten efekt. Na 17. poziomie możesz aktywować i odrzucać tę zdolność tak często, jak chcesz, a jej czas trwania jest nieograniczony.</p>"
+            "name": "Efekt: Smoczy Lot",
+            "description": "<p>Widmowe smocze skrzydła zapewniają ci Szybkość lotu równą twojej Szybkości lub 20 stóp, zależnie od tego, która wartość jest większa. Efekt trwa 10 minut lub do chwili, gdy go Odwołasz. Na 17. poziomie możesz dowolnie często aktywować i Odwoływać tę zdolność, a czas jej działania staje się nieograniczony.</p>"
         },
         "Spell Effect: Elemental Form (Forge)": {
             "name": "Efekt Zaklęcia: Postać Żywiołaka (Kuźnia)",
-            "description": "<p>Przyznane przez @UUID[Compendium.pf2e.spells-srd.1K6AYGisvo9gqdhs] i @UUID[Compendium.pf2e-relics.relic-gifts.5BX9BGusRyMqWftu]</p><hr /><p>Twoja postać w walce przybiera Wielki rozmiar, a twoje ataki mają zasięg 15 stóp. Musisz mieć miejsce, aby się rozszerzyć, w przeciwnym razie zaklęcie zostanie przerwane. W zamian zyskujesz KP = 22 + twój poziom, 20 tymczasowych PW, modyfikator ataku +25, premię do obrażeń +11, podwójną liczbę kości obrażeń (w tym obrażeń trwałych) oraz Akrobatyka lub Atletyka o wartości +25. Zyskujesz również następujące korzyści: </p><ul><li><strong>Szybkość kuźni</strong> 30 stóp; odporność na ogień 10, podatność na zimno i wodę 5; <strong>Walka Wręcz</strong> <span class=\"action action-glyph\" title=\"Single Action\" aria-label=\"Single Action\">1</span> atak kuźni, <strong>Obrażenia</strong> 1k10 modułowy; 1k4 trwałych obrażeń od ognia.</li></ul>",
+            "description": "<p>Efekt zapewniają @UUID[Compendium.pf2e.spells-srd.1K6AYGisvo9gqdhs]{Postać Żywiołaka} i @UUID[Compendium.pf2e-relics.relic-gifts.5BX9BGusRyMqWftu]{Żywa Kuźnia}.</p><hr /><p>Twoja postać bojowa ma rozmiar Wielki, a zasięg twoich ataków wynosi 15 stóp. Jeśli brakuje miejsca na powiększenie, tracisz zaklęcie. Zamiast zwykłych statystyk zyskujesz KP = 22 + twój poziom, 20 tymczasowych PW, modyfikator ataku +25, premię do obrażeń +11, podwojoną liczbę kości obrażeń (w tym obrażeń trwałych) oraz Akrobatykę lub Atletykę +25. Zyskujesz też następujące korzyści.</p><ul><li><strong>Kuźnia – Szybkość</strong> 30 stóp, odporność 10 na ogień, podatność 5 na zimno i wodę. <strong>Wręcz</strong> <span class=\"action action-glyph\" title=\"Single Action\" aria-label=\"Single Action\">1</span> Atak Kuźni, <strong>Obrażenia</strong> 1k10 modułowych i 1k4 trwałych obrażeń od ognia.</li></ul>",
             "rules": {
                 "0": {
                     "overrides": {
@@ -179,13 +179,13 @@
                     }
                 },
                 "5": {
-                    "label": "Obrażenia od ognia od Ataku Kuźni"
+                    "label": "Obrażenia od ognia z Ataku Kuźni"
                 }
             }
         },
         "Spell Effect: Spirit Blink": {
-            "name": "Efekt Zaklęcia: Błysk Ducha",
-            "description": "<p>Mrugasz między światem śmiertelników a płaszczyzną eteryczną. Daje ci to efekty @UUID[Compendium.pf2e.spells-srd.Item.zR67Rt3UMHKC5evy]{Migotania}, z wyjątkiem tego, że odporność jest równa poziomowi nasionka duszy zamiast 5.</p>"
+            "name": "Efekt Zaklęcia: Migotanie Ducha",
+            "description": "<p>Przemieszczasz się na przemian między światem śmiertelników a Planem Eterycznym. Korzystasz z efektów zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.zR67Rt3UMHKC5evy]{Migotanie}, przy czym odporność jest równa poziomowi ziarna duszy zamiast 5.</p>"
         }
     }
 }

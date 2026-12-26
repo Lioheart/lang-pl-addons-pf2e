@@ -7,7 +7,7 @@
     "entries": {
         "Travel on mount": {
             "name": "Podróż na wierzchowcu",
-            "description": "Podróżuj konno lub dowolnym rodzajem stworzeń/środków transportu"
+            "description": "Podróżuj konno, na grzbiecie innego stworzenia lub dowolnym środkiem transportu."
         }
     }
 }

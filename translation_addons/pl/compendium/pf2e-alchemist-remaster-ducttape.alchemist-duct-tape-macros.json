@@ -1,5 +1,5 @@
 {
-    "label": "Alchemist Duct Tape - Makra",
+    "label": "Alchemist Duct Tape – Makra",
     "folders": {
         "Tools": "Narzędzia"
     },
@@ -11,25 +11,25 @@
             "name": "Tabela indeksu"
         },
         "Mutagenist Versatile Vial": {
-            "name": "Wszechstronna Fiolka Mutagenisty"
+            "name": "Uniwersalna Fiolka Mutagenisty"
         },
         "Quick Alchemy": {
             "name": "Szybka Alchemia"
         },
         "Remove Lower Level Formulas": {
-            "name": "Usuń formuły niższego poziomu"
+            "name": "Usuń receptury niższych poziomów"
         },
         "Update Formulas": {
-            "name": "Aktualizacja formuł"
+            "name": "Zaktualizuj receptury"
         },
         "clear-index": {
-            "name": "wyczyść indeks"
+            "name": "Wyczyść indeks"
         },
         "index-stats": {
-            "name": "statystyki indeksu"
+            "name": "Statystyki indeksu"
         },
         "rebuild-index": {
-            "name": "odbuduj indeks"
+            "name": "Odbuduj indeks"
         }
     }
 }

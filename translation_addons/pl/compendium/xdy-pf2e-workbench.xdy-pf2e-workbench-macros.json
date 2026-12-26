@@ -5,10 +5,10 @@
             "name": "Makra akcji podstawowych"
         },
         "Build Npc Spellbook Journal": {
-            "name": "Utwórz dziennik księgi zaklęć BN"
+            "name": "Utwórz wpis w dzienniku z księgą zaklęć BN"
         },
         "NPC Scaler": {
-            "name": "Skalowanie BN"
+            "name": "Dostosuj poziom BN"
         },
         "Refocus": {
             "name": "Ponowne Skupienie"

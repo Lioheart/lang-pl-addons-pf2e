@@ -1,62 +1,62 @@
 {
-    "label": "Kingmaker Tools - Makra",
+    "label": "Kingmaker Tools – Makra",
     "entries": {
         "Advance/Retract to Time of Day": {
-            "name": "Przybliżanie/Oddalanie do Pory Dnia"
+            "name": "Przesuń czas w przód lub wstecz do wybranej pory dnia"
         },
         "Award Hero Points": {
             "name": "Przyznaj Punkty Bohaterstwa"
         },
         "Award XP": {
-            "name": "Nagroda PD"
+            "name": "Przyznaj PD"
         },
         "Change All NPC Display Bars": {
-            "name": "Zmień Wszystkie Paski BN "
+            "name": "Zmień wyświetlanie pasków wszystkich BN"
         },
         "Create Food": {
             "name": "Stworzenie Żywności"
         },
         "Edit Realm Tile/Drawing": {
-            "name": "Edycja Kafelka/Rysunku Królestwa"
+            "name": "Edytuj kafelek lub rysunek terytorium"
         },
         "Edit Structure Rules": {
-            "name": "Edycja zasad struktury"
+            "name": "Edytuj reguły budowli"
         },
         "Reset Hero Points": {
-            "name": "Zresetuj Punkty Bohaterskie"
+            "name": "Zresetuj Punkty Bohaterstwa"
         },
         "Roll Actor Skill Check": {
-            "name": "Rzuć test umiejętności aktora"
+            "name": "Wykonaj test umiejętności aktora"
         },
         "Roll Perception Exploration": {
-            "name": "Rzuć Percepcją na eksplorację"
+            "name": "Wykonaj test Percepcji podczas eksploracji"
         },
         "Roll Stealth Exploration": {
-            "name": "Roll Ukryciem na eksplorację"
+            "name": "Wykonaj test Ukrycia podczas eksploracji"
         },
         "Roll Weather": {
-            "name": "Rzuć na pogodę"
+            "name": "Wylosuj pogodę"
         },
         "Scene Weather Settings": {
-            "name": "Ustawienia pogody dla sceny"
+            "name": "Ustawienia pogody na scenie"
         },
         "Set Combat Playlist": {
-            "name": "Ustaw listę odtwarzania w walce"
+            "name": "Ustaw listę odtwarzania na czas walki"
         },
         "Set Current Weather": {
             "name": "Ustaw bieżącą pogodę"
         },
         "Subsist: Provisions": {
-            "name": "Utrzymanie się: Zaprowiantowanie"
+            "name": "Przeżycie – prowiant"
         },
         "Toggle Combat Tracks": {
-            "name": "Przełączanie ścieżek bojowych"
+            "name": "Włącz lub wyłącz muzykę podczas walki"
         },
         "Toggle Shelter from Weather": {
-            "name": "Przełączanie schronienia przed warunkami pogodowymi"
+            "name": "Włącz lub wyłącz ochronę przed pogodą"
         },
         "Toggle Weather": {
-            "name": "Przełącznik pogody"
+            "name": "Włącz lub wyłącz pogodę"
         }
     }
 }

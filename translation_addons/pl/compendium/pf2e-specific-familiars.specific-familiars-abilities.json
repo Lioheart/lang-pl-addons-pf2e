@@ -1,5 +1,5 @@
 {
-    "label": "Specyficzne Chowańce - Zdolności",
+    "label": "Szczególne chowańce – Zdolności",
     "mapping": {
         "name": "name",
         "description": "system.description.value",
@@ -10,16 +10,16 @@
     },
     "entries": {
         "Aeon Stone Reservoir": {
-            "name": "Rezerwuar Kamienia Eonów",
-            "description": "<p>Twoje eonowe przeznaczenie może utrzymywać dowolny kamień eonów jako potężnie rezonujące jądro, które utrzymuje go razem. Zyskujesz korzyści płynące z kamienia eonowego bez konieczności wykorzystywania jednego ze swoich miejsc dostrajania na dany dzień, a także zyskujesz moc rezonansową kamienia eonowego, bez zakłócania działania żadnego z dostrojonych przez ciebie wayfinderów.</p>"
+            "name": "Zbiornik Kamienia Eonów",
+            "description": "<p>Twój eonowy splot może pomieścić dowolny Kamień Eonów. Silny rezonans kamienia scala cały splot. Zyskujesz korzyści zapewniane przez kamień bez wykorzystywania jednego z dziennych miejsc na dostrojone przedmioty. Zyskujesz też moc rezonansową kamienia. Nie zakłóca ona działania żadnego dostrojonego Kompasu Wayfinder.</p>"
         },
         "Anchored Incorporeality": {
             "name": "Zakotwiczona Bezcielesność",
-            "description": "<p>Większość duchów jest związana z miejscem swojej śmierci lub pochówku, ale niektóre wiążą się z konkretnymi przedmiotami, takimi jak klejnot, część garderoby, obroża ulubieńca czy kamień z budynku, w którym mieszkały. Przedmioty te, zwane kotwicami, miały dla ducha szczególne znaczenie za życia lub odegrały kluczową rolę w okolicznościach jego śmierci i nawiedzenia.</p>\n<p>Istota z zakotwiczoną bezcielesnością ma cechę bezcielesny. Może przechodzić przez istoty cielesne, a one przez nią. Nie może wykonywać przeciwko istotom cielesnym testów opartych na Sile (np. Chwytania), a one nie mogą wykonywać przeciwko niej takich testów. Mimo bezcielesności istota z tą zdolnością nie może oddalić się od kotwicy na więcej niż 60 stóp i musi zachować do niej linię efektu. Zazwyczaj uniemożliwia jej to przechodzenie przez ściany. W przeciwieństwie do wielu innych istot bezcielesnych nie posiada odporności na wszystkie obrażenia ani niewrażliwości na obrażenia precyzyjne.</p>\n<p>Postać, której zwierzęcy towarzysz lub chowaniec ma zakotwiczoną bezcielesność, może przenieść kotwicę na nowy przedmiot za pomocą specjalnego rytuału. Stworzenie nowej kotwicy wymaga 1 tygodnia wspólnych działań z towarzyszem. Postać znająca tę technikę może zdołać dostosować ją do zmiany zdolności ducha Związanie z Miejscem (lub podobnego ograniczenia), by związać go z kotwicą zamiast z miejscem.</p>"
+            "description": "<p>Większość duchów jest związana z miejscem śmierci lub pochówku. Niektóre jednak wiążą się z konkretnym przedmiotem, na przykład klejnotem, częścią garderoby, obrożą domowego zwierzęcia lub kamieniem z budynku, w którym mieszkały. Takie przedmioty nazywa się kotwicami. Miały one dla ducha szczególne znaczenie za życia lub odegrały kluczową rolę w wydarzeniach, które doprowadziły do jego śmierci i późniejszego nawiedzania.</p>\n<p>Istota z zakotwiczoną bezcielesnością ma cechę bezcielesny. Może przechodzić przez istoty cielesne, a one przez nią. Nie może wykonywać przeciwko istotom cielesnym testów opartych na Sile (np. Chwytania), a one nie mogą wykonywać przeciwko niej takich testów. Mimo bezcielesności istota z tą zdolnością nie może oddalić się od kotwicy na więcej niż 60 stóp i musi zachować do niej linię efektu. Zazwyczaj uniemożliwia jej to przechodzenie przez ściany. W przeciwieństwie do wielu innych istot bezcielesnych nie posiada odporności na wszystkie obrażenia ani niewrażliwości na obrażenia precyzyjne.</p>\n<p>Jeśli twój zwierzęcy towarzysz lub chowaniec ma Zakotwiczoną Bezcielesność, możesz za pomocą specjalnego rytuału uczynić jego kotwicą inny przedmiot. Stworzenie nowej kotwicy wymaga 1 tygodnia wspólnej pracy z towarzyszem lub chowańcem. Postać, która zna tę technikę, może spróbować dostosować ją do zdolności ducha Więź z Miejscem lub podobnego ograniczenia, by związać ducha z kotwicą zamiast z miejscem.</p>"
         },
         "Blood Link": {
-            "name": "Krwawe Połączenie",
-            "description": "<p>Homunkulus jest telepatycznie połączony ze swoim stwórcą, używając ich wspólnej krwi jako przewodnika, pozwalając mu na wymianę informacji tam i z powrotem w zasięgu 1500 stóp, w tym wiedzy swojego mistrza i wszystkiego, co słyszy homunkulus. Jeśli stracisz przytomność lub umrzesz, twój homunkulus wyczuje słabnącą moc w twojej krwi, pozwalając mu automatycznie działać w następnej turze, tak jakbyś mu rozkazywał. Jeśli homunkulus zostanie zniszczony, jego mistrz otrzymuje obrażenia @Damage[2d10[mental]].</p>"
+            "name": "Więź Krwi",
+            "description": "<p>Wspólna krew zapewnia homunkulusowi telepatyczną więź ze stwórcą. W promieniu 1 500 stóp mogą wymieniać informacje, w tym wiedzę mistrza i wszystko, co usłyszy homunkulus. Gdy tracisz przytomność lub zaczynasz umierać, homunkulus wyczuwa słabnącą moc twojej krwi. W następnej turze może automatycznie działać tak, jakby otrzymał od ciebie rozkaz. Gdy homunkulus ulega zniszczeniu, mistrz otrzymuje @Damage[2d10[mental]] obrażeń.</p>"
         },
         "Bound to Mortal": {
             "name": "Związany ze Śmiertelnikiem",
@@ -45,20 +45,20 @@
             }
         },
         "Created Magic": {
-            "name": "Stworzona Magia",
-            "description": "<p>Twój chowaniec ceru zapewnia ci sztuczki @UUID[Compendium.pf2e.spells-srd.pwzdSlJgYqN7bs2w] i @UUID[Compendium.pf2e.spells-srd.izcxFQFwf3woCnFs] przez przyznaną zdolność @UUID[Compendium.pf2e.familiar-abilities.rs4Awf4k1e0Mj797]{Połączenie ze Sztuczką}. <br />Jeśli jednej lub więcej z tych sztuczek nie ma na twojej liście zaklęć, możesz zastąpić sztuczkę lub sztuczki, których nie ma na twojej liście zaklęć, sztuczką lub sztuczkami z twojej listy zaklęć.</p>"
+            "name": "Tworzenie Magii",
+            "description": "<p>Dzięki zdolności chowańca ceru zyskujesz sztuczki @UUID[Compendium.pf2e.spells-srd.pwzdSlJgYqN7bs2w]{Telekinetyczna Dłoń} i @UUID[Compendium.pf2e.spells-srd.izcxFQFwf3woCnFs]{Wskazówki}. Zapewnia je zdolność @UUID[Compendium.pf2e.familiar-abilities.rs4Awf4k1e0Mj797]{Więź ze Sztuczką}.<br />Jeśli którejś z tych sztuczek nie ma na twojej liście zaklęć, możesz ją zastąpić inną ze swojej listy. Możesz w ten sposób zastąpić także obie sztuczki.</p>"
         },
         "Crystal Scent": {
-            "name": "Kryształowy Zmysł Węchu",
+            "name": "Węch Kryształów",
             "description": "<p>Cullitox może wyczuwać kryształy lub klejnoty w promieniu 60 stóp, tak jakby korzystał ze zdolności węchu.</p>"
         },
         "Detect Magic": {
             "name": "Wykrycie Magii",
-            "description": "<p>Twoje młode Kuglokota może rzucić zaklęcie 1. rangi <a class=\"content-link\" draggable=\"true\" data-uuid=\"Compendium.pf2e.spells-srd.Item.gpzpAAAJ1Lza2JVl\" data-id=\"gpzpAAAJ1Lza2JVl\" data-type=\"Item\" data-pack=\"pf2e.spells-srd\" data-tooltip=\"Spell Item\" data-scope>Wykrycie Magii</a> jako wrodzone zaklęcie tajemne.</p>"
+            "description": "<p>Młody kuglokot może rzucać zaklęcie <a class=\"content-link\" draggable=\"true\" data-uuid=\"Compendium.pf2e.spells-srd.Item.gpzpAAAJ1Lza2JVl\" data-id=\"gpzpAAAJ1Lza2JVl\" data-type=\"Item\" data-pack=\"pf2e.spells-srd\" data-tooltip=\"Spell Item\" data-scope>Wykrycie Magii</a> 1. rangi jako wrodzone zaklęcie tajemne.</p>"
         },
         "Elemental Diplomat": {
             "name": "Dyplomata Żywiołów",
-            "description": "<p>Modyfikator Dżinnika do Dyplomacji jest równy twojemu poziomowi plus modyfikator kluczowego atrybutu rzucania zaklęć, a nie tylko twojemu poziomowi. Dżinnik otrzymuje premię +1 do okoliczności do testów Dyplomacji przeciwko żywiołakom i zapewnia ci taką samą premię, jeśli znajdujecie się w tej samej przestrzeni.</p>",
+            "description": "<p>Modyfikator Dyplomacji dżinnika jest równy sumie twojego poziomu i modyfikatora twojego kluczowego atrybutu do rzucania zaklęć. Dżinnik zyskuje premię okolicznościową +1 do testów Dyplomacji przeciwko żywiołakom. Jeśli zajmujecie tę samą przestrzeń, zapewnia ci taką samą premię.</p>",
             "rules": {
                 "0": {
                     "label": "Dyplomata Żywiołów"
@@ -71,7 +71,7 @@
         },
         "Elemental Familiar (Earth)": {
             "name": "Chowaniec Żywiołów (Ziemia)",
-            "description": "<p><strong>Archetyp</strong> Elementalista</p>\n<hr />\n<p>Twój chowaniec zyskuje odporność na obrażenia fizyczne (z wyjątkiem adamantyny) równą połowie twojego poziomu.</p>"
+            "description": "<p><strong>Archetyp</strong> Elementalista</p>\n<hr />\n<p>Chowaniec zyskuje odporność na obrażenia fizyczne (z wyjątkiem obrażeń zadanych adamantyną) równą połowie twojego poziomu.</p>"
         },
         "Elemental Familiar (Fire)": {
             "name": "Chowaniec Żywiołów (Ogień)",
@@ -94,16 +94,16 @@
             "description": "<p><strong>Efekt</strong> Brzoskwinia wyrastająca z rogu dzikiej gałązki jest magiczna. Smakuje jak ulubiony owoc jedzącej ją istoty i na pewien czas przywraca jej siły. Zerwany owoc zachowuje właściwości przez 8 godzin. Spożyta w ramach akcji Interakcja brzoskwinia zapewnia na 1 godzinę tymczasowe Punkty Wytrzymałości w liczbie równej poziomowi istoty. Zjedzenie drugiego owocu w ciągu godziny nie przynosi korzyści i zamiast tego wywołuje @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1} na 10 minut. Wyhodowanie następnego owocu zajmuje dzikiej gałązce 10 minut. W tym czasie musi zachować spokój i skupić się na tworzeniu owocu, więc nie może wykonywać innych akcji.</p><p>@UUID[Compendium.pf2e-specific-familiars.specific-familiars-equipments.Item.8Y2TA4svwTyc7EPi]{Owocowa Ambrozja}</p>"
         },
         "Gold Scent": {
-            "name": "Zapach Złota",
+            "name": "Węch Złota",
             "description": "<p>Twój chowaniec, złoty gronostaj, zyskuje nieprecyzyjny zmysł o zasięgu 30 stóp, pozwalający wyczuwać węchem przedmioty ze złota.</p>"
         },
         "Heads Will Roll": {
-            "name": "Głowy się potoczą",
-            "description": "<p>O ile jej mistrz nie nada gadającej głowie zdolności latania, gadająca głowa jest w stanie poruszać się tylko poprzez toczenie się po ziemi, co zmniejsza jej szybkość do 15 stóp. Alternatywnie, stworzenie może, jako pojedynczą akcję, kopnąć lub rzucić głową na odległość 30 stóp. Nie można tego użyć jako ataku; głowa odbija się nieszkodliwie od wszystkiego, w co uderzy.</p>"
+            "name": "Polecą Głowy",
+            "description": "<p>Jeśli mistrz nie wybierze dla mówiącej głowy zdolności Lotnik, może się ona jedynie toczyć po ziemi. Jej Szybkość spada wówczas do 15 stóp. Inne stworzenie może też w ramach jednej akcji kopnąć głowę lub rzucić nią na odległość 30 stóp. Nie da się w ten sposób zaatakować. Głowa odbija się od wszystkiego, w co trafi, nie wyrządzając szkody.</p>"
         },
         "Imp Invisibility": {
-            "name": "Niewidzialność Impa",
-            "description": "<p>Raz na godzinę twój imp może rzucić na siebie zaklęcie 2. rangi @UUID[Compendium.pf2e.spells-srd.XXqE1eY3w3z6xJCB]{Niewidzialność} jako boskie zaklęcie wrodzone.</p>"
+            "name": "Niewidzialność Chochlika",
+            "description": "<p>Raz na godzinę twój chochlik może rzucić na siebie zaklęcie 2. rangi @UUID[Compendium.pf2e.spells-srd.XXqE1eY3w3z6xJCB]{Niewidzialność} jako boskie zaklęcie wrodzone.</p>"
         },
         "Invisibility": {
             "name": "Niewidzialność",
@@ -111,7 +111,7 @@
         },
         "Lend a Hand": {
             "name": "Pomocna Dłoń",
-            "description": "<p>Pełzająca ręka pomaga sojusznikowi znajdującemu się w tej samej przestrzeni zaatakować wroga, czołgając się nad nim i chwytając go, aby odwrócić jego uwagę. Pomimo bycia sługusem, zyskuje 1 reakcję na początku swojej tury, której może użyć tylko do @UUID[Compendium.pf2e.actionspf2e.HCl3pzVefiv9ZKQW]{Wsparcia} rzutu ataku wykonanego przez sojusznika, który dzieli przestrzeń ręki (nadal musi przygotować się do wsparcia, jak zwykle w przypadku reakcji Wsparcie). Ta próba automatycznie się powiedzie. Jeśli pełzająca ręka ma podobną zdolność, jak partner w zbrodni, nadal otrzymuje tylko 1 reakcję i może wybrać, jak ją wydać.</p>"
+            "description": "<p>Pełzająca ręka pomaga sojusznikowi na swoim polu zaatakować wroga. Wspina się na przeciwnika i chwyta go, by odwrócić jego uwagę. Choć jest sługusem, na początku każdej swojej tury zyskuje 1 reakcję. Może ją wykorzystać wyłącznie na @UUID[Compendium.pf2e.actionspf2e.HCl3pzVefiv9ZKQW]{Wsparcie} rzutu na atak sojusznika na tym samym polu. Musi się do tego przygotować zgodnie ze zwykłymi zasadami reakcji Wsparcie. Próba automatycznie kończy się sukcesem. Nawet jeśli pełzająca ręka ma podobną zdolność, taką jak Wspólnik w Zbrodni, nadal zyskuje tylko 1 reakcję i wybiera, na co ją przeznaczy.</p>"
         },
         "Luminous Fire": {
             "name": "Świetlisty Ogień",
@@ -123,20 +123,20 @@
             }
         },
         "Magic Scent": {
-            "name": "Magiczny Zmysł Węchu",
+            "name": "Węch Magii",
             "description": "<p>Twój chowaniec zyskuje nieprecyzyjny zmysł o zasięgu 30 stóp, który pozwala mu wyczuwać magię tej samej tradycji co twoja.</p>"
         },
         "Not Flammable Poppet": {
-            "name": "Niełatwopalna Kukiełka",
-            "description": "<p>Chowaniec kukiełka nie jest już łatwopalny</p>"
+            "name": "Niepalna Kukiełka",
+            "description": "<p>Twój chowaniec kukiełka przestaje być łatwopalny.</p>"
         },
         "Ooze Defense": {
             "name": "Szlamowa Obrona",
             "description": "<p>Twój chowaniec jest łatwy do trafienia, ale nie ma podatności na obrażenia. Jest niewrażliwy na trafienia krytyczne i obrażenia precyzyjne, ale jego KP wynosi tylko 10 + twój poziom (zamiast KP równego twojemu).</p>"
         },
         "Porter": {
-            "name": "Portier",
-            "description": "<p>Możesz wybrać dla swojego homunkulusa albo @UUID[Compendium.pf2e.familiar-abilities.Item.Ms8EVO2mNbr4Zp1i]{Dostarczanie Przedmiotów} albo @UUID[Compendium.pf2e.familiar-abilities.Item.9PsptrEoCC4QdM23]{Służący}.</p>",
+            "name": "Tragarz",
+            "description": "<p>Wybierz dla swojego homunkulusa jedną z dwóch zdolności – @UUID[Compendium.pf2e.familiar-abilities.Item.Ms8EVO2mNbr4Zp1i]{Dostarczanie Przedmiotów} lub @UUID[Compendium.pf2e.familiar-abilities.Item.9PsptrEoCC4QdM23]{Służący}.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -152,10 +152,10 @@
         },
         "Pot of Tea": {
             "name": "Dzbanek Herbaty",
-            "description": "<p>Twój tapir-mędrzec jest wytrenowany w sztuce ziołolecznictwa i potrafi przygotować dzbanek leczniczej herbaty. Raz dziennie twój chowaniec może poświęcić 10 minut na zaparzenie delikatnych liści herbaty i ziół. Mędrzec tapirów musi skupić się na herbacie w tym czasie - jeśli wykona jakąkolwiek inną czynność, herbata zostanie zniszczona, choć mędrzec tapirów może zacząć od nowa.<br />Po zaparzeniu herbaty mędrzec tapirów może podać dwie filiżanki herbaty za pomocą każdej z poniższych akcji; za każdym razem daje 1 filiżankę sąsiedniemu sojusznikowi i sam wypija 1 filiżankę. Trzy napary muszą być nalewane i podawane w kolejności (na przykład mędrzec tapirów nie może podać drugiego naparu, dopóki nie poda pierwszego).<br />Herbata pozostaje dobra przez 1 godzinę po zaparzeniu; jeśli nie zostanie wypita do tego czasu, dzbanek ostygnie, a pozostała herbata straci swoją moc.</p><p>@UUID[Compendium.pf2e-specific-familiars.specific-familiars-equipments.Item.lEGiEGGrPGnske2q]{Pierwszy Napar}</p><p>@UUID[Compendium.pf2e-specific-familiars.specific-familiars-equipments.Item.BYgAO5UYPa6BuKXz]{Drugi Napar}</p><p>@UUID[Compendium.pf2e-specific-familiars.specific-familiars-equipments.Item.5qjeaIwmbQE03Fsx]{Trzeci Napar}</p>"
+            "description": "<p>Twój tapir mędrzec zna się na ziołolecznictwie i potrafi przygotować dzbanek leczniczej herbaty. Raz dziennie może poświęcić 10 minut na zaparzenie wybornej herbaty z ziołami. Musi przez cały ten czas skupiać się na parzeniu. Jeśli wykona jakąkolwiek inną akcję, napar się zmarnuje, ale tapir może zacząć od nowa.<br />Gdy herbata jest gotowa, tapir może podać po dwie filiżanki w ramach każdej z poniższych akcji. Za każdym razem wręcza 1 filiżankę sąsiadującemu sojusznikowi i sam wypija 1 filiżankę. Trzy napary trzeba rozlać i podać po kolei. Na przykład tapir nie może podać drugiego naparu, dopóki nie poda pierwszego.<br />Herbata zachowuje właściwości przez 1 godzinę od zaparzenia. Potem stygnie, a to, co zostało w dzbanku, traci moc.</p><p>@UUID[Compendium.pf2e-specific-familiars.specific-familiars-equipments.Item.lEGiEGGrPGnske2q]{Pierwszy Napar}</p><p>@UUID[Compendium.pf2e-specific-familiars.specific-familiars-equipments.Item.BYgAO5UYPa6BuKXz]{Drugi Napar}</p><p>@UUID[Compendium.pf2e-specific-familiars.specific-familiars-equipments.Item.5qjeaIwmbQE03Fsx]{Trzeci Napar}</p>"
         },
         "Resistance (Cold) (Void)": {
-            "name": "Odporność (Zimno) (Pustka)",
+            "name": "Odporność (zimno i pustka)",
             "description": "<p>Twój chowaniec zyskuje odporność równą połowie twojego poziomu (minimalna odporność 1) na obrażenia od zimna i pustki.</p>"
         },
         "Resistance (poison)": {
@@ -163,36 +163,36 @@
             "description": "<p>Twój chowaniec zyskuje odporność na truciznę równą połowie twojego poziomu (minimalna odporność 1).</p>"
         },
         "Scholarly Linguist": {
-            "name": "Naukowy Lingwista",
-            "description": "<p>Dzięki wrodzonej erudycji, twój Smoczy Lis mówi i rozumie wszystkie języki, które znasz (zamiast tylko jednego), a także jeden wspólny język, którego nie znasz.</p>"
+            "name": "Uczony Językoznawca",
+            "description": "<p>Dzięki wrodzonej erudycji, twój lisi wąż mówi i rozumie wszystkie języki, które znasz (zamiast tylko jednego), a także jeden wspólny język, którego nie znasz.</p>"
         },
         "Skilled (Perception)": {
             "name": "Wykwalifikowany (Percepcja)",
-            "description": "<p><span style=\"font-family:Roboto, sans-serif\">Wybierz umiejętność inną niż Akrobatyka lub Ukrycie. Modyfikator twojego chowańca do tej umiejętności jest równy twojemu poziomowi plus modyfikator atrybutu rzucania zaklęć, a nie tylko twojemu poziomowi. Możesz wybrać tę zdolność wielokrotnie, za każdym razem wybierając inną umiejętność.</span></p>"
+            "description": "<p><span style=\"font-family:Roboto, sans-serif\">Wybierz umiejętność inną niż Akrobatyka i Ukrycie. Modyfikator chowańca dla tej umiejętności to suma twojego poziomu i modyfikatora twojego atrybutu rzucania zaklęć. Zwykle uwzględnia się tylko twój poziom. Możesz wybierać tę zdolność wielokrotnie, za każdym razem dla innej umiejętności.</span></p>"
         },
         "Slime Rejuvenation": {
             "name": "Odmłodzenie Szlamu",
             "description": "<p>Podczas Ponownego Skupienia generujesz magiczną energię, która leczy twojego chowańca. Twój chowaniec odzyskuje 2 Punkty Wytrzymałości na poziom za każdym razem, gdy używasz Ponownego Skupienia.</p>"
         },
         "Slink in Shadows": {
-            "name": "Przemykając w cieniu",
-            "description": "<p>Cień chowaniec może @UUID[Compendium.pf2e.actionspf2e.XMcnh4cSI32tljXa]{Ukryć się} lub zakończyć @UUID[Compendium.pf2e.actionspf2e.VMozDqMMuK5kpoX4]{Skradanie się} w cieniu istoty lub przedmiotu.</p>"
+            "name": "Przemykanie w Cieniach",
+            "description": "<p>Cienisty chowaniec może wykonać akcję @UUID[Compendium.pf2e.actionspf2e.XMcnh4cSI32tljXa]{Ukrywanie} lub zakończyć @UUID[Compendium.pf2e.actionspf2e.VMozDqMMuK5kpoX4]{Skradanie się} w cieniu stworzenia albo przedmiotu.</p>"
         },
         "Sorcerous Sweets": {
             "name": "Czarodziejskie Słodycze",
-            "description": "<p>Podczas codziennych przygotowań, twój słodziutki chowaniec przeprowadza niezwykły mały rytuał. <br />Twój chowaniec znajduje mały niemagiczny przedmiot (preferowany jest kwiat lub kawałek opadłego owocu, ale kamyk lub nawet moneta wystarczą), a następnie wykonuje wokół niego ciekawy rytualny taniec - piernikowe wróble podskakują i ćwierkają, podczas gdy twarde cukierkowe chrząszcze turlają się w coraz bardziej skomplikowanych geometrycznych wzorach, a czekoladowe myszy wykonują łapkami tajemne znaki. <br />Po zakończeniu rytuału przedmiot zamienia się w cukierek, zwykle tego samego rodzaju co chowaniec. Cukierek jest przedmiotem z cechami tajemny, konsumpcji i transmutacji.</p><p>Każdy, kto zje cukierek w ramach akcji Interakcji, zyskuje premię +1 do testów Oszustwa, Dyplomacji i Występów przez 1 godzinę (premia ta wzrasta do +2 na poziomie 9 i +3 na poziomie 17). Cukierek zachowuje swój urok aż do następnego codziennego przygotowania.</p><p>@UUID[Compendium.pf2e-specific-familiars.specific-familiars-equipments.Item.lEe3qsmk2nRwZybH]{Cukierki dla Czarowników}</p><p>@UUID[Compendium.pf2e-specific-familiars.specific-familiars-equipments.Item.lgbWrT72bCMERszr]{Cukierki dla Czarowników (Poziom 9)}</p><p>@UUID[Compendium.pf2e-specific-familiars.specific-familiars-equipments.Item.p08ulJpjgrqinPKa]{Cukierki dla Czarowników (Poziom 17)}</p>"
+            "description": "<p>Podczas twoich codziennych przygotowań słodki chowaniec odprawia niezwykły rytuał. <br />Najpierw znajduje mały niemagiczny przedmiot, najchętniej kwiat lub opadły owoc, choć w razie potrzeby wystarczy kamyk albo moneta. Potem wykonuje wokół niego osobliwy taniec. Piernikowe wróble podskakują i ćwierkają, cukierkowe żuki drepczą po coraz bardziej złożonych figurach geometrycznych, a czekoladowe myszy kreślą łapkami tajemne znaki. <br />Na zakończenie obrzędu przedmiot zmienia się w słodycz, zwykle taką, z jakiej powstał chowaniec. Ma ona cechy tajemna, zużywalna i transmutacja.</p><p>Kto zje ją w ramach Interakcji, na 1 godzinę zyskuje premię z przedmiotu +1 do testów Oszustwa, Dyplomacji i Występów. Premia wzrasta do +2 na 9. poziomie i do +3 na 17. poziomie. Słodycz zachowuje magiczne właściwości do twoich następnych codziennych przygotowań.</p><p>@UUID[Compendium.pf2e-specific-familiars.specific-familiars-equipments.Item.lEe3qsmk2nRwZybH]{Czarodziejskie Słodycze – Cukierek}</p><p>@UUID[Compendium.pf2e-specific-familiars.specific-familiars-equipments.Item.lgbWrT72bCMERszr]{Czarodziejskie Słodycze – Cukierek (poziom 9)}</p><p>@UUID[Compendium.pf2e-specific-familiars.specific-familiars-equipments.Item.p08ulJpjgrqinPKa]{Czarodziejskie Słodycze – Cukierek (poziom 17)}</p>"
         },
         "Soul Bond": {
             "name": "Więź Dusz",
             "description": "<p>Duchy twoich kinnarów są ze sobą nierozerwalnie związane. Chociaż są to dwie istoty, są uważane za jedną istotę, działają jak jedna istota, używają normalnych statystyk chowańca i podlegają wszystkim normalnym efektom związanym z byciem pojedynczą istotą. Ich połączone duchy pozwalają im odpierać ataki wymierzone w ich umysły. Jeśli kinnary zostaną poddane efektowi mentalnemu, który pozwala na rzut obronny, rzucają dwa razy i wybierają wyższy wynik; jest to efekt fortuny.</p>"
         },
         "Stylus Claws": {
-            "name": "Stylowe Szpony",
-            "description": "<p>Twój żmij kaligraficzny ma pazury w kształcie rysika, które może wypełnić swoim naturalnym atramentem, używając pazura jako pióra bez konieczności kupowania atramentu.</p>"
+            "name": "Pazury Pisarza",
+            "description": "<p>Pazury żmija kaligraficznego mają kształt rysików. Żmij może napełnić je własnym atramentem i pisać nimi jak piórem. Nie musi kupować atramentu.</p>"
         },
         "co7ukp3X71Nk220E": {
             "name": "Rezonans",
-            "description": "<p><strong>Aura, zasięg</strong> 30 stóp. </p><hr /><p>Twój ognik drga z częstotliwością dostrojoną do swojego żywiołu, wprawiając w rezonans i wzmacniając wszystkie efekty o tej samej cesze. Istoty na tym obszarze zyskują premię statusu +1 do rzutów na obrażenia od efektów alchemicznych i magicznych o tej samej cesze żywiołu co twój ognik. Jeśli masz ognika drewna, premia statusu stosuje się też do rzutów na obrażenia od efektów z cechą roślina.</p>",
+            "description": "<p><strong>Aura, zasięg</strong> 30 stóp. </p><hr /><p>Twój ognik drga z częstotliwością dostrojoną do swojego żywiołu, wprawiając w rezonans i wzmacniając wszystkie efekty o tej samej cesze. Stworzenia na tym obszarze zyskują premię statusową +1 do rzutów na obrażenia od efektów alchemicznych i magicznych o tej samej cesze żywiołu co twój ognik. Jeśli twój ognik jest ognikiem drewna, premia statusowa przysługuje również do rzutów na obrażenia od efektów z cechą roślina.</p>",
             "rules": {
                 "0": {
                     "label": "Rezonans"
@@ -201,7 +201,7 @@
         },
         "g9DW4uKh4HbjF2BE": {
             "name": "Rezonans",
-            "description": "<p><strong>Aura, Zasięg</strong> 30 stóp.</p><hr /><p>Twój ognik wibruje z częstotliwością dostosowaną do jego żywiołu, rezonując i wzmacniając wszystkie efekty posiadające tę samą cechę. Istoty znajdujące się w pobliżu zyskują premię +1 do rzutów na obrażenia za efekty o tej samej charakterystyce żywiołu co twój ognik (powietrze, ziemia, ogień lub woda).</p>",
+            "description": "<p><strong>Aura, zasięg</strong> 30 stóp.</p><hr /><p>Twój ognik drga z częstotliwością dostrojoną do swojego żywiołu, wprawiając w rezonans i wzmacniając wszystkie efekty o tej samej cesze. Stworzenia na tym obszarze zyskują premię statusową +1 do rzutów na obrażenia od efektów o tej samej cesze żywiołu co twój ognik (powietrze, ziemia, ogień lub woda).</p>",
             "rules": {
                 "0": {
                     "label": "Rezonans"

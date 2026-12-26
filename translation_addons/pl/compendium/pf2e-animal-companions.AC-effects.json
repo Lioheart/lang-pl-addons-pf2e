@@ -10,8 +10,8 @@
     },
     "entries": {
         "Effect: Air Elemental Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Żywiołaka Powietrza",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.aMFtyZ3QNQkduwqR]{Korzyść Wsparcia Żywiołaka Powietrza}</p><p>Jeśli trafisz Atakiem i zadasz obrażenia stworzeniu znajdującemu się w zasięgu twojego żywiołaka powietrza, jesteś @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} dla tego stworzenia do początku swojej następnej tury.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Żywiołak Powietrza",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.aMFtyZ3QNQkduwqR]{Korzyść ze Wsparcia – Żywiołak Powietrza}</p><p>Jeśli trafisz Atakiem i zadasz obrażenia stworzeniu w zasięgu żywiołaka powietrza, masz względem niego stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty} do początku twojej następnej tury.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.AirElemental.EffectNote"
@@ -19,17 +19,17 @@
             }
         },
         "Effect: Antelope Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Antylopy",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.yIB4qKV5sqcXlOmB]{Korzyść Wsparcia Antylopy}</p><p>Twoje ataki, które zadają obrażenia stworzeniu w zasięgu twojej antylopy, zadają również obrażenia od krwawienia.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Antylopa",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.yIB4qKV5sqcXlOmB]{Korzyść ze Wsparcia – Antylopa}</p><p>Twoje Ataki, którymi zadajesz obrażenia stworzeniu w zasięgu antylopy, zadają dodatkowo obrażenia od krwawienia.</p>",
             "rules": {
                 "0": {
-                    "prompt": "Czy towarzysz jest zwinny czy dziki?"
+                    "prompt": "Czy towarzysz jest zwinny lub dziki?"
                 }
             }
         },
         "Effect: Ape Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Małpy",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.Qm0iwIYyy2gbnYXe]{Korzyść Wsparcia Małpy}</p><p>Jeśli trafisz i zadasz obrażenia istocie w zasięgu twojej małpy, ta istota staje się @Compendium[pf2e.conditionitems.Frightened]{Przestraszona 1}.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Małpa",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.Qm0iwIYyy2gbnYXe]{Korzyść ze Wsparcia – Małpa}</p><p>Jeśli trafisz i zadasz obrażenia stworzeniu w zasięgu małpy, stworzenie to zyskuje stan @Compendium[pf2e.conditionitems.Frightened]{Przestraszony 1}.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.Ape.EffectNote"
@@ -37,8 +37,8 @@
             }
         },
         "Effect: Bacallia Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Bakallii",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.ZQZD767JGaTcOfWd]{Korzyść Wsparcia Bakallii}</p><p>Stworzenia w zasięgu twojej bakallii, którym zadajesz obrażenia atakami, są @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczone}.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Bakallia",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.ZQZD767JGaTcOfWd]{Korzyść ze Wsparcia – Bakallia}</p><p>Każde stworzenie w zasięgu bakallii, któremu zadasz obrażenia Atakiem, zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony}.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.Bacallia.EffectNote"
@@ -47,24 +47,24 @@
         },
         "Effect: Badger Rage": {
             "name": "Efekt: Borsuczy Szał",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Advanced-Maneuvers.Item.HLD4JW6SUn5Oy8C9]{Borsuczy Szał}</p><p>Zadajesz 4 dodatkowe obrażenia atakiem ugryzienia i 2 dodatkowe obrażenia atakiem pazurami oraz otrzymujesz karę -1 do KP.</p>"
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Advanced-Maneuvers.Item.HLD4JW6SUn5Oy8C9]{Borsuczy Szał}</p><p>Zadajesz 4 dodatkowe obrażenia przy ugryzieniu i 2 dodatkowe obrażenia przy ataku pazurami oraz otrzymujesz karę –1 do KP.</p>"
         },
         "Effect: Bat Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Nietoperza",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.Aj7JWFXIbF3qmvSX]{Korzyść Wsparcia Nietoperza}</p><p>Otrzymujesz -1 karę okolicznościową do swoich rzutów ataku.</p>"
+            "name": "Efekt: Korzyść ze Wsparcia – Nietoperz",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.Aj7JWFXIbF3qmvSX]{Korzyść ze Wsparcia – Nietoperz}</p><p>Otrzymujesz karę okolicznościową –1 do rzutów na atak.</p>"
         },
         "Effect: Bear Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Niedźwiedzia",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.AvDlo1mgxXd7ZA8W]{Korzyść Wsparcia Niedźwiedzia}</p><p>Kiedy trafisz cel, otrzyma on również obrażenia cięte od niedźwiedzia.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Niedźwiedź",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.AvDlo1mgxXd7ZA8W]{Korzyść ze Wsparcia – Niedźwiedź}</p><p>Gdy trafisz cel, otrzymuje on również obrażenia cięte od niedźwiedzia.</p>",
             "rules": {
                 "0": {
-                    "prompt": "Czy towarzysz jest zwinny czy dziki?"
+                    "prompt": "Czy towarzysz jest zwinny lub dziki?"
                 }
             }
         },
         "Effect: Beetle Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Chrząszcza",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.mFTzDCqNL5EdwlGm]{Korzyść Wsparcia Chrząszcza}</p><p>Twoje ataki zadające obrażenia albo sprawią, że cel zostanie @Compendium[pf2e.conditionitems.Off-Guard]{Odsłonięty} do końca twojej następnej tury, albo przesuniesz cel o 5 stóp od żuka (jest to ruch wymuszony). Cel wybiera, który efekt wystąpi.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Chrząszcz",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.mFTzDCqNL5EdwlGm]{Korzyść ze Wsparcia – Chrząszcz}</p><p>Gdy zadasz obrażenia Atakiem, cel zyskuje stan @Compendium[pf2e.conditionitems.Off-Guard]{Odsłonięty} do końca twojej następnej tury albo oddala się o 5 stóp od chrząszcza (jest to ruch wymuszony). Cel wybiera, który efekt nastąpi.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.Beetle.EffectNote"
@@ -72,15 +72,15 @@
             }
         },
         "Effect: Berserker Follower Ability": {
-            "name": "Efekt: Zdolność Zwolennika Berserkera",
-            "description": "<p>Otrzymujesz premię do statusu do następnego rzutu na obrażenia.</p>"
+            "name": "Efekt: Zdolność Zwolennika – Berserker",
+            "description": "<p>Zyskujesz premię statusową do następnego rzutu na obrażenia.</p>"
         },
         "Effect: Bird Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Ptaka",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.7rhcqwMDt2xqnI1N]{Korzyść Wsparcia Ptaka}</p><p>Twoje ataki zadające obrażenia stworzeniu, któremu zagraża twój ptak, zadają również trwałe obrażenia od krwawienia, a cel jest @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony}, dopóki nie usunie obrażeń od krwawienia.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Ptak",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.7rhcqwMDt2xqnI1N]{Korzyść ze Wsparcia – Ptak}</p><p>Twoje Ataki, którymi zadajesz obrażenia stworzeniu zagrożonemu przez ptaka, zadają dodatkowo trwałe obrażenia od krwawienia, a cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} do ustania krwawienia.</p>",
             "rules": {
                 "0": {
-                    "prompt": "Czy towarzysz jest zwinny czy dziki?"
+                    "prompt": "Czy towarzysz jest zwinny lub dziki?"
                 },
                 "3": {
                     "text": "COMP.SpecificRule.Bird.EffectNote"
@@ -89,24 +89,24 @@
         },
         "Effect: Blood Feast": {
             "name": "Efekt: Krwawa Uczta",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Advanced-Maneuvers.Item.cVrW2GGLVpydj8h5]{Krwawa Uczta}</p><p>Otrzymujesz tymczasowe Punkty Wytrzymałości równe połowie twojego poziomu.</p>"
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Advanced-Maneuvers.Item.cVrW2GGLVpydj8h5]{Krwawa Uczta}</p><p>Zyskujesz tymczasowe Punkty Wytrzymałości w liczbie równej połowie twojego poziomu.</p>"
         },
         "Effect: Boar Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Dzika",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.8re1d4lM0Dn4sLto]{Korzyść Wsparcia Dzika}</p><p>Twoje ataki zadające obrażenia istocie w zasięgu twojego dzika zadają również trwałe obrażenia.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Dzik",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.8re1d4lM0Dn4sLto]{Korzyść ze Wsparcia – Dzik}</p><p>Twoje Ataki, którymi zadajesz obrażenia stworzeniu w zasięgu dzika, zadają dodatkowo trwałe obrażenia.</p>",
             "rules": {
                 "0": {
-                    "prompt": "Czy towarzysz jest zwinny czy dziki?"
+                    "prompt": "Czy towarzysz jest zwinny lub dziki?"
                 }
             }
         },
         "Effect: Capybara Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Kapibary",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.Fl1VEpYhmScEEon8]{Korzyść Wsparcia Kapibary}</p><p>Zyskujesz premię +1 do okoliczności przy następnym rzucie na atak na wroga znajdującego się w zasięgu twojej kapibary. </p>"
+            "name": "Efekt: Korzyść ze Wsparcia – Kapibara",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.Fl1VEpYhmScEEon8]{Korzyść ze Wsparcia – Kapibara}</p><p>Zyskujesz premię okolicznościową +1 do następnego rzutu na atak w ramach Ataku na wroga w zasięgu kapibary.</p>"
         },
         "Effect: Cat Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Kota",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.HCQXxqMtH81jE1W5]{Korzyść Wsparcia Kota}</p><p>Twoje ataki zadające obrażenia stworzeniu w zasięgu kota sprawiają, że cel jest @Compendium[pf2e.conditionitems.Off-Guard]{Odsłonięty}.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Kot",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.HCQXxqMtH81jE1W5]{Korzyść ze Wsparcia – Kot}</p><p>Gdy zadasz obrażenia Atakiem stworzeniu w zasięgu kota, cel zyskuje stan @Compendium[pf2e.conditionitems.Off-Guard]{Odsłonięty}.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.Cat.EffectNote"
@@ -114,16 +114,16 @@
             }
         },
         "Effect: Cave Gecko Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Gekona Jaskiniowego",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.nDUwRm0TOtc2EX0O]{Korzyść Wsparcia Gekona Jaskiniowego}</p><p>Jeśli spróbujesz Rozbroić, Pchnąć lub Przewrócić przeciwnika i wyrzucisz krytyczną porażkę, zamiast tego otrzymasz porażkę.</p>"
+            "name": "Efekt: Korzyść ze Wsparcia – Gekon Jaskiniowy",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.nDUwRm0TOtc2EX0O]{Korzyść ze Wsparcia – Gekon Jaskiniowy}</p><p>Jeśli przy próbie Rozbrojenia, Pchnięcia lub Przewracania przeciwnika uzyskasz krytyczną porażkę, zamiast niej uzyskujesz porażkę.</p>"
         },
         "Effect: Cephalopod Support Benefit": {
-            "name": "Efekt: Korzyść ze wsparcia – Głowonóg",
-            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.Z5Wdlz04qLKREVrx]{Korzyść ze wsparcia – Głowonóg}</p><p>Otrzymujesz karę okoliczności –1 do ataków.</p>"
+            "name": "Efekt: Korzyść ze Wsparcia – Głowonóg",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.Z5Wdlz04qLKREVrx]{Korzyść ze Wsparcia – Głowonóg}</p><p>Otrzymujesz karę okolicznościową –1 do ataków.</p>"
         },
         "Effect: Cragstone Bear Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Niedźwiedzia Skalnego",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.6dStcNwpIK7WeAeo]{Korzyść Wsparcia Niedźwiedzia Skalnego}</p><p>Otrzymujesz premię okolicznościową do KP, jeśli twój niedźwiedź skalny znajduje się obok ciebie.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Niedźwiedź Skalny",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.6dStcNwpIK7WeAeo]{Korzyść ze Wsparcia – Niedźwiedź Skalny}</p><p>Zyskujesz premię okolicznościową do KP, o ile niedźwiedź skalny z tobą sąsiaduje.</p>",
             "rules": {
                 "0": {
                     "prompt": "COMP.Prompt.IsSpecialized"
@@ -131,12 +131,12 @@
             }
         },
         "Effect: Crocodile Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Krokodyla",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.yfjeiYMC27YGgoGW]{Korzyść Wsparcia Krokodyla}</p><p>Otrzymujesz karę okolicznościową -10 stóp do swojej Szybkości.</p>"
+            "name": "Efekt: Korzyść ze Wsparcia – Krokodyl",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.yfjeiYMC27YGgoGW]{Korzyść ze Wsparcia – Krokodyl}</p><p>Otrzymujesz karę okolicznościową –10 stóp do wszystkich Szybkości.</p>"
         },
         "Effect: Defensive Curl": {
-            "name": "Efekt: Obronny Kłęb",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Advanced-Maneuvers.Item.pMPtswKNokDNyYR2]{Obronny Kłęb}</p><p>Otrzymujesz premię +2 do KP. Każda istota, która trafi cię atakiem bez broni w walce wręcz, gdy znajduje się w obronnym zwinięciu, otrzymuje 2k6 trwałych obrażeń od krwawienia.</p>",
+            "name": "Efekt: Obronne Zwinięcie",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Advanced-Maneuvers.Item.pMPtswKNokDNyYR2]{Obronne Zwinięcie}</p><p>Zyskujesz premię okolicznościową +2 do KP. Każde stworzenie, które podczas twojego Obronnego Zwinięcia trafi cię atakiem wręcz bez broni, otrzymuje 2k6 trwałych obrażeń od krwawienia.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.Pangolin.DefensiveCurl.DamageNote"
@@ -144,25 +144,25 @@
             }
         },
         "Effect: Defensive Curl (Hermit Krait)": {
-            "name": "Efekt: Obronny Kłęb (Wąż pustelnik)",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Advanced-Maneuvers.Item.wQewsJLOsfucMXyB]{Obronny Kłęb (Wąż pustelnik)}</p><p>Zyskujesz premię +2 do KP i premię +4 do każdego testu udawania zwykłej powłoki. Każda istota, która trafi cię atakiem bez broni w walce wręcz, otrzymuje 2k6 trwałych obrażeń od trucizny.</p>",
+            "name": "Efekt: Obronne Zwinięcie (Wąż Pustelnik)",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Advanced-Maneuvers.Item.wQewsJLOsfucMXyB]{Obronne Zwinięcie (Wąż Pustelnik)}</p><p>Zyskujesz premię okolicznościową +2 do KP oraz premię okolicznościową +4 do wszystkich testów udawania zwykłej muszli. Każde stworzenie, które trafi cię atakiem wręcz bez broni, otrzymuje 2k6 trwałych obrażeń od trucizny.</p>",
             "rules": {
                 "1": {
-                    "label": "Imitacja powłoki"
+                    "label": "Udawanie muszli"
                 },
                 "2": {
                     "text": "COMP.SpecificRule.HermitKrait.DefensiveCurl.DamageNote",
-                    "title": "Obronny Kłęb"
+                    "title": "Obronne Zwinięcie"
                 }
             }
         },
         "Effect: Draft Lizard Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Jaszczurki Jeździeckiej",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.g3Wol5lNhQdxqs7t]{Korzyść Wsparcia Jaszczurki Jeździeckiej}</p><p>Zyskujesz premię +1 do okoliczności przy następnym rzucie na atak na wroga w zasięgu twojej jaszczurki jeździeckiej.</p>"
+            "name": "Efekt: Korzyść ze Wsparcia – Jaszczur Pociągowy",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.g3Wol5lNhQdxqs7t]{Korzyść ze Wsparcia – Jaszczur Pociągowy}</p><p>Zyskujesz premię okolicznościową +1 do następnego rzutu na atak w ramach Ataku na wroga w zasięgu jaszczura pociągowego.</p>"
         },
         "Effect: Elephant Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Słonia",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.r7QN2lUVWXlcynMW]{Korzyść Wsparcia Słonia}</p><p>Cele znajdujące się w zasięgu słonia, które trafisz i którym zadasz obrażenia przed rozpoczęciem swojej następnej tury, otrzymują karę -4 do testów Percepcji czysto słuchowej.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Słoń",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.r7QN2lUVWXlcynMW]{Korzyść ze Wsparcia – Słoń}</p><p>Cele w zasięgu słonia, które trafisz i którym zadasz obrażenia przed początkiem swojej następnej tury, otrzymują karę statusową –4 do testów Percepcji opartych wyłącznie na słuchu.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.Elephant.EffectNote"
@@ -170,12 +170,12 @@
             }
         },
         "Effect: Elephant Support Benefit (Penalty)": {
-            "name": "Efekt: Korzyść Wsparcia Słonia (Kara)",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.r7QN2lUVWXlcynMW]{Korzyść Wsparcia Słonia}</p><p>Otrzymujesz karę -4 do testów Percepcji czysto słuchowej.</p>"
+            "name": "Efekt: Korzyść ze Wsparcia – Słoń (kara)",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.r7QN2lUVWXlcynMW]{Korzyść ze Wsparcia – Słoń}</p><p>Otrzymujesz karę statusową –4 do testów Percepcji opartych wyłącznie na słuchu.</p>"
         },
         "Effect: Elk Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Łosia",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.60lThr6OM9zZtqK2]{Korzyść Wsparcia Łosia}</p><p>Jeśli trafisz i zadasz obrażenia istocie znajdującej się w zasięgu twojego łosia, istota ta zostaje @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszona 1}.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Jeleń Wapiti",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.60lThr6OM9zZtqK2]{Korzyść ze Wsparcia – Jeleń Wapiti}</p><p>Jeśli trafisz i zadasz obrażenia stworzeniu w zasięgu wapiti, stworzenie to zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.Elk.EffectNote"
@@ -184,20 +184,20 @@
         },
         "Effect: Experienced Sharpshooter": {
             "name": "Efekt: Doświadczony Strzelec Wyborowy",
-            "description": "<p>Otrzymujesz karę do szybkości równej -5 stóp lub karę do szybkości równej -10 stóp, jeśli atak był trafieniem krytycznym.</p>"
+            "description": "<p>Otrzymujesz karę okolicznościową –5 stóp do wszystkich Szybkości lub –10 stóp, jeśli atak był trafieniem krytycznym.</p>"
         },
         "Effect: Fire Elemental Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Żywiołaka Ognia",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.NSdcXgEHVHdfJlkb]{Korzyść Wsparcia Żywiołaka Ognia}</p><p>Twoje Ataki, które zadają obrażenia stworzeniu znajdującemu się w zasięgu twojego żywiołaka ognia, zadają również trwałe obrażenia od ognia.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Żywiołak Ognia",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.NSdcXgEHVHdfJlkb]{Korzyść ze Wsparcia – Żywiołak Ognia}</p><p>Twoje Ataki, którymi zadajesz obrażenia stworzeniu w zasięgu żywiołaka ognia, zadają dodatkowo trwałe obrażenia od ognia.</p>",
             "rules": {
                 "0": {
-                    "prompt": "Czy towarzysz jest zwinny czy dziki?"
+                    "prompt": "Czy towarzysz jest zwinny lub dziki?"
                 }
             }
         },
         "Effect: Flying Squirrel Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Latającej Wiewiórki",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.V2kspaYOoLbHV5vb]{Korzyść Wsparcia Latającej Wiewiórki}</p><p>Jeśli twój atak spowoduje obrażenia istoty znajdującej się w zasięgu twojej gigantycznej latającej wiewiórki, istota ta otrzymuje karę okolicznościową -10 stóp do swojej Szybkości.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Latająca Wiewiórka",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.V2kspaYOoLbHV5vb]{Korzyść ze Wsparcia – Latająca Wiewiórka}</p><p>Jeśli zadasz Atakiem obrażenia stworzeniu w zasięgu olbrzymiej latającej wiewiórki, otrzymuje ono karę okolicznościową –10 stóp do wszystkich Szybkości.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.FlyingSquirrel.EffectNote"
@@ -205,12 +205,12 @@
             }
         },
         "Effect: Flying Squirrel Support Benefit (Penalty)": {
-            "name": "Efekt: Korzyść Wsparcia Latającej Wiewiórki (Kara)",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.V2kspaYOoLbHV5vb]{Korzyść Wsparcia Latającej Wiewiórki}</p><p>Otrzymujesz karę okolicznościową -10 stóp do swojej Szybkości.</p>"
+            "name": "Efekt: Korzyść ze Wsparcia – Latająca Wiewiórka (kara)",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.V2kspaYOoLbHV5vb]{Korzyść ze Wsparcia – Latająca Wiewiórka}</p><p>Otrzymujesz karę okolicznościową –10 stóp do wszystkich Szybkości.</p>"
         },
         "Effect: Ghost Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Ducha",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.4kkcfQdHAb4YTVNw]{Korzyść Wsparcia Ducha}</p><p>Jeśli trafisz i zadasz obrażenia istocie w zasięgu twojego ducha, ta istota staje się @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Duch",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.4kkcfQdHAb4YTVNw]{Korzyść ze Wsparcia – Duch}</p><p>Jeśli trafisz i zadasz obrażenia stworzeniu w zasięgu ducha, stworzenie to zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.Ghost.EffectNote"
@@ -218,8 +218,8 @@
             }
         },
         "Effect: Giant Rock Tuatara Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Gigantycznego Łupkozęba",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.BgqGqrzRNnm8QaN9]{Korzyść Wsparcia Gigantycznego Łupkozęba}</p><p>Stworzenia znajdujące się w zasięgu twojego gigantycznego łupkozęba, którym zadałeś obrażenia atakami, otrzymują @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarność 1}.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Olbrzymia Hatteria Skalna",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.BgqGqrzRNnm8QaN9]{Korzyść ze Wsparcia – Olbrzymia Hatteria Skalna}</p><p>Każde stworzenie w zasięgu olbrzymiej hatterii skalnej, któremu zadasz obrażenia Atakiem, zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1}.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.GiantRockTuatara.EffectNote"
@@ -227,8 +227,8 @@
             }
         },
         "Effect: Giant Wasp Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Gigantycznej Osy",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.V3XczB8r8fQfJIhe]{Korzyść Wsparcia Gigantycznej Osy}</p><p>Jeśli trafisz i zadasz obrażenia istocie znajdującej się w zasięgu twojej gigantycznej osy, istota ta staje się Przestraszona 1.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Olbrzymia Osa",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.V3XczB8r8fQfJIhe]{Korzyść ze Wsparcia – Olbrzymia Osa}</p><p>Jeśli trafisz i zadasz obrażenia stworzeniu w zasięgu olbrzymiej osy, stworzenie to zyskuje stan Przestraszony 1.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.GiantWasp.EffectNote"
@@ -236,8 +236,8 @@
             }
         },
         "Effect: Giraffe Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Żyrafy",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.LcAJTLzLDcIrQ7KQ]{Korzyść Wsparcia Żyrafy}</p><p>Każdy cel, który zostanie skutecznie pchnięty, porusza się o 10 stóp (15 stóp w przypadku sukcesu krytycznego).</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Żyrafa",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.LcAJTLzLDcIrQ7KQ]{Korzyść ze Wsparcia – Żyrafa}</p><p>Każdy cel, który uda ci się odepchnąć Pchnięciem, przemieszcza się o 10 stóp (15 stóp przy krytycznym sukcesie).</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.Giraffe.EffectNote.Success"
@@ -248,8 +248,8 @@
             }
         },
         "Effect: Gray Bladeling Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Szarego Ostrzaka",
-            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.XDmtg6o5B2MaA4Ke]{Korzyść Wsparcia Szarego Ostrzaka}</p><p>Twoje Ataki zadające obrażenia istocie w zasięgu twojego szarego ostrzaka zadają również obrażenia od krwawienia. Jeśli istota otrzymuje już trwałe obrażenia od krwawienia, zamiast tego zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Szary Ostrzak",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.XDmtg6o5B2MaA4Ke]{Korzyść ze Wsparcia – Szary Ostrzak}</p><p>Gdy zadasz obrażenia Atakiem stworzeniu w zasięgu szarego ostrzaka, otrzymuje ono dodatkowo obrażenia od krwawienia lub zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}, jeśli już otrzymuje trwałe obrażenia od krwawienia.</p>",
             "rules": {
                 "0": {
                     "prompt": "COMP.Prompt.IsSpecialized"
@@ -260,33 +260,33 @@
             }
         },
         "Effect: Griffon Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Gryfa",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.ShKTegi69Hizn0vB]{Korzyść Wsparcia Gryfa}</p><p>Zyskujesz premię +2 do rzutów obronnych przeciwko efektom emocji.</p>"
+            "name": "Efekt: Korzyść ze Wsparcia – Gryf",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.ShKTegi69Hizn0vB]{Korzyść ze Wsparcia – Gryf}</p><p>Zyskujesz premię okolicznościową +2 do rzutów obronnych przeciwko efektom emocji.</p>"
         },
         "Effect: Hermit Krait Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Węża Pustelnika",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.u9jaNQk6QF2Tm8oe]{Korzyść Wsparcia Węża Pustelnika}</p><p>Twoje Ataki, które zadają obrażenia stworzeniu znajdującemu się w zasięgu twojego węża pustelnika, zadają również trwałe obrażenia od trucizny.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Wąż Pustelnik",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.u9jaNQk6QF2Tm8oe]{Korzyść ze Wsparcia – Wąż Pustelnik}</p><p>Twoje Ataki, którymi zadajesz obrażenia stworzeniu w zasięgu węża pustelnika, zadają dodatkowo trwałe obrażenia od trucizny.</p>",
             "rules": {
                 "0": {
-                    "prompt": "Czy towarzysz jest zwinny czy dziki?"
+                    "prompt": "Czy towarzysz jest zwinny lub dziki?"
                 }
             }
         },
         "Effect: Hippocampus Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Hipokampa",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.t1KMf7rDzJJ2vWhe]{Korzyść Wsparcia Hipokampa}</p><p>Jeśli jesteś na Hipokampie i przemieściłeś się o 10 stóp lub więcej podczas akcji poprzedzającej atak wręcz, zyskujesz premię okolicznościową do obrażeń za atak równą dwukrotności liczby kości obrażeń broni.</p>"
+            "name": "Efekt: Korzyść ze Wsparcia – Hipokamp",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.t1KMf7rDzJJ2vWhe]{Korzyść ze Wsparcia – Hipokamp}</p><p>Jeśli dosiadasz hipokampa i w akcji bezpośrednio poprzedzającej Atak wręcz pokonasz co najmniej 10 stóp, zyskujesz premię okolicznościową do obrażeń z tego Ataku równą podwojonej liczbie kości obrażeń broni.</p>"
         },
         "Effect: Hippogriff Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Hipogryfa",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.cJBAKsVacLTIiPcz]{Korzyść Wsparcia Hipogryfa}</p><p>Jeśli jesteś na Hipogryfie i przemieściłeś się o 10 stóp lub więcej podczas akcji poprzedzającej atak wręcz, zyskujesz premię okolicznościową do obrażeń za atak równą dwukrotności liczby kości obrażeń broni.</p>"
+            "name": "Efekt: Korzyść ze Wsparcia – Hipogryf",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.cJBAKsVacLTIiPcz]{Korzyść ze Wsparcia – Hipogryf}</p><p>Jeśli dosiadasz hipogryfa i w akcji bezpośrednio poprzedzającej Atak wręcz pokonasz co najmniej 10 stóp, zyskujesz premię okolicznościową do obrażeń z tego Ataku równą podwojonej liczbie kości obrażeń broni.</p>"
         },
         "Effect: Horse Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Konia",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.wf20kx6pPGBWwUn2]{Korzyść Wsparcia Konia}</p><p>Jeśli jesteś na koniu i przemieściłeś się o 10 stóp lub więcej podczas akcji poprzedzającej atak wręcz, zyskujesz premię okolicznościową do obrażeń za atak równą dwukrotności liczby kości obrażeń broni.</p>"
+            "name": "Efekt: Korzyść ze Wsparcia – Koń",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.wf20kx6pPGBWwUn2]{Korzyść ze Wsparcia – Koń}</p><p>Jeśli dosiadasz konia i w akcji bezpośrednio poprzedzającej Atak wręcz pokonasz co najmniej 10 stóp, zyskujesz premię okolicznościową do obrażeń z tego Ataku równą podwojonej liczbie kości obrażeń broni.</p>"
         },
         "Effect: Hyena Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Hieny",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.wlh1poSMLK9wk2Nw]{Korzyść Wsparcia Hieny}</p><p>Kiedy trafisz atakiem istotę znajdującą się w zasięgu hieny, staje się ona Przestraszona 1.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Hiena",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.wlh1poSMLK9wk2Nw]{Korzyść ze Wsparcia – Hiena}</p><p>Gdy trafisz Atakiem stworzenie w zasięgu hieny, stworzenie to zyskuje stan Przestraszony 1.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.Hyena.EffectNote"
@@ -294,8 +294,8 @@
             }
         },
         "Effect: Iridescent Salamander Support Benefit": {
-            "name": "Efekt: Korzyść ze wsparcia – Opalizująca Salamandra",
-            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.Sd56dzX528tdkhZX]{Korzyść ze wsparcia – Opalizująca Salamandra}</p><p>Gdy trafisz istotę sąsiadującą z twoją salamandrą i zadasz jej obrażenia, zyskuje ona stan @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} do początku twojej następnej tury, chyba że jest na wyższym poziomie niż ty.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Opalizująca Salamandra",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.Sd56dzX528tdkhZX]{Korzyść ze Wsparcia – Opalizująca Salamandra}</p><p>Jeśli trafisz i zadasz obrażenia stworzeniu sąsiadującemu z salamandrą, stworzenie to zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} do początku twojej następnej tury, chyba że ma wyższy poziom niż ty.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.IridescentSalamander.EffectNote.PF"
@@ -303,8 +303,8 @@
             }
         },
         "Effect: Isgeri Boarhound Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Psa Myśliwskiego Isgeri",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.OQnyw05StojLRcA0]{Korzyść Wsparcia Psa Myśliwskiego Isgeri}</p><p>Otrzymujesz premię okolicznościową +1 do następnego rzutu na Atak, aby uderzyć przeciwnika znajdującego się w zasięgu twojego psa myśliwskiego.</p><p>Jeśli tym atakiem zadasz obrażenia stworzeniu posiadającemu cechę odpowiadającą wyznaczonemu wrogowi twojego psa myśliwskiego, stworzenie to otrzymuje dodatkowe k6 obrażeń kłutych.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Isgerski Ogar",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.OQnyw05StojLRcA0]{Korzyść ze Wsparcia – Isgerski Ogar}</p><p>Zyskujesz premię okolicznościową +1 do następnego rzutu na atak w ramach Ataku na wroga w zasięgu ogara.</p><p>Jeśli tym Atakiem zadasz obrażenia stworzeniu z cechą odpowiadającą wybranemu rodzajowi wroga ogara, stworzenie to otrzymuje dodatkowo k6 obrażeń kłutych.</p>",
             "rules": {
                 "0": {
                     "prompt": "COMP.Prompt.IsSpecialized"
@@ -312,12 +312,12 @@
             }
         },
         "Effect: Jimothy Support Benefit": {
-            "name": "Efekt: Korzyść ze wsparcia – Jimothy",
-            "description": "<p>Efekt zapewnia Korzyść ze wsparcia – Jimothy</p><p>Zyskujesz premię okoliczności +2 do rzutów obronnych przeciwko efektom z cechą emocje.</p>"
+            "name": "Efekt: Korzyść ze Wsparcia – Jimothy",
+            "description": "<p>Źródło efektu – Korzyść ze Wsparcia – Jimothy</p><p>Zyskujesz premię okolicznościową +2 do rzutów obronnych przeciwko efektom emocji.</p>"
         },
         "Effect: Keulia Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Keulii",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.IsdduEnR9bFi2vDS]{Korzyść Wsparcia Keulii}</p><p>Twoje ataki, które zadają obrażenia stworzeniu w zasięgu Keulii, zadają również obrażenia obuchowe.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Keulia",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.IsdduEnR9bFi2vDS]{Korzyść ze Wsparcia – Keulia}</p><p>Twoje Ataki, którymi zadajesz obrażenia stworzeniu w zasięgu keulii, zadają dodatkowo obrażenia obuchowe.</p>",
             "rules": {
                 "0": {
                     "prompt": "COMP.Prompt.IsSpecialized"
@@ -325,17 +325,17 @@
             }
         },
         "Effect: Metal Elemental Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Żywiołaka Metalu",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.SZD1hU2ageIDw4To]{Korzyść Wsparcia Żywiołaka Metalu}</p><p>Twoje ataki zadające obrażenia istocie w zasięgu żywiołaka metalu zadają również obrażenia od krwawienia.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Żywiołak Metalu",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.SZD1hU2ageIDw4To]{Korzyść ze Wsparcia – Żywiołak Metalu}</p><p>Twoje Ataki, którymi zadajesz obrażenia stworzeniu w zasięgu żywiołaka metalu, zadają dodatkowo obrażenia od krwawienia.</p>",
             "rules": {
                 "0": {
-                    "prompt": "Czy towarzysz jest zwinny czy dziki?"
+                    "prompt": "Czy towarzysz jest zwinny lub dziki?"
                 }
             }
         },
         "Effect: Mole Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Kreta",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.vvuB2kEzRYSs4IpH]{Korzyść Wsparcia Kreta}</p><p>Jeśli trafisz i spowodujesz obrażenia u istoty sąsiadującej z twoim kretem, ta istota będzie Niezdarna 1, dopóki nie ruszy się ze swojej obecnej pozycji.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Kret",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.vvuB2kEzRYSs4IpH]{Korzyść ze Wsparcia – Kret}</p><p>Jeśli trafisz i zadasz obrażenia stworzeniu sąsiadującemu z kretem, stworzenie to zyskuje stan Niezdarny 1, dopóki nie zmieni pozycji.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.Mole.EffectNote"
@@ -343,12 +343,12 @@
             }
         },
         "Effect: Mongoose Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Mangusty",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.vvuB2kEzRYSs4IpH]{Korzyść Wsparcia Mangusty}</p><p>Stworzenia sąsiadujące z mangustą nie mogą cię flankować.</p>"
+            "name": "Efekt: Korzyść ze Wsparcia – Mangusta",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.D8uiA6qJN2NfxDjx]{Korzyść ze Wsparcia – Mangusta}</p><p>Stworzenia sąsiadujące z mangustą nie mogą cię oskrzydlać.</p>"
         },
         "Effect: Monitor Lizard Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Warana",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.2Jaz98WiQMNnqKCD]{Korzyść Wsparcia Warana}</p><p>Jeśli twój atak obrażenia wroga, za każdym razem, gdy wróg spróbuje wykonać akcję z cechą manipulacji do końca twojej następnej tury, musi spróbować wykonać Płaski Test ST 5. W przypadku porażki akcja zostaje przerwana.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Waran",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.2Jaz98WiQMNnqKCD]{Korzyść ze Wsparcia – Waran}</p><p>Jeśli zadasz Atakiem obrażenia wrogowi, do końca twojej następnej tury za każdym razem, gdy wróg ten spróbuje wykonać akcję z cechą manipulacji, musi wykonać płaski test o ST 5. W razie porażki akcja zostaje przerwana.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.MonitorLizard.EffectNote"
@@ -356,12 +356,12 @@
             }
         },
         "Effect: Monitor Lizard Support Benefit (Penalty)": {
-            "name": "Efekt: Korzyść Wsparcia Warana (Kara)",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.2Jaz98WiQMNnqKCD]{Korzyść Wsparcia Warana}</p><p>Jeśli próbujesz wykonać akcję z cechą manipulacji, musisz wykonać test ST 5. W przypadku porażki akcja zostaje przerwana.</p>"
+            "name": "Efekt: Korzyść ze Wsparcia – Waran (kara)",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.2Jaz98WiQMNnqKCD]{Korzyść ze Wsparcia – Waran}</p><p>Gdy próbujesz wykonać akcję z cechą manipulacji, musisz wykonać płaski test o ST 5. W razie porażki akcja zostaje przerwana.</p>"
         },
         "Effect: Moth Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Ćmy",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.9Y5QKMvy0KsliE29]{Korzyść Wsparcia Ćmy}</p><p>W przypadku obrażenia atakiem istoty przysłoniętej lub ukrytej w zasięgu ćmy, istota ta wymaga jedynie Płaskiego Testu o ST 3, by ją namierzyć, jeśli jest przysłonięta, lub Płaskiego Testu o ST 9, jeśli jest ukryta.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Ćma",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.9Y5QKMvy0KsliE29]{Korzyść ze Wsparcia – Ćma}</p><p>Jeśli zadasz Atakiem obrażenia stworzeniu w zasięgu ćmy mającemu stan Przysłonięty lub Ukryty, by obrać je za cel, wystarczy udany płaski test o ST 3, jeśli jest przysłonięte, lub o ST 9, jeśli jest ukryte.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.Moth.EffectNote"
@@ -369,29 +369,29 @@
             }
         },
         "Effect: Moth Support Benefit (Penalty)": {
-            "name": "Efekt: Korzyść Wsparcia Ćmy (Kara)",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.9Y5QKMvy0KsliE29]{Korzyść Wsparcia Ćmy}</p><p>W przypadku obrażenia atakiem istoty przysłoniętej lub ukrytej w zasięgu ćmy, istota ta wymaga jedynie Płaskiego Testu o ST 3, by ją namierzyć, jeśli jest przysłonięta, lub Płaskiego Testu o ST 9, jeśli jest ukryta.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Ćma (kara)",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.9Y5QKMvy0KsliE29]{Korzyść ze Wsparcia – Ćma}</p><p>Jeśli zadasz Atakiem obrażenia stworzeniu w zasięgu ćmy mającemu stan Przysłonięty lub Ukryty, by obrać je za cel, wystarczy udany płaski test o ST 3, jeśli jest przysłonięte, lub o ST 9, jeśli jest ukryte.</p>",
             "rules": {
                 "0": {
-                    "text": "Jeśli obrażenia zostaną zadane @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Ukrytej} istocie w zasięgu twojej ćmy za pomocą Ataku, istota ta wymaga jedynie @Check[flat|dc:3|showDC:all]."
+                    "text": "Jeśli zadasz Atakiem obrażenia stworzeniu w zasięgu ćmy mającemu stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}, wystarczy udany @Check[flat|dc:3|showDC:all], by obrać je za cel."
                 },
                 "1": {
-                    "text": "Jeśli obrażenia zostaną zadane @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukrytej} istocie w zasięgu twojej ćmy za pomocą Ataku, istota ta wymaga jedynie @Check[flat|dc:9|showDC:all]."
+                    "text": "Jeśli zadasz Atakiem obrażenia stworzeniu w zasięgu ćmy mającemu stan @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty}, wystarczy udany @Check[flat|dc:9|showDC:all], by obrać je za cel."
                 }
             }
         },
         "Effect: Pangolin Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Łuskowca",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.QiQvx7jtfrkGnf13]{Korzyść Wsparcia Łuskowca}</p><p>Twoje Ataki, które zadają obrażenia stworzeniu znajdującemu się w zasięgu twojego łuskowca, powodują również trwałe obrażenia krwawienia.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Łuskowiec",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.QiQvx7jtfrkGnf13]{Korzyść ze Wsparcia – Łuskowiec}</p><p>Twoje Ataki, którymi zadajesz obrażenia stworzeniu w zasięgu łuskowca, zadają dodatkowo trwałe obrażenia od krwawienia.</p>",
             "rules": {
                 "0": {
-                    "prompt": "Czy towarzysz jest zwinny czy dziki?"
+                    "prompt": "Czy towarzysz jest zwinny lub dziki?"
                 }
             }
         },
         "Effect: Pufferfish Support Benefit": {
-            "name": "Efekt: Korzyść ze wsparcia – Rozdymka",
-            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.qawa9rAR3xnvdVEU]{Korzyść ze wsparcia – Rozdymka}</p><p>Twoje Ataki zadające obrażenia istocie w zasięgu twojej rozdymki zadają również trwałe obrażenia od trucizny.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Rozdymka",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.qawa9rAR3xnvdVEU]{Korzyść ze Wsparcia – Rozdymka}</p><p>Twoje Ataki, którymi zadajesz obrażenia stworzeniu w zasięgu rozdymki, zadają dodatkowo trwałe obrażenia od trucizny.</p>",
             "rules": {
                 "0": {
                     "prompt": "COMP.Prompt.IsSpecialized"
@@ -399,20 +399,20 @@
             }
         },
         "Effect: Ravenous Drake Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Żarłocznego Smoczydła",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.uIOdChoT35s5BIzd]{Korzyść Wsparcia Żarłocznego Smoczydła}</p><p>Otrzymujesz premię okolicznościową +1 do wszystkich testów Atletyki związanych z Rozbrojeniem, Przemieszczeniem, Pchnięciem lub Przewracaniem przeciwnika znajdującego się w sąsiedztwie twojego smoczydła.</p>"
+            "name": "Efekt: Korzyść ze Wsparcia – Żarłoczne Smoczydło",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.uIOdChoT35s5BIzd]{Korzyść ze Wsparcia – Żarłoczne Smoczydło}</p><p>Zyskujesz premię okolicznościową +1 do każdego testu Atletyki w ramach akcji Rozbrojenie, Przemieszczenie, Pchnięcie lub Przewracanie przeciwko przeciwnikowi sąsiadującemu z żarłocznym smoczydłem.</p>"
         },
         "Effect: Reckless Attack": {
             "name": "Efekt: Lekkomyślny Atak",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Features.Item.yYN5lYVfJVofjR0k]</p><p>Otrzymujesz premię okolicznościową +1 do następnego rzutu ataku.</p>"
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Features.Item.yYN5lYVfJVofjR0k]{Lekkomyślny Atak}</p><p>Zyskujesz premię okolicznościową +1 do następnego rzutu na atak.</p>"
         },
         "Effect: Retreat (Rider)": {
             "name": "Efekt: Odwrót (Jeździec)",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Advanced-Maneuvers.Item.SkVl3yomdYZoS7Hx]{Powietrzny Odwrót}, @UUID[Compendium.pf2e-animal-companions.AC-Advanced-Maneuvers.Item.R2RNXJH06UhSMmzp]{Nagły Odwrót}</p><p>Zyskujesz premię +2 do KP przeciwko reakcjom.</p>"
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Advanced-Maneuvers.Item.SkVl3yomdYZoS7Hx]{Powietrzny Odwrót}, @UUID[Compendium.pf2e-animal-companions.AC-Advanced-Maneuvers.Item.R2RNXJH06UhSMmzp]{Nagły Odwrót}</p><p>Zyskujesz premię okolicznościową +2 do KP przeciwko reakcjom.</p>"
         },
         "Effect: Rhinoceros Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Nosorożca",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.kecawjDhBFz5QA4f]{Korzyść Wsparcia Nosorożca}</p><p>Pierwsza istota w zasięgu twojego nosorożca, którą trafisz i zadasz jej obrażenia przed rozpoczęciem twojej następnej tury, staje się Niezdarna 1.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Nosorożec",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.kecawjDhBFz5QA4f]{Korzyść ze Wsparcia – Nosorożec}</p><p>Pierwsze stworzenie w zasięgu nosorożca, które trafisz i któremu zadasz obrażenia przed początkiem swojej następnej tury, zyskuje stan Niezdarny 1.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.Rhinoceros.EffectNote"
@@ -420,20 +420,20 @@
             }
         },
         "Effect: Riding Dragonet Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Smoczątka Wierzchowego",
-            "description": "<p>Przyznany przez Korzyść Wsparcia Smoczątka Wierzchowego</p><p>Twoje Ataki zadają obrażenia obuchowe w zasięgu twojego Smoczątka.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Smoczątko Wierzchowe",
+            "description": "<p>Źródło efektu – Korzyść ze Wsparcia – Smoczątko Wierzchowe</p><p>Twoje Ataki zadają obrażenia obuchowe stworzeniom w zasięgu smoczątka.</p>",
             "rules": {
                 "0": {
-                    "prompt": "Czy towarzysz jest zwinny czy dziki?"
+                    "prompt": "Czy towarzysz jest zwinny lub dziki?"
                 }
             }
         },
         "Effect: Riding Drake Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Smoczydła Wierzchowego",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.C41lCXjerYjMyOTI]{Korzyść Wsparcia Smoczydła Wierzchowego}</p><p>Za każdym razem, gdy wykonasz atak podczas dosiadania smoczydła i trafisz istotę znajdującą się w zasięgu smoczydła, istota ta otrzyma obrażenia od ognia zadane przez smoczydło.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Smoczydło Wierzchowe",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.C41lCXjerYjMyOTI]{Korzyść ze Wsparcia – Smoczydło Wierzchowe}</p><p>Za każdym razem, gdy dosiadasz smoczydła i trafisz Atakiem stworzenie w jego zasięgu, smoczydło zadaje mu obrażenia od ognia.</p>",
             "rules": {
                 "0": {
-                    "prompt": "Czy towarzysz jest zwinny czy dziki?"
+                    "prompt": "Czy towarzysz jest zwinny lub dziki?"
                 },
                 "1": {
                     "label": "COMP.SpecificRule.RidingDrake.Label"
@@ -441,8 +441,8 @@
             }
         },
         "Effect: Riding Tarantula Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Tarantuli Wierzchowej",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.NKgFIZQYkL3bb6xn]{Korzyść Wsparcia Tarantuli Wierzchowej}</p><p>Jeśli trafisz i zadasz obrażenia istocie, której zagraża twoja jeżdżąca tarantula, cel musi odnieść sukces w @Check[type:flat|dc:5] za każdym razem, gdy podejmie akcję koncentracji lub akcja ta zostanie utracona.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Tarantula Wierzchowa",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.NKgFIZQYkL3bb6xn]{Korzyść ze Wsparcia – Tarantula Wierzchowa}</p><p>Jeśli trafisz i zadasz obrażenia stworzeniu, któremu zagraża tarantula wierzchowa, cel musi wykonać udany @Check[type:flat|dc:5] za każdym razem, gdy wykonuje akcję z cechą koncentracji. W przeciwnym razie traci tę akcję.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.RidingTarantula.EffectNote"
@@ -450,12 +450,12 @@
             }
         },
         "Effect: Riding Tarantula Support Benefit (Penalty)": {
-            "name": "Efekt: Korzyść Wsparcia Tarantuli Wierzchowej (Kara)",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.NKgFIZQYkL3bb6xn]{Korzyść Wsparcia Tarantuli Wierzchowej}</p><p>Cel musi odnieść sukces w @Check[type:flat|dc:5] za każdym razem, gdy podejmuje akcję koncentracji lub akcja ta przepada.</p>"
+            "name": "Efekt: Korzyść ze Wsparcia – Tarantula Wierzchowa (kara)",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.NKgFIZQYkL3bb6xn]{Korzyść ze Wsparcia – Tarantula Wierzchowa}</p><p>Cel musi wykonać udany @Check[type:flat|dc:5] za każdym razem, gdy wykonuje akcję z cechą koncentracji. W przeciwnym razie traci tę akcję.</p>"
         },
         "Effect: Roc Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Roka",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.R0e3jHpB7nTzIUPm]{Korzyść Wsparcia Roka}</p><p>Twoje ataki zadające obrażenia istocie, której zagraża twój rok, odsuwają cel o 5 stóp od twojego roka.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Rok",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.R0e3jHpB7nTzIUPm]{Korzyść ze Wsparcia – Rok}</p><p>Twoje Ataki, którymi zadajesz obrażenia stworzeniu zagrożonemu przez roka, odpychają cel o 5 stóp od roka.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.Roc.EffectNote"
@@ -463,17 +463,17 @@
             }
         },
         "Effect: Scorpion Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Skorpiona",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.xtXdDC5KrUqh7eCu]{Korzyść Wsparcia Skorpiona}</p><p>Twoje ataki zadające obrażenia istotom w zasięgu skorpiona zadają również trwałe obrażenia od trucizny.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Skorpion",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.xtXdDC5KrUqh7eCu]{Korzyść ze Wsparcia – Skorpion}</p><p>Twoje Ataki, którymi zadajesz obrażenia stworzeniu w zasięgu skorpiona, zadają dodatkowo trwałe obrażenia od trucizny.</p>",
             "rules": {
                 "0": {
-                    "prompt": "Czy towarzysz jest zwinny czy dziki?"
+                    "prompt": "Czy towarzysz jest zwinny lub dziki?"
                 }
             }
         },
         "Effect: Severed Head Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Odciętej Głowy",
-            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.z6bNmmf5YiJrPbot]{Korzyść Wsparcia Odciętej Głowy}</p><p>Istota, której zadasz obrażenia Atakiem w zasięgu twojej odciętej głowy, otrzymuje karę do Szybkości i musi wykonać udany płaski test, by użyć reakcji.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Odcięta Głowa",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.z6bNmmf5YiJrPbot]{Korzyść ze Wsparcia – Odcięta Głowa}</p><p>Gdy zadasz Atakiem obrażenia stworzeniu w zasięgu odciętej głowy, stworzenie to otrzymuje karę do Szybkości i musi wykonać udany płaski test, by użyć reakcji.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.SeveredHead.EffectNote.SupportBenefit"
@@ -481,12 +481,12 @@
             }
         },
         "Effect: Severed Head Support Benefit (Penalty)": {
-            "name": "Efekt: Korzyść Wsparcia Odciętej Głowy (Kara)",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.z6bNmmf5YiJrPbot]{Korzyść Wsparcia Odciętej Głowy}</p><p>Otrzymujesz karę -5 do szybkości i musisz wykonać płaski test o ST 5, aby wykorzystać reakcje wywołane akcjami podjętymi przez głowę.</p>"
+            "name": "Efekt: Korzyść ze Wsparcia – Odcięta Głowa (kara)",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.z6bNmmf5YiJrPbot]{Korzyść ze Wsparcia – Odcięta Głowa}</p><p>Otrzymujesz karę statusową –5 stóp do wszystkich Szybkości i musisz wykonać udany płaski test o ST 5, by użyć reakcji wyzwalanej przez akcje źródła efektu.</p>"
         },
         "Effect: Shadow Hound Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Ogara Cienia",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.h65iGxPkfrT8DdPv]{Korzyść Wsparcia Ogara Cienia}</p><p>Kiedy obrażenia zadajesz istocie za pomocą Ataku, a ta istota znajduje się w zasięgu twojego ogara cienia, zarówno ty, jak i twój ogar cienia stajecie się @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięci} do tej istoty.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Ogar Cienia",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.h65iGxPkfrT8DdPv]{Korzyść ze Wsparcia – Ogar Cienia}</p><p>Gdy zadasz Atakiem obrażenia stworzeniu w zasięgu ogara cienia, zarówno ty, jak i ogar zyskujecie względem niego stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.ShadowHound.EffectNote"
@@ -494,26 +494,26 @@
             }
         },
         "Effect: Shark Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Rekina",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.YsLLV4J7L6fgzTXf]{Korzyść Wsparcia Rekina}</p><p>Za każdym razem, gdy trafisz stworzenie znajdujące się w zasięgu rekina, swoim Atakiem i zadajesz mu obrażenia cięte lub kłute, stworzenie to otrzymuje dodatkowe obrażenia cięte od rekina.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Rekin",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.YsLLV4J7L6fgzTXf]{Korzyść ze Wsparcia – Rekin}</p><p>Za każdym razem, gdy trafisz Atakiem stworzenie w zasięgu rekina i zadasz mu obrażenia cięte lub kłute, rekin zadaje mu dodatkowe obrażenia cięte.</p>",
             "rules": {
                 "0": {
-                    "prompt": "Czy towarzysz jest zwinny czy dziki?"
+                    "prompt": "Czy towarzysz jest zwinny lub dziki?"
                 }
             }
         },
         "Effect: Shotalashu Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Shotalashu",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.ufAZJqCN7ZOBhMSJ]{Korzyść Wsparcia Shotalashu}</p><p>Za każdym razem, gdy trafisz atakiem istotę znajdującą się w zasięgu shotalashu, otrzymuje ona obrażenia psychiczne od shotalashu.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Shotalashu",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.ufAZJqCN7ZOBhMSJ]{Korzyść ze Wsparcia – Shotalashu}</p><p>Za każdym razem, gdy trafisz Atakiem stworzenie w zasięgu shotalashu, shotalashu zadaje mu obrażenia mentalne.</p>",
             "rules": {
                 "0": {
-                    "prompt": "Czy towarzysz jest zwinny czy dziki?"
+                    "prompt": "Czy towarzysz jest zwinny lub dziki?"
                 }
             }
         },
         "Effect: Silt Frog Support Benefit": {
-            "name": "Efekt: Korzyść ze wsparcia – Mułowa Żaba",
-            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.iOaMTpUtXwUWdnbv]{Korzyść ze wsparcia – Mułowa Żaba}</p><p>Gdy trafisz istotę w zasięgu twojej mułowej żaby i zadasz jej obrażenia, zyskuje ona stan @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ogłuchły} do początku twojej następnej tury.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Mułowa Żaba",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.iOaMTpUtXwUWdnbv]{Korzyść ze Wsparcia – Mułowa Żaba}</p><p>Jeśli trafisz i zadasz obrażenia stworzeniu w zasięgu mułowej żaby, stworzenie to zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ogłuchły} do początku twojej następnej tury.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.SiltFrog.EffectNote.PF"
@@ -521,8 +521,8 @@
             }
         },
         "Effect: Skeletal Bird of Prey Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Szkieletowego Drapieżnego Ptaka",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.bEkXle5FLNxnp3IE]{Korzyść Wsparcia Szkieletowego Drapieżnego Ptaka}</p><p>Kiedy zadajesz obrażenia stworowi znajdującemu się w zasięgu ptaka za pomocą Ataku, stwór ten otrzymuje stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1}.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Szkielet Drapieżnego Ptaka",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.bEkXle5FLNxnp3IE]{Korzyść ze Wsparcia – Szkielet Drapieżnego Ptaka}</p><p>Gdy zadasz Atakiem obrażenia stworzeniu w zasięgu ptaka, stworzenie to zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1}.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.SkeletalBirdOfPrey.EffectNote"
@@ -530,8 +530,8 @@
             }
         },
         "Effect: Skeletal Constrictor Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Szkieletowego Dusiciela",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.Si13B4VFANZN8mi1]{Korzyść Wsparcia Szkieletowego Dusiciela}</p><p>Twoje ataki zadające obrażenia wybranej istocie sprawiają, że cel @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Szkieletowy Dusiciel",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.Si13B4VFANZN8mi1]{Korzyść ze Wsparcia – Szkieletowy Dusiciel}</p><p>Gdy zadasz wybranemu stworzeniu obrażenia Atakiem, cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.SkeletalConstrictor.EffectNote"
@@ -539,8 +539,8 @@
             }
         },
         "Effect: Skeletal Mount Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Szkieletowego Rumaka",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.CKMQC3zu1XoGjeNd]{Korzyść Wsparcia Szkieletowego Rumaka}</p><p>Jeśli dosiadasz swojego szkieletowego wierzchowca i przemieścisz się o co najmniej 10 stóp podczas akcji poprzedzającej atak, każda istota obrażona atakiem staje się @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszona 1} lub @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszona 2}, jeśli atak był trafieniem krytycznym.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Szkieletowy Rumak",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.CKMQC3zu1XoGjeNd]{Korzyść ze Wsparcia – Szkieletowy Rumak}</p><p>Jeśli dosiadasz szkieletowego rumaka i w akcji bezpośrednio poprzedzającej atak pokonasz co najmniej 10 stóp, każde stworzenie, któremu zadasz obrażenia tym atakiem, zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1} lub @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2} w razie trafienia krytycznego.</p>",
             "rules": {
                 "0": {
                     "label": "COMP.SpecificRule.RidingDrake.Label"
@@ -554,8 +554,8 @@
             }
         },
         "Effect: Skeletal Servant Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Szkieletowego Sługi",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.bHaJZSm7SakAsk00]{Korzyść Wsparcia Szkieletowego Sługi}</p><p>Kiedy wykonany przez ciebie atak trafia i zadaje obrażenia istocie w zasięgu twojego szkieletowego sługi, cel ten staje się @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Szkieletowy Sługa",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.bHaJZSm7SakAsk00]{Korzyść ze Wsparcia – Szkieletowy Sługa}</p><p>Gdy trafisz Atakiem stworzenie w zasięgu szkieletowego sługi i zadasz mu obrażenia, cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.SkeletalServant.EffectNote"
@@ -564,7 +564,7 @@
         },
         "Effect: Spiked Bunker": {
             "name": "Efekt: Kolczasty Schron",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Advanced-Maneuvers.Item.oyNZpuQ6EU3prvo2]{Kolczasty Schron}</p><p>Otrzymujesz premię +2 do KP. Każda istota, która cię trafi w Kolczastym Schronie, otrzymuje 2k6 obrażeń kłutych (lub 3k6 obrażeń kłutych, jeśli twój żywiołak metalu ma specjalizację).</p>",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Advanced-Maneuvers.Item.oyNZpuQ6EU3prvo2]{Kolczasty Schron}</p><p>Zyskujesz premię okolicznościową +2 do KP. Każde stworzenie, które trafi cię, gdy korzystasz z Kolczastego Schronu, otrzymuje 2k6 obrażeń kłutych (lub 3k6 obrażeń kłutych, jeśli twój żywiołak metalu ma specjalizację).</p>",
             "rules": {
                 "0": {
                     "prompt": "Czy towarzysz jest wyspecjalizowany?"
@@ -575,12 +575,12 @@
             }
         },
         "Effect: Sundaflora Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Kwiatowego Pancernika",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.xpEAKxiQUlUXkqV4]{Korzyść Wsparcia Kwiatowego Pancernika}</p><p>Zyskujesz premię okoliczności +1 do następnego rzutu na atak na wroga znajdującego się w zasięgu twojego kwiatowego pancernika.</p>"
+            "name": "Efekt: Korzyść ze Wsparcia – Sundaflora",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.xpEAKxiQUlUXkqV4]{Korzyść ze Wsparcia – Sundaflora}</p><p>Zyskujesz premię okolicznościową +1 do następnego rzutu na atak w ramach Ataku na wroga w zasięgu sundaflory.</p>"
         },
         "Effect: Terror Bird Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Ptaka Terroru",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.oLwBrrW33fIjSHLr]{Korzyść Wsparcia Ptaka Terroru}</p><p>Twoje ataki zadające obrażenia stworzeniu w zasięgu twojego ptaka terroru sprawiają, że cel @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Ptak Grozy",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.oLwBrrW33fIjSHLr]{Korzyść ze Wsparcia – Ptak Grozy}</p><p>Gdy zadasz Atakiem obrażenia stworzeniu w zasięgu ptaka grozy, cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.TerrorBird.EffectNote"
@@ -588,30 +588,30 @@
             }
         },
         "Effect: Thruneosaurus Rex Support Benefit": {
-            "name": "Efekt: Korzyść ze wsparcia – Thruneozaur Rex",
-            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.T9SEwJHzocsjOFkq]{Korzyść ze wsparcia – Thruneozaur Rex}</p><p>Twoje Ataki zadają trwałe obrażenia od ognia.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Thruneozaur Rex",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.T9SEwJHzocsjOFkq]{Korzyść ze Wsparcia – Thruneozaur Rex}</p><p>Twoje Ataki zadają trwałe obrażenia od ognia.</p>",
             "rules": {
                 "0": {
-                    "prompt": "Czy towarzysz jest zwinny czy dziki?"
+                    "prompt": "Czy towarzysz jest zwinny lub dziki?"
                 }
             }
         },
         "Effect: Tikar Urchinpad Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Meduzy Tikar",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.TFrCa4aCUKtwhuqn]{Korzyść Wsparcia Meduzy Tikar}</p><p>Dopóki jesteś w pobliżu swojej meduzy, jeśli spróbujesz @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Pchnąć} lub @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Przewrócić} przeciwnika i wyrzucisz krytyczną porażkę, otrzymasz zamiast tego porażkę.</p>"
+            "name": "Efekt: Korzyść ze Wsparcia – Meduza Tikar",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.TFrCa4aCUKtwhuqn]{Korzyść ze Wsparcia – Meduza Tikar}</p><p>Dopóki sąsiadujesz z meduzą tikar, krytyczną porażkę przy próbie wykonania akcji @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Pchnięcie} lub @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Przewracanie} przeciwko wrogowi traktujesz jak porażkę.</p>"
         },
         "Effect: Triceratops Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Triceratopsa",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.TDMhLC16cQOYBbmA]{Korzyść Wsparcia Triceratopsa}</p><p>Twoje ataki zadające obrażenia leżącej istocie w zasięgu triceratopsa zadają również trwałe obrażenia od krwawienia.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Triceratops",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.TDMhLC16cQOYBbmA]{Korzyść ze Wsparcia – Triceratops}</p><p>Twoje Ataki, którymi zadajesz obrażenia przewróconemu stworzeniu w zasięgu triceratopsa, zadają dodatkowo trwałe obrażenia od krwawienia.</p>",
             "rules": {
                 "0": {
-                    "prompt": "Czy towarzysz jest zwinny czy dziki?"
+                    "prompt": "Czy towarzysz jest zwinny lub dziki?"
                 }
             }
         },
         "Effect: Tyrannosaurus Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Tyranozaura",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.XrxIRaD1A5tpKm1t]{Korzyść Wsparcia Tyranozaura}</p><p>Jeśli trafisz i zadasz obrażenia istocie w zasięgu twojego tyranozaura, istota ta zostaje @Compendium[pf2e.conditionitems.Frightened]{Przestraszona 1}.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Tyranozaur",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.XrxIRaD1A5tpKm1t]{Korzyść ze Wsparcia – Tyranozaur}</p><p>Jeśli trafisz i zadasz obrażenia stworzeniu w zasięgu tyranozaura, stworzenie to zyskuje stan @Compendium[pf2e.conditionitems.Frightened]{Przestraszony 1}.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.Tyrannosaurus.EffectNote"
@@ -619,17 +619,17 @@
             }
         },
         "Effect: Ulgrem-Lurann Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Ulgrem-Lurann",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.uZLtEOimbFnEDUKh]{Korzyść Wsparcia Ulgrem-Lurann}</p><p>Za każdym razem, gdy trafisz atakiem istotę znajdującą się w zasięgu Ulgrem-Lurann, otrzymuje ona dodatkowe obrażenia od przebicia i porażenia prądem od Ulgrem-Lurann.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Ulgrem-Lurann",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.uZLtEOimbFnEDUKh]{Korzyść ze Wsparcia – Ulgrem-Lurann}</p><p>Za każdym razem, gdy trafisz Atakiem stworzenie w zasięgu Ulgrem-Luranna, Ulgrem-Lurann zadaje mu dodatkowe obrażenia kłute i od elektryczności.</p>",
             "rules": {
                 "0": {
-                    "prompt": "Czy towarzysz jest zwinny czy dziki?"
+                    "prompt": "Czy towarzysz jest zwinny lub dziki?"
                 }
             }
         },
         "Effect: Umbrella Mushroom Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Grzyba Parasolowego",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.XVOVZjvTwaoalpWC]{Korzyść Wsparcia Grzyba Parasolowego}</p><p>Twoje ataki zadające obrażenia stworzeniom w zasięgu grzyba parasolowego stają się @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1}. Ten efekt ma cechę trucizny.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Grzyb Parasolowy",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.XVOVZjvTwaoalpWC]{Korzyść ze Wsparcia – Grzyb Parasolowy}</p><p>Gdy zadasz Atakiem obrażenia stworzeniu w zasięgu grzyba parasolowego, stworzenie to zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1}. Ten efekt ma cechę trucizny.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.UmbrellaMushroom.EffectNote"
@@ -637,26 +637,26 @@
             }
         },
         "Effect: Undead Hand Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Nieumarłej Ręki",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.imNJpD4afn4UrLpu]{Korzyść Wsparcia Nieumarłej Ręki}</p><p>Za każdym razem, gdy trafisz atakiem istotę znajdującą się w zasięgu ręki, otrzymuje ona dodatkowe obrażenia obuchowe od ręki.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Nieumarła Ręka",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.imNJpD4afn4UrLpu]{Korzyść ze Wsparcia – Nieumarła Ręka}</p><p>Za każdym razem, gdy trafisz Atakiem stworzenie w zasięgu ręki, ręka zadaje mu dodatkowe obrażenia obuchowe.</p>",
             "rules": {
                 "0": {
-                    "prompt": "Czy towarzysz jest zwinny czy dziki?"
+                    "prompt": "Czy towarzysz jest zwinny lub dziki?"
                 }
             }
         },
         "Effect: Vampiric Animal Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Wampirycznego Zwierza",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.3jZOVJsYwBQ7GPDi]{Korzyść Wsparcia Wampirycznego Zwierza}</p><p>Twoje ataki, które zadają obrażenia istocie w zasięgu twojego wampirycznego zwierzęcia, zadają również obrażenia od krwawienia.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Wampiryczne Zwierzę",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.3jZOVJsYwBQ7GPDi]{Korzyść ze Wsparcia – Wampiryczne Zwierzę}</p><p>Twoje Ataki, którymi zadajesz obrażenia stworzeniu w zasięgu wampirycznego zwierzęcia, zadają dodatkowo obrażenia od krwawienia.</p>",
             "rules": {
                 "0": {
-                    "prompt": "Czy towarzysz jest zwinny czy dziki?"
+                    "prompt": "Czy towarzysz jest zwinny lub dziki?"
                 }
             }
         },
         "Effect: War Pig Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Świni Bojowej",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.ZGE7RQKqjQCTEJct]{Korzyść Wsparcia Świni Bojowej}</p><p>Ataki, które zadają obrażenia stworzeniu znajdującemu się w zasięgu twojej świni bojowej, powodują, że cel otrzymuje @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarność 1}.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Świnia Bojowa",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.ZGE7RQKqjQCTEJct]{Korzyść ze Wsparcia – Świnia Bojowa}</p><p>Gdy zadasz Atakiem obrażenia stworzeniu w zasięgu świni bojowej, cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1}.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.WarPig.EffectNote"
@@ -664,8 +664,8 @@
             }
         },
         "Effect: Water Elemental Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Żywiołaka Wody",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.BFvS1wnFxgUqgX8m]{Korzyść Wsparcia Żywiołaka Wody}</p><p>Kiedy atak zadaje obrażenia istocie w zasięgu żywiołaka wody, ta istota staje się @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarna 1}.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Żywiołak Wody",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.BFvS1wnFxgUqgX8m]{Korzyść ze Wsparcia – Żywiołak Wody}</p><p>Gdy trafisz Atakiem stworzenie w zasięgu żywiołaka wody i zadasz mu obrażenia, stworzenie to zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1}.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.WaterElemental.EffectNote"
@@ -673,8 +673,8 @@
             }
         },
         "Effect: Water Wraith Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Wodnego Upiora",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.IUXX1lUd9kMzV4bq]{Korzyść Wsparcia Wodnego Upiora}</p><p>Za każdym razem, gdy trafisz istotę w zasięgu swojego wodnego upiora, zostaje ona @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczona}.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Wodny Upiór",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.IUXX1lUd9kMzV4bq]{Korzyść ze Wsparcia – Wodny Upiór}</p><p>Za każdym razem, gdy trafisz stworzenie w zasięgu wodnego upiora, stworzenie to zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony}.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.WaterWraith.EffectNote"
@@ -682,8 +682,8 @@
             }
         },
         "Effect: Wolf Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Wilka",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.5HnWXmOp8qNjfhdU]{Korzyść Wsparcia Wilka}</p><p>Ataki zadające obrażenia istotom, którym zagraża wilk, powodują obniżenie szybkości celu o -5 stóp (-10 przy trafieniu krytycznym).</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Wilk",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.5HnWXmOp8qNjfhdU]{Korzyść ze Wsparcia – Wilk}</p><p>Gdy zadasz Atakiem obrażenia stworzeniu zagrożonemu przez wilka, cel otrzymuje karę statusową –5 stóp do wszystkich Szybkości (–10 przy krytycznym sukcesie).</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.Wolf.EffectNote"
@@ -691,12 +691,12 @@
             }
         },
         "Effect: Wolf Support Benefit Speed Penalty": {
-            "name": "Efekt: Korzyść Wsparcia Wilka - Kara Szybkości",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.5HnWXmOp8qNjfhdU]{Korzyść Wsparcia Wilka}</p><p>Otrzymujesz karę statusu -5 do szybkości (–10 w przypadku krytycznego sukcesu).</p>"
+            "name": "Efekt: Korzyść ze Wsparcia – Wilk (kara do Szybkości)",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.5HnWXmOp8qNjfhdU]{Korzyść ze Wsparcia – Wilk}</p><p>Otrzymujesz karę statusową –5 stóp do wszystkich Szybkości (–10 przy krytycznym sukcesie).</p>"
         },
         "Effect: Wood Elemental Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Żywiołaka Drewna",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.KomM6mTwJAzvqAgi]{Korzyść Wsparcia Żywiołaka Drewna}</p><p>Jeśli atak zadaje obrażenia istocie znajdującej się w zasięgu żywiołaka drewna, istota ta otrzymuje karę -5 stóp do swojej szybkości przez 1 minutę (-10 w przypadku sukcesu krytycznego).</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Żywiołak Drewna",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.KomM6mTwJAzvqAgi]{Korzyść ze Wsparcia – Żywiołak Drewna}</p><p>Jeśli trafisz Atakiem stworzenie w zasięgu żywiołaka drewna i zadasz mu obrażenia, otrzymuje ono na 1 minutę karę okolicznościową –5 stóp do wszystkich Szybkości (–10 przy krytycznym sukcesie).</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.WoodElemental.EffectNote"
@@ -704,42 +704,42 @@
             }
         },
         "Effect: Wood Elemental Support Benefit Speed Penalty": {
-            "name": "Efekt: Korzyść Wsparcia Żywiołaka Drewna - Kara Szybkości",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.KomM6mTwJAzvqAgi]{Korzyść Wsparcia Żywiołaka Drewna}</p><p>Otrzymujesz karę statusu -5 do szybkości (–10 w przypadku krytycznego sukcesu).</p>"
+            "name": "Efekt: Korzyść ze Wsparcia – Żywiołak Drewna (kara do Szybkości)",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.KomM6mTwJAzvqAgi]{Korzyść ze Wsparcia – Żywiołak Drewna}</p><p>Otrzymujesz karę statusową –5 stóp do wszystkich Szybkości (–10 przy krytycznym sukcesie).</p>"
         },
         "Effect: Wyvern Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Wiwerny",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.3ZYwTYI4ORCz4xQg]{Korzyść Wsparcia Wiwerny}</p><p>Twoje ataki zadające obrażenia istocie w zasięgu twojej wiwerny zadają również trwałe obrażenia od trucizny.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Wiwerna",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.3ZYwTYI4ORCz4xQg]{Korzyść ze Wsparcia – Wiwerna}</p><p>Twoje Ataki, którymi zadajesz obrażenia stworzeniu w zasięgu wiwerny, zadają dodatkowo trwałe obrażenia od trucizny.</p>",
             "rules": {
                 "0": {
-                    "prompt": "Czy towarzysz jest zwinny czy dziki?"
+                    "prompt": "Czy towarzysz jest zwinny lub dziki?"
                 }
             }
         },
         "Effect: Zombie Carrion Bird Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Ptaka Padlinożercy Zombie",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.zE01vpjowhoKygig]{Korzyść Wsparcia Ptaka Padlinożercy Zombie}</p><p>Za każdym razem, gdy trafisz i zadasz obrażenia istocie znajdującej się w promieniu 10 stóp od padlinożernego ptaka zombie, istota ta otrzymuje dodatkowe obrażenia.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Ptak Padlinożerca Zombie",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.zE01vpjowhoKygig]{Korzyść ze Wsparcia – Ptak Padlinożerca Zombie}</p><p>Za każdym razem, gdy trafisz i zadasz obrażenia stworzeniu w promieniu 10 stóp od ptaka padlinożercy zombie, stworzenie to otrzymuje dodatkowe obrażenia.</p>",
             "rules": {
                 "0": {
-                    "prompt": "Czy towarzysz jest zwinny czy dziki?"
+                    "prompt": "Czy towarzysz jest zwinny lub dziki?"
                 }
             }
         },
         "Effect: Zombie Mount Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Rumaka Zombie",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.N9fYaUuIgD6RQ7CY]{Korzyść Wsparcia Rumaka Zombie}</p><p>Za każdym razem, gdy podczas jazdy na wierzchowcu zombie wykonasz atak i trafisz istotę znajdującą się w zasięgu wierzchowca zombie, istota ta otrzyma dodatkowe obrażenia od wierzchowca zombie.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Rumak Zombie",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.N9fYaUuIgD6RQ7CY]{Korzyść ze Wsparcia – Rumak Zombie}</p><p>Za każdym razem, gdy dosiadasz rumaka zombie i trafisz Atakiem stworzenie w jego zasięgu, rumak zadaje mu dodatkowe obrażenia.</p>",
             "rules": {
                 "0": {
-                    "prompt": "Czy towarzysz jest zwinny czy dziki?"
+                    "prompt": "Czy towarzysz jest zwinny lub dziki?"
                 }
             }
         },
         "Effect: Zombie Support Benefit": {
-            "name": "Efekt: Korzyść Wsparcia Zombie",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.yAYlM3aIRYnqx6j8]{Korzyść Wsparcia Zombie}</p><p>Za każdym razem, gdy trafisz istotę znajdującą się w promieniu 10 stóp od zombie i zadasz jej obrażenia, otrzyma ona dodatkowe obrażenia w miarę gojenia się rany.</p>",
+            "name": "Efekt: Korzyść ze Wsparcia – Zombie",
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Support.Item.yAYlM3aIRYnqx6j8]{Korzyść ze Wsparcia – Zombie}</p><p>Za każdym razem, gdy trafisz i zadasz obrażenia stworzeniu w promieniu 10 stóp od zombie, ropiejąca rana zadaje mu dodatkowe obrażenia.</p>",
             "rules": {
                 "0": {
-                    "prompt": "Czy towarzysz jest zwinny czy dziki?"
+                    "prompt": "Czy towarzysz jest zwinny lub dziki?"
                 }
             }
         }

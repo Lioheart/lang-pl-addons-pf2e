@@ -17,7 +17,7 @@
         "Sun": {
             "name": "Słońce",
             "tokenName": "Słońce",
-            "publicNotes": "<p>Miniaturowe słońce stworzone przez @UUID[Compendium.pf2e.feats-srd.uKeUPPqV1cNnIy0h]{Zapłon Słońca}.</p>"
+            "publicNotes": "<p>Miniaturowe słońce stworzone za pomocą impulsu @UUID[Compendium.pf2e.feats-srd.uKeUPPqV1cNnIy0h]{Zapłon Słońca}.</p>"
         }
     }
 }

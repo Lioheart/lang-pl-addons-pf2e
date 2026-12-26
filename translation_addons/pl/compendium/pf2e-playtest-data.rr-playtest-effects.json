@@ -1,5 +1,5 @@
 {
-    "label": "Testy PF2e – Efekty",
+    "label": "Materiały testowe – Efekty",
     "mapping": {
         "name": "name",
         "description": "system.description.value",
@@ -24,7 +24,7 @@
         },
         "Effect: Armored Shelter": {
             "name": "Efekt: Pancerna Osłona",
-            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.7Wyg7Z4HpK5NABep]{Pancerna Osłona}</p><p>Zyskujesz premię okoliczności +2 do KP i rzutów obronnych na Refleks przeciwko efektom obszarowym.</p>"
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.7Wyg7Z4HpK5NABep]{Pancerna Osłona}</p><p>Zyskujesz premię okolicznościową +2 do KP i rzutów obronnych na Refleks przeciwko efektom obszarowym.</p>"
         },
         "Effect: Blood for Blood (Half Level)": {
             "name": "Efekt: Krew za Krew (Połowa Poziomu)",
@@ -32,7 +32,7 @@
         },
         "Effect: Catalyzing Flask (Reinforced)": {
             "name": "Efekt: Kolba Katalizująca (Wzmocniona)",
-            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.x32HdwKV2RiGEPCw]{Kolba Katalizująca}</p><p>Zyskujesz premię statusu +1 do rzutów obronnych na Wytrwałość, Refleks lub Wolę.</p>"
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.x32HdwKV2RiGEPCw]{Kolba Katalizująca}</p><p>Zyskujesz premię statusową +1 do rzutów obronnych na Wytrwałość, Refleks lub Wolę.</p>"
         },
         "Effect: Chymist's Eye (Reinforced)": {
             "name": "Efekt: Oko Chemika (Wzmocnione)",
@@ -48,7 +48,7 @@
         },
         "Effect: Flying Hurdle Stunt": {
             "name": "Efekt: Sztuczka – Przelot nad Przeszkodą",
-            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.fokv6TmlUPqWFCzA]{Sztuczka – Przelot nad Przeszkodą}</p><p>Zyskujesz premię okoliczności +1 do Ataków wręcz przeciwko oznaczonej istocie.</p>"
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.fokv6TmlUPqWFCzA]{Sztuczka – Przelot nad Przeszkodą}</p><p>Zyskujesz premię okolicznościową +1 do Ataków wręcz przeciwko oznaczonej istocie.</p>"
         },
         "Effect: Fortify Self": {
             "name": "Efekt: Wzmocnienie Siebie",
@@ -76,7 +76,7 @@
         },
         "Effect: Share Insight": {
             "name": "Efekt: Podzielenie się Wiedzą",
-            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.QaPE8FIbbuVxcQCx]{Podzielenie się Wiedzą}</p><p>Zyskujesz korzyść zależną od wybranego narzędzia charakterystycznego.</p><p><strong>@UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.Nl1Aqj6JTdMv0qbB]{Ostrze Łaknące Krwi}</strong> Sojusznicy w odległości do 30 stóp od ciebie ignorują 3 punkty odporności twojej zdobyczy na dowolne zadawane przez nich obrażenia.</p><p><strong>@UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.iihaKfTGSfA3kExA]{Fiolki Chemika}</strong> Sojusznicy w odległości do 30 stóp od ciebie zyskują widzenie w słabym świetle lub widzenie w ciemności, jeśli już widzieli w słabym świetle. Mogą też wykrywać twoją zdobycz w promieniu 30 stóp za pomocą precyzyjnego zmysłu.</p><p><strong>@UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.6Tvz8UCMxDx0nxHa]{Poświęcony Rynsztunek}</strong> Sojusznicy w odległości do 30 stóp od ciebie zyskują premię statusu +1 do rzutów obronnych przeciwko twojej zdobyczy.</p><p><strong>@UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.e2yHoiqZP7PM22Cq]{Chroniona Kolczuga}</strong> Sojusznicy w odległości do 30 stóp od ciebie zyskują odporność 5 na obrażenia zadawane przez twoją zdobycz.</p>",
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.QaPE8FIbbuVxcQCx]{Podzielenie się Wiedzą}</p><p>Zyskujesz korzyść zależną od wybranego narzędzia charakterystycznego.</p><p><strong>@UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.Nl1Aqj6JTdMv0qbB]{Ostrze Łaknące Krwi}</strong> Sojusznicy w odległości do 30 stóp od ciebie ignorują 3 punkty odporności twojej zdobyczy na dowolne zadawane przez nich obrażenia.</p><p><strong>@UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.iihaKfTGSfA3kExA]{Fiolki Chemika}</strong> Sojusznicy w odległości do 30 stóp od ciebie zyskują widzenie w słabym świetle lub widzenie w ciemności, jeśli już widzieli w słabym świetle. Mogą też wykrywać twoją zdobycz w promieniu 30 stóp za pomocą precyzyjnego zmysłu.</p><p><strong>@UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.6Tvz8UCMxDx0nxHa]{Poświęcony Rynsztunek}</strong> Sojusznicy w odległości do 30 stóp od ciebie zyskują premię statusową +1 do rzutów obronnych przeciwko twojej zdobyczy.</p><p><strong>@UUID[Compendium.pf2e-playtest-data.rr-playtest-class-features.Item.e2yHoiqZP7PM22Cq]{Chroniona Kolczuga}</strong> Sojusznicy w odległości do 30 stóp od ciebie zyskują odporność 5 na obrażenia zadawane przez twoją zdobycz.</p>",
             "rules": {
                 "0": {
                     "choices": {
@@ -108,7 +108,7 @@
         },
         "Effect: Weapon Twist Stunt": {
             "name": "Efekt: Sztuczka – Wykręcenie Broni",
-            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.q7NLvMt4M4a6ikTZ]{Sztuczka – Wykręcenie Broni}</p><p>Otrzymujesz karę okoliczności do wybranego ataku.</p>"
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-playtest-data.rr-playtest-class-feats.Item.q7NLvMt4M4a6ikTZ]{Sztuczka – Wykręcenie Broni}</p><p>Otrzymujesz karę okolicznościową do wybranego ataku.</p>"
         }
     }
 }

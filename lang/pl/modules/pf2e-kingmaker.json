@@ -33,35 +33,35 @@
       "LAKE": "Jezioro"
     },
     "TRAVEL": {
-      "OPEN": "Otwarty teren",
+      "OPEN": "Teren otwarty",
       "DIFFICULT": "Trudny teren",
-      "GREATER": "Trudniejszy teren",
+      "GREATER": "Bardzo trudny teren",
       "WATER": "Woda",
-      "IMPASSABLE": "Nieprzejezdny"
+      "IMPASSABLE": "Teren nie do przebycia"
     },
     "DISCOVERY_TRAITS": {
       "LANDMARK": "Punkt orientacyjny",
       "STANDARD": "Standardowy",
-      "SECRET": "Sekretny"
+      "SECRET": "Tajny"
     },
     "EXPLORATION_STATES": {
       "NONE": "Brak",
       "RECON": "Rekonesans",
-      "MAP": "Zmapowany"
+      "MAP": "Sporządzono mapę"
     },
     "FEATURES": {
       "LANDMARK": "Punkt orientacyjny",
       "REFUGE": "Schronienie",
       "RUIN": "Ruina",
-      "STRUCTURE": "Struktura",
+      "STRUCTURE": "Budowla",
       "FARMLAND": "Tereny rolne",
       "ROAD": "Droga",
       "BRIDGE": "Most",
       "FORD": "Bród",
       "WATERFALL": "Wodospad",
       "HAZARD": "Zagrożenie",
-      "BLOOM": "Łąka",
-      "FREEHOLD": "Własność",
+      "BLOOM": "Wykwit",
+      "FREEHOLD": "Niezależna osada",
       "VILLAGE": "Wioska",
       "TOWN": "Miasteczko",
       "CITY": "Miasto",
@@ -80,8 +80,8 @@
       "MINE": "Kopalnia",
       "LUMBER": "Obóz drwali"
     },
-    "ToggleHexTool": "Przełącznik Sterowania Heksami",
-    "ToggleZoneBoundaries": "Przełącznik Granic Stref",
+    "ToggleHexTool": "Przełącz narzędzie do obsługi heksów",
+    "ToggleZoneBoundaries": "Pokaż lub ukryj granice stref",
     "HEXTOOL": {
       "Visibility": "Widoczność",
       "Exploration": "Eksploracja",
@@ -90,16 +90,16 @@
       "Terrain": "Teren",
       "Travel": "Podróż",
       "Explored": "Odkryty",
-      "Claimed": "Przejęto",
-      "ClaimedTooltip": "Czy heks został przejęty przez Królestwo?",
-      "Cleared": "Wyczyszczono",
-      "ClearedTooltip": "Czy heks został wyczyszczony przez Królestwo?",
+      "Claimed": "Zajęty",
+      "ClaimedTooltip": "Czy królestwo zajęło ten heks?",
+      "Cleared": "Oczyszczony",
+      "ClearedTooltip": "Czy królestwo oczyściło ten heks?",
       "Discovered": "Pokaż graczom",
-      "ShowEncounter": "Wyświetl spotkanie graczom",
-      "ShowEncounterTooltip": "Pozwala graczom zobaczyć nazwę strony dziennika, która opisuje zawartość tego heksa.",
+      "ShowEncounter": "Pokaż graczom spotkanie",
+      "ShowEncounterTooltip": "Gracze zobaczą nazwę strony dziennika z opisem tego heksu.",
       "ShowResources": "Pokaż graczom obozy i towary",
-      "ShowResourcesTooltip": "Pozwala graczom zobaczyć towary i obozy obecne na tym heksie.",
-      "ExplorationStatus": "Status eksploracji",
+      "ShowResourcesTooltip": "Gracze zobaczą obozy i towary dostępne na tym heksie.",
+      "ExplorationStatus": "Stan eksploracji",
       "ExplorationStatusTooltip": "Czy drużyna przeprowadziła rekonesans lub sporządziła mapę tego heksu?",
       "Commodity": "Towar",
       "Commodities": "Towary",
@@ -112,17 +112,17 @@
     },
     "IMPORTER": {
       "ResetState": "Zresetuj stan gry",
-      "ResetStateTooltip": "Resetuje wszystkie zapisane dane dla sceny Skradzione Ziemie (Stolen Lands), w tym postęp eksploracji drużyny, niestandardowe interesujące miejsca lub zbudowane struktury.",
+      "ResetStateTooltip": "Resetuje wszystkie zapisane dane sceny „Skradzione Ziemie” (Stolen Lands), w tym postępy eksploracji drużyny, własne punkty zainteresowania i wzniesione budowle.",
       "ActivateScene": "Aktywuj scenę początkową",
-      "ActivateSceneTooltip": "Aktywuje scenę Skradzione Ziemie (Stolen Lands) po zakończeniu importu.",
-      "DisplayJournal": "Wyświetlenie wprowadzenia",
-      "DisplayJournalTooltip": "Otwiera dziennik wprowadzający dla MG",
-      "CustomizeWorld": "Personalizacja szczegółów świata",
-      "CustomizeWorldTooltip": "Zmienia opis świata i obraz banera na ekranie ustawień.",
+      "ActivateSceneTooltip": "Po zakończeniu importu aktywuje scenę „Skradzione Ziemie” (Stolen Lands).",
+      "DisplayJournal": "Pokaż wprowadzenie",
+      "DisplayJournalTooltip": "Otwiera dziennik z wprowadzeniem dla MG.",
+      "CustomizeWorld": "Dostosuj opis i grafikę świata",
+      "CustomizeWorldTooltip": "Zmienia opis świata i grafikę banera na ekranie konfiguracji.",
       "OpenChangelog": "Otwórz dziennik zmian",
-      "OpenChangelogTooltip": "Otwiera dziennik zmian dla modułu jako okno w Foundry.",
+      "OpenChangelogTooltip": "Otwiera dziennik zmian modułu w osobnym oknie Foundry.",
       "IssueTracker": "Zgłoś problem",
-      "IssueTrackerTooltip": "Zewnętrzny link do narzędzia do śledzenia błędów dla modułu."
+      "IssueTrackerTooltip": "Otwiera zewnętrzną stronę zgłaszania błędów w module."
     }
   }
 }

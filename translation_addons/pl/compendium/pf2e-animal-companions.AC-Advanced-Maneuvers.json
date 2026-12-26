@@ -12,16 +12,16 @@
     "entries": {
         "Aerial Retreat": {
             "name": "Powietrzny Odwrót",
-            "description": "<p>Hipogryf wykonuje Atak szponem, a następnie leci z premią okolicznościową +10 stóp do szybkości lotu. Hipogryf i jego jeździec zyskują premię +2 do KP przeciwko reakcjom wywołanym przez ten ruch.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.evvqmXIieuMwFMJT]{Efekt: Odwrót (Jeździec)}</p>"
+            "description": "<p>Hipogryf wykonuje Atak szponem, a następnie Lot z premią okolicznościową +10 stóp do Szybkości lotu. Hipogryf i jego jeździec zyskują premię okolicznościową +2 do KP przeciwko reakcjom wywołanym tym ruchem.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.evvqmXIieuMwFMJT]{Efekt: Odwrót (Jeździec)}</p>"
         },
         "Antler Catapult": {
-            "name": "Katapulta Porożem",
-            "description": "<p>Łoś wykonuje jeden krok, a następnie wykonuje Atak porożem. Jeśli się poruszy i trafi, łoś może rzucić celem w miejsce, które właśnie opuścił, co jest ruchem wymuszonym.</p>"
+            "name": "Wyrzut Porożem",
+            "description": "<p>Jeleń wapiti wykonuje Krok, a następnie Atak porożem. Jeśli się poruszył i trafił, może rzucić celem w miejsce, które właśnie opuścił. Jest to ruch wymuszony.</p>"
         },
         "Badger Rage": {
             "name": "Borsuczy Szał",
-            "description": "<p><strong>Wymagania</strong> Borsuk nie jest @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} lub w szale.</p><hr /><p>Borsuk wchodzi w stan czystego szału, który trwa przez 1 minutę, dopóki nie będzie żadnych wrogów, których może dostrzec, lub dopóki nie stanie się @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny}, w zależności od tego, co nastąpi wcześniej. Nie może dobrowolnie przestać szaleć. Podczas szału na borsuka wpływają następujące czynniki.</p><ul><li>Zadaje 4 dodatkowe obrażenia atakami ugryzienia i 2 dodatkowe obrażenia atakami pazurami.</li><li>Otrzymuje karę –1 do KP.</li><li>Nie może używać akcji z cechą koncentracji. Zwierzęcy towarzysz może @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szukać} nawet podczas szału. Po tym, jak przestanie szaleć, nie może ponownie użyć Borsuczego Szału przez 1 minutę.</li></ul>",
-            "selfEffect": "Efekt: Szał Borsuka"
+            "description": "<p><strong>Wymagania</strong> Borsuk nie ma stanu @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} ani nie jest w szale.</p><hr /><p>Borsuk wpada w niepohamowany szał. Szał kończy się po 1 minucie, gdy borsuk przestaje dostrzegać jakichkolwiek wrogów lub gdy zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny}, zależnie od tego, co nastąpi najpierw. Borsuk nie może dobrowolnie zakończyć szału. W trakcie szału dotyczą go następujące zasady.</p><ul><li>Zadaje 4 dodatkowe obrażenia przy ugryzieniu i 2 dodatkowe obrażenia przy ataku pazurami.</li><li>Otrzymuje karę –1 do KP.</li><li>Nie może używać akcji z cechą koncentracji. Zwierzęcy towarzysz może jednak wykonywać akcję @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Szukanie} nawet podczas szału. Po zakończeniu szału nie może ponownie użyć Borsuczego Szału przez 1 minutę.</li></ul>",
+            "selfEffect": "Efekt: Borsuczy Szał"
         },
         "Barbed Dash": {
             "name": "Kolczasty Zryw",
@@ -29,117 +29,117 @@
         },
         "Bay": {
             "name": "Wycie",
-            "description": "<p>Ogar cienia uwalnia niesamowite wycie, próbując @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Demoralizować} każdego wroga w @Template[type:emanation|distance:20]. Te próby Demoralizacji nie wymagają języka i nie otrzymują żadnej kary z powodu nie dzielenia języka.</p>"
+            "description": "<p>Ogar cienia wydaje upiorne wycie i próbuje wykonać akcję @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Demoralizacja} przeciwko każdemu wrogowi na obszarze @Template[type:emanation|distance:20]. Te próby Demoralizacji nie wymagają użycia języka i nie podlegają karze za brak wspólnego języka.</p>"
         },
         "Bear Hug": {
             "name": "Niedźwiedzi Uścisk",
-            "description": "<p><strong>Wymagania</strong> Ostatnią akcją niedźwiedzia był udany Atak pazurami.</p><hr /><p>Niedźwiedź wykonuje kolejny Atak Pazurami na ten sam cel. Jeśli ten Atak trafi, cel zostanie również @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Chwycony}, tak jakby niedźwiedziowi udało się @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Chwycić} cel.</p>"
+            "description": "<p><strong>Wymagania</strong> Ostatnią akcją niedźwiedzia był udany Atak pazurami.</p><hr /><p>Niedźwiedź wykonuje kolejny Atak pazurami przeciwko temu samemu celowi. Jeśli trafi, cel zyskuje również stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}, tak jak w przypadku udanej próby @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Chwytania} przez niedźwiedzia.</p>"
         },
         "Bellowing Croak": {
             "name": "Donośny Rechot",
-            "description": "<p>Twoja królewska ropucha wydaje ogłuszający rechot. Wszystkie istoty w obszarze @Template[type:emanation|distance:15] otrzymują @Damage[floor(@actor.level/2)d6[sonic]|options:area-damage] obrażeń za każde 2 poziomy ropuchy (@Check[type:fortitude|against:bellowing-croak|basic:true]). Przy ustalaniu ST uwzględnij modyfikator Kondycji ropuchy i poziom biegłości wyszkolony, a jeśli ropucha jest wyspecjalizowana, poziom eksperta.</p>"
+            "description": "<p>Twoja królewska ropucha wydaje ogłuszający rechot. Każde stworzenie na obszarze @Template[type:emanation|distance:15] otrzymuje @Damage[floor(@actor.level/2)d6[sonic]|options:area-damage] obrażeń za każde 2 poziomy ropuchy (@Check[type:fortitude|against:bellowing-croak|basic:true]). Przy ustalaniu ST uwzględnij modyfikator Kondycji ropuchy i stopień biegłości „trening”, a jeśli ropucha jest wyspecjalizowana, stopień eksperta.</p>"
         },
         "Blood Feast": {
             "name": "Krwawa Uczta",
-            "description": "<p>Twój wampiryczny zwierzęcy towarzysz atakuje krwawiącego wroga i pije jego krew. Twój towarzysz próbuje wykonać Atak przeciwko istocie, która aktualnie otrzymuje trwałe obrażenia od krwawienia. Atak zadaje 2d8 dodatkowych obrażeń. Jeśli Atak trafi i zada obrażenia, twój wampiryczny zwierzęcy towarzysz zyskuje tymczasowe Punkty Wytrzymałości równe połowie twojego poziomu, które utrzymują się do 1 minuty.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.q6fSAYeFEf1B5Bu7]{Efekt: Krwawa Uczta}</p>"
+            "description": "<p>Twój wampiryczny zwierzęcy towarzysz atakuje krwawiącego wroga i spija jego krew. Wykonuje Atak przeciwko stworzeniu, które otrzymuje trwałe obrażenia od krwawienia. Atak zadaje dodatkowo 2k8 obrażeń. Jeśli trafi i zada obrażenia, towarzysz zyskuje na maksymalnie 1 minutę tymczasowe PW w liczbie równej połowie twojego poziomu.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.q6fSAYeFEf1B5Bu7]{Efekt: Krwawa Uczta}</p>"
         },
         "Boar Charge": {
             "name": "Szarża Dzika",
-            "description": "<p>Dzik podbiega dwukrotnie w prostej linii, a następnie wykonuje Atak Kłem. Dopóki porusza się na odległość co najmniej 20 stóp, otrzymuje premię +2 do rzutu ataku.</p>"
+            "description": "<p>Dzik dwukrotnie wykonuje Bieg w linii prostej, a następnie Atak kłem. Jeśli przebył co najmniej 20 stóp, zyskuje premię okolicznościową +2 do rzutu na atak.</p>"
         },
         "Bony Constriction": {
-            "name": "Kościsty Uścisk",
-            "description": "<p><strong>Wymagania</strong> Dusiciel ma istotę w stanie @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}.</p><hr><p>Szkieletowy dusiciel zadaje pochwyconej istocie ostrymi żebrami @Damage[12[piercing]] obrażeń. Istota musi wykonać rzut obronny @Check[fortitude|basic|against:bony-constriction]. Jeśli dusiciel jest wyspecjalizowanym towarzyszem, zwiększ obrażenia do @Damage[20[piercing]|shortLabel]. ST wyznacz na podstawie modyfikatora Kondycji dusiciela i poziomu biegłości wyszkolony lub ekspert, jeśli jest wyspecjalizowany.</p>"
+            "name": "Kościany Uścisk",
+            "description": "<p><strong>Wymagania</strong> Dusiciel nadał stworzeniu stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}, który nadal trwa.</p><hr><p>Szkieletowy dusiciel wbija ostre żebra w pochwycone stworzenie i zadaje mu @Damage[12[piercing]] obrażeń. Stworzenie musi wykonać rzut obronny @Check[fortitude|basic|against:bony-constriction]. Jeśli dusiciel jest wyspecjalizowanym towarzyszem, zwiększ obrażenia do @Damage[20[piercing]|shortLabel]. Przy ustalaniu ST uwzględnij modyfikator Kondycji dusiciela i stopień biegłości „trening”, a jeśli dusiciel jest wyspecjalizowany, stopień eksperta.</p>"
         },
         "Bouncing Slam": {
-            "name": "Podskakujące Zderzenie",
-            "description": "<p>Gibtas skacze w kierunku średniej lub mniejszej istoty, lądując w jej przestrzeni i @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Pcha} stworzenie. Jeśli Pchnięcie się nie powiedzie, gibtas odbija się z pola celu na sąsiednie pole, które wybierze cel.</p>"
+            "name": "Uderzenie z Odbicia",
+            "description": "<p>Gibtas wykonuje Skok w stronę Średniego lub mniejszego stworzenia, ląduje na jego polu i próbuje @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Pchnięcia}. Jeśli Pchnięcie się nie powiedzie, gibtas odbija się od pola celu i ląduje na wybranym przez cel sąsiednim polu.</p>"
         },
         "Bounding Retreat": {
             "name": "Odwrót Susem",
-            "description": "<p>Antylopa Skacze dwa razy. Jeśli ma jeźdźca, może zostawić go w pustej przestrzeni, gdy z niej wyskakuje.</p>"
+            "description": "<p>Antylopa wykonuje dwa Skoki. Jeśli ma jeźdźca, może go zostawić w pustej przestrzeni, z której wykonuje Skok.</p>"
         },
         "Breach": {
-            "name": "Wyłom",
-            "description": "<p>Orka pływa z maksymalną szybkością, a następnie wyskakuje pionowo z wody na wysokość do 25 stóp, wykonując Atak na istotę w dowolnym momencie skoku (pozwala to zaatakować istotę znajdującą się w odległości do 30 stóp od powierzchni wody). Po wykonaniu Ataku orka spada z powrotem do wody.</p>"
+            "name": "Wyskoczenie z Wody",
+            "description": "<p>Orka wykonuje Pływanie na odległość do swojej Szybkości pływania, po czym wyskakuje pionowo z wody na wysokość do 25 stóp. W dowolnej chwili podczas Skoku wykonuje Atak przeciwko stworzeniu (pozwala jej to zaatakować stworzenie w odległości do 30 stóp od powierzchni wody). Po Ataku orka z pluskiem wpada z powrotem do wody.</p>"
         },
         "Bucking Frenzy": {
             "name": "Wściekłe Wierzganie",
-            "description": "<p>Bojowa świnia obraca swój strach we wściekłość i zaczyna dziko wierzgać. Zmniejsz u niej wartość stanu @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL] o 1 (minimum 0). Następnie świnia wykonuje Ataki racicami przeciwko maksymalnie trzem różnym wrogom w zasięgu. Każdy z tych Ataków otrzymuje karę –2 do rzutu ataku, chyba że świnia rozpoczęła turę ze stanem Przestraszony. Każdy atak wlicza się do kary za wielokrotne ataki, ale kara wzrasta dopiero po wykonaniu wszystkich ataków.</p>"
+            "description": "<p>Świnia bojowa przemienia strach we wściekłość i zaczyna dziko wierzgać. Zmniejsz wartość jej stanu @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL] o 1 (minimum 0). Następnie świnia bojowa wykonuje Ataki racicami przeciwko maksymalnie trzem różnym wrogom w swoim zasięgu. Otrzymuje karę –2 do rzutu na każdy z tych ataków, chyba że rozpoczęła turę ze stanem Przestraszony. Każdy atak wlicza się do kary za wielokrotny atak, ale kara wzrasta dopiero po wykonaniu wszystkich ataków.</p>"
         },
         "Bucking Trample": {
             "name": "Wierzganie i Tratowanie",
-            "description": "<p>Yzobu wykonuje Bieg do swojej Szybkości. Podczas tego ruchu może wykonać maksymalnie dwa Ataki. Każdy Atak można wykonać w dowolnej chwili podczas ruchu, ale muszą być skierowane przeciwko różnym celom.</p>"
+            "description": "<p>Yzobu wykonuje Bieg na odległość do swojej Szybkości. Podczas tego ruchu może wykonać do dwóch Ataków. Każdy z nich może wykonać w dowolnym momencie ruchu, ale muszą być skierowane przeciwko różnym celom.</p>"
         },
         "Burrowing Ambush": {
-            "name": "Zasadzka spod ziemi",
-            "description": "<p>Twój kret zakopuje się i wykonuje Atak. Jeśli kret rozpoczął ruch pod ziemią, cel ataku jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>"
+            "name": "Zasadzka spod Ziemi",
+            "description": "<p>Twój kret wykonuje Przekopywanie i Atak. Jeśli rozpoczął ruch pod ziemią, cel ma stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} wobec tego ataku.</p>"
         },
         "Careful Withdraw": {
             "name": "Ostrożne Wycofanie",
-            "description": "<p>Nożne krzesło ostrożnie wyciąga cię z niebezpiecznej sytuacji. Robi dwa Kroki, a następnie Biegnie.</p>"
+            "description": "<p>Kroczące krzesło ostrożnie wyprowadza cię z niebezpiecznej sytuacji. Wykonuje dwa Kroki, a następnie Bieg.</p>"
         },
         "Cat Pounce": {
-            "name": "Koci Podskok",
-            "description": "<p>Kot Biegnie, a następnie Atakuje. Jeśli został @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryty} w momencie rozpoczęcia Kociego Podskoku, pozostaje niewykryty aż do zakończenia ataku.</p>"
+            "name": "Koci Sus",
+            "description": "<p>Kot wykonuje Bieg, a następnie Atak. Jeśli na początku Kociego Susu miał stan @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryty}, zachowuje go do zakończenia ataku.</p>"
         },
         "Circling Flyby": {
-            "name": "Okrążający Przelot",
-            "description": "<p>Twój żywiołak powietrza leci po okręgu, rażąc wrogów podmuchami, po czym wraca do pozycji wyjściowej. Żywiołak powietrza wzlatuje do połowy swojej szybkości, wykonuje dwa Ataki podmuchem, a następnie ponownie wzlatuje do połowy swojej szybkości, aby powrócić do pierwotnej lokalizacji. Oba ataki wliczają się do kary za wielokrotne ataki żywiołaka powietrza, ale kara nie zwiększa się, dopóki nie wykona on obu ataków.</p>"
+            "name": "Przelot po Okręgu",
+            "description": "<p>Twój żywiołak powietrza zatacza krąg w powietrzu. Smaga wrogów podmuchami, po czym wraca do punktu wyjścia. Wykonuje Lot na odległość do połowy swojej Szybkości i dwa Ataki podmuchem, po czym ponownie wykonuje Lot na odległość do połowy swojej Szybkości, by wrócić na miejsce. Oba ataki wliczają się do kary za wielokrotny atak, ale kara wzrasta dopiero po wykonaniu obu.</p>"
         },
         "Color Swirl": {
             "name": "Wir Barw",
-            "description": "<p>Twoja salamandra błyskawicznie zmienia kolory, układając je w przyprawiające o zawrót głowy wzory. Istota w odległości do 30 stóp musi wykonać rzut obronny na Wytrwałość przeciwko wyższemu z twoich ST klasy i ST zaklęcia. W razie porażki odczuwa @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}, a w razie krytycznej porażki @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2}.</p>"
+            "description": "<p>Twoja salamandra błyskawicznie zmienia barwy, tworząc przyprawiające o zawrót głowy wzory. Jedno stworzenie w promieniu 30 stóp musi wykonać rzut obronny na Wytrwałość przeciwko twojemu Klasowemu ST lub ST zaklęć, zależnie od tego, który jest wyższy. W razie porażki zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}, a w razie krytycznej porażki @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2}.</p>"
         },
         "Constrict": {
             "name": "Zaciskanie",
-            "description": "<p><strong>Wymagania</strong> Wąż @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycił} mniejsze stworzenie.</p><hr /><p>Wąż zadaje @Damage[12[bludgeoning]] obrażeń chwyconej istocie; istota musi wykonać rzut obronny @Check[fortitude|basic] przeciwko ST twojej klasy. Jeśli wąż jest wyspecjalizowanym zwierzęcym towarzyszem, obrażenia te wzrastają do @Damage[20[bludgeoning]|shortLabel].</p>"
+            "description": "<p><strong>Wymagania</strong> Wąż nadał mniejszemu od siebie stworzeniu stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}, który nadal trwa.</p><hr /><p>Wąż zadaje pochwyconemu stworzeniu @Damage[12[bludgeoning]] obrażeń. Stworzenie musi wykonać rzut obronny @Check[fortitude|basic] przeciwko twojemu Klasowemu ST. Jeśli wąż jest wyspecjalizowanym zwierzęcym towarzyszem, zwiększ obrażenia do @Damage[20[bludgeoning]|shortLabel].</p>"
         },
         "Crab Cannon": {
-            "name": "Działo Kraba",
-            "description": "<p>Krab durian zwija się ciasno, przybierając kształt kuli. Następnie wystrzeliwuje swój potężny pazur w cel znajdujący się w promieniu 20 stóp. Kiedy wyląduje, wykonuje atak pazurami, ale obrażenia są obuchowe, a nie kłute. W przypadku trafienia cel zostaje @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} na 1 rundę, a atak zadaje dodatkowe @Damage[1d8[untyped]] obrażeń lub 2k8 dodatkowych obrażeń, jeśli krab jest wyspecjalizowany.</p>"
+            "name": "Krabia Armata",
+            "description": "<p>Twój krab durian zwija się w ciasną kulę, po czym odbija się potężnymi szczypcami i wystrzeliwuje w stronę celu w promieniu 20 stóp. Lądując, wykonuje Atak szczypcami, który zadaje obrażenia obuchowe zamiast kłutych. W razie trafienia cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} na 1 rundę, a Atak zadaje dodatkowo @Damage[1d8[untyped]] obrażeń lub 2k8 dodatkowych obrażeń, jeśli krab jest wyspecjalizowany.</p>"
         },
         "Crushing Embrace": {
             "name": "Miażdżący Uścisk",
-            "description": "<p>Głowonóg oplata wroga mackami i miażdży go. Wykonuje Atak ramieniem. Przy trafieniu cel automatycznie zostaje @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} przez głowonoga, a następnie otrzymuje @Damage[1d6[bludgeoning]] obrażeń. Jeśli twój głowonóg jest zwinny lub dziki, obrażenia obuchowe wzrastają do @Damage[2d6[bludgeoning]|shortLabel].</p>"
+            "description": "<p>Głowonóg oplata wroga mackami i miażdży go. Wykonuje Atak ramieniem. Jeśli trafi, cel automatycznie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} za sprawą głowonoga, a następnie otrzymuje @Damage[1d6[bludgeoning]] obrażeń. Jeśli twój głowonóg jest zwinny lub dziki, obrażenia obuchowe wzrastają do @Damage[2d6[bludgeoning]|shortLabel].</p>"
         },
         "Darting Attack": {
-            "name": "Gwałtowny Atak",
-            "description": "<p>Raptor robi Krok do 10 stóp, a następnie atakuje, lub Atakuje, a następnie robi Krok do 10 stóp.</p>"
+            "name": "Błyskawiczny Atak",
+            "description": "<p>Dromeozaur wykonuje Krok na odległość do 10 stóp, a następnie Atak lub najpierw Atak, a potem Krok na odległość do 10 stóp.</p>"
         },
         "Darting Stab": {
-            "name": "Gwałtowne Dźgnięcie",
-            "description": "<p>Olbrzymia osa lata do 15 stóp, a następnie Atakuje lub Atakuje, a następnie lata do 15 stóp.</p>"
+            "name": "Błyskawiczne Użądlenie",
+            "description": "<p>Olbrzymia osa wykonuje Lot na odległość do 15 stóp, a następnie Atak lub najpierw Atak, a potem Lot na odległość do 15 stóp.</p>"
         },
         "Death Roll": {
-            "name": "Rzut Śmierci",
-            "description": "<p><strong>Wymagania</strong> Krokodyl ma stworzenie @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycone}</p><hr /><p>Krokodyl podkula nogi i szybko się zwija, wykręcając ofiarę. Wykonuje Atak szczękami z premią +2 do rzutu ataku przeciwko złapanej istocie. Jeśli trafi, powoduje również @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócenie} stworzenia. Jeśli nie trafi, uwalnia stworzenie.</p>"
+            "name": "Śmiertelny Obrót",
+            "description": "<p><strong>Wymagania</strong> Krokodyl nadał stworzeniu stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}, który nadal trwa.</p><hr /><p>Krokodyl podkurcza łapy i gwałtownie obraca się wokół własnej osi, wykręcając ciało ofiary. Wykonuje Atak szczękami przeciwko pochwyconemu stworzeniu z premią okolicznościową +2 do rzutu na atak. Jeśli trafi, dodatkowo nadaje stworzeniu stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. Jeśli chybi, wypuszcza stworzenie.</p>"
         },
         "Death from Above": {
             "name": "Śmierć z Wysoka",
-            "description": "<p>Latająca wiewiórka spada na cel, wściekle atakując go pazurami. Latająca wiewiórka spada na puste miejsce obok celu, nie odnosząc żadnych obrażeń i wykonuje dwa Ataki pazurami. Oba ataki wliczają się do jej kary za wielokrotny atak, ale kara nie wzrasta aż do momentu wykonania obu ataków.</p>"
+            "description": "<p>Latająca wiewiórka spada na cel i zaciekle drapie go pazurami. Ląduje na wolnym polu obok celu, nie otrzymując obrażeń, i wykonuje dwa Ataki pazurami. Oba ataki wliczają się do kary za wielokrotny atak, ale kara wzrasta dopiero po wykonaniu obu.</p>"
         },
         "Defensive Curl": {
-            "name": "Obronny Kłęb",
-            "description": "<p>Łuskowiec zwija się w kłębek, aby się bronić. Zyskuje premię +2 do KP. Każda istota, która trafi łuskowca nieuzbrojonym atakiem w walce wręcz, gdy ten jest w swoim Obronnym Kłębie, otrzymuje [[/r 2d6[persistent,bleed]]] obrażeń. Łuskowiec nie może się poruszać, używać ataków bez broni, ani podejmować innych akcji wymagających użycia kończyn, gdy jest w Obronnym Kłębie, ale może rozwinąć się w ramach pojedynczej akcji, kończąc efekty Obronnego Kłebu.</p>",
-            "selfEffect": "Efekt: Obronny Kłęb"
+            "name": "Obronne Zwinięcie",
+            "description": "<p>Łuskowiec zwija się w kulę, by się bronić. Zyskuje premię okolicznościową +2 do KP. Każde stworzenie, które w trakcie Obronnego Zwinięcia trafi łuskowca atakiem wręcz bez broni, otrzymuje [[/r 2d6[persistent,bleed]]] obrażeń. W trakcie Obronnego Zwinięcia łuskowiec nie może się poruszać, używać ataków bez broni ani wykonywać innych akcji wymagających użycia kończyn. Może się jednak rozwinąć w ramach jednej akcji, kończąc efekty Obronnego Zwinięcia.</p>",
+            "selfEffect": "Efekt: Obronne Zwinięcie"
         },
         "Defensive Curl (Hermit Krait)": {
-            "name": "Obronny Kłęb (Wąż pustelnik)",
-            "description": "<p>Wąż pustelnik chowa głowę do skorupy, aby się chronić. Zyskuje premię +2 do KP i premię +4 do każdego testu udawania zwykłej skorupy. Każda istota, która trafi węża pustelnika atakiem bez broni w walce wręcz, gdy ten znajduje się w swojej obronnej skorupie, otrzymuje obrażenia @Damage[2d6[persistent,poison]], gdy jedna z głów węża wystrzeliwuje z wnętrza skorupy. Będąc w skorupie, wąż pustelnik nie może się poruszać ani podejmować innych działań wymagających użycia kończyn, ale może wysunąć się ze skorupy w ramach pojedynczej akcji, kończącej efekty Obronnego Kłęba.</p>",
-            "selfEffect": "Efekt: Obronny Kłęb (Wąż pustelnik)"
+            "name": "Obronne Zwinięcie (Wąż Pustelnik)",
+            "description": "<p>Wąż pustelnik chowa głowy w muszli, by się chronić. Zyskuje premię okolicznościową +2 do KP oraz premię okolicznościową +4 do wszystkich testów udawania zwykłej muszli. Każde stworzenie, które w trakcie Obronnego Zwinięcia trafi węża atakiem wręcz bez broni, otrzymuje @Damage[2d6[persistent,poison]] obrażeń, gdy jedna z głów węża błyskawicznie wysuwa się z muszli i kąsa napastnika. W muszli wąż pustelnik nie może się poruszać ani wykonywać innych akcji wymagających użycia kończyn. Może się jednak wysunąć z muszli w ramach jednej akcji, kończąc efekty Obronnego Zwinięcia.</p>",
+            "selfEffect": "Efekt: Obronne Zwinięcie (Wąż Pustelnik)"
         },
         "Disgusting Gallop": {
             "name": "Obrzydliwy Galop",
-            "description": "<p>Wierzchowiec zombie wykonuje dwukrotny bieg, rozpylając przy tym cuchnącą ślinę. Raz podczas tego ruchu wybierz istotę sąsiadującą z wierzchowcem zombie. Ślina pryska na nią, a istota musi wykonać rzut obronny @Check[fortitude|against:disgusting-gallop] lub otrzymać @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}.</p><p>Istota jest wtedy tymczasowo odporna na ślinę przez 24 godziny. Używa to wytrenowanego ST używając modyfikatora Kondycji wierzchowca zombie lub eksperckiego ST jeśli wierzchowiec jest wyspecjalizowany.</p>"
+            "description": "<p>Rumak zombie dwukrotnie wykonuje Bieg, rozpryskując dookoła cuchnącą ślinę. Raz podczas tego ruchu wybierz stworzenie sąsiadujące z rumakiem. Opryskane śliną stworzenie musi odnieść sukces w rzucie obronnym @Check[fortitude|against:disgusting-gallop], inaczej zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}.</p><p>Następnie stworzenie zyskuje tymczasową niewrażliwość na ślinę na 24 godziny. Przy ustalaniu ST uwzględnij modyfikator Kondycji rumaka zombie i stopień biegłości „trening”, a jeśli rumak jest wyspecjalizowany, stopień eksperta.</p>"
         },
         "Distracting Spray": {
-            "name": "Rozpraszający Rozprysk",
-            "description": "<p>Kapibara spryskuje sąsiedni cel swoimi gruczołami zapachowymi. Cel musi wykonać rzut obronny @Check[fortitude|against:distracting-spray]. Zmycie piżma wymaga akcji Interakcji i kończy efekt. Używa to wytrenowanego ST używając modyfikatora Kondycji kapibary lub eksperckiego ST jeśli kapibara jest wyspecjalizowana.</p><hr /><p><strong>Krytyczny Sukces</strong> Nie ma to wpływu na stworzenie.</p><p><strong>Sukces</strong> Stworzenie jest @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarne 1} przez 1 rundę.</p><p><strong>Porażka</strong> Stworzenie jest niezdarne 1 przez 1 minutę.</p><p><strong>Krytyczna Porażka</strong> Stworzenie jest @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarne 2} przez 1 minutę.</p>"
+            "name": "Rozpraszająca Wydzielina",
+            "description": "<p>Kapibara opryskuje sąsiedni cel wydzieliną gruczołów zapachowych. Cel musi wykonać rzut obronny @Check[fortitude|against:distracting-spray]. Starcie piżma wymaga akcji Interakcja i kończy efekt. Przy ustalaniu ST uwzględnij modyfikator Kondycji kapibary i stopień biegłości „trening”, a jeśli kapibara jest wyspecjalizowana, stopień eksperta.</p><hr /><p><strong>Krytyczny Sukces</strong> Efekt nie wpływa na stworzenie.</p><p><strong>Sukces</strong> Stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} na 1 rundę.</p><p><strong>Porażka</strong> Stworzenie zyskuje stan Niezdarny 1 na 1 minutę.</p><p><strong>Krytyczna Porażka</strong> Stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2} na 1 minutę.</p>"
         },
         "Diving Skewer": {
-            "name": "Szpikulec Nurkowy",
-            "description": "<p>Wywerna podlatuje do połowy swojej szybkości, a następnie wykonuje atak żądłem. Jeśli atak się powiedzie, cel zostanie również @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Powalony}. Jeśli atak powiedzie się krytycznie, cel otrzyma również obrażenia @Damage[2d6[persistent,poison]].</p>",
+            "name": "Przebicie w Locie Nurkowym",
+            "description": "<p>Wiwerna wykonuje Lot na odległość do połowy swojej Szybkości, a następnie Atak żądłem. Jeśli trafi, cel dodatkowo zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. W razie krytycznego sukcesu Ataku cel otrzymuje też @Damage[2d6[persistent,poison]] obrażeń.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.Wyvern.DivingSkewer.Note"
@@ -151,168 +151,168 @@
             "description": "<p>Olbrzymia ważka wykonuje Lot i w dowolnym momencie tego ruchu wykonuje Atak żuwaczkami.</p>"
         },
         "Drench": {
-            "name": "Zalanie",
-            "description": "<p>Twój żywiołak wody zalewa pobliskie pożary, aby je ugasić. Żywiołak gasi wszystkie pożary w obszarze @Template[type:emanation|distance:5]. Żywiołak automatycznie gasi wszystkie niemagiczne pożary i próbuje przeciwdziałać magicznym pożarom (jego modyfikator przeciwdziałania jest równy modyfikatorowi ataku za pomocą Ataku falą, niemodyfikowanemu przez żadne premie lub efekty, które mają zastosowanie do rzutów ataku).</p>"
+            "name": "Gaszenie",
+            "description": "<p>Twój żywiołak wody zalewa pobliskie płomienie, by je ugasić. Gasi wszystkie ognie na obszarze @Template[type:emanation|distance:5]. Niemagiczne ognie gasi automatycznie, a magicznym próbuje przeciwdziałać. Jego modyfikator przeciwdziałania jest równy modyfikatorowi Ataku falą bez uwzględniania premii i efektów wpływających na rzuty na atak.</p>"
         },
         "Enamoring Exhalation": {
-            "name": "Oczarowujący Wydech",
-            "description": "<p>Twój smoczątko zachwyca wszystkich w pobliżu, wydzielając @Template[type:cone|distance:15] feromonów, które fascynują wszystkich w zasięgu. Każda istota w tym obszarze jest @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Zauroczona} tobą i twoim Smoczątkiem do końca twojej następnej tury, chyba że uda jej się wykonać rzut obronny @Check[type:fortitude|against:enamoring-exhalation|basic:true]. W tym przypadku stosuje się wytrenowaną wartość ST przy użyciu modyfikatora Charyzmy Smoczątka lub wartość ST eksperta, jeśli Smoczątko jest wyspecjalizowane.</p>"
+            "name": "Urzekające Tchnienie",
+            "description": "<p>Twoje smoczątko wierzchowe oczarowuje pobliskie stworzenia, wydychając chmurę feromonów na obszarze @Template[type:cone|distance:15]. Każde stworzenie na tym obszarze zyskuje wobec ciebie i smoczątka stan @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Zafascynowany} do końca twojej następnej tury, chyba że odniesie sukces w rzucie obronnym @Check[type:fortitude|against:enamoring-exhalation|basic:true]. Przy ustalaniu ST uwzględnij modyfikator Charyzmy smoczątka i stopień biegłości „trening”, a jeśli smoczątko jest wyspecjalizowane, stopień eksperta.</p>"
         },
         "Extend Pseudopod": {
-            "name": "Przedłużona Nibynóżka",
-            "description": "<p>Krzesło wydłuża się, zapewniając swojemu Atakowi cechę Zasięg 10 stóp do początku następnej tury.</p>"
+            "name": "Wydłużenie Nibynóżki",
+            "description": "<p>Twoje krzesło wydłuża się. Do początku twojej następnej tury jego Atak nibynóżką zyskuje cechę zasięg wręcz 10 stóp.</p>"
         },
         "Feast on the Fallen": {
-            "name": "Uczta Poległych",
-            "description": "<p><strong>Częstotliwość</strong> raz na godzinę</p><p><strong>Wyzwalacz</strong> Istota sąsiadująca z sępem zostaje zredukowana do 0 Punktów Wytrzymałości</p><hr /><p>Sęp zjada kawałek pokonanego wroga, odzyskując @Damage[18[healing]] Punktów Wytrzymałości. Jeśli sęp jest wyspecjalizowanym zwierzęcym towarzyszem, liczba odzyskanych Punktów Wytrzymałości wzrasta do @Damage[30[healing]|shortLabel].</p>"
+            "name": "Uczta na Zwłokach",
+            "description": "<p><strong>Częstotliwość</strong> raz na godzinę</p><p><strong>Wyzwalacz</strong> Liczba PW stworzenia sąsiadującego z sępem spada do 0.</p><hr /><p>Sęp zjada kawałek ciała pokonanego wroga i odzyskuje @Damage[18[healing]] PW. Jeśli sęp jest wyspecjalizowanym zwierzęcym towarzyszem, zwiększ liczbę odzyskanych PW do @Damage[30[healing]|shortLabel].</p>"
         },
         "Fire Breath": {
-            "name": "Ogniste Zionięcie",
-            "description": "<p><strong>Częstotliwość</strong> raz na godzinę</p><hr /><p>Smoczydło wierzchowe zionie w obszarze @Template[type:cone|distance:30] ogniem, zadając @Damage[(max(1,floor(@actor.level/2)))d6[fire]|options:area-damage]{1k6 obrażeń od ognia na każde 2 poziomy} smoczydła wszystkim istotom w okolicy (rzut obronny @Check[reflex|basic|options:area-effect|against:fire-breath]). Używa się do tego ST wytrenowania używając modyfikatora Kondycji smoczydła lub ST eksperta, jeśli smoczydło jest wyspecjalizowane.</p>"
+            "name": "Zionięcie Ogniem",
+            "description": "<p><strong>Częstotliwość</strong> raz na godzinę</p><hr /><p>Smoczydło wierzchowe zionie ogniem na obszarze @Template[type:cone|distance:30], zadając wszystkim stworzeniom na tym obszarze @Damage[(max(1,floor(@actor.level/2)))d6[fire]|options:area-damage]{1k6 obrażeń od ognia za każde 2 poziomy} smoczydła (@Check[reflex|basic|options:area-effect|against:fire-breath]). Przy ustalaniu ST uwzględnij modyfikator Kondycji smoczydła i stopień biegłości „trening”, a jeśli smoczydło jest wyspecjalizowane, stopień eksperta.</p>"
         },
         "Flamethrower": {
             "name": "Miotacz Płomieni",
-            "description": "<p><strong>Częstotliwość</strong> raz na 10 minut</p>\n<hr />\n<p>Żywiołak ognia wykonuje Atak wiązką przeciwko wszystkim stworzeniom w obszarze @Template[type:line|distance:60], nawet tym, które nie znajdują się w zasięgu Ataku wiązką. Wszystkie te Ataki wliczają się do kary za wielokrotne ataki żywiołaka ognia, ale nie zwiększa się ona do momentu wykonania wszystkich Ataków.</p>"
+            "description": "<p><strong>Częstotliwość</strong> raz na 10 minut</p>\n<hr />\n<p>Żywiołak ognia wykonuje Atak wicią przeciwko każdemu stworzeniu na obszarze @Template[type:line|distance:60], nawet jeśli znajduje się ono poza zasięgiem Ataku wicią. Wszystkie te Ataki wliczają się do kary za wielokrotny atak żywiołaka, ale kara wzrasta dopiero po wykonaniu ich wszystkich.</p>"
         },
         "Float": {
-            "name": "Dryfowanie",
-            "description": "<p><strong>Wyzwalacz</strong> Grzyb parasolowy spada.</p>\n<hr />\n<p>Grzyb parasolowy nadmuchuje pęcherze powietrza i zaczyna się obracać, aby zatrzymać upadek. Spowalnia opadanie do 60 stóp na rundę. Może wykonać tę reakcję, nawet jeśli jest @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny}.</p>"
+            "name": "Spowolnienie Upadku",
+            "description": "<p><strong>Wyzwalacz</strong> Grzyb parasolowy spada.</p>\n<hr />\n<p>Grzyb parasolowy napełnia powietrzem pęcherze pławne i zaczyna wirować, by wyhamować upadek. Spada z szybkością 60 stóp na rundę. Może użyć tej reakcji nawet wtedy, gdy ma stan @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Nieprzytomny}.</p>"
         },
         "Flower Dance": {
             "name": "Taniec Kwiatów",
-            "description": "<p>Kwiatowy pancernik staje na tylnych nogach i zaczyna machać i tańczyć, pokazując swoje olśniewające piękno, aby odwrócić uwagę napastników. Próbuje @UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{Zmylić} wybraną istotę, używając umiejętności [[/act feint skill=performance]]{Występy} zamiast Oszustwa. Jeśli się powiedzie (lub powiedzie się krytycznie), cel zostanie @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Oodsłonięty} wobec ciebie, a nie wobec twojego kwiatowego pancernika.</p>"
+            "description": "<p>Sundaflora prostuje się na tylnych łapach, kołysze się i tańczy. Popisuje się olśniewającą urodą, by rozproszyć napastników. Próbuje wykonać akcję @UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{Finta} przeciwko wybranemu stworzeniu, używając [[/act feint skill=performance]]{Występów} zamiast Oszustwa. W razie sukcesu lub krytycznego sukcesu cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} wobec ciebie zamiast wobec sundaflory.</p>"
         },
         "Flyby Attack": {
             "name": "Atak w przelocie",
-            "description": "<p>Ptak leci i wykonuje Atak szponem w dowolnym punkcie trasy.</p>"
+            "description": "<p>Ptak wykonuje Lot i w dowolnym momencie tego ruchu wykonuje Atak szponem.</p>"
         },
         "Flying Strafe": {
-            "name": "Latający Ostrzał",
-            "description": "<p>Gryfon podlatuje do swojej prędkości lotu i wykonuje dwa Ataki szponami w dowolnym momencie, każdy przeciwko innemu stworzeniu.</p>"
+            "name": "Natarcie z Powietrza",
+            "description": "<p>Gryf wykonuje Lot na odległość do swojej Szybkości lotu. W dowolnych momentach tego ruchu wykonuje dwa Ataki szponem, każdy przeciwko innemu stworzeniu.</p>"
         },
         "Frightening Display": {
             "name": "Przerażający Pokaz",
-            "description": "<p>Twoja małpa wykonuje głośny i przerażający pokaz, wytrącając wroga z równowagi. Małpa próbuje @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Demoralizować} wybraną istotę; ten pokaz zyskuje cechę wizualną i nie wymaga języka. Podczas gdy cel jest @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony} tą zdolnością, jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} względem twojej małpy.</p>"
+            "description": "<p>Twoja małpa urządza hałaśliwy i przerażający pokaz, by wytrącić wroga z równowagi. Próbuje wykonać akcję @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Demoralizacja} przeciwko wybranemu stworzeniu. Ten pokaz zyskuje cechę wzrokową i nie wymaga użycia języka. Dopóki cel ma stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony} za sprawą tej zdolności, ma również stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} wobec twojej małpy.</p>"
         },
         "Gallop": {
             "name": "Galop",
-            "description": "<p>Koń dwukrotnie wykonuje Bieg z premią okoliczności do Szybkości +10 stóp.</p>"
+            "description": "<p>Koń dwukrotnie wykonuje Bieg z premią okolicznościową +10 stóp do Szybkości.</p>"
         },
         "Gnash": {
-            "name": "Zgrzytanie",
-            "description": "<p><strong>Wymagania</strong> Ostatnią akcją odciętej głowy był udany Atak szczękami. </p><hr /><p>Twoja odcięta głowa gwałtownie szarpie się w przód i w tył, próbując wyrwać kęs ciała. Wykonuje kolejny Atak szczękami przeciwko temu samemu celowi. Przy trafieniu oprócz zwykłych obrażeń zadaje dodatkowo @Damage[1d6[persistent,bleed]] obrażeń.</p>"
+            "name": "Rozszarpujące Ugryzienie",
+            "description": "<p><strong>Wymagania</strong> Ostatnią akcją odciętej głowy był udany Atak szczękami.</p><hr /><p>Twoja odcięta głowa gwałtownie potrząsa ofiarą, próbując wyrwać kęs ciała. Wykonuje kolejny Atak szczękami przeciwko temu samemu celowi. Jeśli trafi, oprócz zwykłych obrażeń zadaje dodatkowo @Damage[1d6[persistent,bleed]] obrażeń.</p>"
         },
         "Gnaw": {
             "name": "Obgryzanie",
-            "description": "<p><strong>Wymagania</strong> Ostatnią akcją zwierzęcego towarzysza był udany Atak szczękami.</p><hr /><p>Cel Ataku otrzymuje @Damage[1d6[persistent,bleed]] obrażeń i otrzymuje karę do Szybkości równą –10 stóp, dopóki nie usunie obrażeń od krwawienia. Jeśli hiena jest wyspecjalizowanym zwierzęcym towarzyszem, trwałe obrażenia od krwawienia wzrastają do @Damage[2d6[persistent,bleed]|shortLabel].</p>"
+            "description": "<p><strong>Wymagania</strong> Ostatnią akcją zwierzęcego towarzysza był udany Atak szczękami.</p><hr /><p>Cel tego Ataku otrzymuje @Damage[1d6[persistent,bleed]] obrażeń oraz karę statusową –10 stóp do Szybkości, dopóki nie powstrzyma krwawienia. Jeśli hiena jest wyspecjalizowanym zwierzęcym towarzyszem, trwałe obrażenia od krwawienia wzrastają do @Damage[2d6[persistent,bleed]|shortLabel].</p>"
         },
         "Go For the Eyes!": {
             "name": "Celuj w Oczy!",
-            "description": "<p>Squox wykonuje Bieg, próbuje wykonać test @Check[acrobatics|against:perception] względem ST Percepcji sąsiedniego stworzenia, a następnie wykonuje Atak szczęką.</p><hr /><p><strong>Krytyczny Sukces</strong> Rzucony przez nagły skok squoxa, cel jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} do końca następnej tury squoxa.</p><p><strong>Sukces</strong> Cel jest tylko chwilowo zaskoczony i pozostaje odsłonięty do końca bieżącej tury squoxa.</p><p><strong>Krytyczna Porażka</strong> Squox źle ocenia odległość do twarzy swojego celu i @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewraca się}.</p>"
+            "description": "<p>Squox wykonuje Bieg, podejmuje próbę testu @Check[acrobatics|against:perception] przeciwko ST Percepcji sąsiedniego stworzenia, po czym wykonuje Atak szczękami.</p><hr /><p><strong>Krytyczny Sukces</strong> Nagły skok squoxa wytrąca cel z równowagi. Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} do końca następnej tury squoxa.</p><p><strong>Sukces</strong> Cel jest zaskoczony tylko przez chwilę i zyskuje stan Odsłonięty do końca bieżącej tury squoxa.</p><p><strong>Krytyczna Porażka</strong> Squox źle ocenia odległość do twarzy celu i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
         },
         "Grab and Sting": {
             "name": "Pochwycenie i Użądlenie",
-            "description": "<p>Skorpion przytrzymuje przeciwnika szczypcami, aby go użądlić. Wykonuje Atak szczypcami. Jeśli Atak trafi, cel automatycznie zostanie @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} przez skorpiona, który następnie wykona na nim atak żądłem. Stan pochwycenia utrzymuje się do końca twojej następnej tury.</p>"
+            "description": "<p>Skorpion przytrzymuje wroga szczypcami, by go użądlić. Wykonuje Atak szczypcami. Jeśli trafi, cel automatycznie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} za sprawą skorpiona, który następnie wykonuje przeciwko niemu Atak żądłem. Stan Pochwycony trwa do końca twojej następnej tury.</p>"
         },
         "Grabbing Branches": {
-            "name": "Chwytanie Gałęzi",
-            "description": "<p>Twój żywiołak drewna otacza wroga gałęziami, chwytając go w miejscu. Twój żywiołak drewna wykonuje Atak gałęziami; jeśli atak się powiedzie, cel zostanie @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} przez żywiołaka drewna do końca twojej następnej tury, chyba że żywiołak drewna się poruszy lub cel ucieknie.</p>"
+            "name": "Chwytające Konary",
+            "description": "<p>Twój żywiołak drewna oplata wroga konarami i przytrzymuje go w miejscu. Wykonuje Atak konarem. W razie sukcesu cel zyskuje też stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} za sprawą żywiołaka do końca twojej następnej tury, chyba że żywiołak się poruszy lub cel się Uwolni.</p>"
         },
         "Grabbing Trunk": {
             "name": "Chwytanie Trąbą",
-            "description": "<p>Słoń chwyta przeciwnika trąbą i unosi go. Słoń używa Atletyki, aby @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Chwycić} w trąbę istotę do dwóch rozmiarów mniejszą od słonia. Jeśli cel jest @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Chwycony} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}, słoń przenosi cel na inne miejsce w zasięgu słonia.</p>"
+            "description": "<p>Słoń chwyta wroga trąbą i przenosi go w inne miejsce. Używa Atletyki, by wykonać trąbą akcję @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Chwytanie} wobec stworzenia mniejszego od siebie maksymalnie o dwie kategorie rozmiaru. Jeśli cel ma stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}, słoń przenosi go w inne miejsce w swoim zasięgu.</p>"
         },
         "Grip Throat": {
-            "name": "Chwyt za gardło",
-            "description": "<p>Ręka próbuje @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Chwycić} średnią lub mniejszą istotę za gardło. Jeśli chwyt się powiedzie, oprócz normalnych efektów, istota będzie miała trudności z mówieniem. Dopóki pozostaje @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycona} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniona} ręką, musi wydać dodatkową akcję, aby wykonać dowolną akcję z cechą werbalną.</p>"
+            "name": "Chwyt za Gardło",
+            "description": "<p>Ręka próbuje wykonać akcję @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Chwytanie}, zaciskając się na gardle Średniego lub mniejszego stworzenia. W razie sukcesu Chwytania, oprócz zwykłych efektów, stworzenie ma trudności z mówieniem. Dopóki ma stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony} za sprawą ręki, musi poświęcić dodatkową akcję na wykonanie każdej akcji z cechą werbalną.</p>"
         },
         "Gulp Blood": {
             "name": "Łyk Krwi",
-            "description": "<p><strong>Wymagania</strong> Ostatnią akcją wodnego upiora był udany atak szczękami na wroga.</p><hr /><p>Wodny upiór zyskuje 2k8 tymczasowych Punktów Wytrzymałości, które utrzymują się przez 1 rundę, a wróg otrzymuje @Damage[2d6[persistent,bleed]] obrażeń. Jeśli wodny upiór posiada specjalizację, zamiast tego otrzymuje 3k8 tymczasowych Punktów Wytrzymałości, a cel otrzymuje @Damage[3d6[persistent,bleed]]] obrażeń. Jeśli wybrana istota nie ma absolutnie żadnych płynów witalnych, zdolność ta może nie działać, według uznania MG.</p>"
+            "description": "<p><strong>Wymagania</strong> Ostatnią akcją wodnego upiora był udany atak szczękami przeciwko wrogowi.</p><hr /><p>Wodny upiór zyskuje 2k8 tymczasowych PW na 1 rundę, a wróg otrzymuje @Damage[2d6[persistent,bleed]] obrażeń. Jeśli wodny upiór ma specjalizację, zamiast tego zyskuje 3k8 tymczasowych PW, a cel otrzymuje @Damage[3d6[persistent,bleed]] obrażeń. Jeśli w ciele celu w ogóle nie ma płynów ustrojowych, MG może uznać, że zdolność nie działa.</p>"
         },
         "Hair Barrage": {
-            "name": "Zapora z Włosów",
-            "description": "<p>Tarantula gwałtownie porusza odnóżami, wyrzucając kłujące włoski na obszar @Template[type:cone|distance:15]. Zadaje @Damage[(4 + max(0,floor((@actor.level - 6) / 4)))d6[piercing]|options:area-damage] obrażeń (@Check[type:reflex|against:hair-barrage|basic:true]). Przy ustalaniu ST uwzględnij modyfikator Zręczności tarantuli i poziom biegłości wyszkolony, a jeśli jest wyspecjalizowana, poziom eksperta. Obrażenia wzrastają o dodatkowe 1k6 za każde 4 twoje poziomy powyżej 6.</p>"
+            "name": "Salwa Włosków",
+            "description": "<p>Tarantula gwałtownie porusza odnóżami, wyrzucając ostre włoski na obszarze @Template[type:cone|distance:15]. Zadaje @Damage[(4 + max(0,floor((@actor.level - 6) / 4)))d6[piercing]|options:area-damage] obrażeń (@Check[type:reflex|against:hair-barrage|basic:true]). Przy ustalaniu ST uwzględnij modyfikator Zręczności tarantuli i stopień biegłości „trening”, a jeśli tarantula jest wyspecjalizowana, stopień eksperta. Obrażenia wzrastają o 1k6 za każde 4 twoje poziomy powyżej 6.</p>"
         },
         "Hellfire Gaze": {
             "name": "Spojrzenie Piekielnego Ognia",
-            "description": "<p>Z oczu thruneozaura bucha strumień ognia w obszarze @Template[type:line|distance:30]. Wszystkie istoty na tym obszarze otrzymują @Damage[(floor(@actor.level/2))d6[fire]] obrażeń za każde 2 poziomy thruneozaura (@Check[type:reflex|against:hellfire-gaze|basic:true]). Istota, która poniesie krytyczną porażkę w rzucie obronnym, otrzymuje też trwałe obrażenia od ognia równe liczbie kości obrażeń. Przy ustalaniu ST uwzględnij modyfikator Kondycji thruneozaura i poziom biegłości wyszkolony, a jeśli bestia jest wyspecjalizowana, poziom eksperta.</p>"
+            "description": "<p>Z oczu thruneozaura tryska strumień ognia na obszarze @Template[type:line|distance:30], zadając @Damage[(floor(@actor.level/2))d6[fire]] obrażeń za każde 2 poziomy thruneozaura wszystkim stworzeniom na tym obszarze (@Check[type:reflex|against:hellfire-gaze|basic:true]). Stworzenie, które poniesie krytyczną porażkę w rzucie obronnym, otrzymuje też trwałe obrażenia od ognia równe liczbie kości obrażeń. Przy ustalaniu ST uwzględnij modyfikator Kondycji thruneozaura i stopień biegłości „trening”, a jeśli bestia jest wyspecjalizowana, stopień eksperta.</p>"
         },
         "Hustle": {
             "name": "Pęd",
-            "description": "<p>Chrząszcz porusza się z niesamowitą prędkością. Robi trzykrotny bieg.</p>"
+            "description": "<p>Chrząszcz porusza się z niewiarygodną szybkością. Trzykrotnie wykonuje Bieg.</p>"
         },
         "Ingest Magic": {
             "name": "Pochłonięcie Magii",
-            "description": "<p>Mułowa żaba wykonuje Atak szczękami. Przy trafieniu próbuje przeciwdziałać zaklęciu lub efektowi magicznemu działającemu na cel. Jej modyfikator przeciwdziałania jest równy modyfikatorowi Ataku językiem bez premii i efektów wpływających na rzuty ataku, a ranga przeciwdziałania jest równa połowie poziomu żaby, zaokrąglonej w górę.</p>"
+            "description": "<p>Mułowa żaba wykonuje Atak szczękami. Jeśli trafi, próbuje przeciwdziałać zaklęciu lub efektowi magicznemu działającemu na cel. Jej modyfikator przeciwdziałania jest równy modyfikatorowi Ataku językiem bez uwzględniania premii i efektów wpływających na rzuty na atak, a ranga przeciwdziałania jest równa połowie poziomu żaby w zaokrągleniu w górę.</p>"
         },
         "Invigorating Nobility": {
             "name": "Krzepiąca Szlachetność",
-            "description": "<p>Jednorożec dotyka rogiem poległego o szlachetnym sercu, odciągając go znad krawędzi śmierci. Przywraca sąsiedniej istocie liczbę Punktów Wytrzymałości równą @Damage[(2d8+@actor.level)[healing,vitality]]{2k8 + twój poziom}. Jeśli cel jest @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}, może wykonać Wstawanie jako akcję darmową. Następnie istota zyskuje niewrażliwość na Krzepiącą Szlachetność na 10 minut.</p>"
+            "description": "<p>Jednorożec dotyka rogiem powalonych prawych istot i ocala je od śmierci. Przywraca sąsiedniemu stworzeniu tyle PW, ile wynosi @Damage[(2d8+@actor.level)[healing,vitality]]{2k8 + twój poziom}. Jeśli cel ma stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}, może Wstać w ramach darmowej akcji. Następnie stworzenie zyskuje niewrażliwość na Krzepiącą Szlachetność na 10 minut.</p>"
         },
         "Knock Aside": {
-            "name": "Pukanie Bokiem",
-            "description": "<p><strong>Wymagania</strong> Ostatnią akcją zwierzęcego towarzysza był udany Atak głową.</p>\n<hr />\n<p>Kozioł automatycznie odrzuca cel do tyłu o 5 stóp lub 10 stóp, jeśli wymagany Atak był trafieniem krytycznym.</p>"
+            "name": "Odepchnięcie Łbem",
+            "description": "<p><strong>Wymagania</strong> Ostatnią akcją zwierzęcego towarzysza był udany Atak łbem.</p>\n<hr />\n<p>Koza automatycznie odpycha cel o 5 stóp lub o 10 stóp, jeśli wymagany Atak był trafieniem krytycznym.</p>"
         },
         "Liberating Bite": {
             "name": "Wyzwalające Ugryzienie",
-            "description": "<p>Mangusta wykonuje Atak szczękami, który może pomóc istotom uwolnić się z więzów, takich jak uścisk kobry. Jeśli Atak trafi, każda istota pochwycona lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniona} przez cel może @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Uciec} jako darmową akcję.</p>"
+            "description": "<p>Mangusta wykonuje Atak szczękami, który może pomóc stworzeniom uwolnić się z uścisku, na przykład ze splotów kobry. Jeśli trafi, każde stworzenie, które cel pochwycił lub któremu nadał stan @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}, może wykonać akcję @UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{Uwolnienie} w ramach darmowej akcji.</p>"
         },
         "Lizard Leap": {
             "name": "Skok Jaszczurki",
-            "description": "<p>Keulia wykonuje skok, a następnie atak ugryzieniem. Jeśli przemieściła się o co najmniej 10 stóp, jej atak zadaje dodatkowe obrażenia @Damage[1d6[piercing]] lub @Damage[2d6[piercing]], jeśli twoja keulia jest zwinna lub dzika.</p>"
+            "description": "<p>Keulia wykonuje Skok, a następnie Atak ugryzieniem. Jeśli przebyła co najmniej 10 stóp, jej Atak zadaje dodatkowo @Damage[1d6[piercing]] obrażeń lub @Damage[2d6[piercing]] obrażeń, jeśli twoja keulia jest zwinna lub dzika.</p>"
         },
         "Lock Jaw": {
-            "name": "Zablokowanie Szczęką",
-            "description": "<p><strong>Wymagania</strong>  Ostatnią akcją psa myśliwskiego było skuteczne atakowanie szczękami. </p><hr /><p>Cel staje się @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei], tak jakby pies myśliwski skutecznie obezwładnił cel.</p>"
+            "name": "Zaciśnięcie Szczęk",
+            "description": "<p><strong>Wymagania</strong> Ostatnią akcją ogara był udany Atak szczękami.</p><hr /><p>Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}, tak jak w przypadku udanej próby Chwytania przez ogara.</p>"
         },
         "Long Stomp": {
-            "name": "Długi Tupot",
-            "description": "<p>Żyrafa robi dwa kroki, a następnie wykonuje Atak Kopytem. Tak długo, jak żyrafa porusza się na odległość co najmniej 20 stóp, zadaje dodatkowe obrażenia @Damage[1d6[bludgeoning]]. Zwiększ te obrażenia do @Damage[2d6[bludgeoning]|shortLabel], jeśli twoja żyrafa jest wyspecjalizowana.</p>"
+            "name": "Stratowanie z Rozpędu",
+            "description": "<p>Twoja żyrafa dwukrotnie wykonuje Bieg, a następnie Atak kopytem. Jeśli przebyła co najmniej 20 stóp, zadaje dodatkowo @Damage[1d6[bludgeoning]] obrażeń. Jeśli żyrafa jest wyspecjalizowana, zwiększ te obrażenia do @Damage[2d6[bludgeoning]|shortLabel].</p>"
         },
         "Lumbering Knockdown": {
-            "name": "Powalający Nokaut",
-            "description": "<p>Twój triceratops podchodzi na odległość do 10 stóp, a następnie wykonuje Atak Rogami. W przypadku powodzenia cel zostaje @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
+            "name": "Ociężałe Powalenie",
+            "description": "<p>Twój triceratops wykonuje Bieg na odległość do 10 stóp, a następnie Atak rogami. W razie sukcesu cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
         },
         "Lurching Rush": {
-            "name": "Szalony Pęd",
-            "description": "<p>Waran biegnie, a następnie wykonuje Atak szczękami. Jeśli jaszczurka oddaliła się o co najmniej 20 stóp od swojej pozycji startowej, zyskuje premię +2 do tego rzutu ataku.</p>"
+            "name": "Zamaszysta Szarża",
+            "description": "<p>Waran wykonuje Bieg, a następnie Atak szczękami. Jeśli oddalił się o co najmniej 20 stóp od miejsca, z którego ruszył, zyskuje premię okolicznościową +2 do tego rzutu na atak.</p>"
         },
         "Overwhelm": {
             "name": "Przytłoczenie",
-            "description": "<p>Tyranozaur rzuca się na wroga i przygważdża go szczękami. Tyranozaur wykonuje Atak szczękami; w przypadku trafienia cel zostaje @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Chwycony}.</p>"
+            "description": "<p>Tyranozaur rzuca się na wroga i unieruchamia go w szczękach. Wykonuje Atak szczękami. Jeśli trafi, cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}.</p>"
         },
         "Pick at the Meat": {
-            "name": "Skubanie Mięsa",
-            "description": "<p><strong>Wymagania</strong> Ostatnią akcją zwierzęcego towarzysza był udany Atak szczękami.</p><hr /><p>Twój ptak dłubie w ranie, którą właśnie zadał. Cel jego Ataku szczękami otrzymuje @Damage[1d8[bleed]] obrażeń lub @Damage[2d8[bleed]] obrażeń, jeśli ptak jest wyspecjalizowany.</p>"
+            "name": "Rozdziobywanie Rany",
+            "description": "<p><strong>Wymagania</strong> Ostatnią akcją zwierzęcego towarzysza był udany Atak szczękami.</p><hr /><p>Twój ptak dziobie ranę, którą właśnie zadał. Cel Ataku szczękami otrzymuje @Damage[1d8[bleed]] obrażeń lub @Damage[2d8[bleed]] obrażeń, jeśli ptak jest wyspecjalizowany.</p>"
         },
         "Poisonous Sweep": {
-            "name": "Trujący Zamach",
-            "description": "<p>Salamandra wydziela truciznę z gruczołów na ogonie i zadaje przeciwnikowi cios obuchowy. Wykonuje Atak ogonem. Jeśli Atak trafi, cel otrzymuje dodatkowe @Damage[1d6[persistent,poison]] obrażeń. Jeśli salamandra jest zwinna lub dzika, obrażenia te wzrastają do @Damage[2d6[persistent,poison]].</p>"
+            "name": "Jadowity Zamach",
+            "description": "<p>Salamandra wydziela truciznę z gruczołów na ogonie i uderza nim wroga, by go zatruć. Wykonuje Atak ogonem. Jeśli trafi, cel otrzymuje dodatkowo @Damage[1d6[persistent,poison]] obrażeń. Jeśli twoja salamandra jest zwinna lub dzika, zwiększ te obrażenia do @Damage[2d6[persistent,poison]].</p>"
         },
         "Possessing Strike": {
             "name": "Atak Opętujący",
-            "description": "<p><strong>Częstotliwość</strong> raz na godzinę</p><hr /><p>Twój szary ostrzak próbuje wstrzyknąć ofierze złośliwy fragment duszy, aby przejąć kontrolę nad jej działaniami. Szary ostrzak wykonuje atak ostrzem przeciwko żywej istocie. Jeśli trafi i zada obrażenia, cel musi wykonać rzut obronny na Wolę przeciwko twojemu ST klasy lub ST zaklęcia, w zależności od tego, która wartość jest wyższa. Niezależnie od wyniku, cel jest tymczasowo odporny na Atak opętujący przez 24 godziny.</p><p><strong>Krytyczny Sukces</strong> Nie ma to wpływu na cel.</p><p><strong>Sukces</strong> Cel odpiera atak fragmentu duszy, ale zostaje @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony 1}.</p><p><strong>Porażka</strong> Cel jest @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany} przez 1 rundę i nie może on używać akcji ofensywnych przeciwko tobie ani twojemu szaremu ostrzakowi.</p><p><strong>Krytyczna Porażka</strong> Jak porażka, ale jeśli cel otrzyma obrażenia od ataku lub zaklęcia, ST płaskiego testu na wyjście ze stanu dezorientacji wynosi 15.</p>"
+            "description": "<p><strong>Częstotliwość</strong> raz na godzinę</p><hr /><p>Twój szary ostrzak próbuje wszczepić ofierze fragment złowrogiej duszy, by przejąć kontrolę nad jej działaniami. Wykonuje Atak ostrzem przeciwko żywemu stworzeniu. Jeśli trafi i zada obrażenia, cel musi wykonać rzut obronny na Wolę przeciwko twojemu Klasowemu ST lub ST zaklęć, zależnie od tego, który jest wyższy. Niezależnie od wyniku cel zyskuje tymczasową niewrażliwość na Atak Opętujący na 24 godziny.</p><p><strong>Krytyczny Sukces</strong> Efekt nie wpływa na cel.</p><p><strong>Sukces</strong> Cel odpiera próbę opętania przez fragment duszy, ale zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony 1}.</p><p><strong>Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany} na 1 rundę i nie może podejmować działań ofensywnych przeciwko tobie ani twojemu szaremu ostrzakowi.</p><p><strong>Krytyczna Porażka</strong> Jak przy porażce, ale jeśli cel otrzyma obrażenia od ataku lub zaklęcia, ST płaskiego testu pozwalającego pozbyć się dezorientacji wynosi 15.</p>"
         },
         "Pterosaur Swoop": {
-            "name": "Nalot Pterozaura",
-            "description": "<p>Pterozaur leci z prędkością odpowiadającą jego Szybkości i wykonuje jeden Atak dziobem w dowolnym momencie tego ruchu.</p>"
+            "name": "Pikowanie Pterozaura",
+            "description": "<p>Pterozaur wykonuje Lot na odległość do swojej Szybkości i w dowolnym momencie tego ruchu wykonuje jeden Atak dziobem.</p>"
         },
         "Raging Stampede": {
-            "name": "Wściekły Dziki Pęd",
-            "description": "<p>Yzobu Biegnie, a następnie wykonuje atak rogiem. Jeśli atak trafi, cel zostaje odepchnięty na 10 stóp.</p>"
+            "name": "Wściekła Szarża",
+            "description": "<p>Yzobu wykonuje Bieg, a następnie Atak rogiem. Jeśli trafi, odpycha cel o 10 stóp.</p>"
         },
         "Regurgitate Soil": {
             "name": "Wyplucie Ziemi",
-            "description": "<p>Twój guzowaty robak gwałtownie wypluwa ziemię i błoto na obszar @Template[type:cone|distance:30], zadając wszystkim istotom na tym obszarze @Damage[floor(@actor.level/2)d6[bludgeoning]|options:area-damage] obrażeń za każde 2 poziomy robaka (@Check[type:reflex|against:regurgitate-soil|basic:true]). Przy ustalaniu ST uwzględnij modyfikator Kondycji robaka i poziom biegłości wyszkolony, a jeśli jest wyspecjalizowany, poziom eksperta.</p>"
+            "description": "<p>Twój guzowaty robak gwałtownie wypluwa masy ziemi i błota na obszarze @Template[type:cone|distance:30], zadając @Damage[floor(@actor.level/2)d6[bludgeoning]|options:area-damage] obrażeń za każde 2 poziomy robaka wszystkim stworzeniom na tym obszarze (@Check[type:reflex|against:regurgitate-soil|basic:true]). Przy ustalaniu ST uwzględnij modyfikator Kondycji robaka i stopień biegłości „trening”, a jeśli robak jest wyspecjalizowany, stopień eksperta.</p>"
         },
         "Rhinoceros Charge": {
             "name": "Szarża Nosorożca",
-            "description": "<p>Nosorożec wykonuje bieg i Atak Rogiem pod koniec biegu. Jeśli nosorożec przemieścił się na odległość co najmniej 20 stóp, Atak Rogiem zadaje 1k8 dodatkowych obrażeń kłutych lub 2k8 dodatkowych obrażeń, jeśli nosorożec jest zwinny lub dziki.</p>"
+            "description": "<p>Nosorożec wykonuje Bieg, a na jego zakończenie Atak rogiem. Jeśli przebył co najmniej 20 stóp, Atak rogiem zadaje dodatkowo 1k8 obrażeń kłutych lub 2k8 dodatkowych obrażeń, jeśli twój nosorożec jest zwinny lub dziki.</p>"
         },
         "Rolling Charge": {
-            "name": "Szarża z Rozpędu",
-            "description": "<p>Niedźwiedź skalny zwija się w kłębek i wykonuje dwukrotnie Bieg w linii prostej. W dowolnym momencie tego ruchu może wykonać atak roztrzaskania przeciwko jednej istocie znajdującej się w sąsiedztwie. Jeśli atak jest trafieniem krytycznym, cel zostaje również @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>",
+            "name": "Tocząca Szarża",
+            "description": "<p>Niedźwiedź skalny zwija się w kulę i dwukrotnie wykonuje Bieg w linii prostej. W dowolnym momencie tego ruchu może wykonać Atak uderzeniem przeciwko jednemu sąsiedniemu stworzeniu. W razie trafienia krytycznego cel zyskuje też stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>",
             "rules": {
                 "1": {
                     "text": "COMP.SpecificRule.CragstoneBear.RollingCharge.Note"
@@ -320,49 +320,49 @@
             }
         },
         "Rolling Knockdown": {
-            "name": "Toczny Nokaut",
-            "description": "<p>Żywiołak ziemi toczy się po ziemi jak kula do kręgli i przewraca przeciwnika. Podchodzi na odległość do 10 stóp, a następnie wykonuje Atak pięścią. Jeśli trafi, cel również zostanie @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
+            "name": "Powalenie w Przetoczeniu",
+            "description": "<p>Twój żywiołak ziemi toczy się po ziemi niczym kula do kręgli i przewraca wroga. Wykonuje Bieg na odległość do 10 stóp, a następnie Atak pięścią. Jeśli trafi, cel zyskuje też stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
         },
         "Sand Stride": {
-            "name": "Piaskowy Bieg",
-            "description": "<p>Wielbłąd wykonuje Bieg dwa razy z premią okoliczności +5 stóp do Szybkości, ignorując trudny teren spowodowany gruzem, piaskiem i nierównym podłożem z ziemi i kamieni.</p>"
+            "name": "Bieg po Piasku",
+            "description": "<p>Wielbłąd dwukrotnie wykonuje Bieg z premią okolicznościową +5 stóp do Szybkości. Ignoruje trudny teren wynikający z obecności gruzu, piasku i nierówności na ziemistym lub kamienistym podłożu.</p>"
         },
         "Screaming Skull": {
-            "name": "Krzycząca Czaszka",
-            "description": "<p>Szkielet zdejmuje czaszkę i rzuca nią, wykonując Atak szczękami z zasięgiem 20 stóp. Bez względu na to, czy trafi, cel i wszyscy wrogowie w promieniu 10 stóp muszą wykonać rzut obronny @Check[will|against:screaming-skull] lub stają się @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przerażeni 1}, lub @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przerażeni 2} w przypadku krytycznej porażki. Wykorzystuje to wyszkolony ST przy użyciu modyfikatora Charyzmy szkieletu lub ekspercki ST, jeśli szkielet jest wyspecjalizowany.</p><p>Na początku następnej tury szkieletu, głowa podskakuje, toczy się lub odlatuje, aby ponownie się przyczepić. Szkielet jest @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony}, gdy nie ma głowy.</p>"
+            "name": "Wrzeszcząca Czaszka",
+            "description": "<p>Szkielet zdejmuje czaszkę i rzuca nią, wykonując Atak szczękami o zasięgu 20 stóp. Niezależnie od tego, czy trafi, cel i wszyscy wrogowie w promieniu 10 stóp muszą wykonać rzut obronny @Check[will|against:screaming-skull]. W razie porażki zyskują stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}, a w razie krytycznej porażki @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2}. Przy ustalaniu ST uwzględnij modyfikator Charyzmy szkieletu i stopień biegłości „trening”, a jeśli szkielet jest wyspecjalizowany, stopień eksperta.</p><p>Na początku następnej tury szkieletu czaszka wraca do niego podskokami, tocząc się lub lecąc, i znów łączy się z ciałem. Dopóki szkielet jest pozbawiony głowy, ma stan @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Oślepiony}.</p>"
         },
         "Scurry": {
-            "name": "Mknąc przez pole",
-            "description": "<p>Chetamog wykonuje dowolną kombinację dwóch akcji kroku lub wspinaczki. Podczas tych akcji chetamog otrzymuje premię +10 stóp do swojej szybkości.</p>"
+            "name": "Śmiganie",
+            "description": "<p>Twój chetamog wykonuje w dowolnej kombinacji dwie spośród akcji Bieg i Wspinanie. Podczas tych Biegów zyskuje premię okolicznościową +10 stóp do Szybkości.</p>"
         },
         "Seedpod Spring": {
-            "name": "Wyrzut Nasion",
-            "description": "<p>Strąk wewnątrz krzesła pęka i rozwija się, uwalniając lekką kępkę bawełnianego materiału. Krzesło z korzeniami podskakuje na odległość do 30 stóp w pionie lub poziomie i opada w dół, obniżając się o 5 stóp na każde 5 stóp pokonane w poziomie i nie powodując obrażeń od upadku. Po wylądowaniu bawełniany materiał rozprasza się.</p>"
+            "name": "Skok na Puchu",
+            "description": "<p>Wewnątrz krzesła pęka i rozwija się strąk, uwalniając lekką kępę włókien przypominających bawełnę. Twoje krzesło korzenne wykonuje Skok na odległość do 30 stóp w pionie lub poziomie i łagodnie opada, obniżając się o 5 stóp na każde 5 stóp pokonane w poziomie. Nie otrzymujesz obrażeń od upadku. Gdy lądujesz, puch się rozwiewa.</p>"
         },
         "Shred": {
-            "name": "Szarpanie",
-            "description": "<p>Rekin brutalnie wgryza się w ranę. Cel ataku rekina otrzymuje 2k8 obrażenia cięte (3k8 w przypadku wyspecjalizowanego towarzysza).</p>"
+            "name": "Rozszarpywanie",
+            "description": "<p>Rekin bezlitośnie rozrywa ranę. Cel jego Ataku otrzymuje 2k8 obrażeń ciętych (3k8 w przypadku wyspecjalizowanego towarzysza).</p>"
         },
         "Slobbering Bite": {
             "name": "Oślinione Ugryzienie",
-            "description": "<p>Twój gobliński pies wykonuje Atak szczękami. Przy trafieniu cel pokrywa się lepką śliną i nie może korzystać z reakcji, dopóki nie wytrze jej za pomocą akcji Interakcja.</p>"
+            "description": "<p>Twój gobliński pies wykonuje Atak szczękami. Jeśli trafi, cel zostaje pokryty lepką śliną i nie może używać reakcji, dopóki nie wytrze śliny w ramach Interakcji.</p>"
         },
         "Snatch": {
             "name": "Porwanie",
-            "description": "<p>Rok atakuje stworzenie swoim szponem, a następnie próbuje je złapać. Jeśli chwyt się powiedzie, rok leci do połowy swojej prędkości, niosąc ze sobą to stworzenie.</p>"
+            "description": "<p>Rok wykonuje Atak szponem przeciwko stworzeniu, po czym próbuje użyć Złapania. Jeśli Złapanie się powiedzie, rok wykonuje Lot na odległość do połowy swojej Szybkości, niosąc ze sobą stworzenie.</p>"
         },
         "Snatch and Zap": {
-            "name": "Złap i Rozwal",
-            "description": "<p>Ulgrem-Lurann gryzie mocno i wyładowuje się elektrycznie. Wykonuje Atak szczękami. Jeśli Atak trafi, cel automatycznie zostaje @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} przez Ulgrem-Luranna i otrzymuje @Damage[1d4[electricity]] obrażeń (@Damage[2d4[electricity]|shortLabel] dla dojrzałego Ulgrem-Luranna lub @Damage[3d4[electricity]|shortLabel] dla wyspecjalizowanego towarzysza). Stan pochwycenia trwa do końca twojej następnej tury, choć Ulgrem-Lurann może użyć @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Chwycenia}, aby spróbować przedłużyć czas jego trwania.</p>"
+            "name": "Chwyt i Porażenie",
+            "description": "<p>Ulgrem-Lurann mocno zaciska szczęki i wywołuje wyładowanie elektryczne. Wykonuje Atak szczękami. Jeśli trafi, cel automatycznie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} za sprawą Ulgrem-Lurann i otrzymuje @Damage[1d4[electricity]] obrażeń (@Damage[2d4[electricity]|shortLabel] w przypadku dojrzałego Ulgrem-Lurann lub @Damage[3d4[electricity]|shortLabel] w przypadku wyspecjalizowanego towarzysza). Stan Pochwycony trwa do końca twojej następnej tury, choć Ulgrem-Lurann może jak zwykle spróbować przedłużyć ten czas za pomocą akcji @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Chwytanie}.</p>"
         },
         "Spiked Bunker": {
             "name": "Kolczasty Schron",
-            "description": "<p>Twój metalowy żywiołak otacza się ochronnymi metalowymi kolcami, chowając się w obronie. Zyskuje premię +2 do KP. Każda istota, która trafi metalowego żywiołaka atakiem bez broni w walce wręcz, gdy ten znajduje się w swoim kolczastym schronie, otrzymuje obrażenia @Damage[2d6[piercing]] (lub @Damage[3d6[piercing]], jeśli twój metalowy żywiołak posiada specjalizację). Metalowy żywiołak nie może się poruszać, atakować ani podejmować innych akcji wymagających użycia jego ciała, gdy znajduje się w swoim Kolczastym Schronie, ale może wycofać schron jako pojedynczą akcję, kończąc efekty.</p>",
+            "description": "<p>Twój żywiołak metalu przywiera do ziemi i otacza się ochronnymi metalowymi kolcami. Zyskuje premię okolicznościową +2 do KP. Każde stworzenie, które trafi żywiołaka metalu atakiem wręcz bez broni, gdy ten korzysta z Kolczastego Schronu, otrzymuje @Damage[2d6[piercing]] obrażeń (lub @Damage[3d6[piercing]] obrażeń, jeśli żywiołak metalu ma specjalizację). W Kolczastym Schronie żywiołak metalu nie może się poruszać, wykonywać Ataków ani żadnych innych akcji wymagających użycia ciała. Może jednak schować kolce w ramach jednej akcji, kończąc działanie schronu.</p>",
             "selfEffect": "Efekt: Kolczasty Schron"
         },
         "Spit": {
             "name": "Plucie",
-            "description": "<p>Bakallia zwraca część zawartości swojego żołądka w postaci ataku na odległość, który zadaje obrażenia podstawowe równe 1k6 obrażeń od kwasu i ma zasięg 10 stóp. Obrażenia wynoszą 2k6 dla dojrzałej bakallii i 3k6 dla wyspecjalizowanej. Istota żywa trafiona tym atakiem otrzymuje również @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1} (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2} przy trafieniu krytycznym).</p>",
+            "description": "<p>Bakallia wypluwa część zawartości żołądka, wykonując dystansowy Atak plwociną o podstawowych obrażeniach 1k6 od kwasu i przyroście zasięgu 10 stóp. Obrażenia wynoszą 2k6 u dojrzałej bakallii i 3k6 u wyspecjalizowanej. Żywe stworzenie trafione tym Atakiem zyskuje też stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1} (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2} w razie trafienia krytycznego).</p>",
             "rules": {
                 "3": {
                     "text": "COMP.SpecificRule.Bacallia.AdvancedManeuver.Note"
@@ -371,51 +371,51 @@
         },
         "Spring Kick": {
             "name": "Sprężyste Kopnięcie",
-            "description": "<p>Kangur balansuje na ogonie i wymierza potężne kopnięcie z dwóch nóg. Kangur wykonuje Atak nogą. Jeśli trafi, cel zostaje odepchnięty na 10 stóp. Przy trafieniu krytycznym zostaje on również @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
+            "description": "<p>Kangur opiera się na ogonie i z całej siły kopie obiema nogami. Wykonuje Atak stopą. Jeśli trafi, cel zostaje odepchnięty o 10 stóp. W razie trafienia krytycznego cel zyskuje też stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
         },
         "Suction Vortex": {
             "name": "Wir Ssący",
-            "description": "<p><strong>Wymagania</strong> Żarłoczne smoczydło nie ma w szczękach @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwyconej} istoty.</p><hr /><p><strong>Efekt</strong> Żarłoczne smoczydło bierze głęboki wdech, próbując przyciągnąć do siebie wroga znajdującego się w odległości do 10 stóp. Smoczydło wykonuje test @Check[athletics|against:fortitude] przeciwko ST Wytrwałości wroga. W przypadku powodzenia wygłodniałe smoczydło przyciąga wroga do siebie na odległość do 10 stóp. Jest to ruch wymuszony. W przypadku krytycznego sukcesu wróg zostaje również pochwycony przez szczęki smoczydła do początku twojej następnej tury.</p>"
+            "description": "<p><strong>Wymagania</strong> Żadne stworzenie nie ma stanu @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} za sprawą szczęk żarłocznego smoczydła.</p><hr /><p><strong>Efekt</strong> Żarłoczne smoczydło wykonuje potężny wdech, próbując przyciągnąć do siebie wroga w promieniu 10 stóp. Wykonuje test @Check[athletics|against:fortitude] przeciwko ST Wytrwałości wroga. W razie sukcesu przyciąga wroga o maksymalnie 10 stóp na sąsiednie pole. Jest to ruch wymuszony. W razie krytycznego sukcesu wróg zyskuje również stan Pochwycony za sprawą szczęk smoczydła do początku twojej następnej tury.</p>"
         },
         "Sudden Retreat": {
             "name": "Nagły Odwrót",
-            "description": "<p>Hipokamp wykonuje Atak ogonem, a następnie płynie z premią okolicznościową +10 stóp do szybkości pływania. Hipokamp i jego jeździec zyskują premię +2 do KP przeciwko reakcjom wywołanym przez ten ruch.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.evvqmXIieuMwFMJT]{Efekt: Odwrót (Jeździec)}</p>"
+            "description": "<p>Hipokamp wykonuje Atak ogonem, po czym wykonuje Pływanie z premią okolicznościową +10 stóp do Szybkości pływania. Hipokamp i jego jeździec zyskują premię okolicznościową +2 do KP przeciwko reakcjom wywołanym tym ruchem.</p><p>@UUID[Compendium.pf2e-animal-companions.AC-effects.Item.evvqmXIieuMwFMJT]{Efekt: Odwrót (Jeździec)}</p>"
         },
         "Swimming Snap": {
-            "name": "Pływacki Zatrzask",
-            "description": "<p>Olbrzymi węgorz pływa i wykonuje Atak szczękami w dowolnym miejscu na swojej drodze.</p>"
+            "name": "Ugryzienie w Przepływie",
+            "description": "<p>Olbrzymi węgorz wykonuje Pływanie i w dowolnym momencie tego ruchu wykonuje Atak szczękami.</p>"
         },
         "Tail Escape": {
-            "name": "Uwolnienie Ogona",
-            "description": "<p><strong>Częstotliwość</strong> raz na 10 minut</p><p><strong>Wymagania</strong> Gigantyczny łupkoząb jest @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Złapany} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}. </p><hr /><p>Gigantyczny łupkoząb odrywa ogon, aby uwolnić się z uścisku wroga. Automatycznie Uwalnia się i może wykonać Krok. Nie może wtedy używać ataku roztrzaskania ogonem, dopóki nie zregeneruje ogona, co zajmuje 10 minut lub wymaga użycia magii leczącej, która przywraca Punkty Wytrzymałości.</p>"
+            "name": "Ucieczka Kosztem Ogona",
+            "description": "<p><strong>Częstotliwość</strong> raz na 10 minut</p><p><strong>Wymagania</strong> Olbrzymia hatteria skalna ma stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}.</p><hr /><p>Olbrzymia hatteria skalna odrzuca ogon, by wyrwać się z uścisku wroga. Automatycznie się Uwalnia i może wykonać Krok. Nie może używać Ataku uderzeniem ogona, dopóki ogon nie odrośnie. Wymaga to 10 minut lub zastosowania magii leczniczej przywracającej PW.</p>"
         },
         "Tail Swipe": {
             "name": "Zamach Ogonem",
-            "description": "<p>Jaszczurka drapieżna zamachuje się ogonem, wykonując Atak Ogonem przeciwko maksymalnie dwóm sąsiadującym wrogom. Każdy atak wlicza się do kary za wielokrotny atak, ale kara wzrasta dopiero po wykonaniu wszystkich ataków.</p>"
+            "description": "<p>Twój jaszczur pociągowy zamiata ogonem, wykonując Ataki ogonem przeciwko maksymalnie dwóm sąsiednim wrogom. Każdy atak wlicza się do kary za wielokrotny atak jaszczura, ale kara wzrasta dopiero po wykonaniu wszystkich ataków.</p>"
         },
         "Take a Taste": {
-            "name": "Weź Gryza",
-            "description": "<p><strong>Wymagania</strong> Stworzenie jest dla zombie @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycone} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładnione}.</p><hr /><p>Zombie próbuje schwytać i ugryźć stworzenie. Zombie wykonuje Atak szczękami na stworzenie. Ten Atak używa tych samych statystyk co zwykły Atak wręcz, z tym że kość obrażeń to 1k10 i zadaje obrażenia kłute.</p>"
+            "name": "Na Jeden Kęs",
+            "description": "<p><strong>Wymagania</strong> Zombie nadał stworzeniu stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}, który nadal trwa.</p><hr /><p>Zombie próbuje przytrzymać i ugryźć stworzenie. Wykonuje przeciwko niemu Atak szczękami. Ten Atak ma takie same statystyki jak jego zwykły Atak wręcz, z tym że jego kość obrażeń to 1k10 i zadaje obrażenia kłute.</p>"
         },
         "Takedown": {
             "name": "Obalenie",
-            "description": "<p><strong>Wymagania</strong> Ostatnią akcją zwierzęcego towarzysza był udany Atak szczękami.</p><hr /><p>Wilk automatycznie @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewraca} cel swoimi szczękami.</p>"
+            "description": "<p><strong>Wymagania</strong> Ostatnią akcją zwierzęcego towarzysza był udany Atak szczękami.</p><hr /><p>Wilk automatycznie nadaje celowi Ataku szczękami stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
         },
         "Tearing Clutch": {
             "name": "Rozrywający Dziób",
-            "description": "<p>Ptak terroru wykonuje Atak dziobem. Przy trafieniu cel otrzymuje @Damage[2d6[persistent,bleed]] obrażeń.</p>"
+            "description": "<p>Ptak grozy wykonuje Atak dziobem. Jeśli trafi, cel otrzymuje @Damage[2d6[persistent,bleed]] obrażeń.</p>"
         },
         "Telekinetic Assault": {
             "name": "Telekinetyczne Natarcie",
-            "description": "<p><strong>Częstotliwość</strong> raz na godzinę</p><hr /><p>Twój duch uwalnia nawałnicę emocji. Drobne przedmioty i odłamki wirują w emanacji o promieniu 20 stóp, zadając @Damage[(floor(@actor.level / 2))d6[bludgeoning]|options:area-damage]{1k6 obrażeń obuchowych za każde 2 poziomy} ducha (rzut obronny @Check[reflex|basic|against:telekinetic-assault|options:area-effect]). Przy ustalaniu ST uwzględnij modyfikator Charyzmy ducha i poziom biegłości wyszkolony, a jeśli duch jest wyspecjalizowany, poziom eksperta.</p>"
+            "description": "<p><strong>Częstotliwość</strong> raz na godzinę</p><hr /><p>Twój duch daje upust gwałtownym emocjom. Drobne przedmioty i odłamki wirują w powietrzu w emanacji o promieniu 20 stóp, zadając @Damage[(floor(@actor.level / 2))d6[bludgeoning]|options:area-damage]{1k6 obrażeń obuchowych za każde 2 poziomy} ducha (@Check[reflex|basic|against:telekinetic-assault|options:area-effect]). Przy ustalaniu ST uwzględnij modyfikator Charyzmy ducha i stopień biegłości „trening”, a jeśli duch jest wyspecjalizowany, stopień eksperta.</p>"
         },
         "Telepathic Pounce": {
-            "name": "Telepatyczne Odbicie",
-            "description": "<p>Shotalashu poluje, przygważdżając wrogów nie tylko pazurami, ale i umysłem. Jedna istota w promieniu 30 stóp musi wykonać rzut obronny @Check[will|against:telepathic-pounce], który wywołuje następujące efekty. Wykorzystuje to wytrenowane ST przy użyciu modyfikatora Charyzmy shotalashu lub eksperckie ST, jeśli shotalashu jest wyspecjalizowany.</p><hr /><p><strong>Krytyczny Sukces</strong> Nie ma to wpływu na stworzenie.</p><p><strong>Sukces</strong> Stworzenie otrzymuje karę -5 stóp do swojej Szybkości na jedną rundę.</p><p><strong>Porażka</strong> Stworzenie otrzymuje karę -10 stóp do swojej Szybkości na jedną rundę. Shotalashu może następnie @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Skoczyć}.</p><p><strong>Krytyczna Porażka</strong> Stworzenie jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięte} i @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomione} na jedną rundę. Shotalashu może wtedy wykonać Skok.</p>"
+            "name": "Telepatyczny Sus",
+            "description": "<p>Polując, shotalashu unieruchamia wrogów zarówno pazurami, jak i siłą umysłu. Jedno stworzenie w promieniu 30 stóp musi wykonać rzut obronny @Check[will|against:telepathic-pounce] o poniższych skutkach. Przy ustalaniu ST uwzględnij modyfikator Charyzmy shotalashu i stopień biegłości „trening”, a jeśli shotalashu jest wyspecjalizowany, stopień eksperta.</p><hr /><p><strong>Krytyczny Sukces</strong> Efekt nie wpływa na stworzenie.</p><p><strong>Sukces</strong> Stworzenie otrzymuje karę statusową –5 stóp do wszystkich Szybkości na jedną rundę.</p><p><strong>Porażka</strong> Stworzenie otrzymuje karę statusową –10 stóp do wszystkich Szybkości na jedną rundę. Shotalashu może następnie wykonać @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Skok}.</p><p><strong>Krytyczna Porażka</strong> Stworzenie zyskuje stany @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} i @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony} na jedną rundę. Shotalashu może następnie wykonać Skok.</p>"
         },
         "Throw Rock": {
             "name": "Rzut Kamieniem",
-            "description": "<p>Drzewiask podnosi kamień znajdujący się w zasięgu ręki lub wyjmuje schowany kamień, a następnie rzuca nim, wykonując atak kamieniem na odległość, który zadaje 2k6 obrażeń obuchowych (3k6 w przypadku wyspecjalizowanego towarzysza), przy zasięgu 30 stóp.</p>",
+            "description": "<p>Młody drzewiec w ramach Interakcji podnosi kamień w swoim zasięgu lub wyciąga schowany kamień, a następnie rzuca nim. Wykonuje dystansowy Atak kamieniem o przyroście zasięgu 30 stóp, który zadaje 2k6 obrażeń obuchowych (3k6 w przypadku wyspecjalizowanego towarzysza).</p>",
             "rules": {
                 "0": {
                     "label": "Kamień"
@@ -423,44 +423,44 @@
             }
         },
         "Tongue Grab": {
-            "name": "Chwyt Językiem",
-            "description": "<p>Gigantyczna żaba wyciąga język, wykonując Atak językiem. Jeśli Atak trafi, cel zostanie automatycznie @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} przez gigantyczną żabę i wciągnięty na pole sąsiadujące z żabą. Stan pochwycenia trwa do końca twojej następnej tury.</p>"
+            "name": "Złapanie Językiem",
+            "description": "<p>Olbrzymia żaba błyskawicznie wyrzuca język, wykonując Atak językiem. Jeśli trafi, cel automatycznie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} za sprawą żaby i zostaje przyciągnięty na sąsiadujące z nią pole. Stan Pochwycony trwa do końca twojej następnej tury.</p>"
         },
         "Tongue Pull": {
-            "name": "Pociągnięcie Języka",
-            "description": "<p>Gekon jaskiniowy wysuwa język, próbując przyciągnąć do siebie przeciwnika znajdującego się w promieniu 10 stóp. Gekon wykonuje test Atletyki przeciwko ST Wytrwałości przeciwnika. Jeśli się powiedzie, gekon przyciąga przeciwnika do siebie. Ruch ten jest ruchem wymuszonym. W przypadku sukcesu krytycznego, wróg zostaje również @Compendium[pf2e.conditionitems.kWc1fhmv9LBiTuei]{Chwycony} do początku twojej następnej tury.</p>"
+            "name": "Przyciągnięcie Językiem",
+            "description": "<p>Gekon jaskiniowy błyskawicznie wyrzuca język, próbując przyciągnąć do siebie wroga w promieniu 10 stóp. Wykonuje test Atletyki przeciwko ST Wytrwałości wroga. W razie sukcesu przyciąga wroga na sąsiednie pole. Jest to ruch wymuszony. W razie krytycznego sukcesu wróg dodatkowo zyskuje stan @Compendium[pf2e.conditionitems.kWc1fhmv9LBiTuei]{Pochwycony} do początku twojej następnej tury.</p>"
         },
         "Tumbling Swipe": {
-            "name": "Akrobatyczne Smagnięcie",
-            "description": "<p>Jimothy wykonuje Bieg do swojej Szybkości. Podczas ruchu może spróbować przemieścić się przez przestrzeń jednego wroga i zabrać mu mały przedmiot. Gdy tylko próbuje wejść na pole wroga, wykonuje test Ukrycia przeciwko jego ST Refleksu.</p><hr><p><strong>Krytyczny sukces</strong> Jimothy przemieszcza się przez przestrzeń wroga i zabiera mu noszony przy sobie, niezbyt pilnie strzeżony przedmiot o znikomej Masie, na przykład sakiewkę. Musi mieć do tego wolną rękę. Jeśli nie wystarcza mu Szybkości, by całkowicie opuścić przestrzeń wroga, efekt jest taki jak przy porażce.</p><p><strong>Sukces</strong> Jak przy krytycznym sukcesie, ale Jimothy traktuje pola zajmowane przez wroga jako trudny teren (każde 5 stóp kosztuje go 10 stóp ruchu).</p><p><strong>Porażka</strong> Ruch Jimothy’ego kończy się. Wyzwala on reakcje tak, jakby opuścił pole, na którym rozpoczął ruch.</p><p><strong>Krytyczna porażka</strong> Jak przy porażce, a ponadto Jimothy zostaje @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
+            "name": "Akrobatyczna Kradzież",
+            "description": "<p>Jimothy wykonuje Bieg na odległość do swojej Szybkości. Podczas tego ruchu może spróbować przejść przez przestrzeń jednego wroga i zabrać mu mały przedmiot. Gdy tylko próbuje wejść w przestrzeń wroga, Jimothy wykonuje test Ukrycia przeciwko ST Refleksu wroga.</p><hr><p><strong>Krytyczny Sukces</strong> Jimothy przechodzi przez przestrzeń wroga i zabiera mu przedmiot o znikomej Masie, który wróg ma na sobie, ale którego szczególnie nie pilnuje (na przykład sakiewkę). Żeby zabrać przedmiot, Jimothy musi mieć wolną dłoń. Jeśli jego Szybkość nie wystarcza do pokonania całej przestrzeni wroga, skutek jest taki jak przy porażce.</p><p><strong>Sukces</strong> Jak przy krytycznym sukcesie, ale Jimothy traktuje pola w przestrzeni wroga jak trudny teren (każde 5 stóp kosztuje 10 stóp ruchu).</p><p><strong>Porażka</strong> Ruch Jimothy’ego się kończy. Jimothy wyzwala reakcje tak, jakby opuścił pole, z którego wyruszył.</p><p><strong>Krytyczna Porażka</strong> Jak przy porażce, a ponadto Jimothy zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}.</p>"
         },
         "Ultrasonic Scream": {
             "name": "Ultrasoniczny Krzyk",
-            "description": "<p>Ćma macha skrzydłami i emituje ultradźwiękowe piski, które zakłócają zmysły pobliskich stworzeń. Wybierz jedną istotę w promieniu 30 stóp od ćmy. Ta istota musi wykonać rzut obronny @Check[fortitude|against:ultrasonic-scream]. Używany jest wytrenowany ST wykorzystujący modyfikator Kondycji ćmy lub ekspercki ST, jeśli ćma jest wyspecjalizowana.</p><hr /><p><strong>Sukces</strong> Cel traktuje wszystkie stworzenia jako @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięte} przy swoim następnym ataku przed rozpoczęciem twojej następnej tury.</p><p><strong>Porażka</strong> Cel traktuje wszystkie istoty jako przysłonięte do początku swojej następnej tury.</p><p><strong>Krytyczna Porażka</strong> Jak porażka, a cel jest również @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony 1}.</p>"
+            "description": "<p>Ćma trzepocze skrzydłami i wydaje ultradźwiękowe piski, które zakłócają zmysły pobliskich stworzeń. Wybierz jedno stworzenie w promieniu 30 stóp od ćmy. Musi ono wykonać rzut obronny @Check[fortitude|against:ultrasonic-scream]. Przy ustalaniu ST uwzględnij modyfikator Kondycji ćmy i stopień biegłości „trening”, a jeśli ćma jest wyspecjalizowana, stopień eksperta.</p><hr /><p><strong>Sukces</strong> Przy następnym ataku przed rozpoczęciem twojej następnej tury cel traktuje wszystkie stworzenia tak, jakby miały stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięty}.</p><p><strong>Porażka</strong> Do początku twojej następnej tury cel traktuje wszystkie stworzenia tak, jakby miały stan Przysłonięty.</p><p><strong>Krytyczna Porażka</strong> Jak przy porażce, a ponadto cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{Ogłuszony 1}.</p>"
         },
         "Unnerving Screech": {
             "name": "Niepokojący Skrzek",
-            "description": "<p>Twój szkieletowy drapieżny ptak wydaje z siebie nienaturalny pisk, ogłuszając i zaskakując wroga w promieniu 30 stóp. Cel musi wykonać rzut obronny @Check[fortitude]. Cel jest wtedy tymczasowo odporny przez 1 godzinę. Stan przestraszony jest efektem umysłu, emocji i strachu, ale stworzenie nadal może zostać @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ogłuchłe}, jeśli jest na nie odporne.</p><hr /><p><strong>Krytyczny Sukces</strong> Nie ma to wpływu na cel.</p><p><strong>Sukces</strong> Cel zostaje ogłuchły na 1 rundę i @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}.</p><p><strong>Porażka</strong> Cel zostaje ogłuchły na 1 minutę i przestraszony na 1.</p><p><strong>Krytyczna Porażka</strong> Cel zostaje ogłuchły na 10 minut i @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2}.</p>"
+            "description": "<p>Szkielet drapieżnego ptaka wydaje przeszywający, nienaturalny skrzek, który ogłusza i przeraża wroga w promieniu 30 stóp. Cel musi wykonać rzut obronny @Check[fortitude]. Następnie zyskuje tymczasową niewrażliwość na 1 godzinę. Stan Przestraszony jest efektem mentalnym, emocji i strachu, ale nawet stworzenie niewrażliwe na te efekty może zyskać stan @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ogłuchły}.</p><hr /><p><strong>Krytyczny Sukces</strong> Efekt nie wpływa na cel.</p><p><strong>Sukces</strong> Cel zyskuje stan Ogłuchły na 1 rundę oraz stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}.</p><p><strong>Porażka</strong> Cel zyskuje stan Ogłuchły na 1 minutę oraz stan Przestraszony 1.</p><p><strong>Krytyczna Porażka</strong> Cel zyskuje stan Ogłuchły na 10 minut oraz stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 2}.</p>"
         },
         "Unsettling Stridulation": {
             "name": "Niepokojące Cykanie",
-            "description": "<p>Cierniołap pociera odnóżami o siebie, wydając zgrzytliwy dźwięk. Próbuje wykonać akcję [[/act demoralize]] przeciwko istocie w odległości do 30 stóp. Próba zyskuje cechę słuchowy, a stworzenie nie otrzymuje kary do testu za brak wspólnego języka z celem. Dopóki cel jest przestraszony przez tę zdolność, jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} względem twojego zwierzęcego towarzysza.</p>"
+            "description": "<p>Cierniołap pociera odnóżami o siebie, wydając zgrzytliwy dźwięk. Próbuje wykonać akcję [[/act demoralize]] przeciwko stworzeniu w promieniu 30 stóp. Ta próba zyskuje cechę słuchową, a cierniołap nie otrzymuje kary do testu za brak wspólnego języka z celem. Dopóki cel ma stan Przestraszony za sprawą tej zdolności, ma również stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} wobec twojego cierniołapa.</p>"
         },
         "Weighted Kick": {
             "name": "Wzmocnione Kopnięcie",
-            "description": "<p>Twój augdunar wykonuje silne kopnięcie tylnymi nogami, przenosząc ciężar swojego ciała na cel. Wykonuje Atak kopytem. Przy udanym trafieniu augdunar automatycznie odrzuca cel na 5 stóp (10 stóp przy krytycznym powodzeniu).</p>"
+            "description": "<p>Twój augdunar z całej siły kopie tylnymi nogami, przenosząc na cel ciężar swojego ładunku. Wykonuje Atak kopytem. Jeśli trafi, augdunar automatycznie odpycha cel o 5 stóp (10 stóp w razie krytycznego sukcesu).</p>"
         },
         "Wing Thrash": {
             "name": "Łopot Skrzydeł",
-            "description": "<p>Nietoperz szaleńczo uderza skrzydłami, wykonując Ataki skrzydłami przeciwko maksymalnie trzem sąsiadującym wrogom. Każdy atak wlicza się do kary za wielokrotny atak nietoperza, ale kara wzrasta dopiero po wykonaniu wszystkich ataków.</p>"
+            "description": "<p>Nietoperz dziko trzepocze skrzydłami, wykonując Ataki skrzydłem przeciwko maksymalnie trzem sąsiednim wrogom. Każdy atak wlicza się do jego kary za wielokrotny atak, ale kara wzrasta dopiero po wykonaniu wszystkich ataków.</p>"
         },
         "Worrying Doom": {
-            "name": "Złowróżbny Niepokój",
-            "description": "<p>Cu sith rozszarpuje istotę, którą ma w stanie @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}, przybliżając ją do zguby. Istota zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1} i nie może zmniejszyć wartości tego stanu poniżej 1 do początku twojej następnej tury.</p>"
+            "name": "Złowróżbne Szarpanie",
+            "description": "<p>Cu sith rozszarpuje stworzenie, któremu nadał stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} lub @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}, przyspieszając jego zgubę. Stworzenie zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1} i nie może zmniejszyć wartości stanu Przestraszony poniżej 1 do początku twojej następnej tury.</p>"
         },
         "Wrapping Tendrils": {
             "name": "Owijające Wici",
-            "description": "<p><strong>Wymagania</strong> Ostatnią akcją jeżozwierza był udany atak wiciami. </p><hr /><p>Jeżozwierz wykonuje kolejny atak wiciami w ten sam cel. Jeśli ten atak trafi, cel zostanie również @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}, tak jakby jeżozwierz skutecznie chwycił cel.</p>"
+            "description": "<p><strong>Wymagania</strong> Ostatnią akcją meduzy Tikar był udany Atak wicią.</p><hr /><p>Meduza Tikar wykonuje kolejny Atak wicią przeciwko temu samemu celowi. Jeśli trafi, cel zyskuje również stan @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}, tak jak w przypadku udanej próby Chwytania przez meduzę.</p>"
         }
     }
 }

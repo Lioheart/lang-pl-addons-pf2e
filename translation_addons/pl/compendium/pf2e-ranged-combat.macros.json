@@ -11,10 +11,10 @@
             "name": "Alchemiczny Strzał"
         },
         "Clear Jam": {
-            "name": "Wyczyść zablokowaną broń"
+            "name": "Usuń zacięcie"
         },
         "Consolidate Repeating Weapon Ammunition": {
-            "name": "Konsolidacja amunicji do broni powtarzalnej"
+            "name": "Połącz zapasy amunicji do broni powtarzalnej"
         },
         "Fully Reload": {
             "name": "Pełne przeładowanie"
@@ -23,7 +23,7 @@
             "name": "Naznaczona Ofiara"
         },
         "Link Animal Companion": {
-            "name": "Łączenie zwierzęcego towarzysza"
+            "name": "Powiąż zwierzęcego towarzysza"
         },
         "Load Alchemical Crossbow": {
             "name": "Załaduj Kuszę Alchemiczną"
@@ -32,16 +32,16 @@
             "name": "Konfiguracja broni BN"
         },
         "Next Chamber": {
-            "name": "Następna Komora"
+            "name": "Następna komora"
         },
         "Reload": {
             "name": "Przeładowanie"
         },
         "Reload Magazine": {
-            "name": "Przeładowanie magazynku"
+            "name": "Przeładowanie magazynka"
         },
         "Reload NPCs": {
-            "name": "Przeładowanie BNów"
+            "name": "Przeładuj broń BN"
         },
         "Switch Ammunition": {
             "name": "Zmiana amunicji"

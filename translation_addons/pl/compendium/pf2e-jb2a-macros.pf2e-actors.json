@@ -1,5 +1,5 @@
 {
-    "label": "PF2e – Aktorzy animacji",
+    "label": "PF2e – Postacie do animacji",
     "mapping": {
         "name": "name",
         "tokenName": "prototypeToken.name"

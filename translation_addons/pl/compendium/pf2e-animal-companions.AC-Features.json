@@ -26,7 +26,7 @@
         "Elemental": "Żywiołak",
         "Fey": "Fey",
         "Followers": "Zwolennicy",
-        "Ooze": "Śluz",
+        "Ooze": "Szlam",
         "Plant": "Roślina",
         "Psychopomp": "Psychopomp",
         "Swarm": "Rój",
@@ -35,23 +35,23 @@
     "entries": {
         "3Ns5BmFpAcoGQIY5": {
             "name": "Wyssanie Życia",
-            "description": "<p>Twój eidolon atakuje żywą istotę i wysysa z niej część siły życiowej, by zasilić waszą więź. Eidolon wykonuje Atak przeciwko żywemu wrogowi. Jeśli trafi i zada obrażenia, cel musi wykonać rzut obronny na Wytrwałość z poniższymi skutkami. Przy trafieniu krytycznym wróg traktuje wynik rzutu jako o jeden stopień gorszy.</p>\n<hr />\n<p><strong>Krytyczny sukces</strong> Brak efektu.</p>\n<p><strong>Sukces</strong> Twój eidolon wysysa niewielką ilość siły życiowej. Wróg otrzymuje dodatkowe obrażenia od negatywnej energii równe połowie twojego poziomu.</p>\n<p><strong>Porażka</strong> Twój eidolon wysysa dość siły życiowej, by zaspokoić głód. Wróg otrzymuje dodatkowe obrażenia od negatywnej energii równe połowie twojego poziomu i zyskuje stan @Compendium[pf2e.conditionitems.Drained]{Wysączony 1}. Twój eidolon zyskuje na 1 minutę tymczasowe Punkty Wytrzymałości w liczbie równej poziomowi wroga.</p>\n<p><strong>Krytyczna porażka</strong> Twój eidolon wysysa ogromną ilość siły życiowej i syci się energią do granic możliwości. Efekt jest taki jak przy porażce, ale wróg otrzymuje stan @Compendium[pf2e.conditionitems.Drained]{Wysączony 2}, a liczba tymczasowych Punktów Wytrzymałości jest równa dwukrotności poziomu wroga.</p>"
+            "description": "<p>Eidolon atakuje żywe stworzenie i wysysa część jego siły życiowej, by zasilić waszą więź. Wykonuje Atak przeciwko żywemu wrogowi. Jeśli trafi i zada obrażenia, cel musi wykonać rzut obronny na Wytrwałość. Efekty zależą od wyniku rzutu. Przy trafieniu krytycznym wróg traktuje wynik jako o jeden stopień gorszy.</p>\n<hr />\n<p><strong>Krytyczny sukces</strong> Brak efektu.</p>\n<p><strong>Sukces</strong> Eidolon wysysa niewielką ilość siły życiowej. Wróg otrzymuje dodatkowe obrażenia od energii negatywnej równe połowie twojego poziomu.</p>\n<p><strong>Porażka</strong> Eidolon wysysa dość siły życiowej, by się nasycić. Wróg otrzymuje dodatkowe obrażenia od energii negatywnej równe połowie twojego poziomu i zyskuje stan @Compendium[pf2e.conditionitems.Drained]{Wysączony 1}. Eidolon zyskuje na 1 minutę tymczasowe Punkty Wytrzymałości w liczbie równej poziomowi wroga.</p>\n<p><strong>Krytyczna porażka</strong> Eidolon wysysa ogromną ilość siły życiowej i aż przepełnia go energia. Efekt jak przy porażce, ale wróg zyskuje stan @Compendium[pf2e.conditionitems.Drained]{Wysączony 2}, a liczba tymczasowych Punktów Wytrzymałości jest równa dwukrotności poziomu wroga.</p>"
         },
         "4NuAF8jxWDWzia9Z": {
             "name": "Słuszny Odwet",
-            "description": "<p><strong>Wyzwalacz</strong> Wróg w odległości do 15 stóp od ciebie trafia cię Atakiem i zadaje ci obrażenia.</p>\n<p><strong>Wymagania</strong> Twój eidolon znajduje się w odległości do 15 stóp od ciebie.</p>\n<hr />\n<p>Eidolon odruchowo rozbłyska ektoplazmatyczną energią, która pozwala mu odpowiedzieć na atak wroga, który ośmielił się cię skrzywdzić. Wykonuje Atak wręcz bez broni przeciwko wrogowi, który wyzwolił reakcję, nawet jeśli ten znajduje się poza jego zasięgiem.</p>"
+            "description": "<p><strong>Wyzwalacz</strong> Wróg w promieniu 15 stóp od ciebie trafia cię Atakiem i zadaje ci obrażenia.</p>\n<p><strong>Wymagania</strong> Twój eidolon znajduje się w promieniu 15 stóp od ciebie.</p>\n<hr />\n<p>Eidolon instynktownie rozbłyska ektoplazmatyczną energią, która pozwala mu odpłacić wrogowi za wyrządzoną ci krzywdę. Wykonuje Atak wręcz bez broni przeciwko wrogowi, który wyzwolił reakcję, nawet jeśli ten jest poza zasięgiem eidolona.</p>"
         },
         "4ZCaD8Y817JjbrX2": {
             "name": "Pole Korzeni",
-            "description": "<p>Eidolon rozpościera korzenie pod ziemią, by oplątać wszystkich pobliskich wrogów i być może zadać im obrażenia. Każdy wróg w zasięgu eidolona otrzymuje, w zależności od wyniku rzutu obronnego na Refleks, obrażenia tego samego rodzaju i w tej samej wysokości co przy najbardziej niszczycielskim Ataku eidolona. Trwające skutki rzutu ustępują, gdy wróg wykona Uwolnienie lub opuści zasięg eidolona. Po użyciu Pola Korzeni eidolon jest @Compendium[pf2e.conditionitems.Immobilized]{Unieruchomiony}, dopóki nie oderwie się od ziemi za pomocą pojedynczej akcji z cechą manipulacja. Akcja ta kończy też wszystkie pozostałe efekty Pola Korzeni działające na wrogów.</p>\n<hr />\n<p><strong>Krytyczny sukces</strong> Wróg nie odczuwa żadnych skutków.</p>\n<p><strong>Sukces</strong> Wróg nie otrzymuje obrażeń, ale otrzymuje karę okoliczności –10 stóp do wszystkich Szybkości.</p>\n<p><strong>Porażka</strong> Wróg otrzymuje połowę obrażeń i karę okoliczności –10 stóp do wszystkich Szybkości. Na koniec każdej swojej tury ponownie otrzymuje połowę obrażeń.</p>\n<p><strong>Krytyczna porażka</strong> Wróg zostaje unieruchomiony i otrzymuje pełne obrażenia. Na koniec każdej swojej tury ponownie otrzymuje pełne obrażenia.</p>"
+            "description": "<p>Eidolon rozpościera korzenie pod ziemią, by opleść wszystkich pobliskich wrogów i być może zadać im obrażenia. Wszyscy wrogowie w jego zasięgu otrzymują obrażenia tego samego rodzaju i w tej samej wysokości co przy najmocniejszym Ataku eidolona, zależnie od wyniku rzutu obronnego na Refleks. Utrzymujące się efekty rzutu trwają, dopóki wróg nie wykona udanej akcji Ucieczka lub nie opuści zasięgu eidolona. Po użyciu Pola Korzeni eidolon ma stan @Compendium[pf2e.conditionitems.Immobilized]{Unieruchomiony}, dopóki nie oderwie się od ziemi w ramach pojedynczej akcji z cechą manipulacji. Kończy to również wszystkie pozostałe efekty Pola Korzeni działające na wrogów.</p>\n<hr />\n<p><strong>Krytyczny sukces</strong> Brak wpływu na wroga.</p>\n<p><strong>Sukces</strong> Wróg nie otrzymuje obrażeń, ale otrzymuje karę okolicznościową –10 stóp do wszystkich Szybkości.</p>\n<p><strong>Porażka</strong> Wróg otrzymuje połowę obrażeń oraz karę okolicznościową –10 stóp do wszystkich Szybkości. Na koniec każdej swojej tury ponownie otrzymuje połowę obrażeń.</p>\n<p><strong>Krytyczna porażka</strong> Wróg zyskuje stan Unieruchomiony, otrzymuje pełne obrażenia i na koniec każdej swojej tury ponownie otrzymuje pełne obrażenia.</p>"
         },
         "7K6UJ3D3owmOQS03": {
             "name": "Kipiący Szał",
-            "description": "<p>Gniew twojego eidolona przeradza się w lekkomyślny, niekontrolowany szał. W jego trakcie na eidolona działa zaklęcie <em>@Compendium[pf2e.spells-srd.HStu2Yhw3iQER9tY]{Doładowanie Eidolona}</em> i zyskuje on tymczasowe Punkty Wytrzymałości w liczbie równej twojemu poziomowi, ale otrzymuje karę –2 do KP. Eidolon nie może dobrowolnie zakończyć szału ani w jego trakcie wpaść w kolejny. Szał trwa 1 minutę. Po jego zakończeniu eidolon jest @Compendium[pf2e.conditionitems.Fatigued]{Zmęczony} przez 1 minutę i przez 1 minutę nie może ponownie wpaść w szał.</p>\n<p>@Compendium[pf2e-animal-companions.AC-Features.yE9n6h53psgbYThV]{Efekt: Kipiący Szał}</p>"
+            "description": "<p>Gniew eidolona przeradza się w niepohamowany, bezrozumny szał. W szale eidolon jest pod wpływem zaklęcia <em>@Compendium[pf2e.spells-srd.HStu2Yhw3iQER9tY]{Doładowanie Eidolona}</em> i zyskuje tymczasowe Punkty Wytrzymałości w liczbie równej twojemu poziomowi, ale otrzymuje karę –2 do KP. Dopóki jest w szale, nie może go dobrowolnie zakończyć ani rozpocząć kolejnego. Szał trwa 1 minutę. Po jego zakończeniu eidolon zyskuje stan @Compendium[pf2e.conditionitems.Fatigued]{Zmęczony} na 1 minutę i przez 1 minutę nie może ponownie wpaść w szał.</p>\n<p>@Compendium[pf2e-animal-companions.AC-Features.yE9n6h53psgbYThV]{Efekt: Kipiący Szał}</p>"
         },
         "Adaptable Elemental": {
-            "name": "Adaptowalny Żywiołak",
-            "description": "<p>Sił +1, Zrc +4, Kon +3, Int +0, Mdr +1, Cha +0; +1 KP (+4 Maks. premia za Zr)</p>",
+            "name": "Elastyczny Żywiołak",
+            "description": "<p>Sił +1, Zrc +4, Kon +3, Int +0, Mdr +1, Cha +0, +1 do KP (limit Zrc +4)</p>",
             "ancestryName": "Żywiołowy Eidolon"
         },
         "Advanced Maneuver": {
@@ -59,47 +59,47 @@
         },
         "Anchored Incorporeality": {
             "name": "Zakotwiczona Bezcielesność",
-            "description": "<p>Podczas gdy większość duchów jest związana z miejscem, w którym zmarli lub zostali pochowani, niektórzy zamiast tego są związani z określonymi przedmiotami, takimi jak konkretna biżuteria, ubranie, obroża zwierzęcia lub kamień z budynku, w którym mieszkali. Przedmioty te, znane jako kotwice, były ważne dla ducha za życia lub miały kluczowe znaczenie dla wydarzeń związanych z jego śmiercią i nawiedzeniem.</p>\n<p>Istota z zakotwiczoną bezcielesnością posiada cechę bezcielesny, co oznacza, że może poruszać się przez istoty fizyczne, a takie istoty mogą poruszać się przez nią. Nie może próbować wykonywać testów opartych na Sile (takich jak @Compendium[pf2e.actionspf2e.Grapple]{Pochwycenie}) przeciwko istotom cielesnym, a istoty cielesne nie mogą próbować wykonywać takich testów przeciwko niej. Chociaż bezcielesna, istota z zakotwiczoną bezcielesnością może podróżować nie dalej niż 60 stóp od swojej kotwicy i musi utrzymywać linię efektu do kotwicy. Zazwyczaj uniemożliwia to jej przemieszczanie się przez ściany. W przeciwieństwie do wielu innych bezcielesnych stworzeń, istota z zakotwiczoną bezcielesnością nie posiada odporności na wszystkie obrażenia ani odporności na obrażenia precyzyjne.</p>\n<p>Postać posiadająca zwierzęcego towarzysza lub chowańca, który zakotwiczył bezcielesność, może przenieść kotwicę na nowy przedmiot za pomocą specjalnego rytuału. Wymaga to spędzenia 1 tygodnia w porozumieniu z towarzyszem, aby stworzyć nową kotwicę. Postać, która zna tę technikę, może być w stanie dostosować ją do przeniesienia zdolności ducha Związany z miejscem (lub podobnego ograniczenia), aby przywiązać go do kotwicy zamiast do miejsca.</p>"
+            "description": "<p>Większość duchów jest związana z miejscem śmierci lub pochówku. Niektóre jednak są związane z konkretnym przedmiotem, na przykład klejnotem, częścią garderoby, obrożą pupila czy kamieniem z budynku, w którym mieszkały. Przedmioty te, zwane kotwicami, miały dla ducha znaczenie za życia lub odegrały kluczową rolę w okolicznościach jego śmierci i późniejszego nawiedzania.</p>\n<p>Stworzenie z Zakotwiczoną Bezcielesnością ma cechę bezcielesny. Może przechodzić przez materialne stworzenia, a one przez nie. Nie może wykonywać przeciwko cielesnym stworzeniom testów opartych na Sile (takich jak @Compendium[pf2e.actionspf2e.Grapple]{Chwytanie}), a one nie mogą wykonywać takich testów przeciwko niemu. Mimo bezcielesności stworzenie nie może oddalić się od kotwicy na więcej niż 60 stóp i musi zachować do niej linię efektu. Zazwyczaj uniemożliwia mu to przechodzenie przez ściany. W przeciwieństwie do wielu innych bezcielesnych stworzeń nie ma odporności na wszystkie obrażenia ani niewrażliwości na obrażenia precyzyjne.</p>\n<p>Postać, której zwierzęcy towarzysz lub chowaniec ma Zakotwiczoną Bezcielesność, może przenieść kotwicę na nowy przedmiot za pomocą specjalnego rytuału. Stworzenie nowej kotwicy wymaga 1 tygodnia wspólnej pracy z towarzyszem. Postać znająca tę technikę może zdołać ją dostosować, by zmienić zdolność ducha wiążącą go z miejscem (lub podobne ograniczenie) i związać go z kotwicą zamiast z miejscem.</p>"
         },
         "Angelic Avenger": {
             "name": "Anielski Mściciel",
-            "description": "<p>Sił +4, Zrc +2, Kon +3, Int -1, Mdr +1, Cha +0; +2 KP (+3 Maks. premia za Zr)</p>"
+            "description": "<p>Sił 18, Zrc 14, Kon 16, Int 8, Mdr 12, Cha 10, +2 do KP (limit Zrc +3)</p>"
         },
         "Angelic Emissary": {
             "name": "Anielski Emisariusz",
-            "description": "<p>Sił +1, Zrc +4, Kon +1, Int +0, Mdr +1, Cha +2; +1 KP (+4 Maks. premia za Zr)</p>"
+            "description": "<p>Sił 12, Zrc 18, Kon 12, Int 10, Mdr 12, Cha 14, +1 do KP (limit Zrc +4)</p>"
         },
         "Angelic Mercy": {
             "name": "Anielskie Miłosierdzie",
-            "description": "<p>Eidolon może rzucać @UUID[Compendium.pf2e.spells-srd.Item.SUKaxVZW2TlM8lu0]{Zmycie Dolegliwości}, @UUID[Compendium.pf2e.spells-srd.Item.EfFMLVbmkBWmzoLF]{Czystość Umysłu} i @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{Leczenie} jako boskie zaklęcia wrodzone 9. rangi, każde raz dziennie.</p>"
+            "description": "<p>Twój eidolon może raz dziennie rzucić każde z zaklęć @UUID[Compendium.pf2e.spells-srd.Item.SUKaxVZW2TlM8lu0]{Usunięcie Dolegliwości}, @UUID[Compendium.pf2e.spells-srd.Item.EfFMLVbmkBWmzoLF]{Czystość Umysłu} i @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{Leczenie} jako boskie zaklęcie wrodzone 9. rangi.</p>"
         },
         "Anger Aura": {
             "name": "Aura Gniewu",
-            "description": "<p>Twój eidolon roztacza aurę gniewu. Rozbudza w pobliskich istotach taką wściekłość, że zaniedbują obronę. Aura gniewu eidolona obejmuje obszar @Template[type:emanation|distance:20]. Odporności każdej istoty w aurze, w tym twoje, twoich sojuszników, wrogów i samego eidolona, zmniejszają się o 10. Eidolon może powściągnąć gniew za pomocą pojedynczej akcji z cechą koncentracja. Aura wpływa wówczas tylko na niego. Może ponowić tę akcję, by przywrócić pełne działanie aury. Aura gniewu nie wpływa na istoty korzystające z Szału barbarzyńcy, Kipiącego Szału lub podobnej zdolności pozwalającej im ukierunkować gniew (np. Krwawego Szału).</p>"
+            "description": "<p>Gniew eidolona promieniuje aurą, która rozbudza złość pobliskich stworzeń. Kipiąc ze wściekłości, stają się one bardziej podatne na ataki. Eidolon zyskuje aurę gniewu o obszarze @Template[type:emanation|distance:20]. Odporności wszystkich stworzeń w aurze, w tym ciebie, twoich sojuszników, wrogów i samego eidolona, zmniejszają się o 10. Eidolon może powściągnąć gniew w ramach pojedynczej akcji z cechą koncentracji. Aura działa wtedy tylko na eidolona. Ponowne wykonanie tej akcji przywraca pełne działanie aury. Aura gniewu nie wpływa na stworzenia korzystające z Szału barbarzyńcy, Kipiącego Szału ani podobnej zdolności pozwalającej im ukierunkować gniew (takiej jak Krwawy Szał).</p>"
         },
         "Animal Companion": {
             "name": "Zwierzęcy Towarzysz",
-            "description": "<p>Poniżej znajdują się podstawowe statystyki młodego zwierzęcego towarzysza, pierwszego zwierzęcego towarzysza, którego otrzymuje większość postaci. Statystyki te można dostosować w zależności od wybranego typu zwierzęcia. Zwierzęcy towarzysze obliczają swoje modyfikatory i ST tak samo jak ty, z jedną różnicą: jedyne bonusy do szybkości i KP, z których mogą korzystać, to bonusy do KP (ich maksymalny bonus do KP wynosi +3). W miarę zdobywania kolejnych poziomów, możesz wzmocnić swojego towarzysza, ulepszając go.</p><p>Początkowe statystyki zwierzęcego towarzysza są następujące.</p><ul><li><strong>Poziom:</strong> Poziom twojego zwierzęcego towarzysza jest równy twojemu.</li><li><strong>Biegłości:</strong> Twój zwierzęcy towarzysz jest wytrenowany w atakach bez broni, obronie bez pancerza, ladrach (rodzaj zbroi dla zwierząt), wszystkich rzutach obronnych, Percepcji, Akrobatyce i Atletyce. Zwierzęcy towarzysze nie mogą korzystać ze zdolności wymagających większej inteligencji, takich jak @UUID[Compendium.pf2e.actionspf2e.Item.tHCqgwjtQtzNqVvd]{Przymuszenie} lub Rozszyfrowanie pisma, nawet jeśli są wytrenowani w odpowiedniej umiejętności, chyba że posiadają specjalizację, która na to pozwala.</li><li><strong>Modyfikatory Atrybutów:</strong> Zwierzęcy towarzysz zaczyna z podstawowymi modyfikatorami atrybutów wymienionymi w jego bloku statystyk.</li><li><strong>Punkty Wytrzymałości:</strong> Twój zwierzęcy towarzysz posiada Punkty Wytrzymałości pochodzące od jego typu oraz liczbę Punktów Wytrzymałości równą 6 plus jego modyfikator Kondycji za każdy posiadany poziom.</li></ul>"
+            "description": "<p>Poniżej przedstawiono podstawowe statystyki młodego zwierzęcego towarzysza. To właśnie takiego towarzysza jako pierwszego zyskuje większość postaci. Dostosuj te statystyki do rodzaju wybranego zwierzęcia. Modyfikatory i ST zwierzęcych towarzyszy oblicza się tak samo jak twoje, z jednym wyjątkiem. Towarzysze mogą korzystać wyłącznie z premii z przedmiotów do Szybkości i KP (maksymalna premia z przedmiotu do KP wynosi +3). Wraz z osiąganiem kolejnych poziomów możesz zyskać możliwość wzmocnienia towarzysza przez jego rozwój.</p><p>Poniżej znajdziesz początkowe statystyki zwierzęcego towarzysza.</p><ul><li><strong>Poziom</strong> Poziom zwierzęcego towarzysza jest równy twojemu.</li><li><strong>Biegłości</strong> Twój zwierzęcy towarzysz ma trening w swoich atakach bez broni, obronie bez pancerza, używaniu ladrów (rodzaju pancerza dla zwierząt), wszystkich rzutach obronnych, Percepcji, Akrobatyce i Atletyce. Zwierzęcy towarzysze nie mogą korzystać ze zdolności wymagających wyższej Inteligencji, takich jak @UUID[Compendium.pf2e.actionspf2e.Item.tHCqgwjtQtzNqVvd]{Przymuszenie} czy Rozszyfrowanie pisma, nawet jeśli mają trening w odpowiedniej umiejętności, chyba że pozwala im na to specjalizacja.</li><li><strong>Modyfikatory atrybutów</strong> Zwierzęcy towarzysz zaczyna z podstawowymi modyfikatorami atrybutów podanymi w jego bloku statystyk.</li><li><strong>Punkty Wytrzymałości</strong> Twój zwierzęcy towarzysz ma Punkty Wytrzymałości za pochodzenie wynikające z jego rodzaju. Za każdy twój poziom zyskuje ponadto liczbę Punktów Wytrzymałości równą 6 plus jego modyfikator Kondycji.</li></ul>"
         },
         "Blasphemous Decree": {
             "name": "Bluźnierczy Dekret",
-            "description": "<p>Twój demon wypowiada niepojęte słowa, w których kłębi się związany z nim grzech. Raz dziennie może rzucić @UUID[Compendium.pf2e.spells-srd.Item.sX2o0HH4RjJDAZ8C]{Boski Dekret} jako zaklęcie 9. rangi. Ten dekret na ciebie nie działa. Na 19. poziomie Boski Dekret staje się zaklęciem 10. rangi.</p>"
+            "description": "<p>Twój demon wypowiada niepojęte słowa przepełnione uosabianym przez niego grzechem. Raz dziennie może rzucić @UUID[Compendium.pf2e.spells-srd.Item.sX2o0HH4RjJDAZ8C]{Boski Dekret} jako zaklęcie 9. rangi. Dekret na ciebie nie działa. Na poziomie 19 jest to Boski Dekret 10. rangi.</p>"
         },
         "Brazen Swarm": {
             "name": "Zuchwały Rój",
-            "description": "<p><em>Sił</em> +4, <em>Zrc</em> +2, <em>Kon</em> +3, <em>Int</em> +0, <em>Mdr</em> +0, <em>Cha</em> +0; +2 KP (+3 Maks. premia za Zr)</p>"
+            "description": "<p><em>Sił</em> +4, <em>Zrc</em> +2, <em>Kon</em> +3, <em>Int</em> +0, <em>Mdr</em> +0, <em>Cha</em> +0, +2 do KP (limit Zrc +3)</p>"
         },
         "Breath Weapon": {
             "name": "Zionięcie",
-            "description": "<p>Twój eidolon wydziela podmuch niszczycielskiej energii. Twój eidolon zadaje 1k6 obrażeń wszystkim istotom w okolicy, z podstawowym rzutem obronnym na Refleks przeciwko ST zaklęcia. Obszar i rodzaj obrażeń zadawanych przez Broń Oddechową są wybierane, gdy eidolon zyskuje tę umiejętność. Twój eidolon nie może następnie ponownie użyć swojej Broni Oddechu przez następne [[/r 1d4 #rounds]]{1k4 rund}.</p>\n<p>Na 3. poziomie, a następnie co 2 poziomy, obrażenia wzrastają o 1k6.</p>"
+            "description": "<p>Twój eidolon zionie niszczycielską energią. Zadaje wszystkim stworzeniom na obszarze 1k6 obrażeń (podstawowy rzut obronny na Refleks przeciwko twojemu ST zaklęć). Obszar i rodzaj obrażeń Zionięcia wybierasz, gdy eidolon zyskuje tę zdolność. Następnie eidolon nie może ponownie użyć Zionięcia przez [[/r 1d4 #rundy]]{1k4 rund}.</p>\n<p>Na poziomie 3 i co 2 poziomy później obrażenia wzrastają o 1k6.</p>"
         },
         "Brutal Beast": {
             "name": "Brutalna Bestia",
-            "description": "<p>Sił +4, Zrc +2, Kon +3, Int -1, Mdr +1, Cha +0; +2 KP (+3 Maks. premia za Zr)</p>"
+            "description": "<p>Sił 18, Zrc 14, Kon 16, Int 8, Mdr 12, Cha 10, +2 do KP (limit Zrc +3)</p>"
         },
         "CBJrHjIETQsh3OG6": {
             "name": "Wściekły Atak",
-            "description": "<p>Twój eidolon wykonuje Atak wręcz. Na potrzeby obliczania kary za wielokrotny atak liczy się on jako dwa ataki. Jeśli Atak trafi, eidolon zadaje dodatkową kość obrażeń broni i zyskuje premię okoliczności +1 do rzutu na obrażenia.</p><p>Od 10. poziomu zwiększ tę korzyść do dwóch dodatkowych kości i premii okolicznościowej +2, a od 18. poziomu do trzech dodatkowych kości i premii okolicznościowej +3.</p>"
+            "description": "<p>Eidolon wykonuje Atak wręcz. Przy obliczaniu twojej kary za wielokrotny atak liczy się on jako dwa ataki. Jeśli trafi, eidolon dodaje jedną kość obrażeń broni i zyskuje premię okolicznościową +1 do rzutu na obrażenia.</p><p>Od poziomu 10 dodaje dwie kości i zyskuje premię okolicznościową +2, a od poziomu 18 dodaje trzy kości i zyskuje premię okolicznościową +3.</p>"
         },
         "Charisma Boost": {
             "name": "Zwiększenie Charyzmy"
@@ -111,35 +111,35 @@
             "name": "Towarzysz Konstrukt"
         },
         "Construct Heart": {
-            "name": "Serce Konstrukta",
-            "description": "<p>Bezpośrednia więź z twoją siłą życiową czyni eidolona żywym stworzeniem. Podlega więc wielu przypadłościom istot żywych, choć w pewnym stopniu się im opiera. Nie ma zwykłych niewrażliwości konstruktu, lecz zyskuje premię okolicznościową +2 do rzutów obronnych przeciwko efektom śmierci, chorobom, truciznom, efektom duchowym oraz efektom wywołującym stany @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} lub Mdłości. Ponadto jego astralna esencja wycieka powoli. ST testu płaskiego kończącego trwałe obrażenia od krwawienia wynosi dla eidolona 10 (lub 5 po otrzymaniu szczególnie skutecznej pomocy).</p>"
+            "name": "Serce Konstruktu",
+            "description": "<p>Eidolon konstruktu jest bezpośrednio połączony z twoją siłą życiową. Czyni go to żywym stworzeniem, a zatem jest podatny na wiele przypadłości, które dotykają tylko żywych, choć częściowo się im opiera. Nie ma zwykłych niewrażliwości konstruktu, ale zyskuje premię okolicznościową +2 do rzutów obronnych przeciwko efektom śmierci, chorobom, truciznom, efektom duchowym oraz efektom wywołującym stany @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{Zmęczony} lub Mdłości. Ponadto jego astralna esencja wycieka powoli. ST płaskiego testu kończącego trwałe obrażenia od krwawienia wynosi dla eidolona 10 (lub 5 po otrzymaniu szczególnie skutecznej pomocy).</p>"
         },
         "Creeping Plant": {
             "name": "Roślina Pełzająca",
-            "description": "<p>Sił +1, Zrc +4, Kon +3, Int -1, Mdr +2, Cha +0; +1 KP (+4 Maks. premia za Zr)</p>"
+            "description": "<p>Sił 12, Zrc 18, Kon 16, Int 8, Mdr 14, Cha 10, +1 do KP (limit Zrc +4)</p>"
         },
         "Cunning Dragon": {
             "name": "Przebiegły Smok",
-            "description": "<p>Sił +1, Zrc +4, Kon +1, Int +2, Mdr +0, Cha +1; +1 KP (+4 Maks. premia za Zr)</p>"
+            "description": "<p>Sił 12, Zrc 18, Kon 12, Int 14, Mdr 10, Cha 12, +1 do KP (limit Zrc +4)</p>"
         },
         "Demonic Strikes": {
             "name": "Demoniczne Ataki",
-            "description": "<p>Ataki twojego eidolona skaziły Zewnętrzne Szczeliny, przepełniając je czystą złośliwością i zmiennym chaosem. Ataki bez broni eidolona zyskują cechę nieświęty i zadają 1 dodatkowy punkt obrażeń duchowych świętym istotom i istotom podatnym na nieświętość. Ponadto wybierz jeden z ataków bez broni eidolona zadających obrażenia fizyczne. Zyskuje on wybraną przez ciebie cechę różnorodnych obrażeń obuchowych, kłutych lub ciętych.</p>"
+            "description": "<p>Ataki eidolona są skażone mocą Zewnętrznych Szczelin, przepojone czystą złośliwością i zmiennym chaosem. Jego Ataki bez broni zyskują cechę nieświęty i zadają 1 dodatkowe obrażenie duchowe świętym stworzeniom i stworzeniom z podatnością na nieświętość. Ponadto wybierz jeden z ataków bez broni eidolona zadających obrażenia fizyczne. Zyskuje on wybraną przez ciebie cechę różnorodnych obrażeń obuchowych, kłutych albo ciętych.</p>"
         },
         "Devotion Aura": {
-            "name": "Aura Poświęcenia",
-            "description": "<p>Po tak długim czasie walki u twego boku eidolon poświęca się ochronie ciebie i twoich sojuszników równie gorliwie jak sprawie, której pierwotnie służył. Eidolon zyskuje aurę poświęcenia o promieniu 20 stóp. Ilekroć sojusznik eidolona (w tym ty) w obrębie aury otrzymuje obrażenia, możesz je zmniejszyć o 6. Tracisz tyle Punktów Wytrzymałości, ile wynosi zaokrąglona w dół połowa obrażeń, którym zapobiegł eidolon. Jeśli obrażenia były niższe niż 6, przy obliczaniu straty uwzględnij faktyczną liczbę obrażeń, którym udało się zapobiec. Jeśli na przykład eidolon zapobiegł 5 obrażeniom, tracisz 2 PW.</p>"
+            "name": "Aura Oddania",
+            "description": "<p>Po tak długiej walce u twojego boku eidolon chroni ciebie i twoich sojuszników z takim samym oddaniem, z jakim służył swojej pierwotnej sprawie. Zyskuje aurę oddania o promieniu 20 stóp. Ilekroć sojusznik eidolona (w tym ty) w obrębie aury otrzyma obrażenia, możesz je zmniejszyć o 6. Tracisz liczbę Punktów Wytrzymałości równą połowie obrażeń, którym zapobiegł eidolon, zaokrąglonej w dół. Jeśli obrażenia były niższe niż 6, oblicz swoją stratę na podstawie obrażeń, którym faktycznie udało się zapobiec. Na przykład jeśli eidolon zapobiegł 5 obrażeniom, tracisz 2 PW.</p>"
         },
         "Dexterity Boost": {
             "name": "Zwiększenie Zręczności"
         },
         "Dragon Breath": {
             "name": "Smocze Zionięcie",
-            "description": "<p>Twój eidolon zionie niszczycielską energią, zadając wszystkim istotom na obszarze 1k6 obrażeń (podstawowy rzut obronny na Refleks przeciwko twojemu ST zaklęć). Przez następne [[/r 1d4 #rounds]]{1k4 rundy} nie może ponownie użyć Smoczego Zionięcia. Na 3. poziomie, a następnie co 2 poziomy, obrażenia wzrastają o 1k6.</p><p>Gdy eidolon zyskuje tę zdolność, wybierasz obszar (@Template[type:line|distance:60] lub @Template[type:cone|distance:30]) oraz rodzaj obrażeń (od kwasu, zimna, elektryczności, ognia, trucizny lub pustki albo obrażenia kłute). Możesz też wybrać obrażenia od mocy, jeśli twój eidolon ma cechę tajemny, duchowe, jeśli ma cechę boski, lub mentalne, jeśli ma cechę okultystyczny. Jeśli wzorujesz swojego eidolona na konkretnym rodzaju smoka, MG może pozwolić ci na wybór spośród dodatkowych rodzajów obrażeń.</p><p>Smocze Zionięcie ma cechę odpowiadającą tradycji twojego eidolona oraz cechę odpowiadającą wybranemu rodzajowi obrażeń, chyba że wybierzesz obrażenia kłute.</p>"
+            "description": "<p>Twój eidolon zionie niszczycielską energią, zadając wszystkim stworzeniom na obszarze 1k6 obrażeń (podstawowy rzut obronny na Refleks przeciwko twojemu ST zaklęć). Następnie eidolon nie może ponownie użyć Smoczego Zionięcia przez [[/r 1d4 #rundy]]{1k4 rund}. Na poziomie 3 i co 2 poziomy później obrażenia wzrastają o 1k6.</p><p>Gdy eidolon zyskuje tę zdolność, wybierz obszar (@Template[type:line|distance:60] lub @Template[type:cone|distance:30]) oraz rodzaj obrażeń – od kwasu, zimna, elektryczności, ognia, kłute, od trucizny lub pustki. Jeśli eidolon ma cechę tajemną, możesz zamiast tego wybrać obrażenia od mocy, jeśli ma cechę boską, obrażenia duchowe, a jeśli okultystyczną, obrażenia mentalne. Jeśli wzorujesz eidolona na konkretnym rodzaju smoka, MG może dopuścić inne rodzaje obrażeń.</p><p>Smocze Zionięcie ma cechę tradycji twojego eidolona i cechę odpowiadającą wybranemu rodzajowi obrażeń (chyba że wybierzesz obrażenia kłute).</p>"
         },
         "Effect: Seething Frenzy": {
             "name": "Efekt: Kipiący Szał",
-            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-animal-companions.AC-Features.Item.MzqIc3XmAUQVdSFO]{Kipiący Szał}</p><p>Otrzymujesz karę –1 do KP, zyskujesz tymczasowe Punkty Wytrzymałości w liczbie równej twojemu poziomowi oraz premię statusu do obrażeń.</p>"
+            "description": "<p>Źródło efektu – @UUID[Compendium.pf2e-animal-companions.AC-Features.Item.MzqIc3XmAUQVdSFO]{Kipiący Szał}</p><p>Otrzymujesz karę –1 do KP, zyskujesz tymczasowe Punkty Wytrzymałości w liczbie równej swojemu poziomowi oraz premię statusową do obrażeń.</p>"
         },
         "Eidolon": {
             "name": "Eidolon",
@@ -151,35 +151,35 @@
         },
         "Eidolon Ability": {
             "name": "Zdolność Eidolona",
-            "description": "<p>Eidolon zaczyna z początkową umiejętnością określoną przez typ eidolona.</p>"
+            "description": "<p>Eidolon zaczyna z początkową zdolnością zależną od jego rodzaju.</p>"
         },
         "Eidolon Ability Boosts (10th)": {
-            "name": "Wzmocnienie Atrybutów Eidolona (10. Poziom)"
+            "name": "Wzmocnienie Atrybutów Eidolona (10. poziom)"
         },
         "Eidolon Ability Boosts (15th)": {
-            "name": "Wzmocnienie Atrybutów Eidolona (15. Poziom)"
+            "name": "Wzmocnienie Atrybutów Eidolona (15. poziom)"
         },
         "Eidolon Ability Boosts (20th)": {
-            "name": "Wzmocnienie Atrybutów Eidolona (20. Poziom)"
+            "name": "Wzmocnienie Atrybutów Eidolona (20. poziom)"
         },
         "Eidolon Ability Boosts (5th)": {
-            "name": "Wzmocnienie Atrybutów Eidolona (5. Poziom)"
+            "name": "Wzmocnienie Atrybutów Eidolona (5. poziom)"
         },
         "Eidolon Defensive Expertise": {
-            "name": "Ekspert w Obronie Eidolona",
-            "description": "<p>Twój eidolon zwiększa swoją zdolność unikania ataków. Jego poziom biegłości w obronie bez pancerza wzrasta do eksperta.</p>"
+            "name": "Biegłość Obronna Eidolona",
+            "description": "<p>Twój eidolon sprawniej unika ataków. Jego stopień biegłości w obronie bez pancerza wzrasta do eksperta.</p>"
         },
         "Eidolon Defensive Mastery": {
             "name": "Mistrzostwo Obronne Eidolona",
-            "description": "<p>Postać eidolona staje się szczególnie trudna do zaatakowania. Jego poziom biegłości w obronie bez pancerza wzrasta do mistrzowskiego.</p>"
+            "description": "<p>Postać twojego eidolona sprawia, że niezwykle trudno go trafić. Jego stopień biegłości w obronie bez pancerza wzrasta do mistrza.</p>"
         },
         "Eidolon Symbiosis": {
             "name": "Symbioza Eidolona",
-            "description": "<p>Twoja więź z eidolonem się wzmacnia. Eidolon zyskuje nową zdolność zależną od swojego rodzaju, wskazaną w części „Zdolności Eidolona” w jego opisie.</p>"
+            "description": "<p>Twoja więź z eidolonem się umacnia, zapewniając mu nową zdolność zależną od jego rodzaju. Opis znajdziesz w sekcji zdolności danego eidolona.</p>"
         },
         "Eidolon Transcendence": {
             "name": "Transcendencja Eidolona",
-            "description": "<p>Twoja więź z eidolonem zbliża się do szczytu swojej mocy. Eidolon zyskuje nową, potężną zdolność zależną od swojego rodzaju, wskazaną w części „Zdolności Eidolona” w jego opisie. Ponadto wybierz jeden z modyfikatorów atrybutów eidolona i zwiększ go o 1.</p>",
+            "description": "<p>Twoja więź z eidolonem zbliża się do szczytu swojej mocy, zapewniając mu potężną nową zdolność zależną od jego rodzaju. Opis znajdziesz w sekcji zdolności danego eidolona. Ponadto wybierz jeden z modyfikatorów atrybutów eidolona i zwiększ go o 1.</p>",
             "rules": {
                 "0": {
                     "prompt": "Wybierz Atrybut do zwiększenia"
@@ -187,24 +187,24 @@
             }
         },
         "Eidolon Unarmed Expertise": {
-            "name": "Ekspert w walce bez broni Eidolona",
-            "description": "<p>Twój eidolon coraz skuteczniej atakuje bez broni. Jego stopień biegłości w atakach bez broni wzrasta do poziomu eksperta.</p>"
+            "name": "Biegłość Eidolona w Walce bez Broni",
+            "description": "<p>Twój eidolon sprawniej atakuje bez broni. Jego stopień biegłości w atakach bez broni wzrasta do eksperta.</p>"
         },
         "Eidolon Unarmed Mastery": {
-            "name": "Mistrzostwo w walce bez broni Eidolona",
-            "description": "<p>Twój eidolon naprawdę opanował swoje ataki bez broni, osiągając wyższy poziom. Jego poziom biegłości w atakach bez broni wzrasta do poziomu mistrzowskiego.</p>"
+            "name": "Mistrzostwo Eidolona w Walce bez Broni",
+            "description": "<p>Twój eidolon doskonale opanowuje ataki bez broni. Jego stopień biegłości w tych atakach wzrasta do mistrza.</p>"
         },
         "Eidolon Weapon Specialization": {
-            "name": "Specjalizacja Broni Eidolona",
-            "description": "<p>Twój eidolon nauczył się zadawać poważniejsze rany atakami bez broni. Atakami bez broni, w których jest ekspertem, zadaje 2 dodatkowe obrażenia. Dodatkowe obrażenia wzrastają do 3, jeśli jest mistrzem, i do 4, jeśli jest legendą.</p>"
+            "name": "Specjalizacja Eidolona w Broni",
+            "description": "<p>Eidolon nauczył się zadawać poważniejsze rany atakami bez broni. Atakami bez broni, w których jest ekspertem, zadaje 2 dodatkowe obrażenia. Liczba dodatkowych obrażeń wzrasta do 3, jeśli jest mistrzem, i do 4, jeśli jest legendą.</p>"
         },
         "Elemental Burst": {
             "name": "Wybuch Żywiołów",
-            "description": "<p><strong>Częstotliwość</strong> raz na 10 minut</p>\n<hr />\n<p>Twój eidolon wyrywa z własnej postaci fragment materii żywiołów i ciska nim w grupę wrogów. Twój eidolon traci liczbę Punktów Wytrzymałości równą twojemu poziomowi. Wszystkie istoty w obszarze @Template[type:burst|distance:20] w promieniu 60 stóp od eidolona otrzymują @Damage[(@actor.level - 1)d6] obrażeń z podstawowym rzutem obronnym przeciwko ST zaklęcia. Obrażenia wzrastają o 1k6 za każdy poziom powyżej 7. poziomu. Typ obrażeń to albo obrażenia od ognia, jeśli twój eidolon jest żywiołakiem ognia, albo ten sam typ obrażeń fizycznych, co podstawowy atak bez broni twojego eidolona, jeśli twój eidolon nie jest żywiołakiem ognia. Wybuch Żywiołów zyskuje wszystkie cechy, które nieuzbrojone ataki eidolona zyskują z rdzenia żywiołów.</p>"
+            "description": "<p><strong>Częstotliwość</strong> raz na 10 minut</p>\n<hr />\n<p>Twój eidolon odrywa od własnego ciała kawałek materii żywiołowej i ciska nim w grupę wrogów. Traci liczbę Punktów Wytrzymałości równą twojemu poziomowi. Wszystkie stworzenia na obszarze @Template[type:burst|distance:20] w zasięgu 60 stóp otrzymują @Damage[(@actor.level - 1)d6] obrażeń (podstawowy rzut obronny na Refleks przeciwko twojemu ST zaklęć). Obrażenia wzrastają o 1k6 za każdy twój poziom powyżej 7. Jeśli twój eidolon jest żywiołakiem ognia, zadaje obrażenia od ognia. W przeciwnym razie zadaje obrażenia fizyczne tego samego rodzaju co jego główny atak bez broni. Wybuch Żywiołów zyskuje wszystkie cechy, które Rdzeń Żywiołu nadaje atakom bez broni eidolona.</p>"
         },
         "Elemental Core": {
             "name": "Rdzeń Żywiołu",
-            "description": "<p>Twój eidolon żywiołów jest połączeniem materii żywiołów i siły życiowej śmiertelników, co pomaga chronić go przed niektórymi efektami, które są bardziej szkodliwe dla śmiertelników niż żywiołów. Zyskują premię +2 do rzutów obronnych przeciwko truciznom i efektom snu, a także efektom wywołującym stan @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany}. Dodatkowo, ich esencja żywiołów krwawi słabiej niż ciało, więc ST każdego płaskiego testu, który wykonują, aby usunąć trwałe obrażenia od krwawienia, wynosi 10 (lub 5 po otrzymaniu szczególnie skutecznej pomocy). Twój eidolon może być żywiołakiem powietrza, ziemi, ognia, metalu, drewna lub wody. Twój eidolon i wszystkie jego ataki bez broni zyskują cechę wybranego żywiołu, a eidolon zyskuje dodatkowe efekty zależne od twojego wyboru.</p>\n<p><strong>Powietrze</strong>: Twój eidolon ma postać żywiołu powietrza i jest lekki jak wiatr. Twój eidolon potrafi @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Skakać}, @UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]{Skakać wzwyż} i @UUID[Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2]{Skakać w dal} dwa razy dalej i nie otrzymuje obrażeń od upadku.</p>\n<p><strong>Ziemia</strong>: Twój eidolon ma postać żywiołu ziemi i jest niezwykle trudny do poruszenia siłą. Twój eidolon zyskuje premię +2 do Wytrwałości lub Refleksu przeciwko próbom @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Pchnięcia} lub @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Przewracania}. Premia ta dotyczy również rzutów obronnych przeciwko zaklęciom lub efektom, które próbują ich @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócić}. Dodatkowo, jeśli jakikolwiek efekt zmusi ich do przesunięcia się o 10 stóp lub więcej, zostaną przesunięci tylko o połowę dystansu.</p>\n<p><strong>Ogień</strong>: Twój eidolon ma postać żywiołu ognia i płonie żarem płomieni. Twój eidolon zyskuje odporność na ogień równą połowie twojego poziomu (minimum 1) oraz taką samą podatność na zimno i wodę. Ich ataki bez broni zadają 1 dodatkowe obrażenia od ognia.</p>\n<p><strong>Metal</strong>: Twój eidolon jest uformowany z żywiołu metalu i może dostosować swoją metaliczną postać do walki. Jeden z początkowych ataków eidolona w walce wręcz bez broni zyskuje cechę ataku różnorodnych obrażeń obuchowych, kłutych lub ciętych, w miarę jak eidolon uczy się zmieniać metal w różne postacie przypominające broń.</p>\n<p><strong>Woda</strong>: Twój eidolon ma postać żywiołu wody i pływa z łatwością. Twój eidolon zyskuje cechę amfibii, która pozwala mu oddychać w wodzie i powietrzu oraz uniknąć normalnej kary -2 do wykonywania obuchowych i ciętych bez broni Ataków pod wodą. Szybkość lądowa eidolona zostaje zmniejszona do 15 stóp, a jego szybkość pływania wynosi 25 stóp. Możesz skorzystać z atutu Postać amfibii, aby zwiększyć jego szybkość na lądzie do 25 stóp, zgodnie z opisem atutu.</p>\n<p><strong>Drewno</strong>: Twój eidolon jest uformowany z drewna żywiołów, a jego żywa drewniana postać skręca się i odrasta, gdy skupiasz swoje energie żywiołów. Możesz zdecydować, że twój eidolon zyska cechę rośliny. Za każdym razem, gdy Ponownie się Skupiasz, twój eidolon odzyskuje liczbę Punktów Wytrzymałości równą podwojonemu poziomowi.</p>",
+            "description": "<p>Twój eidolon łączy materię żywiołową z siłą życiową śmiertelników, co częściowo chroni go przed efektami bardziej niebezpiecznymi dla śmiertelników niż dla żywiołaków. Zyskuje premię okolicznościową +2 do rzutów obronnych przeciwko truciznom, efektom snu i efektom wywołującym stan @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Sparaliżowany}. Ponadto jego żywiołowa esencja wycieka wolniej niż krew. ST każdego płaskiego testu kończącego trwałe obrażenia od krwawienia wynosi dla niego 10 (lub 5 po otrzymaniu szczególnie skutecznej pomocy). Zdecyduj, czy eidolon jest żywiołakiem powietrza, ziemi, ognia, metalu, drewna czy wody. Eidolon i wszystkie jego ataki bez broni zyskują cechę wybranego żywiołu. Wybór zapewnia mu również dodatkowe korzyści.</p>\n<p><strong>Powietrze</strong> Eidolon z żywiołu powietrza jest lekki jak powiew wiatru. Wykonując akcje @UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{Skok}, @UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]{Skok wzwyż} i @UUID[Compendium.pf2e.actionspf2e.Item.JUvAvruz7yRQXfz2]{Skok w dal}, może pokonać dwukrotnie większą odległość. Nie otrzymuje obrażeń od upadku.</p>\n<p><strong>Ziemia</strong> Eidolona z żywiołu ziemi niezwykle trudno poruszyć siłą. Zyskuje premię okolicznościową +2 do ST Wytrwałości lub Refleksu przeciwko próbom wykonania przeciw niemu akcji @UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{Pchnięcie} lub @UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{Przewracanie}. Premia ta dotyczy również rzutów obronnych przeciwko zaklęciom i efektom, w wyniku których mógłby zyskać stan @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony}. Ponadto jeśli jakiś efekt miałby przemieścić go o co najmniej 10 stóp wbrew jego woli, przesuwa się tylko o połowę tej odległości.</p>\n<p><strong>Ogień</strong> Eidolon z żywiołu ognia płonie żywym żarem. Zyskuje odporność na ogień równą połowie twojego poziomu (minimum 1) i taką samą podatność na zimno i wodę. Jego ataki bez broni zadają 1 dodatkowy punkt obrażeń od ognia.</p>\n<p><strong>Metal</strong> Eidolon z żywiołu metalu potrafi w walce dostosować kształt swojego metalowego ciała. Gdy uczy się nadawać metalowi kształty rozmaitych broni, jeden z jego początkowych ataków wręcz bez broni zyskuje cechę różnorodnych obrażeń obuchowych, kłutych albo ciętych.</p>\n<p><strong>Woda</strong> Eidolon z żywiołu wody pływa z łatwością. Zyskuje cechę Ziemnowodny. Może oddychać w wodzie i powietrzu oraz nie otrzymuje zwykłej kary –2 do obuchowych i ciętych Ataków bez broni pod wodą. Jego Szybkość na lądzie spada do 15 stóp, a on sam zyskuje Szybkość pływania 25 stóp. Możesz wybrać atut Ziemnowodna Postać, by przywrócić mu Szybkość na lądzie do 25 stóp zgodnie z opisem atutu.</p>\n<p><strong>Drewno</strong> Gdy skupiasz energię żywiołów, żywe drewniane ciało eidolona z żywiołu drewna skręca się i odrasta. Możesz przyznać eidolonowi cechę Roślina. Ilekroć wykonujesz Ponowne Skupienie, eidolon odzyskuje dwukrotność twojego poziomu w PW.</p>",
             "rules": {
                 "9": {
                     "prompt": "Uzyskać cechę rośliny?",
@@ -221,118 +221,118 @@
         },
         "Elemental Maelstrom": {
             "name": "Wir Żywiołów",
-            "description": "<p>Twój eidolon tymczasowo zmienia swoją postać w wirujący wir żywiołów materii i rzuca się na wrogów. Twój eidolon Biegnie. Podczas ruchu może wykonać Atak przeciwko każdemu wrogowi, który znajdzie się w jego zasięgu. Jeśli wróg znajdzie się w zasięgu eidolona więcej niż raz, eidolon wykona tylko jeden Atak przeciwko danemu wrogowi. Wszystkie te ataki wliczają się do kary za wielokrotne ataki eidolona, ale kara nie wzrasta aż do zakończenia wszystkich ataków. Jeśli eidolon ma odpowiednią szybkość, może się wspinać, latać lub pływać zamiast chodzić.</p>"
+            "description": "<p>Eidolon na chwilę zmienia się w wir materii żywiołowej i przetacza się przez szeregi wrogów. Wykonuje Bieg. Podczas ruchu może wykonać Atak przeciwko każdemu wrogowi w swoim zasięgu. Nawet jeśli dany wróg znajdzie się w zasięgu eidolona więcej niż raz, eidolon wykonuje przeciwko niemu tylko jeden Atak. Wszystkie te ataki wliczają się do kary eidolona za wielokrotny atak, ale kara wzrasta dopiero po wykonaniu wszystkich ataków. Jeśli eidolon ma odpowiednią Szybkość, zamiast Biegu może wykonać Wspinanie, Lot lub Pływanie.</p>"
         },
         "Empower Breath": {
             "name": "Wzmocnienie Zionięcia",
-            "description": "<p><strong>Częstotliwość</strong> raz na minutę</p><hr><p><strong>Efekt</strong> Eidolon skupia w sobie moc najpotężniejszych arcysmoków, by jego magiczne zionięcie było jeszcze okazalsze. Jeśli następną akcją eidolona jest Smocze Zionięcie, podwój zarówno liczbę kości obrażeń, jak i obszar zionięcia.</p>"
+            "description": "<p><strong>Częstotliwość</strong> raz na minutę</p><hr><p><strong>Efekt</strong> Eidolon gromadzi moc najpotężniejszych arcysmoków, aby jego magiczne zionięcie było jeszcze bardziej widowiskowe. Jeśli następną akcją eidolona będzie Smocze Zionięcie, podwój zarówno liczbę kości obrażeń, jak i obszar Smoczego Zionięcia.</p>"
         },
         "Energy Deflection": {
             "name": "Odbicie Energii",
-            "description": "<p><strong>Wyzwalacz</strong> Adept lub sojusznik w odległości do 10 stóp od niego otrzymuje obrażenia od kwasu, zimna, elektryczności, ognia, mocy, trucizny, dźwięku, witalności lub pustki albo obrażenia mentalne bądź duchowe.</p><hr><p><strong>Efekt</strong> Adept zapewnia tej istocie odporność na wyzwalające obrażenia równą połowie twojego poziomu. Jeśli adept może zadawać obrażenia tego rodzaju Atakami podmuchem energii, odporność jest zamiast tego równa twojemu poziomowi. Następnie istota jest niewrażliwa na Odbicie Energii adepta przez 1 minutę.</p>"
+            "description": "<p><strong>Wyzwalacz</strong> Adept lub sojusznik w promieniu 10 stóp od niego otrzymuje obrażenia od kwasu, zimna, elektryczności, ognia, mocy, mentalne, od trucizny, dźwięku, duchowe, od witalności lub pustki.</p><hr><p><strong>Efekt</strong> Adept przyznaje stworzeniu odporność na obrażenia, które wyzwoliły reakcję, równą połowie twojego poziomu. Jeśli adept może zadawać obrażenia tego rodzaju Atakami Wybuchem Energii, odporność jest zamiast tego równa twojemu poziomowi. Następnie stworzenie jest niewrażliwe na Odbicie Energii tego adepta przez 1 minutę.</p>"
         },
         "Energy Wave": {
             "name": "Fala Energii",
-            "description": "<p>Adept uwalnia podmuch o krótkim zasięgu, który każdej istocie na obszarze @Template[type:cone|distance:15] lub @Template[type:cone|distance:30] zadaje obrażenia równe obrażeniom od jego Ataku podmuchem energii (@Check[type:reflex|against:energy-wave|basic:true]). Adept wykorzystuje ST eksperta oparty na swoim modyfikatorze Inteligencji. Po użyciu Fali Energii adept nie może użyć jej ponownie przez [[/gmr 1d6 #Recharge do so]]{1k6 rund}.</p>"
+            "description": "<p>Adept uwalnia podmuch o krótkim zasięgu. Każde stworzenie na obszarze @Template[type:cone|distance:15] lub @Template[type:cone|distance:30] otrzymuje obrażenia równe obrażeniom z Ataku Wybuchem Energii adepta (@Check[type:reflex|against:energy-wave|basic:true]). Przy ustalaniu ST uwzględnij stopień eksperta i modyfikator Inteligencji adepta. Po użyciu Fali Energii adept nie może użyć jej ponownie przez [[/gmr 1d6 #Odnowienie]]{1k6 rund}.</p>"
         },
         "Enraged Assassin": {
             "name": "Wściekły Zabójca",
-            "description": "<p>Sił +2, Zrc +4, Kon +3, Int +0, Mdr -1, Cha +1; +1 KP (+4 Maks. premia za Zr)</p>"
+            "description": "<p>Sił 14, Zrc 18, Kon 16, Int 10, Mdr 8, Cha 12, +1 do KP (limit Zrc +4)</p>"
         },
         "Exploit Injury": {
             "name": "Wykorzystanie Zranienia",
-            "description": "<p><strong>Wymagania</strong> Ostatnią akcją zwiadowcy był udany atak wręcz przeciwko @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętemu} celowi.</p><hr /><p><strong>Efekt</strong> Cel ataku jest odsłonięty do końca twojej następnej tury.</p>"
+            "description": "<p><strong>Wymagania</strong> Ostatnią akcją zwiadowcy był udany Atak wręcz przeciwko celowi ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p><hr /><p><strong>Efekt</strong> Cel Ataku ma stan Odsłonięty do końca twojej następnej tury.</p>"
         },
         "Fey Chicanery": {
-            "name": "Oszustwo Fey",
-            "description": "<p>Twój wiecznie skory do sztuczek eidolon fey wplata magiczne zabezpieczenia w waszą wspólną siłę życiową, zostawiając sobie w zanadrzu wyjście z rozpaczliwych sytuacji. Podczas codziennych przygotowań eidolon może rzucić zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.WG91Z5TiR6oO5FOw]{Warunkowość}. Wybrane przez niego zaklęcie 4. rangi musi pochodzić z listy zaklęć pierwotnych lub darów fey. Musi też być powszechne lub należeć do zaklęć, do których masz dostęp.</p>"
+            "name": "Fortel Fey",
+            "description": "<p>Twój zawsze skory do sztuczek eidolon fey wplata magiczne zabezpieczenia w waszą wspólną siłę życiową, by mieć w zanadrzu plan na wypadek rozpaczliwej sytuacji. Podczas twoich codziennych przygotowań eidolon może rzucić zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.WG91Z5TiR6oO5FOw]{Warunkowość}. Wybrane przez niego zaklęcie 4. rangi musi pochodzić z listy zaklęć pierwotnych lub Zaklęć Daru Fey. Musi też być pospolite albo być innym zaklęciem, do którego masz dostęp.</p>"
         },
         "Fey Gift Spells": {
-            "name": "Zaklęcia Darów Fey",
-            "description": "<p>Eidolon wzbogaca twoją magię pierwotną o magię iluzji i umysłu, dzięki czemu oboje możecie władać mocą uroków fey. Dodając zaklęcia do repertuaru, możesz wybierać z listy zaklęć pierwotnych, a także spośród zaklęć z cechą iluzja lub mentalny z listy zaklęć tajemnych. Jak zwykle przy dodawaniu zaklęć innej tradycji do swojej listy, nadal władasz magią pierwotną, więc wszystkie twoje zaklęcia są pierwotne. Twój eidolon zyskuje atut przywoływacza @UUID[Compendium.pf2e-animal-companions.AC-Evolution-Feats.Item.V4rqSvDeIlZCdbVQ]{Magiczny Dubler}, choć nie osiągnął wymaganego poziomu, i oprócz sztuczek pierwotnych może wybierać sztuczki darów fey. Jak zwykle w przypadku atutów przyznanych z nazwy, nie możesz w ramach przeszkolenia zamienić Magicznego Dublera na inny atut.</p>"
+            "name": "Zaklęcia Daru Fey",
+            "description": "<p>Eidolon wzbogaca twoją magię pierwotną o iluzje i magię mentalną, dzięki czemu oboje możecie władać urokami fey. Gdy dodajesz zaklęcia do repertuaru, możesz wybierać zarówno z listy zaklęć pierwotnych, jak i spośród zaklęć z cechą iluzji lub cechą mentalną z listy zaklęć tajemnych. Podobnie jak w innych przypadkach dodawania zaklęć obcej tradycji do swojej listy, pozostajesz osobą rzucającą zaklęcia pierwotne, więc wszystkie twoje zaklęcia są pierwotne. Eidolon zyskuje atut przywoływacza @UUID[Compendium.pf2e-animal-companions.AC-Evolution-Feats.Item.V4rqSvDeIlZCdbVQ]{Magiczny Dubler}, choć nie osiągnął wymaganego poziomu. Oprócz sztuczek pierwotnych może wybierać sztuczki Daru Fey. Jak zwykle w przypadku atutów przyznanych z nazwy, nie możesz w ramach przeszkolenia zamienić Magicznego Dublera na inny atut.</p>"
         },
         "Fey Mischief": {
-            "name": "Psotliwość Fey",
-            "description": "<p>Magia twojego eidolona fey nabiera mocy i staje się bardziej psotna. Eidolon zyskuje atut @UUID[Compendium.pf2e-animal-companions.AC-Evolution-Feats.Item.en0ikSriHVja8kGM]{Magiczny Adept}, choć nie osiągnął wymaganego poziomu, i oprócz zaklęć pierwotnych może wybierać zaklęcia darów fey.</p>"
+            "name": "Psoty Fey",
+            "description": "<p>Magia fey twojego eidolona staje się potężniejsza i jeszcze bardziej psotna. Eidolon zyskuje atut @UUID[Compendium.pf2e-animal-companions.AC-Evolution-Feats.Item.en0ikSriHVja8kGM]{Magiczny Adept}, choć nie osiągnął wymaganego poziomu, i oprócz zaklęć pierwotnych może wybierać Zaklęcia Daru Fey.</p>"
         },
         "Fleet Beast": {
             "name": "Szybka Bestia",
-            "description": "<p>Sił +2, Zrc +4, Kon +3, Int -1, Mdr +1, Cha +0; +1 KP (+4 Maks. premia za Zr)</p>"
+            "description": "<p>Sił 14, Zrc 18, Kon 16, Int 8, Mdr 12, Cha 10, +1 do KP (limit Zrc +4)</p>"
         },
         "Flowing Engulf": {
             "name": "Płynne Pochłonięcie",
-            "description": "<p>Eidolon wykonuje Bieg na odległość do dwukrotności swojej Szybkości i może przemieszczać się przez pola zajmowane przez istoty na swojej drodze. Pochłania każdą istotę swojego rozmiaru lub mniejszą, przez której pole przejdzie, chyba że istota wykona udany rzut obronny na Refleks przeciwko twojemu ST zaklęć. Przy każdym użyciu Płynnego Pochłonięcia eidolon może tylko raz spróbować pochłonąć daną istotę i pomieści w sobie tyle istot, ile zmieści się na zajmowanych przez niego polach.</p><p>Pochłonięta istota zostaje wciągnięta do ciała eidolona. Dopóki w nim pozostaje, ma stany @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} i @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} oraz porusza się wraz z eidolonem. Może się wydostać za pomocą akcji Uwolnienie przeciwko twojemu ST zaklęć, przemieszczając się na wybrane pole sąsiadujące z eidolonem.</p>"
+            "description": "<p>Eidolon wykonuje Bieg na odległość do dwukrotności swojej Szybkości i może przechodzić przez pola wszystkich stworzeń na swojej drodze. Pochłania każde stworzenie swojego rozmiaru lub mniejsze, przez którego pole przechodzi, chyba że stworzenie to wykona udany rzut obronny na Refleks przeciwko twojemu ST zaklęć. W ramach jednego użycia Płynnego Pochłonięcia eidolon może spróbować pochłonąć dane stworzenie tylko raz. Może pomieścić tyle stworzeń, ile mieści się na zajmowanych przez niego polach.</p><p>Pochłonięte stworzenie zostaje wciągnięte do ciała eidolona. Dopóki jest pochłonięte, ma stany @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony} i @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} oraz przemieszcza się wraz z eidolonem. Może się uwolnić, wykonując udaną Ucieczkę przeciwko twojemu ST zaklęć. Przemieszcza się wtedy na wybrane przez siebie pole sąsiadujące z eidolonem.</p>"
         },
         "Follower": {
             "name": "Zwolennik",
-            "description": "<p>Zwolennik to postać niezależna, która towarzyszy ci i pomaga przez dłuższy czas, a nawet przez całą kampanię. Zwolennika możesz zdobyć, wybierając archetyp kapitana. Zwolennicy to towarzysze, którzy polegają na twoich wskazówkach podczas walki; mają cechę sługus. Możesz mieć zwolennika i chowańca lub zwierzę domowe, ale nie możesz mieć zwolennika, jeśli masz już zwierzęcego towarzysza lub innego towarzysza, który uniemożliwia ci posiadanie zwierzęcego towarzysza.</p><p><strong>Pochodzenie:</strong> Większość zwolenników to ludzie, więc mają cechy ludzkie i humanoidalne. Są średniej wielkości, mają szybkość 25 stóp i mówią językiem wspólnym oraz dodatkowymi językami w liczbie równej 1 + ich modyfikator Inteligencji. Chociaż zwolennicy mają dziedzictwo, które jest częścią ich osobistej historii i przeszłości, nie uzyskują oni żadnych mechanicznych korzyści wynikających z tego dziedzictwa. Informacje na temat zwolenników innych pochodzeń można znaleźć w atucie @UUID[Compendium.pf2e.feats-srd.Item.mW9uqRmI0Wi2qYSm].</p><p><strong>Typ zwolennika:</strong> Zwolennicy mogą pochodzić z różnych środowisk i mieć różnorodne doświadczenia oraz umiejętności. Aby ułatwić rozgrywkę, zwolennicy są podzieleni na szerokie kategorie zwane typami zwolenników, takie jak berserker lub medyk.</p><p><strong>Zestawy:</strong> Każdy zwolennik posiada osobisty zestaw wyposażenia zwany zestawem, który automatycznie ulepsza się wraz z awansowaniem bohaterów i ma poziom równy poziomowi bohaterów. Zestaw zawiera broń, zbroję i inne przedmioty potrzebne zwolennikowi do wykonywania czynności wymienionych w jego statystykach. Zwolennicy nie mogą nosić ani używać przedmiotów innych niż te znajdujące się w ich zestawie, ani dzielić się wyposażeniem z bohaterami. Obrażenia zadawane przez zwolennika w atakach wręcz i na odległość zależą od jego typu. Każdy typ zwolennika ma domyślną broń; jeśli chcesz, aby twój zwolennik używał innej broni, która zadaje takie same lub mniejsze obrażenia z tej samej kategorii (na przykład prosta broń wręcz lub broń żołnierska na odległość) i wymaga użycia tej samej liczby rąk, porozmawiaj z MG. Zakłada się, że zwolennicy dbają o swój ekwipunek. Obejmuje to zaopatrzenie się w odpowiednią amunicję do broni dystansowej, a także naprawę uszkodzonego sprzętu. Zwolennik może poświęcić 10 minut na naprawę całego swojego zepsutego i uszkodzonego ekwipunku, a zniszczony ekwipunek może zastąpić podczas codziennych przygotowań.</p><p><strong>Zapłata:</strong> Mechanika zwolenników pomija wynagrodzenie, jakie otrzymują oni za swoją pracę, aby nie wpływać na oczekiwane bogactwo drużyny. Zakłada się, że zwolennicy zarabiają wystarczająco dużo, aby zapewnić sobie wyżywienie, ubranie i schronienie, utrzymać i ulepszać swój ekwipunek (patrz wyżej) oraz prowadzić wygodny tryb życia. Źródło tych dochodów zależy od MG i graczy, którzy decydują na podstawie sytuacji zwolennika; być może zostali oni zatrudnieni przez patrona bohaterów lub zewnętrzną organizację do współpracy z bohaterami, a może bohaterowie zdobywają dodatkowe bogactwo podczas swoich przygód, które przeznaczają dla zwolenników.</p><p><strong>Wymiana zwolennika:</strong> Zwolennicy mogą rozstać się z bohaterami z różnych powodów, np. z powodu śmierci lub innych wydarzeń podczas kampanii. Jeśli bohater straci zwolennika, może poświęcić tydzień czasu na jego zastąpienie. Zastąpienie zwolennika zazwyczaj wymaga od bohatera przebywania w osadzie lub innym miejscu, gdzie można znaleźć rekrutów, ale MG może również wprowadzić zwolenników w naturalny sposób podczas przygody.</p>"
+            "description": "<p>Zwolennik to BN, który przez dłuższy czas towarzyszy ci i pomaga, być może nawet przez całą kampanię. Możesz go pozyskać, wybierając archetyp kapitana. Zwolennicy to towarzysze, którzy w walce polegają na twoich rozkazach. Mają cechę sługusa. Możesz mieć jednocześnie zwolennika i chowańca lub pupila. Nie możesz jednak mieć zwolennika, jeśli masz już zwierzęcego towarzysza lub innego towarzysza wykluczającego posiadanie zwierzęcego towarzysza.</p><p><strong>Pochodzenie</strong> Większość zwolenników to ludzie, mają więc cechy człowieka i humanoida. Są Średni, mają Szybkość 25 stóp i mówią we wspólnym oraz w dodatkowych językach w liczbie równej 1 plus ich modyfikator Inteligencji. Dziedzictwo zwolennika to część jego osobistej historii i przeszłości, lecz nie zapewnia mu korzyści mechanicznych. Informacje o zwolennikach innego pochodzenia znajdziesz w opisie atutu @UUID[Compendium.pf2e.feats-srd.Item.mW9uqRmI0Wi2qYSm]{Przywódca Wszystkich}.</p><p><strong>Rodzaj zwolennika</strong> Zwolennicy wywodzą się z najróżniejszych środowisk i mają rozmaite doświadczenia oraz zdolności. Dla ułatwienia gry pogrupowano ich w szerokie kategorie zwane rodzajami zwolenników, takie jak berserker czy medyk.</p><p><strong>Zestawy</strong> Każdy zwolennik ma własny zestaw wyposażenia. Jego poziom jest równy poziomowi BG, a wyposażenie automatycznie się ulepsza, gdy BG zyskują poziomy. Zestaw obejmuje broń, pancerz i inne przedmioty potrzebne zwolennikowi do wykonywania akcji wymienionych w jego statystykach. Zwolennik nie może nosić ani używać przedmiotów spoza zestawu ani dzielić się wyposażeniem z BG. Obrażenia, które zadaje Atakami wręcz i dystansowymi, zależą od jego rodzaju. Dla każdego rodzaju zwolennika podano domyślną broń. Jeśli chcesz, by twój zwolennik używał innej broni z tej samej kategorii (na przykład prostej broni do walki wręcz lub bojowej broni dystansowej), zadającej takie same lub mniejsze obrażenia i wymagającej tej samej liczby rąk, porozmawiaj z MG. Zakłada się, że zwolennicy sami dbają o swoje zestawy, zaopatrują się w amunicję do broni dystansowej i naprawiają uszkodzony sprzęt. Zwolennik może poświęcić 10 minut na naprawę całego popsutego i uszkodzonego wyposażenia, a zniszczone przedmioty może zastąpić podczas codziennych przygotowań.</p><p><strong>Wynagrodzenie</strong> Zasady dotyczące zwolenników pomijają szczegóły wynagrodzenia za ich pracę, by nie wpływało ono na przewidywany majątek drużyny. Zakłada się, że dochody zwolenników wystarczają na wyżywienie, odzież, dach nad głową, utrzymanie i ulepszanie zestawów (patrz wyżej) oraz wygodne życie. MG i gracz wspólnie ustalają źródło tych dochodów, uwzględniając sytuację zwolennika. Być może do współpracy z BG wynajął go ich patron lub zewnętrzna organizacja, a może BG zdobywają podczas przygód dodatkowy majątek przeznaczony dla zwolennika.</p><p><strong>Zastąpienie zwolennika</strong> Drogi zwolennika i BG mogą się rozejść z różnych powodów, w tym śmierci zwolennika lub innych wydarzeń w kampanii. Jeśli BG straci zwolennika, może poświęcić tydzień przestoju na znalezienie następcy. Zwykle BG musi w tym celu przebywać w osadzie lub innym miejscu, gdzie można znaleźć rekrutów, ale MG może też naturalnie wprowadzać zwolenników w toku przygody.</p>"
         },
         "Following Shot": {
             "name": "Kolejny Strzał",
-            "description": "<p><strong>Częstotliwość</strong> raz na turę</p><p><strong>Wyzwalacz</strong> Strzelec wyborowy zadaje krytyczne obrażenia Atakiem z dystansu</p><p><strong>Wymagania</strong> Strzelec wyborowy dzierży broń o czasie przeładowania 0.</p><hr /><p><strong>Efekt</strong> Wzmocniony sukcesem, strzelec wyborowy szybko oddaje kolejny strzał. Wykonuje kolejny Atak z dystansu tą samą bronią z tą samą karą za wielokrotny atak. Atak ten nadal liczy się do kary za wielokrotny atak strzelca wyborowego.</p>"
+            "description": "<p><strong>Częstotliwość</strong> raz na turę</p><p><strong>Wyzwalacz</strong> Strzelec wyborowy trafia krytycznie Atakiem dystansowym.</p><p><strong>Wymagania</strong> Strzelec wyborowy włada bronią o przeładowaniu 0.</p><hr /><p><strong>Efekt</strong> Zachęcony sukcesem strzelec wyborowy szybko oddaje kolejny strzał. Wykonuje tą samą bronią kolejny Atak dystansowy z taką samą karą za wielokrotny atak. Atak ten nadal wlicza się do kary strzelca za wielokrotny atak.</p>"
         },
         "Gn750G9nNM3GiI5k": {
             "name": "Pierwotny Ryk",
-            "description": "<p>Twój eidolon wydaje pierwotny ryk lub inny przerażający dźwięk pasujący do jego postaci. Próbuje wykonać akcję [[/act demoralize]] przeciwko każdemu wrogowi, który słyszy ryk. Porównaj wynik jednego testu Zastraszania ze ST Woli każdego celu. Do testu nie stosuje się kary za brak wspólnego języka.</p>"
+            "description": "<p>Eidolon wydaje pierwotny ryk lub inny przerażający dźwięk odpowiedni do swojej postaci. Próbuje wykonać akcję [[/act demoralize]] przeciwko każdemu wrogowi, który słyszy ryk. Porównaj wynik jednego testu Zastraszania ze ST Woli każdego celu. W tym teście nie stosuje się kary za brak wspólnego języka.</p>"
         },
         "Greater Eidolon Specialization": {
             "name": "Większa Specjalizacja Eidolona",
-            "description": "<p>Obrażenia zadawane przez eidolona dzięki specjalizacji broni wzrastają do 4 przy atakach bez broni, w których jest ekspertem, 6 jeśli jest mistrzem i 8 jeśli jest legendarny.</p>"
+            "description": "<p>Dodatkowe obrażenia ze specjalizacji w broni twojego eidolona wzrastają do 4 w przypadku ataków bez broni, w których jest ekspertem, do 6, jeśli jest mistrzem, i do 8, jeśli jest legendą.</p>"
         },
         "Growing Vines": {
             "name": "Rosnące Pnącza",
-            "description": "<p>Pnącza i gałęzie twojego eidolona wydłużają się jeszcze bardziej. Wszystkie ataki eidolona w walce wręcz bez broni zyskują cechę zasięgu.</p>"
+            "description": "<p>Pnącza i gałęzie eidolona jeszcze bardziej się wydłużają. Wszystkie jego ataki wręcz bez broni zyskują cechę zasięgu wręcz.</p>"
         },
         "Guardian Plant": {
-            "name": "Roślina Strażnik",
-            "description": "<p>Sił +4, Zrc +2, Kon +3, Int -1, Mdr +1, Cha +0; +2 KP (+3 Maks. premia za Zr)</p>"
+            "name": "Roślinny Strażnik",
+            "description": "<p>Sił 18, Zrc 14, Kon 16, Int 8, Mdr 12, Cha 10, +2 do KP (limit Zrc +3)</p>"
         },
         "Hallowed Strikes": {
             "name": "Uświęcone Ataki",
-            "description": "<p>Ataki bez broni twojego eidolona zyskują cechę święty i zadają 1 dodatkowy punkt obrażeń duchowych stworzeniom nieświętym oraz stworzeniom podatnym na świętość. Ponadto eidolon może wykonywać nieśmiercionośne ataki bez broni bez zwykłej kary okolicznościowej –2.</p>"
+            "description": "<p>Ataki bez broni twojego eidolona zyskują cechę święty i zadają 1 dodatkowe obrażenie duchowe nieświętym stworzeniom i stworzeniom z podatnością na świętość. Ponadto eidolon może wykonywać nieśmiercionośne ataki bez broni bez zwykłej kary okolicznościowej –2.</p>"
         },
         "Haunting Visage": {
             "name": "Nawiedzające Oblicze",
-            "description": "<p><strong>Wymagania</strong> Twój eidolon jest skondensowany. </p><hr /><p>Twój eidolon nagle zmienia się w przerażającą postać, którą sam wybiera, zamiast pozostawać prostym kopcem, dzięki ścisłej kontroli położenia poszczególnych części swojego ciała. Eidolon próbuje @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Zdemoralizować} istotę w promieniu 15 stóp; ta próba Demoralizacji traci cechę słuchową, zyskuje cechę wzrokową, a eidolon nie otrzymuje kary -4 do rzutu, jeśli nie posługuje się tym samym językiem co cel. W przypadku sukcesu lub krytycznego sukcesu cel zostaje dodatkowo @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} na 1 rundę.</p>"
+            "description": "<p><strong>Wymagania</strong> Eidolon jest w postaci zwartej.</p><hr /><p>Precyzyjnie kontrolując położenie składających się na niego ciał, eidolon w jednej chwili przybiera wybrany przez siebie przerażający kształt w miejsce zwykłej bezkształtnej masy. Próbuje wykonać akcję @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Demoralizacja} przeciwko stworzeniu w promieniu 15 stóp. Ta próba Demoralizacji traci cechę słuchową i zyskuje cechę wzrokową, a eidolon nie otrzymuje kary okolicznościowej –4 do testu, jeśli nie zna wspólnego języka z celem. Przy sukcesie lub krytycznym sukcesie cel dodatkowo zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} na 1 rundę.</p>"
         },
         "HiVt4B5bE2hi0FWc": {
             "name": "Smoczy Szał",
-            "description": "<p>Twój eidolon wykonuje jedno uderzenie swoim podstawowym atakiem bez broni i dwa uderzenia swoim dodatkowym atakiem bez broni (w dowolnej kolejności). Jeśli którykolwiek z tych ataków trafi wroga krytycznie, eidolon natychmiast odzyskuje możliwość korzystania z Zionięcia.</p>"
+            "description": "<p>Eidolon wykonuje jeden Atak głównym atakiem bez broni i dwa Ataki dodatkowym atakiem bez broni (w dowolnej kolejności). Jeśli którykolwiek z nich trafi wroga krytycznie, eidolon natychmiast odzyskuje możliwość użycia Zionięcia.</p>"
         },
         "Hidden Watcher": {
             "name": "Ukryty Obserwator",
-            "description": "<p>Twój eidolon może sprawić, że oboje staniecie się niewidzialni. Raz na godzinę może rzucić @Compendium[pf2e.spells-srd.XXqE1eY3w3z6xJCB]{Niewidzialność} na ciebie, ich lub was oboje jednocześnie. Jeśli zaklęcie dotyczyło was obojga, zaklęcie kończy się dla was obojga, jeśli któreś z was wykona wrogą akcję.</p>"
+            "description": "<p>Twój eidolon może sprawić, że oboje staniecie się niewidzialni. Raz na godzinę może rzucić @Compendium[pf2e.spells-srd.XXqE1eY3w3z6xJCB]{Niewidzialność} na ciebie, na siebie lub na was oboje jednocześnie. Jeśli zaklęcie obejmuje was oboje, wykonanie wrogiej akcji przez którekolwiek z was kończy działanie zaklęcia na was obojgu.</p>"
         },
         "ITQghUQFhbYpD2QM": {
             "name": "Szarża Bestii",
-            "description": "<p>Twój eidolon pędzi do przodu, wykorzystując swój impet do zwiększenia siły ataku. Twój eidolon wykonuje dwukrotnie Bieg, a następnie Atak. Jeśli eidolon oddalił się o co najmniej 20 stóp od swojej pozycji startowej i poruszał się całkowicie w linii prostej, zyskuje premię okoliczności +1 do tego rzutu ataku.</p>"
+            "description": "<p>Eidolon rzuca się naprzód, wykorzystując impet do wzmocnienia ataku. Wykonuje dwa Biegi, a następnie Atak. Jeśli oddalił się o co najmniej 20 stóp od miejsca, z którego wyruszył, i przez cały czas poruszał się w linii prostej, zyskuje premię okolicznościową +1 do tego rzutu na atak.</p>"
         },
         "Intelligence Boost": {
             "name": "Zwiększenie Inteligencji"
         },
         "Kit Armor": {
-            "name": "Zestaw Pancerza",
-            "description": "<p>Twój zwolennik jest wytrenowany w tej zbroi.</p>"
+            "name": "Pancerz z Zestawu",
+            "description": "<p>Twój zwolennik ma trening w używaniu tego pancerza.</p>"
         },
         "Maddening Whispers": {
             "name": "Szepty Szaleństwa",
-            "description": "<p>Twój wynaturzony eidolon zdradza straszliwe sekrety prawdziwej natury wszechświata. Raz dziennie może rzucić zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.FmNDwqMEjeTEGPrY]{Niezgłębiona Pieśń} jako wrodzone zaklęcie okultystyczne. Może je Podtrzymać w ramach akcji darmowej, jeśli przeznaczy co najmniej jedną akcję na Bieg w stronę jednego z celów.</p>"
+            "description": "<p>Twój wynaturzony eidolon wypowiada przerażające sekrety dotyczące prawdziwej natury wszechświata. Raz dziennie może rzucić zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.FmNDwqMEjeTEGPrY]{Niezgłębiona Pieśń} jako wrodzone zaklęcie okultystyczne. Może Podtrzymywać je w ramach akcji darmowej, jeśli poświęci co najmniej jedną akcję na Bieg w stronę jednego z celów.</p>"
         },
         "Marauding Dragon": {
-            "name": "Smok Maruder",
-            "description": "<p>Sił +4, Zrc +2, Kon +3, Int +0, Mdr +0, Cha +0; +2 KP (+3 Maks. premia za Zr)</p>"
+            "name": "Łupieżczy Smok",
+            "description": "<p>Sił 18, Zrc 14, Kon 16, Int 10, Mdr 10, Cha 10, +2 do KP (limit Zrc +3)</p>"
         },
         "Medic's Treatment": {
             "name": "Leczenie Medyka",
-            "description": "<p><strong>Wymagania</strong> Medyk nosi lub trzyma zestaw narzędzi medycznych.</p><hr /><p><strong>Efekt</strong> Medyk leczy sąsiednią istotę, próbując zmniejszyć stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm], @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7], @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18] lub @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]. Jeśli istota ma wiele stanów z tej listy, medyk wybiera jeden do leczenia. Medyk próbuje wykonać test przeciwdziałania na stan, używając swojego modyfikatora @Check[medicine] jako modyfikatora przeciwdziałania i połowy swojego poziomu jako rangi przeciwdziałania. Źródło stanu określa ST.</p><p>Medyk nie może leczyć stanu spowodowanego przez artefakt lub efekt powyżej 20. poziomu. Użycie Leczenia Medyka na stanie, który jest stosowany w sposób ciągły (na przykład stan osłabienia, który otrzymuje święta istota nosząca nieświętą broń) nie ma żadnego efektu, dopóki okoliczności się nie zmienią.</p><hr /><p><strong>Krytyczny Sukces</strong> Zmniejsz wartość wybranego stanu o 2.</p><p><strong>Sukces</strong> Zmniejsz wartość wybranego stanu o 1.</p><p><strong>Krytyczna Porażka</strong> Zwiększ wartość wybranego stanu o 1.</p>"
+            "description": "<p><strong>Wymagania</strong> Medyk ma na sobie lub trzyma w dłoni torbę uzdrowiciela.</p><hr /><p><strong>Efekt</strong> Medyk zajmuje się sąsiadującym z nim stworzeniem, próbując zmniejszyć wartość stanu @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny}, @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Osłabiony}, @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości} lub @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony}. Jeśli stworzenie ma więcej niż jeden z tych stanów, medyk wybiera jeden z nich. Wykonuje test przeciwdziałania temu stanowi. Jako modyfikatora przeciwdziałania używa swojego modyfikatora @Check[medicine], a jako rangi przeciwdziałania połowy swojego poziomu. ST zależy od źródła stanu.</p><p>Medyk nie może leczyć stanu wywołanego przez artefakt lub efekt powyżej poziomu 20. Jeśli stan jest nadawany w sposób ciągły (na przykład stan Osłabiony, który święte stworzenie zyskuje za noszenie nieświętej broni), Leczenie Medyka nie przynosi skutku, dopóki trwa jego przyczyna.</p><hr /><p><strong>Krytyczny sukces</strong> Zmniejsz wartość wybranego stanu o 2.</p><p><strong>Sukces</strong> Zmniejsz wartość wybranego stanu o 1.</p><p><strong>Krytyczna porażka</strong> Zwiększ wartość wybranego stanu o 1.</p>"
         },
         "Mindless Companion": {
             "name": "Bezmyślny Towarzysz",
-            "description": "<p>Niektórzy nieumarli towarzysze są bezmyślni. Cecha bezmyślności sprawia, że są odporni na wszystkie efekty psychiczne. Jedynymi umiejętnościami, w których bezmyślny towarzysz jest wytrenowany, są Akrobatyka i Atletyka i nie może on zostać wytrenowany w innych umiejętnościach. Nawet jeśli bezmyślny towarzysz zyska ograniczoną zdolność do działania w walce bez rozkazu, na przykład dzięki wyczynowi Dojrzały Zwierzęcy Towarzysz, może powtórzyć tylko ostatnią komendę; nie może samodzielnie podjąć nowej akcji. Bezmyślny towarzysz nie może korzystać ze specjalizacji, które podniosłyby jego Inteligencję lub zapewniły mu korzyści w umiejętnościach innych niż Akrobatyka lub Atletyka, a także nie może używać ani korzystać z atutów lub innych opcji dla zwierzęcych towarzyszy, które normalnie wymagają od stworzenia posiadania umysłu, myślenia lub podejmowania decyzji. W razie wątpliwości MG określa, z jakich umiejętności może korzystać bezmyślny towarzysz.</p>"
+            "description": "<p>Niektórzy nieumarli towarzysze są bezmyślni. Zgodnie ze zwykłymi zasadami cecha bezmyślny zapewnia im niewrażliwość na wszystkie efekty mentalne. Bezmyślny towarzysz ma trening wyłącznie w Akrobatyce i Atletyce i nie może zyskać treningu w innych umiejętnościach. Nawet jeśli uzyska ograniczoną możliwość działania w walce bez rozkazu, na przykład dzięki atutowi Dojrzały Zwierzęcy Towarzysz, może jedynie powtórzyć ostatni rozkaz. Nie może samodzielnie podjąć nowej akcji. Bezmyślny towarzysz nie może wybrać specjalizacji, która zwiększyłaby jego Inteligencję lub zapewniła mu korzyści w umiejętnościach innych niż Akrobatyka i Atletyka. Nie może też używać atutów ani innych opcji dla zwierzęcych towarzyszy, które zwykle wymagają od stworzenia posiadania umysłu, myślenia lub podejmowania decyzji, ani czerpać z nich korzyści. W razie wątpliwości MG rozstrzyga, których zdolności może używać bezmyślny towarzysz.</p>"
         },
         "MzqIc3XmAUQVdSFO": {
             "name": "Kipiący Szał",
-            "description": "<p>Gniew twojego eidolona przeradza się w lekkomyślny, niekontrolowany szał. W jego trakcie na eidolona działa @UUID[Compendium.pf2e.spells-srd.Item.HStu2Yhw3iQER9tY]{Doładowanie Eidolona}. Zyskuje on tymczasowe Punkty Wytrzymałości w liczbie równej twojemu poziomowi, ale otrzymuje karę –1 do KP. Eidolon nie może dobrowolnie zakończyć szału ani rozpocząć kolejnego w trakcie jego trwania. Szał i towarzyszące mu tymczasowe PW utrzymują się przez 1 minutę lub do końca manifestacji eidolona, zależnie od tego, co nastąpi wcześniej. Następnie przez 1 minutę eidolon nie może ponownie wpaść w szał.</p><p>Gdy eidolon w Kipiącym Szale wykonuje @UUID[Compendium.pf2e-animal-companions.AC-Features.Item.CBJrHjIETQsh3OG6]{Wściekły Atak}, premia statusu z Doładowania Eidolona wynosi 3 za każdą kość obrażeń. Dodatkowa kość obrażeń z Wściekłego Ataku nadal nie wlicza się do premii z Doładowania Eidolona, zgodnie ze zwykłymi zasadami dotyczącymi kości broni dodawanych przez zdolności.</p>",
+            "description": "<p>Gniew eidolona przeradza się w niepohamowany, bezrozumny szał. W szale eidolon jest pod wpływem zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.HStu2Yhw3iQER9tY]{Doładowanie Eidolona} i zyskuje tymczasowe Punkty Wytrzymałości w liczbie równej twojemu poziomowi, ale otrzymuje karę –1 do KP. Dopóki jest w szale, nie może go dobrowolnie zakończyć ani rozpocząć kolejnego. Szał i towarzyszące mu tymczasowe Punkty Wytrzymałości utrzymują się przez 1 minutę lub do końca manifestacji eidolona, zależnie od tego, co nastąpi wcześniej. Następnie eidolon przez 1 minutę nie może ponownie wpaść w szał.</p><p>Gdy w trakcie Kipiącego Szału eidolon wykonuje @UUID[Compendium.pf2e-animal-companions.AC-Features.Item.CBJrHjIETQsh3OG6]{Wściekły Atak}, premia statusowa z Doładowania Eidolona wynosi 3 za każdą kość obrażeń. Dodatkowa kość obrażeń z Wściekłego Ataku nadal nie wlicza się do premii z Doładowania Eidolona, zgodnie ze zwykłymi zasadami dotyczącymi kości obrażeń broni dodawanych przez zdolności.</p>",
             "selfEffect": "Efekt: Kipiący Szał"
         },
         "Negative Healing": {
@@ -340,31 +340,31 @@
         },
         "Ooze Physiology": {
             "name": "Fizjologia Szlamu",
-            "description": "<p>Ty i twój szlamowy eidolon jesteście bezpośrednio połączeni ciałem i umysłem, przez co eidolon podlega efektom, które zwykle nie przeszkadzają szlamom. Nie ma zwykłych niewrażliwości szlamu, ale zyskuje odporność na kwas, trafienia krytyczne i obrażenia precyzyjne równą połowie twojego poziomu (minimum 1) oraz premię okoliczności +2 do rzutów obronnych przeciwko efektom mentalnym. Ponadto powierzchnia jego ciała szybko się zasklepia po zranieniu. ST płaskiego testu kończącego trwałe obrażenia od krwawienia wynosi dla eidolona 10 (lub 5 po otrzymaniu szczególnie skutecznej pomocy).</p>"
+            "description": "<p>Bezpośrednia więź łączy ciało i umysł twojego szlamowego eidolona z twoimi. Przez to jest podatny na efekty, które zwykle nie działają na szlam. Nie ma zwykłych niewrażliwości szlamu, ale zyskuje odporność na kwas, trafienia krytyczne i obrażenia precyzyjne równą połowie twojego poziomu (minimum 1) oraz premię okolicznościową +2 do rzutów obronnych przeciwko efektom mentalnym. Ponadto rany na powierzchni jego ciała szybko się zasklepiają. ST płaskiego testu kończącego trwałe obrażenia od krwawienia wynosi dla eidolona 10 (lub 5 po otrzymaniu szczególnie skutecznej pomocy).</p>"
         },
         "Primary (1d6, deadly d8, finesse)": {
-            "name": "Podstawowy (1k6, mordercze k8, finezyjny)"
+            "name": "Główny (1k6, mordercze k8, finezyjny)"
         },
         "Primary (1d6, fatal d10)": {
-            "name": "Podstawowy (1k6, zabójcze k10)"
+            "name": "Główny (1k6, zabójcze k10)"
         },
         "Primary (1d6, forceful, sweep)": {
-            "name": "Podstawowy (1k6, mocarny, zamach)"
+            "name": "Główny (1k6, mocarny, zamach)"
         },
         "Primary (1d8, disarm)": {
-            "name": "Podstawowy (1k8, rozbrojenie)"
+            "name": "Główny (1k8, rozbrojenie)"
         },
         "Primary (1d8, nonlethal)": {
-            "name": "Podstawowy (1k8, nieśmiercionośny)"
+            "name": "Główny (1k8, nieśmiercionośny)"
         },
         "Primary (1d8, shove)": {
-            "name": "Podstawowy (1k8, pchnięcie)"
+            "name": "Główny (1k8, pchnięcie)"
         },
         "Primary (1d8, trip)": {
-            "name": "Podstawowy (1k8, przewracanie)"
+            "name": "Główny (1k8, przewracanie)"
         },
         "Primary Attack": {
-            "name": "Główny Atak",
+            "name": "Atak Główny",
             "rules": {
                 "1": {
                     "prompt": "COMP.SpecificRule.Eidolon.Prompt.Strikes.Primary",
@@ -390,44 +390,44 @@
         },
         "Primordial Elemental": {
             "name": "Pierwotny Żywiołak",
-            "description": "<p>Sił +4, Zrc +2, Kon +3, Int -1, Mdr +1, Cha +0; +2 KP (+3 Maks. premia za Zr)</p>",
+            "description": "<p>Sił +4, Zrc +2, Kon +3, Int –1, Mdr +1, Cha +0, +2 do KP (limit Zrc +3)</p>",
             "ancestryName": "Żywiołowy Eidolon"
         },
         "Q8yXShOx8PGjL0LV": {
             "name": "Wściekły Atak",
-            "description": "<p>Twój eidolon przelewa swój gniew we wściekły atak. Wykonuje Atak wręcz. Liczy się to jako dwa ataki przy obliczaniu kary za wielokrotny atak. Jeśli Atak trafi, eidolon zadaje dodatkową kość obrażeń od broni i zyskuje premię okoliczności +1 do rzutu na obrażenia.</p>\n<p>Jeśli masz co najmniej 10. poziom, możesz zwiększyć tę wartość do dwóch dodatkowych kości z premią okoliczności +2, a jeśli masz co najmniej 18. poziom, możesz zwiększyć tę wartość do trzech dodatkowych kości z premią okoliczności +3.</p>"
+            "description": "<p>Twój eidolon skupia gniew we wściekłym ataku. Wykonuje Atak wręcz. Przy obliczaniu twojej kary za wielokrotny atak liczy się on jako dwa ataki. Jeśli trafi, eidolon dodaje jedną kość obrażeń broni i zyskuje premię okolicznościową +1 do rzutu na obrażenia.</p>\n<p>Od poziomu 10 dodaje dwie kości i zyskuje premię okolicznościową +2, a od poziomu 18 dodaje trzy kości i zyskuje premię okolicznościową +3.</p>"
         },
         "Quick Treatment": {
             "name": "Szybkie Leczenie",
-            "description": "<p><strong>Częstotliwość</strong> raz na rundę</p><hr /><p><strong>Efekt</strong> Medyk wykonuje Bieg, a następnie używa akcji @UUID[Compendium.pf2e.actionspf2e.Item.MHLuKy4nQO2Z4Am1], @UUID[Compendium.pf2e.feats-srd.Item.wYerMk6F1RZb0Fwt], @UUID[Compendium.pf2e-animal-companions.AC-Features.Item.ma45EqTK72KQLca3] lub @UUID[Compendium.pf2e.actionspf2e.Item.KjoCEEmPGTeFE4hh].</p>"
+            "description": "<p><strong>Częstotliwość</strong> raz na rundę</p><hr /><p><strong>Efekt</strong> Medyk wykonuje Bieg, a następnie korzysta z jednej z następujących opcji – @UUID[Compendium.pf2e.actionspf2e.Item.MHLuKy4nQO2Z4Am1]{Pierwsza Pomoc}, @UUID[Compendium.pf2e.feats-srd.Item.wYerMk6F1RZb0Fwt]{Medycyna Bitewna}, @UUID[Compendium.pf2e-animal-companions.AC-Features.Item.ma45EqTK72KQLca3]{Leczenie Medyka} lub @UUID[Compendium.pf2e.actionspf2e.Item.KjoCEEmPGTeFE4hh]{Leczenie trucizny}.</p>"
         },
         "Reckless Attack": {
             "name": "Lekkomyślny Atak",
-            "description": "<p><strong>Częstotliwość</strong> raz na turę</p><p><strong>Wyzwalacz</strong> Ty kierujesz berserkerem</p><hr /><p><strong>Efekt</strong> Berserker otrzymuje premię okolicznościową +1 do następnego rzutu ataku w tej turze. Jest on @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} do początku twojej następnej tury.</p>",
+            "description": "<p><strong>Częstotliwość</strong> raz na turę</p><p><strong>Wyzwalacz</strong> Wydajesz rozkaz berserkerowi.</p><hr /><p><strong>Efekt</strong> Berserker zyskuje premię okolicznościową +1 do swojego następnego rzutu na atak w tej turze. Do początku twojej następnej tury ma stan @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}.</p>",
             "selfEffect": "Efekt: Lekkomyślny Atak"
         },
         "Reconfigured Evolution": {
-            "name": "Przekonfigurowana Ewolucja",
-            "description": "<p>Twój eidolon konstrukt jest szczególnie łatwy do rekonfiguracji, zyskując dodatkową ewolucję, która pasuje do obu twoich zachcianek. Wybierz jeden dodatkowy atut ewolucji 6. poziomu lub niższego. Twój eidolon zyskuje ten atut. Możesz przekwalifikować ten atut na dowolny inny atut ewolucji 6. poziomu lub niższego z zaledwie jednym dniem przestoju, jeśli uda ci się wykonać test <span data-pf2-check=\"crafting\" data-pf2-label=\"Reconfigured Evolution DC\" data-pf2-dc=\"@self.level\" data-pf2-show-dc=\"gm\">Rzemiosła</span>, ze standardowym ST równym poziomowi eidolona. Jeśli ci się nie powiedzie, możesz spróbować ponownie późniejszego dnia. Wielu przywoływaczy wybiera Gniew Eidolona dla tej zdolności.</p>"
+            "name": "Zmiana Ewolucji",
+            "description": "<p>Twojego eidolona konstruktu szczególnie łatwo przebudować, dzięki czemu zyskuje dodatkową ewolucję, którą możecie dowolnie dostosowywać. Wybierz jeden dodatkowy atut ewolucji z poziomu 6 lub niższego. Eidolon zyskuje ten atut. Możesz przez przeszkolenie zamienić ten atut na dowolny inny atut ewolucji z poziomu 6 lub niższego w ciągu zaledwie jednego dnia przestoju, jeśli wykonasz udany test umiejętności <span data-pf2-check=\"crafting\" data-pf2-label=\"Reconfigured Evolution DC\" data-pf2-dc=\"@self.level\" data-pf2-show-dc=\"gm\">Rzemiosło</span> o standardowym ST dla poziomu eidolona. W razie porażki możesz spróbować ponownie innego dnia. Wielu przywoływaczy wybiera dzięki tej zdolności Gniew Eidolona.</p>"
         },
         "Redistribute": {
             "name": "Redystrybucja",
-            "description": "<p><strong>Wyzwalacz</strong> Atak wroga przeciwko twojemu eidolonowi jest trafieniem krytycznym. </p><hr /><p>Twój eidolon zmienia układ swoich ciał w odpowiedzi na potężny cios, łagodząc najgorsze obrażenia, jakie mogłyby zostać zadane. Krytyczne trafienie, które wywołało efekt, staje się zwykłym trafieniem. Twój eidolon natychmiast zmienia postać, przechodząc ze stanu skondensowanego do rozproszonego lub z rozproszonego do skondensowanego.</p>"
+            "description": "<p><strong>Wyzwalacz</strong> Wróg trafia krytycznie twojego eidolona Atakiem.</p><hr /><p>W odpowiedzi na potężny cios eidolon zmienia układ tworzących go ciał, łagodząc najpoważniejsze skutki uderzenia. Trafienie krytyczne, które wyzwoliło reakcję, staje się zwykłym trafieniem. Eidolon natychmiast zmienia postać ze zwartej na rozproszoną lub odwrotnie.</p>"
         },
         "Rejuvenation": {
-            "name": "Przywracanie",
-            "description": "<p>Niezwykła więź z eidolonem pozwala wam obojgu odzyskać siły po porażce. Gdy po raz pierwszy danego dnia zaczynasz turę w stanie umierania, natychmiast odzyskujesz przytomność oraz Punkty Wytrzymałości w liczbie równej trzykrotności twojego poziomu. (Zwiększ wartość stanu ranny zgodnie ze zwykłymi zasadami). Możesz natychmiast wykonać Manifestację Eidolona jako akcję darmową. Następnie rozegraj swoją turę jak zwykle.</p>"
+            "name": "Odrodzenie",
+            "description": "<p>Niezwykła więź z eidolonem pozwala wam obojgu powrócić do sił po porażce. Gdy po raz pierwszy danego dnia zaczynasz swoją turę ze stanem Umierający, natychmiast odzyskujesz liczbę Punktów Wytrzymałości równą trzykrotności swojego poziomu i budzisz się. (Zwiększ wartość swojego stanu Ranny zgodnie ze zwykłymi zasadami). Możesz natychmiast wykonać Manifestację Eidolona w ramach akcji darmowej. Następnie rozegraj swoją turę jak zwykle.</p>"
         },
         "Scout Construct": {
             "name": "Konstrukt Zwiadowca",
-            "description": "<p>Sił +2, Zrc +4, Kon +3, Int +1, Mdr +0, Cha -1; +1 KP (+4 Maks. premia za Zr)</p>"
+            "description": "<p>Sił 14, Zrc 18, Kon 16, Int 12, Mdr 10, Cha 8, +1 do KP (limit Zrc +4)</p>"
         },
         "Scribe of the Dead": {
             "name": "Skryba Umarłych",
-            "description": "<p>Sił +1, Zrc +4, Kon +1, Int +2, Mdr +1, Cha +0; +1 KP (+4 Maks. premia za Zr)</p>"
+            "description": "<p>Sił 12, Zrc 18, Kon 12, Int 14, Mdr 12, Cha 10, +1 do KP (limit Zrc +4)</p>"
         },
         "Secondary Attack": {
-            "name": "Dodatkowy atak",
+            "name": "Atak Dodatkowy",
             "rules": {
                 "1": {
                     "prompt": "COMP.SpecificRule.Eidolon.Prompt.Strikes.Damage"
@@ -436,35 +436,35 @@
         },
         "Share the Pain": {
             "name": "Dzielenie Bólu",
-            "description": "<p><strong>Wyzwalacz</strong> Berserker zostaje krytycznie trafiony przez stworzenie znajdujące się w zasięgu jego ręki.</p><hr /><p><strong>Efekt</strong> Berserker wykonuje Atak w walce wręcz przeciwko tej istocie.</p>"
+            "description": "<p><strong>Wyzwalacz</strong> Stworzenie w zasięgu berserkera trafia go krytycznie.</p><hr /><p><strong>Efekt</strong> Berserker wykonuje Atak wręcz przeciwko temu stworzeniu.</p>"
         },
         "Shepherd's Touch": {
-            "name": "Dotyk Pasterza",
-            "description": "<p>Dzięki mocy psychopompa ataki twojego eidolona ranią zarówno żywych, jak i umarłych. Jego Ataki bez broni działają na istoty niematerialne tak, jakby miały wyrytą runę właściwości niematerialnego dotyku. Zadają też 1 dodatkowy punkt obrażeń od pustki żywym istotom i 1 dodatkowy punkt obrażeń od witalności nieumarłym.</p>"
+            "name": "Dotyk Ducha",
+            "description": "<p>Dzięki właściwej psychopompom zdolności eidolon może ranić zarówno żywych, jak i umarłych. Jego Ataki bez broni działają na bezcielesne stworzenia tak, jakby wyryto na nich Runę Niematerialnego Dotyku. Zadają też 1 dodatkowe obrażenie od pustki żywym stworzeniom i 1 dodatkowe obrażenie od witalności nieumarłym.</p>"
         },
         "Sickening Assault": {
             "name": "Ohydne Natarcie",
-            "description": "<p><strong>Wymagania</strong> Twój eidolon został rozproszony. </p><hr /><p>Twój eidolon skupia się na zadawaniu jak największych obrażeń swoim wrogom. Jeśli następną akcją twojego eidolona jest użycie Ataku Roju, liczba kości obrażeń Ataku Roju zostaje podwojona. Dodatkowo, stworzenia, które nie rzucą rzutu obronnego na Refleks przeciwko Atakowi Roju, otrzymują @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2} (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 4} w przypadku krytycznej porażki).</p>"
+            "description": "<p><strong>Wymagania</strong> Eidolon jest w postaci rozproszonej.</p><hr /><p>Eidolon skupia się na zadaniu wrogom jak największych obrażeń. Jeśli jego następną akcją będzie Atak Roju, podwój liczbę kości obrażeń tego Ataku Roju. Ponadto stworzenia, które poniosą porażkę w rzucie obronnym na Refleks przeciwko temu Atakowi Roju, zyskują stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2} (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 4} przy krytycznej porażce).</p>"
         },
         "Sickening Swarm": {
-            "name": "Rój Mdłości",
-            "description": "<p>Twój eidolon jest szczególnie dobry w odwracaniu uwagi i utrudnianiu działania wrogów, gdy jest rozproszony. Gdy jest rozproszony, przestrzenie zajmowane przez twojego eidolona są trudnym terenem dla innych stworzeń. Dodatkowo twój eidolon zyskuje akcję @UUID[Compendium.pf2e-animal-companions.AC-Features.Item.gGVaSvIhobXXsqTZ].</p>"
+            "name": "Obrzydliwa Postać",
+            "description": "<p>Rozproszony eidolon szczególnie skutecznie odwraca uwagę wrogów i utrudnia im działanie. Dopóki jest rozproszony, zajmowane przez niego pola stanowią dla innych stworzeń trudny teren. Ponadto eidolon zyskuje akcję @UUID[Compendium.pf2e-animal-companions.AC-Features.Item.gGVaSvIhobXXsqTZ]{Ohydne Natarcie}.</p>"
         },
         "Skirmisher Fey": {
-            "name": "Skrytobójca Fey",
-            "description": "<p>Sił +2, Zrc +4, Kon +2, Int +0, Mdr +0, Cha +1; +1 KP (+4 Maks. premia za Zr)</p>"
+            "name": "Harcownik Fey",
+            "description": "<p>Sił 14, Zrc 18, Kon 14, Int 10, Mdr 10, Cha 12, +1 do KP (limit Zrc +4)</p>"
         },
         "Slinking Swarm": {
-            "name": "Pełzający Rój",
-            "description": "<p><em>Sił</em> +2, <em>Zrc</em> +4, <em>Kon</em> +3, <em>Int</em> +0, <em>Mdr</em> +1, <em>Cha</em> –1; +1 KP (+4 Maks. premia za Zr)</p>"
+            "name": "Przemykający Rój",
+            "description": "<p><em>Sił</em> +2, <em>Zrc</em> +4, <em>Kon</em> +3, <em>Int</em> +0, <em>Mdr</em> +1, <em>Cha</em> –1, +1 do KP (limit Zrc +4)</p>"
         },
         "Soul Guardian": {
             "name": "Strażnik Dusz",
-            "description": "<p>Sił +4, Zrc +2, Kon +3, Int +0, Mdr +1, Cha -1; +2 KP (+3 Maks. premia za Zr)</p>"
+            "description": "<p>Sił 18, Zrc 14, Kon 16, Int 10, Mdr 12, Cha 8, +2 do KP (limit Zrc +3)</p>"
         },
         "Spellshaped Blast": {
-            "name": "Podmuch Kształtowany Zaklęciem",
-            "description": "<p>Przed wykonaniem Ataku podmuchem energii adept gromadzi dodatkową energię i wybiera dwie z trzech korzyści dla tego Ataku. Może nadać mu cechę zabójcze k8, zwiększyć jego zasięg do 120 stóp lub sprawić, że zada on obrażenia od rozprysku równe liczbie swoich kości obrażeń.</p>",
+            "name": "Kształtowanie Wybuchu",
+            "description": "<p>Adept gromadzi dodatkową energię przed wykonaniem Ataku Wybuchem Energii i wybiera dla tego Ataku dwie z trzech korzyści. Atak może zyskać cechę zabójcze k8, jego zasięg może wzrosnąć do 120 stóp lub może on zadawać obrażenia rozpryskowe równe liczbie swoich kości obrażeń.</p>",
             "rules": {
                 "1": {
                     "suboptions": {
@@ -483,44 +483,44 @@
             }
         },
         "Spirit Taker": {
-            "name": "Żniwiarz Duchów",
-            "description": "<p>Twój eidolon szczególnie dobrze radzi sobie z bezcielesnymi duchami i zapewnianiem nieumarłym wiecznego spoczynku. Widzi istoty bezcielesne wewnątrz stałych obiektów i może wykonywać przeciwko nim Ataki bez kary. Gdy taki Atak zada obrażenia istocie bezcielesnej wewnątrz stałego obiektu, zostaje ona wypchnięta na najbliższe dostępne pole, w miarę możliwości bliżej eidolona.</p><p>Eidolon może też obrać za cel istotę, która dokonuje projekcji swojej świadomości (np. za pomocą zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.0873MWM0qKDDv81O]{Projekcja Obrazu}) lub opętuje inną istotę, i oddziaływać na nią, nawet jeśli jej ciało znajduje się gdzie indziej. Eidolon musi jednak wiedzieć o opętaniu lub projekcji i świadomie podjąć taką decyzję.</p><p>Wreszcie duch nieumarłego zniszczonego przez Ataki eidolona trafia wprost na Cmentarzysko, gdzie czeka go osąd. Jeśli nieumarły ma zdolność, która zwykle pozwala mu automatycznie uniknąć takiego losu, jak odrodzenie ducha, może wykonać test Przeciwdziałania przeciwko twojemu ST zaklęć, by powrócić w zwykły sposób dzięki tej zdolności. Jako modyfikatora Przeciwdziałania używa wtedy swojego modyfikatora rzutu obronnego na Wolę. Gdy eidolon zniszczy nieumarłego (nawet jeśli ten później powróci), zyskuje na 1 minutę tymczasowe Punkty Wytrzymałości w liczbie równej twojemu poziomowi.</p>"
+            "name": "Porywacz Duchów",
+            "description": "<p>Twój eidolon wyjątkowo sprawnie radzi sobie z bezcielesnymi duchami i zapewnia nieumarłym wieczny spoczynek. Widzi bezcielesne stworzenia wewnątrz litych przedmiotów i może wykonywać przeciwko nim Ataki bez kary. Jeśli bezcielesne stworzenie wewnątrz litego przedmiotu otrzyma obrażenia od Ataku eidolona, zostaje wyrzucone z przedmiotu na najbliższe dostępne pole, w miarę możliwości bliżej eidolona.</p><p>Ponadto eidolon może brać za cel i obejmować efektami stworzenie, które przenosi swoją świadomość (na przykład za pomocą zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.0873MWM0qKDDv81O]{Projekcja Obrazu}) lub opętuje inne stworzenie, nawet jeśli jego ciało znajduje się gdzie indziej. Eidolon musi jednak wiedzieć o opętaniu lub projekcji i świadomie wybrać takie działanie.</p><p>Duch nieumarłego zniszczonego przez Ataki eidolona trafia bezpośrednio na sąd na Cmentarzysko. Nieumarły ze zdolnością pozwalającą automatycznie uniknąć takiego losu, na przykład odrodzeniem ducha, może wykonać test przeciwdziałania przeciwko twojemu ST zaklęć, by powrócić dzięki tej zdolności zgodnie ze zwykłymi zasadami. Wróg używa wtedy swojego modyfikatora rzutu obronnego na Wolę jako modyfikatora przeciwdziałania. Gdy eidolon zniszczy nieumarłego (nawet jeśli ten później powróci), zyskuje na 1 minutę tymczasowe Punkty Wytrzymałości w liczbie równej twojemu poziomowi.</p>"
         },
         "Stalwart Guardian": {
             "name": "Niezłomny Strażnik",
-            "description": "<p>Sił +4, Zrc +2, Kon +3, Int +0, Mdr +0, Cha +0; +2 KP (+3 Maks. premia za Zr)</p>"
+            "description": "<p>Sił 18, Zrc 14, Kon 16, Int 10, Mdr 10, Cha 10, +2 do KP (limit Zrc +3)</p>"
         },
         "Steadfast Devotion": {
             "name": "Niezłomne Oddanie",
-            "description": "<p>Dzięki oddaniu eidolona niezwykle trudno jest wrogom podporządkować sobie jego umysł. Eidolon zyskuje premię okolicznościową +2 do rzutów obronnych przeciwko efektom mentalnym, a gdy uzyska sukces w takim rzucie, zamiast niego uzyskuje krytyczny sukces. Jeśli masz cechę klasową Współdzielenie Determinacji, krytyczną porażkę eidolona przeciwko efektowi mentalnemu traktuj jako porażkę.</p>"
+            "description": "<p>Oddanie twojego eidolona sprawia, że wrogom niezwykle trudno podporządkować sobie jego umysł. Eidolon zyskuje premię okolicznościową +2 do rzutów obronnych przeciwko efektom mentalnym, a gdy uzyska sukces przeciwko takiemu efektowi, zamiast tego uzyskuje krytyczny sukces. Jeśli masz zdolność klasową Wspólna Determinacja, a twój eidolon poniesie krytyczną porażkę w rzucie przeciwko efektowi mentalnemu, zamiast tego ponosi porażkę.</p>"
         },
         "Strength Boost": {
             "name": "Zwiększenie Siły"
         },
         "Stretching Pseudopods": {
             "name": "Rozciągliwe Nibynóżki",
-            "description": "<p>Nibynóżki twojego eidolona mogą sięgać dalej. Wszystkie jego ataki wręcz bez broni zyskują cechę zasięg.</p>"
+            "description": "<p>Nibynóżki twojego eidolona mogą sięgać dalej. Wszystkie jego ataki wręcz bez broni zyskują cechę zasięgu wręcz.</p>"
         },
         "Sudden Shift": {
-            "name": "Nagłe Przesunięcie",
-            "description": "<p>Raz na rundę twój eidolon może zmienić postać ze skondensowanej na rozproszoną jako akcję darmową, a nie pojedynczą akcję. Dodatkowo twój eidolon zyskuje reakcję @UUID[Compendium.pf2e-animal-companions.AC-Features.Item.8NK5Z7vLxkTB6pIV].</p>"
+            "name": "Nagła Zmiana",
+            "description": "<p>Raz na rundę eidolon może zmienić postać ze zwartej na rozproszoną lub odwrotnie w ramach akcji darmowej zamiast pojedynczej akcji. Ponadto eidolon zyskuje reakcję @UUID[Compendium.pf2e-animal-companions.AC-Features.Item.8NK5Z7vLxkTB6pIV]{Redystrybucja}.</p>"
         },
         "Surprising Anatomy": {
             "name": "Zaskakująca Anatomia",
-            "description": "<p><strong>Wyzwalacz</strong> Wróg sąsiadujący z twoim eidolonem zadaje mu obrażenia.</p><hr><p><strong>Efekt</strong> Ciało twojego eidolona ulega przerażającej przemianie, by odpowiedzieć na cios napastnika. Eidolon wykonuje Atak wręcz bez broni przeciwko wrogowi, który wyzwolił reakcję.</p>"
+            "description": "<p><strong>Wyzwalacz</strong> Wróg sąsiadujący z twoim eidolonem zadaje mu obrażenia.</p><hr><p><strong>Efekt</strong> Ciało eidolona ulega makabrycznej przemianie, by odpłacić napastnikowi. Eidolon wykonuje Atak wręcz bez broni przeciwko wrogowi, który wyzwolił reakcję.</p>"
         },
         "Swarm Form": {
             "name": "Postać Roju",
-            "description": "<p>Twój eidolon jest inteligentnym rojem złożonym z setek malutkich stworzeń i jest odporny na stany @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}, @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} i @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}. Może zmieścić się w ciasnych przestrzeniach, jakby był Malutkim stworzeniem. Ma podatność na obrażenia obszarowe równe jego poziomowi. Twój eidolon ma dwie postacie: skondensowaną i rozproszoną. Kiedy manifestujesz eidolona, manifestuje się on w postaci skondensowanej. Może przełączać się między tymi dwiema postaciami jako pojedyncza akcja, która ma cechę koncentracji.</p><p><strong>Postać Skondensowana:</strong> Po skondensowaniu eidolon łączy wszystkie swoje ciała w jedną, skondensowaną kupę, która funkcjonuje jako średniej wielkości stworzenie. Ma zasięg 5 stóp, może wykonywać ataki i nie może zajmować tej samej przestrzeni co inne stworzenia. W stanie skondensowanym może używać akcji @UUID[Compendium.pf2e-animal-companions.AC-Features.Item.roBX7VxpVKkRpClJ].</p><p><strong>Postać Rozproszona:</strong> Po rozproszeniu eidolon rozrzuca swoje ciała składowe na większym obszarze, zwiększając swój rozmiar o jedną kategorię (do Dużego w przypadku większości eidolonów roju). Ma zasięg 0 stóp, nie może wykonywać ataków i może zajmować tę samą przestrzeń co inne stworzenia. Podczas rozproszenia może używać aktywności @UUID[Compendium.pf2e-animal-companions.AC-Features.Item.fUTBJxjPmiP4KVVI].</p>",
+            "description": "<p>Twój eidolon jest inteligentnym rojem złożonym z setek Malutkich stworzeń. Jest niewrażliwy na stany @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Pochwycony}, @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Przewrócony} i @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Obezwładniony}. Może przeciskać się przez ciasne przestrzenie jak Malutkie stworzenie. Ma podatność na obrażenia obszarowe równą swojemu poziomowi. Eidolon ma dwie postacie, zwartą i rozproszoną. Gdy używasz Manifestacji Eidolona, pojawia się w postaci zwartej. Może zmieniać jedną postać w drugą za pomocą pojedynczej akcji z cechą koncentracji.</p><p><strong>Postać zwarta</strong> Eidolon zbiera wszystkie swoje ciała w jedną zwartą masę, która funkcjonuje jako Średnie stworzenie. Ma zasięg 5 stóp, może wykonywać Ataki i nie może zajmować tego samego pola co inne stworzenia. W tej postaci może używać akcji @UUID[Compendium.pf2e-animal-companions.AC-Features.Item.roBX7VxpVKkRpClJ]{Nawiedzające Oblicze}.</p><p><strong>Postać rozproszona</strong> Poszczególne ciała eidolona rozpraszają się na większym obszarze. Jego rozmiar wzrasta o jedną kategorię (zwykle do Dużego). Ma zasięg 0 stóp, nie może wykonywać Ataków, lecz może zajmować te same pola co inne stworzenia. W tej postaci może używać aktywności @UUID[Compendium.pf2e-animal-companions.AC-Features.Item.fUTBJxjPmiP4KVVI]{Atak Roju}.</p>",
             "rules": {
                 "0": {
                     "label": "Postać Roju",
                     "suboptions": {
                         "0": {
-                            "label": "Skupiona postać"
+                            "label": "Postać zwarta"
                         },
                         "1": {
-                            "label": "Rozproszona postać"
+                            "label": "Postać rozproszona"
                         }
                     }
                 }
@@ -528,31 +528,31 @@
         },
         "Swarming Assault": {
             "name": "Atak Roju",
-            "description": "<p><strong>Wymagania</strong> Twój eidolon został rozproszony.</p><hr /><p>Twój eidolon otacza każdą istotę zajmującą jego pole, gryząc, dziobiąc, drapiąc lub wykonując podobne ataki za pomocą swoich części ciała. Zadaje @Damage[(1 + floor((@actor.level - 1)/2))d6[untyped]] obrażeń każdej istocie w obszarze, z podstawowym rzutem obronnym na Refleks przeciwko ST twojego zaklęcia. Za każdym razem, gdy twój eidolon używa Ataku Roju, wybierasz, czy zadaje obrażenia kłute czy tnące. Twój eidolon nie może ponownie użyć Ataku Roj przez następne [[/gmr 1d4 #rounds]]{1k4 rundy}.</p><p>Na 3. poziomie i co 2 kolejne poziomy obrażenia wzrastają o 1k6.</p>"
+            "description": "<p><strong>Wymagania</strong> Eidolon jest w postaci rozproszonej.</p><hr /><p>Eidolon oblepia każde stworzenie na zajmowanych przez siebie polach. Tworzące go ciała gryzą, dziobią, drapią lub atakują w podobny sposób. Każde stworzenie na obszarze otrzymuje @Damage[(1 + floor((@actor.level - 1)/2))d6[untyped]] obrażeń (podstawowy rzut obronny na Refleks przeciwko twojemu ST zaklęć). Przy każdym użyciu Ataku Roju wybierasz, czy eidolon zada obrażenia kłute, czy cięte. Następnie eidolon nie może ponownie użyć Ataku Roju przez [[/gmr 1d4 #rundy]]{1k4 rund}.</p><p>Na poziomie 3 i co 2 poziomy później obrażenia wzrastają o 1k6.</p>"
         },
         "Swift Protector": {
             "name": "Błyskawiczny Obrońca",
-            "description": "<p>Sił +2, Zrc +4, Kon +3, Int +0, Mdr +0, Cha +0; +1 KP (+4 Maks. premia za Zr)</p>"
+            "description": "<p>Sił 14, Zrc 18, Kon 16, Int 10, Mdr 10, Cha 10, +1 do KP (limit Zrc +4)</p>"
         },
         "Take Aim": {
             "name": "Wyceluj",
-            "description": "<p>Strzelec wyborowy celuje w przeciwnika i wykonuje Atak z dystansu, otrzymując +2 premii okolicznościowej do rzutu ataku.</p>"
+            "description": "<p>Strzelec wyborowy celuje we wroga i wykonuje Atak dystansowy z premią okolicznościową +2 do rzutu na atak.</p>"
         },
         "Tempter Demon": {
             "name": "Demon Kusiciel",
-            "description": "<p>Sił +1, Zrc +4, Kon +1, Int +0, Mdr +0, Cha +3; +1 KP (+4 Maks. premia za Zr)</p>"
+            "description": "<p>Sił 12, Zrc 18, Kon 12, Int 10, Mdr 10, Cha 16, +1 do KP (limit Zrc +4)</p>"
         },
         "Traveler's Aura": {
             "name": "Aura Podróżnika",
-            "description": "<p>Twój eidolon roztacza potężną aurę chroniącą istoty w podróży. Eidolon i jego sojusznicy (w tym ty) w obrębie @Template[type:emanation|distance:20] są chronieni przed dotkliwym upałem i mrozem. Eidolon nigdy nie jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} wobec istot w aurze, które mają niższy poziom niż ty. Gdy zyskujesz zdolność klasową Transcendencja, eidolon i jego sojusznicy w aurze są chronieni przed obrażeniami od warunków środowiskowych na każdym planie, w tym przed dotkliwym i skrajnym upałem i mrozem oraz mniej typowymi zagrożeniami.</p>"
+            "description": "<p>Eidolon roztacza potężną aurę, która chroni podróżujących. Eidolon oraz jego sojusznicy (w tym ty) w obrębie @Template[type:emanation|distance:20] są chronieni przed dotkliwym upałem i zimnem. Eidolon nigdy nie ma stanu @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} względem stworzeń wewnątrz aury, których poziom jest niższy od twojego. Gdy zyskujesz zdolność klasową Transcendencja, eidolon i jego sojusznicy w aurze zyskują ochronę przed obrażeniami środowiskowymi z dowolnego planu, w tym przed dotkliwym i skrajnym upałem i zimnem, a także przed mniej typowymi zagrożeniami.</p>"
         },
         "Trickster Fey": {
             "name": "Podstępny Fey",
-            "description": "<p>Sił +1, Zrc +4, Kon +1, Int +1, Mdr -1, Cha +3; +1 KP (+4 Maks. premia za Zr)</p>"
+            "description": "<p>Sił 12, Zrc 18, Kon 12, Int 12, Mdr 8, Cha 16, +1 do KP (limit Zrc +4)</p>"
         },
         "Ultimate Reconfiguration": {
-            "name": "Ostateczna Rekonfiguracja",
-            "description": "<p>Twój eidolon staje się jeszcze bardziej konfigurowalny. Wybierz atut ewolucji na 16. poziomie lub niższym. Twój eidolon zyskuje ten atut. Możesz poświęcić czas przestoju na dostosowanie go za pomocą Rzemiosła, podobnie jak w przypadku atutu rekonfiguracji ewolucji. Wielu przywoływaczy wybiera Zawsze Czujne Zmysły dla tej zdolności.</p>"
+            "name": "Ostateczna Przebudowa",
+            "description": "<p>Eidolona konstruktu można teraz w jeszcze większym stopniu dostosować do swoich potrzeb. Wybierz atut ewolucji z poziomu 16 lub niższego. Eidolon zyskuje ten atut. Możesz go zmienić podczas przestoju za pomocą Rzemiosła, podobnie jak atut ze Zmiany Ewolucji. Wielu przywoływaczy wybiera dzięki tej zdolności Zawsze Czujne Zmysły.</p>"
         },
         "Undead Brute": {
             "name": "Nieumarły Brutal",
@@ -563,79 +563,79 @@
             "description": "<p>Sił 14, Zrc 18, Kon 16, Int 8, Mdr 12, Cha 10</p>"
         },
         "Unfathomable Mind": {
-            "name": "Nieprzenikniony Umysł",
-            "description": "<p>Umysł tego, kto próbuje dotknąć umysłu twojego eidolona, sam pęka na kawałki. Gdy eidolon wykona udany rzut obronny przeciwko efektowi mentalnemu wywołanemu przez istotę, otrzymuje ona @Damage[4d6[mental]] obrażeń (podstawowy rzut obronny na Wolę przeciwko twojemu ST zaklęć). Przy porażce w tym rzucie istota zyskuje też stan @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1} (przy krytycznej porażce @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 2}). Na 9. poziomie, a następnie co 2 poziomy, obrażenia wzrastają o 1k6.</p>"
+            "name": "Niepojęty Umysł",
+            "description": "<p>Kto próbuje przeniknąć do umysłu twojego eidolona, ryzykuje roztrzaskanie własnego umysłu. Gdy eidolon odniesie sukces w rzucie obronnym przeciwko efektowi mentalnemu wywołanemu przez stworzenie, stworzenie to otrzymuje @Damage[4d6[mental]] obrażeń (podstawowy rzut obronny na Wolę przeciwko twojemu ST zaklęć). Jeśli poniesie porażkę w tym rzucie, zyskuje też stan @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1} (@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 2} przy krytycznej porażce). Na poziomie 9 i co 2 poziomy później obrażenia wzrastają o 1k6.</p>"
         },
         "V5bcYgKbJTHdOBHI": {
             "name": "Słuszny Odwet",
-            "description": "<p><strong>Wyzwalacz</strong> Wróg znajdujący się w odległości do 15 stóp od ciebie trafia cię Atakiem i zadaje ci obrażenia.</p><p><strong>Wymagania</strong> Eidolon znajduje się w odległości do 15 stóp od ciebie.</p><hr><p><strong>Efekt</strong> Eidolon odruchowo rozbłyska ektoplazmatyczną energią, która pozwala mu odpowiedzieć na atak wroga, który ośmielił się cię skrzywdzić. Wykonuje Atak wręcz bez broni przeciwko wrogowi, który wyzwolił reakcję, nawet jeśli ten znajduje się poza jego zasięgiem.</p>"
+            "description": "<p><strong>Wyzwalacz</strong> Wróg w promieniu 15 stóp od ciebie trafia cię Atakiem i zadaje ci obrażenia.</p><p><strong>Wymagania</strong> Twój eidolon znajduje się w promieniu 15 stóp od ciebie.</p><hr><p><strong>Efekt</strong> Eidolon instynktownie rozbłyska ektoplazmatyczną energią, która pozwala mu odpłacić wrogowi za wyrządzoną ci krzywdę. Wykonuje Atak wręcz bez broni przeciwko wrogowi, który wyzwolił reakcję, nawet jeśli ten jest poza zasięgiem eidolona.</p>"
         },
         "Void Essence": {
             "name": "Esencja Pustki",
-            "description": "<p>Twój nieumarły eidolon jest bezpośrednio połączony z twoją siłą życiową, przez co trwa w stanie pośrednim między życiem a nieumarłością. Liczy się jako żywa istota i podlega wielu przypadłościom dotykającym wyłącznie żywych, choć jest na nie częściowo odporny. Eidolon ma zdolność leczenia pustką. Leczą go efekty pustki leczące nieumarłych, a efekty witalności zadające obrażenia nieumarłym zadają je także jemu. Nie ma zwykłych niewrażliwości nieumarłych, ale zyskuje premię okoliczności +2 do rzutów obronnych przeciwko efektom śmierci, chorobom, efektom trucizn i efektom niezadającym obrażeń, których celem mogą być wyłącznie nieumarli. Ponadto dzięki nekrotycznej esencji jego rany łatwo się zasklepiają. ST płaskiego testu kończącego trwałe obrażenia od krwawienia wynosi dla eidolona 10 (lub 5 po otrzymaniu szczególnie skutecznej pomocy).</p>"
+            "description": "<p>Twój nieumarły eidolon jest bezpośrednio połączony z twoją siłą życiową, co stawia go na granicy życia i nieumarłości. Jest żywym stworzeniem, a zatem jest podatny na wiele przypadłości, które dotykają tylko żywych, choć częściowo się im opiera. Eidolon ma leczenie pustką. Leczą go więc efekty pustki leczące nieumarłych, a ranią go efekty witalności zadające obrażenia nieumarłym. Nie ma zwykłych niewrażliwości nieumarłych, ale zyskuje premię okolicznościową +2 do rzutów obronnych przeciwko efektom śmierci, chorobom, efektom trucizn oraz efektom, które nie zadają obrażeń i mogą obrać za cel wyłącznie nieumarłych. Ponadto jego nekrotyczna esencja łatwo tamuje krwawienie. ST płaskiego testu kończącego trwałe obrażenia od krwawienia wynosi dla eidolona 10 (lub 5 po otrzymaniu szczególnie skutecznej pomocy).</p>"
         },
         "W4VCL85CO77MYkQH": {
-            "name": "Wichrowe Poturbowanie",
-            "description": "<p>Twój eidolon atakuje we wszystkich kierunkach. Wykonuje Atak wręcz bez broni przeciwko maksymalnie czterem wrogom w zasięgu. Może wybrać różne ataki bez broni dla każdego wroga. Każdy atak wlicza się do twojej kary za wielokrotny atak, ale nie zwiększasz swojej kary, dopóki eidolon nie wykona wszystkich ataków.</p>"
+            "name": "Wir Ciosów",
+            "description": "<p>Twój eidolon uderza we wszystkich kierunkach. Wykonuje Atak wręcz bez broni przeciwko maksymalnie czterem wrogom w swoim zasięgu. Dla każdego z nich może wybrać inny atak bez broni. Każdy z tych ataków wlicza się do twojej kary za wielokrotny atak, ale kara wzrasta dopiero po wykonaniu wszystkich ataków przez eidolona.</p>"
         },
         "Warrior Construct": {
-            "name": "Konstrukt Wojownika",
-            "description": "<p>Sił +4, Zrc +2, Kon +3, Int +1, Mdr +0, Cha -1; +2 KP (+3 Maks. premia za Zr)</p>"
+            "name": "Konstrukt Wojownik",
+            "description": "<p>Sił 18, Zrc 14, Kon 16, Int 12, Mdr 10, Cha 8, +2 do KP (limit Zrc +3)</p>"
         },
         "Wisdom Boost": {
             "name": "Zwiększenie Mądrości"
         },
         "Wrathful Berserker": {
             "name": "Gniewny Berserker",
-            "description": "<p>Sił +4, Zrc +2, Kon +3, Int -1, Mdr +0, Cha +1; +2 KP (+3 Maks. premia za Zr)</p>"
+            "description": "<p>Sił 18, Zrc 14, Kon 16, Int 8, Mdr 10, Cha 12, +2 do KP (limit Zrc +3)</p>"
         },
         "Wrecker Demon": {
             "name": "Demon Niszczyciel",
-            "description": "<p>Sił +4, Zrc +2, Kon +3, Int +0, Mdr -1, Cha +1; +2 KP (+3 Maks. premia za Zr)</p>"
+            "description": "<p>Sił 18, Zrc 14, Kon 16, Int 10, Mdr 8, Cha 12, +2 do KP (limit Zrc +3)</p>"
         },
         "Wyrm's Breath": {
-            "name": "Zionięcie Żmija",
-            "description": "<p><strong>Częstotliwość</strong> raz na minutę </p>\n<hr />\n<p>Twój eidolon gromadzi moc najpotężniejszych żmijów by magiczne zionięcie stało się jeszcze bardziej spektakularne. Jeżeli następna akcja twojego eidolona to Zionięcie, podwaja się zarówno liczba kości obrażeń jak i obszar.</p>"
+            "name": "Zionięcie Smoka",
+            "description": "<p><strong>Częstotliwość</strong> raz na minutę</p>\n<hr />\n<p>Eidolon gromadzi moc najpotężniejszych smoków, aby jego magiczne zionięcie było jeszcze bardziej widowiskowe. Jeśli następną akcją eidolona będzie Zionięcie, podwój zarówno liczbę kości obrażeń, jak i obszar Zionięcia.</p>"
         },
         "cnYMvDxCRY4NvUmJ": {
             "name": "Wizje Grzechu",
-            "description": "<p><strong>Częstotliwość</strong> raz na 10 minut</p><hr><p><strong>Efekt</strong> Eidolon przywołuje w umyśle wybranego stworzenia w odległości do 30 stóp obrazy swojego grzechu, dręcząc i dezorientując cel. Cel musi wykonać rzut obronny na Wolę przeciwko twojemu ST zaklęć z poniższymi skutkami. Utrzymują się one do końca twojej następnej tury, lecz eidolon może je Podtrzymywać przez maksymalnie 1 minutę. Jeśli cel jest nieświęty, otrzymuje karę okolicznościową –2 do tego rzutu obronnego. Niezależnie od wyniku cel zyskuje tymczasową niewrażliwość na 1 dzień.</p><hr><p><strong>Krytyczny sukces</strong> Brak efektu.</p><p><strong>Sukces</strong> Cel nie może używać reakcji.</p><p><strong>Porażka</strong> Cel jest @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} i nie może używać reakcji.</p><p><strong>Krytyczna porażka</strong> Jak przy porażce, a ponadto cel jest @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany} przez 1 rundę. Czasu trwania dezorientacji nie można wydłużyć, ale pozostałe efekty można przedłużać.</p>"
+            "description": "<p><strong>Częstotliwość</strong> raz na 10 minut</p><hr><p><strong>Efekt</strong> Eidolon przywołuje w umyśle wybranego stworzenia w promieniu 30 stóp obrazy uosabianego przez siebie grzechu, dręcząc i dezorientując cel. Cel musi wykonać rzut obronny na Wolę przeciwko twojemu ST zaklęć. Efekty opisane poniżej trwają do końca twojej następnej tury, lecz eidolon może je Podtrzymywać przez maksymalnie 1 minutę. Jeśli cel jest nieświęty, otrzymuje karę okolicznościową –2 do tego rzutu obronnego. Niezależnie od wyniku cel zyskuje tymczasową niewrażliwość na 1 dzień.</p><hr><p><strong>Krytyczny sukces</strong> Brak wpływu na cel.</p><p><strong>Sukces</strong> Cel nie może używać reakcji.</p><p><strong>Porażka</strong> Cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} i nie może używać reakcji.</p><p><strong>Krytyczna porażka</strong> Jak przy porażce, a ponadto cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany} na 1 rundę. Tego stanu nie można przedłużyć, ale można przedłużać pozostałe efekty.</p>"
         },
         "coBen1GA1czeBTOs": {
-            "name": "Wichrowe Poturbowanie",
-            "description": "<p>Twój eidolon uderza we wszystkich kierunkach. Wykonuje po jednym Ataku wręcz bez broni przeciwko maksymalnie czterem wrogom w swoim zasięgu. Przeciwko każdemu może wybrać inny atak bez broni. Każdy atak wlicza się do twojej kary za wielokrotny atak, ale zwiększasz ją dopiero po wykonaniu wszystkich ataków przez eidolona.</p>"
+            "name": "Wir Ciosów",
+            "description": "<p>Twój eidolon uderza we wszystkich kierunkach. Wykonuje Atak wręcz bez broni przeciwko maksymalnie czterem wrogom w swoim zasięgu. Dla każdego z nich może wybrać inny atak bez broni. Każdy z tych ataków wlicza się do twojej kary za wielokrotny atak, ale kara wzrasta dopiero po wykonaniu wszystkich ataków przez eidolona.</p>"
         },
         "fNTyFkFxNCi5O5SE": {
             "name": "Atak Wicią",
-            "description": "<p>Twój eidolon rozciąga ciało do granic możliwości i atakuje wroga, który zwykle znajdowałby się poza jego zasięgiem. Wykonuje Atak wręcz bez broni, zwiększając na potrzeby tego Ataku swój zasięg o 5 stóp. Jeśli atak bez broni ma cechę rozbrojenie, pchnięcie lub przewracanie, eidolon może zamiast Ataku wykonać odpowiednią akcję.</p>"
+            "description": "<p>Eidolon rozciąga ciało do granic możliwości, by zaatakować wroga, który zwykle znajdowałby się poza jego zasięgiem. Wykonuje Atak wręcz bez broni, zwiększając na potrzeby tego Ataku swój zasięg o 5 stóp. Jeśli atak bez broni ma cechę rozbrojenia, pchnięcia lub przewracania, eidolon może wykonać odpowiednią akcję zamiast Ataku.</p>"
         },
         "hcQsGAZQgqdCckCm": {
             "name": "Pierwotny Ryk",
-            "description": "<p>Twój eidolon wydaje pierwotny ryk lub inny równie przerażający dźwięk pasujący do jego postaci. Wykonuje testy Zastraszania w ramach akcji @Compendium[pf2e.actionspf2e.Demoralize]{Demoralizacja} wobec każdego wroga, który słyszy ryk. Próby te nie podlegają karze za brak wspólnego języka.</p>"
+            "description": "<p>Eidolon wydaje pierwotny ryk lub inny przerażający dźwięk odpowiedni do swojej postaci. Wykonuje testy Zastraszania w ramach akcji @Compendium[pf2e.actionspf2e.Demoralize]{Demoralizacja} przeciwko każdemu wrogowi, który słyszy ryk. Przy tych próbach Demoralizacji nie stosuje się kary za brak wspólnego języka.</p>"
         },
         "iunzITJGz0QUudUk": {
             "name": "Atak Wicią",
-            "description": "<p>Twój eidolon rozciąga ciało do granic możliwości, by zaatakować wroga, który zwykle znajdowałby się poza jego zasięgiem. Wykonuje Atak wręcz bez broni, zwiększając swój zasięg o 5 stóp na potrzeby tego Ataku. Jeśli atak bez broni ma cechę Rozbrojenie, Pchnięcie lub Przewracanie, eidolon może zamiast Ataku użyć odpowiadającej jej akcji.</p>"
+            "description": "<p>Eidolon rozciąga ciało do granic możliwości, by zaatakować wroga, który zwykle znajdowałby się poza jego zasięgiem. Wykonuje Atak wręcz bez broni, zwiększając na potrzeby tego Ataku swój zasięg o 5 stóp. Jeśli atak bez broni ma cechę rozbrojenia, pchnięcia lub przewracania, eidolon może wykonać odpowiednią akcję zamiast Ataku.</p>"
         },
         "kpcL3Iz1KJnmEKwC": {
             "name": "Pole Korzeni",
-            "description": "<p>Eidolon rozpościera korzenie pod ziemią, by oplątać wszystkich pobliskich wrogów i być może zadać im obrażenia. Każdy wróg w zasięgu eidolona otrzymuje, w zależności od wyniku rzutu obronnego na Refleks przeciwko twojemu ST zaklęć, obrażenia tego samego rodzaju i w tej samej wysokości co przy najbardziej niszczycielskim Ataku eidolona. Trwające skutki rzutu ustępują, gdy wróg wykona Uwolnienie (przeciwko twojemu ST zaklęć) lub opuści zasięg eidolona. Po użyciu Pola Korzeni eidolon jest @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony}, dopóki nie oderwie się od ziemi za pomocą akcji Interakcja. Akcja ta kończy też wszystkie pozostałe efekty Pola Korzeni działające na wrogów.</p><hr><p><strong>Krytyczny sukces</strong> Wróg nie odczuwa żadnych skutków.</p><p><strong>Sukces</strong> Wróg nie otrzymuje obrażeń, ale otrzymuje karę okolicznościową –10 stóp do wszystkich Szybkości.</p><p><strong>Porażka</strong> Wróg otrzymuje połowę obrażeń i karę okolicznościową –10 stóp do wszystkich Szybkości. Na koniec każdej swojej tury ponownie otrzymuje połowę obrażeń.</p><p><strong>Krytyczna porażka</strong> Wróg zostaje unieruchomiony i otrzymuje pełne obrażenia. Na koniec każdej swojej tury ponownie otrzymuje pełne obrażenia.</p>"
+            "description": "<p>Eidolon rozpościera korzenie pod ziemią, by opleść wszystkich pobliskich wrogów i być może zadać im obrażenia. Wszyscy wrogowie w jego zasięgu otrzymują obrażenia tego samego rodzaju i w tej samej wysokości co przy najmocniejszym Ataku eidolona, zależnie od wyniku rzutu obronnego na Refleks przeciwko twojemu ST zaklęć. Utrzymujące się efekty rzutu trwają, dopóki wróg nie wykona udanej akcji Ucieczka (przeciwko twojemu ST zaklęć) lub nie opuści zasięgu eidolona. Po użyciu Pola Korzeni eidolon ma stan @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Unieruchomiony}, dopóki nie oderwie się od ziemi w ramach Interakcji. Kończy to również wszystkie pozostałe efekty Pola Korzeni działające na wrogów.</p><hr><p><strong>Krytyczny sukces</strong> Brak wpływu na wroga.</p><p><strong>Sukces</strong> Wróg nie otrzymuje obrażeń, ale otrzymuje karę okolicznościową –10 stóp do wszystkich Szybkości.</p><p><strong>Porażka</strong> Wróg otrzymuje połowę obrażeń oraz karę okolicznościową –10 stóp do wszystkich Szybkości. Na koniec każdej swojej tury ponownie otrzymuje połowę obrażeń.</p><p><strong>Krytyczna porażka</strong> Wróg zyskuje stan Unieruchomiony, otrzymuje pełne obrażenia i na koniec każdej swojej tury ponownie otrzymuje pełne obrażenia.</p>"
         },
         "lonj7zEZdJD2pbai": {
             "name": "Szarża Bestii",
-            "description": "<p>Twój eidolon rzuca się naprzód, wykorzystując rozpęd do wzmocnienia ataku. Dwukrotnie wykonuje Bieg, a następnie Atak. Jeśli oddalił się od miejsca startu o co najmniej 20 stóp i całą drogę pokonał w linii prostej, otrzymuje premię okolicznościową +1 do tego rzutu ataku.</p>"
+            "description": "<p>Eidolon rzuca się naprzód, wykorzystując impet do wzmocnienia ataku. Wykonuje dwa Biegi, a następnie Atak. Jeśli oddalił się o co najmniej 20 stóp od miejsca, z którego wyruszył, i przez cały czas poruszał się w linii prostej, zyskuje premię okolicznościową +1 do tego rzutu na atak.</p>"
         },
         "oSjJ726kv8wvk1Rb": {
             "name": "Smoczy Szał",
-            "description": "<p>Twój eidolon wykonuje jeden Atak swoim głównym atakiem bez broni i dwa Ataki swoim drugorzędnym atakiem bez broni, w dowolnej kolejności. Jeśli którykolwiek z tych ataków trafi wroga krytycznie, eidolon natychmiast odzyskuje możliwość użycia Smoczego Zionięcia.</p>"
+            "description": "<p>Eidolon wykonuje jeden Atak głównym atakiem bez broni i dwa Ataki dodatkowym atakiem bez broni (w dowolnej kolejności). Jeśli którykolwiek z nich trafi wroga krytycznie, eidolon natychmiast odzyskuje możliwość użycia Smoczego Zionięcia.</p>"
         },
         "oxpHUtYre2CTaE4t": {
             "name": "Wyssanie Życia",
-            "description": "<p>Twój eidolon atakuje żywą istotę i wysysa z niej część siły życiowej, by zasilić waszą więź. Eidolon wykonuje Atak przeciwko żywemu wrogowi. Jeśli trafi i zada obrażenia, cel musi wykonać rzut obronny na Wytrwałość przeciwko twojemu ST zaklęć z poniższymi skutkami. Przy trafieniu krytycznym wróg traktuje wynik rzutu jako o jeden stopień gorszy.</p><hr><p><strong>Krytyczny sukces</strong> Brak efektu.</p><p><strong>Sukces</strong> Twój eidolon wysysa niewielką ilość siły życiowej. Wróg otrzymuje dodatkowe obrażenia od pustki równe połowie twojego poziomu.</p><p><strong>Porażka</strong> Twój eidolon wysysa dość siły życiowej, by zaspokoić głód. Wróg otrzymuje dodatkowe obrażenia od pustki równe połowie twojego poziomu oraz stan @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 1}. Twój eidolon zyskuje na 1 minutę tyle tymczasowych Punktów Wytrzymałości, ile wynosi poziom wroga.</p><p><strong>Krytyczna porażka</strong> Twój eidolon wysysa ogromną ilość siły życiowej i syci się energią do granic możliwości. Efekt jest taki jak przy porażce, ale wróg otrzymuje stan @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 2}, a liczba tymczasowych Punktów Wytrzymałości jest równa dwukrotności poziomu wroga.</p>"
+            "description": "<p>Eidolon atakuje żywe stworzenie i wysysa część jego siły życiowej, by zasilić waszą więź. Wykonuje Atak przeciwko żywemu wrogowi. Jeśli trafi i zada obrażenia, cel musi wykonać rzut obronny na Wytrwałość przeciwko twojemu ST zaklęć. Efekty zależą od wyniku rzutu. Przy trafieniu krytycznym wróg traktuje wynik jako o jeden stopień gorszy.</p><hr><p><strong>Krytyczny sukces</strong> Brak efektu.</p><p><strong>Sukces</strong> Eidolon wysysa niewielką ilość siły życiowej. Wróg otrzymuje dodatkowe obrażenia od pustki równe połowie twojego poziomu.</p><p><strong>Porażka</strong> Eidolon wysysa dość siły życiowej, by się nasycić. Wróg otrzymuje dodatkowe obrażenia od pustki równe połowie twojego poziomu i zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 1}. Eidolon zyskuje na 1 minutę tymczasowe Punkty Wytrzymałości w liczbie równej poziomowi wroga.</p><p><strong>Krytyczna porażka</strong> Eidolon wysysa ogromną ilość siły życiowej i aż przepełnia go energia. Efekt jak przy porażce, ale wróg zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{Wysączony 2}, a liczba tymczasowych Punktów Wytrzymałości jest równa dwukrotności poziomu wroga.</p>"
         },
         "srfAyOXpUYxEz0gx": {
             "name": "Wizje Grzechu",
-            "description": "<p><strong>Częstotliwość</strong> raz na 10 minut</p>\n<hr />\n<p>Eidolon przywołuje w umyśle wybranej istoty w odległości do 30 stóp obrazy swojego grzechu, dręcząc cel i wywołując u niego dezorientację. Cel musi wykonać rzut obronny na Wolę przeciwko twojemu ST zaklęć z poniższymi skutkami. Efekty trwają do końca twojej następnej tury. Eidolon może jednak wykonać pojedynczą akcję z cechą koncentracja, by przedłużyć je do końca twojej kolejnej tury (jak przy Podtrzymywaniu Zaklęcia), maksymalnie do 1 minuty. Jeśli cel jest zły, otrzymuje karę okoliczności –2 do tego rzutu obronnego. Niezależnie od wyniku rzutu cel zyskuje tymczasową niewrażliwość na 1 dzień.</p>\n<hr />\n<p><strong>Krytyczny sukces</strong> Brak efektu.</p>\n<p><strong>Sukces</strong> Cel nie może używać reakcji.</p>\n<p><strong>Porażka</strong> Cel jest @Compendium[pf2e.conditionitems.Slowed]{Spowolniony 1} i nie może używać reakcji.</p>\n<p><strong>Krytyczna porażka</strong> Jak przy porażce, a ponadto cel jest @Compendium[pf2e.conditionitems.Confused]{Zdezorientowany} przez 1 rundę. Czasu trwania dezorientacji nie można wydłużyć, ale pozostałe efekty można przedłużać.</p>"
+            "description": "<p><strong>Częstotliwość</strong> raz na 10 minut</p>\n<hr />\n<p>Eidolon przywołuje w umyśle wybranego stworzenia w promieniu 30 stóp obrazy uosabianego przez siebie grzechu, dręcząc i dezorientując cel. Cel musi wykonać rzut obronny na Wolę przeciwko twojemu ST zaklęć. Efekty opisane poniżej trwają do końca twojej następnej tury, lecz eidolon może w ramach pojedynczej akcji z cechą koncentracji przedłużyć je do końca twojej następnej tury (jak przy Podtrzymywaniu Zaklęcia), maksymalnie do 1 minuty. Jeśli cel jest zły, otrzymuje karę okolicznościową –2 do tego rzutu obronnego. Niezależnie od wyniku cel zyskuje tymczasową niewrażliwość na 1 dzień.</p>\n<hr />\n<p><strong>Krytyczny sukces</strong> Brak wpływu na cel.</p>\n<p><strong>Sukces</strong> Cel nie może używać reakcji.</p>\n<p><strong>Porażka</strong> Cel zyskuje stan @Compendium[pf2e.conditionitems.Slowed]{Spowolniony 1} i nie może używać reakcji.</p>\n<p><strong>Krytyczna porażka</strong> Jak przy porażce, a ponadto cel zyskuje stan @Compendium[pf2e.conditionitems.Confused]{Zdezorientowany} na 1 rundę. Tego stanu nie można przedłużyć, ale można przedłużać pozostałe efekty.</p>"
         }
     }
 }

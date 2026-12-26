@@ -14,42 +14,42 @@
     "entries": {
         "Activation Effect: Douse Fire": {
             "name": "Efekt aktywacji: Ugaszenie Ognia",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-item-activations.item-activations.Item.STS9lnXLFGYeCVpz]{Aktywacja: Ugaszenie Ognia}</p>\n<p>Odporność 5 na ogień i +1 premia statusowa do KP lub rzutu obronnego przeciwko efektowi ognia wymierzonemu w ciebie; korzyści te kończą się wraz z ustąpieniem efektu ognia.</p>"
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-item-activations.item-activations.Item.STS9lnXLFGYeCVpz]{Aktywacja: Ugaszenie Ognia}.</p>\n<p>Zyskujesz odporność 5 na ogień oraz premię statusową +1 do KP lub rzutu obronnego przeciwko wymierzonemu w ciebie efektowi ognia. Obie korzyści wygasają zaraz po rozpatrzeniu tego efektu.</p>"
         },
         "Activation Effect: Echoes of an Eerie Tale": {
             "name": "Efekt aktywacji: Echa Upiornej Opowieści",
-            "description": "<p>Mgły, szepty i dziwne wgłębienia znikają pod koniec rundy, ale każda istota, która otrzyma obrażenia mentalne od tego efektu, otrzymuje również karę -1 do rzutów obronnych przeciwko efektom z cechą emocji przez 1 minutę.</p>"
+            "description": "<p>Mgła, szepty i dziwne zagłębienia znikają pod koniec rundy. Każde stworzenie, które otrzyma od tego efektu obrażenia mentalne, przez 1 minutę otrzymuje też karę -1 do rzutów obronnych przeciwko efektom z cechą emocja.</p>"
         },
         "Activation Effect: Empty Death": {
             "name": "Efekt aktywacji: Pusta Śmierć",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e.equipment-srd.QT1jTPlf3ATYUh4I]{Szepty Traw}</p>\n<p><strong>Pusta Śmierć (klątwa, nekromancja, okultyzm)</strong></p>\n<p><strong>Rzut Obronny</strong> @Check[type:will|dc:27|traits:curse,necromancy]</p>\n<p><strong>Efekt</strong> W przypadku aktywacji @UUID[Compendium.pf2e.equipment-srd.QT1jTPlf3ATYUh4I]{Szeptów Traw} i gdy nie jesteś czcicielem Nhimbaloth, stajesz się @Compendium[pf2e.conditionitems.e1XGnhKNSQIm5IXg]{Ogłupiony 2} przez 24 godziny, a twoje myśli wypełnia paranoja, że coś obserwuje cię z drugiej strony śmierci. Jeśli umrzesz pod wpływem Pustej Śmierci, natychmiast staniesz się chaotycznym złym duchem. Co 7 dni od momentu stania się duchem, musisz odnieść sukces w @Check[type:flat|dc:2]— porażka oznacza, że zostałeś pochłonięty przez Nhimbaloth. Istota, której duch zostanie pochłonięty w ten sposób, nie podróżuje do Rzeki Dusz i zostaje całkowicie unicestwiona; taka istota może zostać przywrócona do życia tylko poprzez efekt zaklęcia 10. rangi lub rytuał, taki jak @Compendium[pf2e.spells-srd.6dDtGIUerazSHIOu]{Życzenie}.</p>"
+            "description": "<p>Efekt zapewniają @UUID[Compendium.pf2e.equipment-srd.QT1jTPlf3ATYUh4I]{Szepczące Trzciny}.</p>\n<p><strong>Pusta Śmierć (klątwa, nekromancja, okultyzm)</strong></p>\n<p><strong>Rzut obronny</strong> @Check[type:will|dc:27|traits:curse,necromancy]</p>\n<p><strong>Efekt</strong> Jeśli aktywujesz @UUID[Compendium.pf2e.equipment-srd.QT1jTPlf3ATYUh4I]{Szepczące Trzciny}, a nie czcisz Nhimbaloth, na 24 godziny zyskujesz stan @Compendium[pf2e.conditionitems.e1XGnhKNSQIm5IXg]{Ogłupiony 2}. Ogarnia cię paranoiczne przekonanie, że coś obserwuje cię zza grobu. Jeśli umrzesz pod wpływem Pustej Śmierci, natychmiast stajesz się chaotycznym złym duchem. Od tej chwili co 7 dni musisz wykonać udany rzut @Check[type:flat|dc:2]. W razie porażki pochłonie cię Nhimbaloth. Stworzenie, którego duch zostanie w ten sposób pochłonięty, nie trafia do Rzeki Dusz i ulega całkowitemu unicestwieniu. Do życia może je przywrócić wyłącznie efekt zaklęcia 10. rangi lub rytuał taki jak @Compendium[pf2e.spells-srd.6dDtGIUerazSHIOu]{Życzenie}.</p>"
         },
         "Activation Effect: Fortification": {
             "name": "Efekt aktywacji: Runa Fortyfikacji",
             "description": "<p>Przyznany przez @UUID[Compendium.pf2e.equipment-srd.8buhFcGwuaJRrp0y]{Runę Fortyfikacji}<br />@Localize[pf2e-item-activations.notes.fortification]</p>"
         },
         "Activation Effect: Greater Fortification": {
-            "name": "Efekt aktywacji: Runa Większej Fortyfikacji",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e.equipment-srd.ujWnpVMkbTljMGN9]{Runę Większej Fortyfikacji}<br />@Localize[pf2e-item-activations.notes.greater-fortification]</p>"
+            "name": "Efekt aktywacji: Runa Fortyfikacji (Większa)",
+            "description": "<p>Przyznany przez @UUID[Compendium.pf2e.equipment-srd.ujWnpVMkbTljMGN9]{Runę Fortyfikacji (Większą)}<br />@Localize[pf2e-item-activations.notes.greater-fortification]</p>"
         },
         "Activation Effect: Serrating": {
-            "name": "Efekt aktywacji – Ząbkowanie",
-            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e.equipment-srd.SV7W0lC2d8mfYuhy]{Runa Ostrych Zębów}</p><p>Wymachujesz bronią, skupiając jej moc. Ząbkowane odłamki wirują z zawrotną prędkością, wydając brzęczący dźwięk. Przy następnym trafieniu tą bronią w tej turze, które zada obrażenia cięte, runa ząbkowania zadaje dodatkowe 1k12 obrażeń zamiast dodatkowych 1k4. Następnie odłamki wracają do zwykłej prędkości.</p>",
+            "name": "Efekt aktywacji: Runa Ostrych Zębów",
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e.equipment-srd.SV7W0lC2d8mfYuhy]{Runa Ostrych Zębów}.</p><p>Wymachujesz bronią, skupiając jej moc. Ząbkowane odłamki zaczynają brzęczeć i wirować z zawrotną prędkością. Gdy następnym razem w tej turze trafisz tą bronią i zadasz obrażenia cięte, Runa Ostrych Zębów zada dodatkowo 1k12 obrażeń zamiast 1k4. Następnie odłamki wrócą do zwykłej prędkości.</p>",
             "rules": {
                 "0": {
-                    "relabel": "Aktywne ząbkowanie"
+                    "relabel": "Aktywna Runa Ostrych Zębów"
                 },
                 "1": {
-                    "text": "On your next hit with the weapon this turn that deals slashing damage, the serrating rune adds an additional 1d12 damage instead of the additional 1d4 damage, and then the shards return to their usual speed. (Remove this effect)"
+                    "text": "Gdy następnym razem w tej turze trafisz tą bronią i zadasz obrażenia cięte, Runa Ostrych Zębów zada dodatkowo 1k12 obrażeń zamiast 1k4. Następnie odłamki wrócą do zwykłej prędkości. (Usuń ten efekt)."
                 }
             }
         },
         "Activation Effect: Through the Flames": {
             "name": "Efekt aktywacji: Przez Płomienie",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e-item-activations.item-activations.Item.mBoDXpeUodhvbhpb]{Aktywacja: Przez Płomienie}</p>\n<p>Czerwony kamień szlachetny pierścienia rozbłyska światłem, zapewniając odporność 5 na ogień i premię statusu +1 do KP lub rzutu obronnego przeciwko efektowi ognia skierowanemu przeciwko tobie; korzyści te kończą się, gdy tylko efekt ognia zakończy się.</p>",
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e-item-activations.item-activations.Item.mBoDXpeUodhvbhpb]{Aktywacja: Przez Płomienie}.</p>\n<p>Czerwony klejnot w pierścieniu rozbłyska. Zyskujesz odporność 5 na ogień oraz premię statusową +1 do KP lub rzutu obronnego przeciwko wymierzonemu w ciebie efektowi ognia. Obie korzyści wygasają zaraz po rozpatrzeniu tego efektu.</p>",
             "rules": {
                 "3": {
-                    "prompt": "Wybierz premię +1 do statusu",
+                    "prompt": "Wybierz, do czego dodać premię statusową +1",
                     "choices": {
                         "0": {
                             "label": "KP"
@@ -62,11 +62,11 @@
             }
         },
         "Effect: Enigma Mirror - Armor": {
-            "name": "Efekt: Lustro Enigmy - Pancerz",
+            "name": "Efekt: Lustro Enigmy – pancerz",
             "description": "<p>Przyznany przez @UUID[Compendium.pf2e.equipment-srd.Jx7cxxTqOENzlGaj]{Lustro Enigmy}</p><p>@Localize[pf2e-item-activations.notes.spellhearts.items.enigma-mirror.armor]</p>"
         },
         "Effect: Enigma Mirror - Weapon": {
-            "name": "Efekt: Lustro Enigmy - Broń",
+            "name": "Efekt: Lustro Enigmy – broń",
             "description": "<p>Przyznany przez @UUID[Compendium.pf2e.equipment-srd.Jx7cxxTqOENzlGaj]{Lustro Enigmy}</p><p>@Localize[pf2e-item-activations.notes.spellhearts.items.enigma-mirror.weapon]</p>"
         }
     }

@@ -1,5 +1,5 @@
 {
-    "label": "Kingmaker Tools - Efekty pogodowe",
+    "label": "Kingmaker Tools – Efekty pogodowe",
     "mapping": {
         "name": "name",
         "description": "system.description.value",
@@ -11,34 +11,34 @@
     "entries": {
         "Blizzard": {
             "name": "Zamieć",
-            "description": "<p>Zamieć nakłada karę okoliczności -4 do testów Percepcji wzrokowej. </p>",
+            "description": "<p>Podczas zamieci obowiązuje kara okolicznościowa –4 do testów Percepcji opartych na wzroku. </p>",
             "rules": {
                 "0": {
-                    "label": "Zamieć - wizualny Percepcja"
+                    "label": "Zamieć – testy Percepcji oparte na wzroku"
                 }
             }
         },
         "Fog": {
             "name": "Mgła",
-            "description": "<p>Mgła nakłada karę okoliczności -2 do testów Percepcji wzrokowej. Mgła sprawia, że istoty znajdujące się dalej niż 15 stóp są przysłonięte i ogranicza maksymalną widoczność do 500 stóp.</p>",
+            "description": "<p>Dopóki utrzymuje się gęsta mgła, obowiązuje kara okolicznościowa –2 do testów Percepcji opartych na wzroku. Stworzenia oddalone o więcej niż 15 stóp mają stan Przysłonięty, a maksymalny zasięg widoczności wynosi 500 stóp.</p>",
             "rules": {
                 "0": {
-                    "label": "Mgła - wizualny Percepcja"
+                    "label": "Mgła – testy Percepcji oparte na wzroku"
                 }
             }
         },
         "Heavy Downpour": {
-            "name": "Silna ulewa",
-            "description": "<p>Dopóki trwa ulewa, testy Percepcji wzrokowej otrzymują karę okoliczności -1, powodują, że istoty znajdujące się w odległości większej niż 100 stóp są przysłonięte i odcinają widoczność na odległość pół mili lub większą.</p>\n<p data-pm-slice=\"1 1 []\">Podczas silnej ulewy inne burze są jeszcze bardziej dotkliwe. ST testów umiejętności wykonywanych w celu przetrwania, przygotowania lub przetrwania rutyny zamieci, silnej burzy gradowej, nadprzyrodzonej burzy, burzy z piorunami lub wichury wzrasta o +2 podczas ulewy.</p>\n<p> </p>",
+            "name": "Ulewa",
+            "description": "<p>Dopóki trwa ulewa, obowiązuje kara okolicznościowa –1 do testów Percepcji opartych na wzroku. Stworzenia oddalone o więcej niż 100 stóp mają stan Przysłonięty, a na odległość pół mili lub większą nic nie widać.</p>\n<p data-pm-slice=\"1 1 []\">Podczas ulewy inne gwałtowne zjawiska pogodowe zwykle się nasilają. ST testów umiejętności wykonywanych w celu przetrwania zamieci, gwałtownego gradobicia, nadnaturalnej burzy, burzy z piorunami lub wichury, przygotowania się na te zjawiska albo zniesienia ich skutków wzrasta o +2.</p>\n<p> </p>",
             "rules": {
                 "0": {
-                    "label": "Silna ulewa - wizualny Percepcja"
+                    "label": "Ulewa – testy Percepcji oparte na wzroku"
                 }
             }
         },
         "Light Precipitation": {
             "name": "Lekkie opady",
-            "description": "<p>Lekkie opady skracają czas zmęczenia postaci podróżą lądową do zaledwie 4 godzin i nakładają karę okoliczności -1 do testów Percepcji wzrokowej.</p>",
+            "description": "<p>Podczas lekkich opadów postacie zyskują stan Zmęczony już po 4 godzinach podróży lądem. Obowiązuje też kara okolicznościowa –1 do testów Percepcji opartych na wzroku.</p>",
             "rules": {
                 "0": {
                     "label": "Lekkie opady"

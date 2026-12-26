@@ -14,12 +14,12 @@
     },
     "entries": {
         "Ambusher": {
-            "name": "Czatownik",
-            "description": "<p>W naturalnym środowisku towarzysz może użyć akcji @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Skradania się}, nawet jeśli jest aktualnie obserwowany. Jego poziom biegłości w Ukryciu wzrasta do eksperta (lub mistrza, jeśli był już ekspertem ze swojego typu), a jego modyfikator Zręczności wzrasta o 1. Jego poziom biegłości w obronie bez pancerza wzrasta do eksperta.</p>"
+            "name": "Specjalista od Zasadzek",
+            "description": "<p>W swoim naturalnym środowisku twój towarzysz może wykonać akcję @UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{Skradanie się}, nawet jeśli jest obecnie obserwowany. Jego stopień biegłości w Ukryciu wzrasta do eksperta (lub do mistrza, jeśli był już ekspertem ze względu na swój rodzaj), a modyfikator Zręczności wzrasta o 1. Jego stopień biegłości w obronie bez pancerza wzrasta do eksperta.</p>"
         },
         "Auspice": {
-            "name": "Zwierzchnictwo",
-            "description": "<p>Wierny rumak ze specjalizacją zwierzchnictwa zyskuje następujące korzyści.</p><ul><li>Zyskuje cechę niebiański, czart lub obserwator - w zależności od tego, co najlepiej pasuje do sług twojego bóstwa, a jego wygląd zmienia się, aby bardziej przypominał tych sług. Zyskuje również cechę świętości, jeśli jest niebiański, lub cechę nieświętości, jeśli jest czartem.</li><li>Jego modyfikator Inteligencji wzrasta o 2, a modyfikator Mądrości o 1.</li><li>Jego poziom biegłości w Religii wzrasta do eksperta.</li><li>Może posługiwać się językiem związanym z sługami twojego bóstwa (takim jak Empyriański dla istot niebiańskich, Chtoniczny dla demonów lub Requiański dla psychopomps).</li><li>Jego maksymalne Punkty Wytrzymałości wzrastają o 20, zwiększając się do 25 na 18. poziomie i 30 na 20. poziomie. Jeśli wierzchowiec posiada niebiańską cechę, dodatkowe PW wzrastają o 5, a wierzchowiec zyskuje podatność 5 na nieświęte. Jeśli wierzchowiec posiada cechę czart, dodatkowe PW wzrastają o 5, a wierzchowiec zyskuje podatność 5 na świętość.</li><li>Zyskuje skrzydła, które zapewniają mu prędkość lotu równą jego prędkości lądowej.</li></ul>",
+            "name": "Auspicja",
+            "description": "<p>Wierny rumak ze specjalizacją Auspicja zyskuje następujące korzyści.</p><ul><li>Zyskuje cechę niebiański, czart lub obserwator, zależnie od tego, która najlepiej odpowiada sługom twojego bóstwa. Jego wygląd upodabnia się do wyglądu tych sług. Jeśli jest niebianinem, zyskuje również cechę święty, a jeśli jest czartem, cechę nieświęty.</li><li>Jego modyfikator Inteligencji wzrasta o 2, a modyfikator Mądrości o 1.</li><li>Jego stopień biegłości w Religii wzrasta do eksperta.</li><li>Może mówić językiem sług twojego bóstwa (na przykład empyriańskim w przypadku niebian, chtonicznym w przypadku demonów lub requiańskim w przypadku psychopompów).</li><li>Jego maksymalna liczba Punktów Wytrzymałości wzrasta o 20. Wzrost ten wynosi 25 na poziomie 18 i 30 na poziomie 20. Jeśli wierzchowiec ma cechę niebiański, liczba dodatkowych PW wzrasta o 5, a wierzchowiec zyskuje podatność 5 na nieświętość. Jeśli ma cechę czarta, liczba dodatkowych PW wzrasta o 5, a wierzchowiec zyskuje podatność 5 na świętość.</li><li>Zyskuje skrzydła, które zapewniają mu Szybkość lotu równą Szybkości lądowej.</li></ul>",
             "rules": {
                 "0": {
                     "prompt": "Wybierz wyspecjalizowanego towarzysza, do którego masz dostęp"
@@ -28,7 +28,7 @@
         },
         "Auspicious Mount": {
             "name": "Obiecujący Wierzchowiec",
-            "description": "<p>Pod twoją stałą opieką rumak rozwinął niesamowitą inteligencję i umiejętności. Wierzchowiec, którego zdobyłeś dzięki atutowi Wierny Rumak, jest teraz wyspecjalizowanym zwierzęcym towarzyszem. Możesz wybrać jedną ze zwykłych specjalizacji lub specjalizację zwierzchnictwa. Wierny rumak ze specjalizacją zwierzchnictwa zyskuje następujące korzyści.</p><ul><li>Zyskuje cechę niebiański, czart lub obserwator - w zależności od tego, co najlepiej pasuje do sług twojego bóstwa, a jego wygląd zmienia się, aby bardziej przypominał tych sług. Zyskuje również cechę świętości, jeśli jest niebiański, lub cechę nieświętości, jeśli jest czartem.</li><li>Jego modyfikator Inteligencji wzrasta o 2, a modyfikator Mądrości o 1.</li><li>Jego poziom biegłości w Religii wzrasta do eksperta.</li><li>Może posługiwać się językiem związanym z sługami twojego bóstwa (takim jak Empyriański dla istot niebiańskich, Chtoniczny dla demonów lub Requiański dla psychopomps).</li><li>Jego maksymalne Punkty Wytrzymałości wzrastają o 20, zwiększając się do 25 na 18. poziomie i 30 na 20. poziomie. Jeśli wierzchowiec posiada niebiańską cechę, dodatkowe PW wzrastają o 5, a wierzchowiec zyskuje podatność 5 na nieświęte. Jeśli wierzchowiec posiada cechę czart, dodatkowe PW wzrastają o 5, a wierzchowiec zyskuje podatność 5 na świętość.</li><li>Zyskuje skrzydła, które zapewniają mu prędkość lotu równą jego prędkości lądowej.</li></ul>",
+            "description": "<p>Pod twoją stałą opieką rumak rozwinął niezwykłą inteligencję i umiejętności. Wierzchowiec pozyskany dzięki atutowi Wierny Rumak jest teraz wyspecjalizowanym zwierzęcym towarzyszem. Możesz wybrać jedną ze zwykłych specjalizacji lub specjalizację Auspicja. Wierny rumak ze specjalizacją Auspicja zyskuje następujące korzyści.</p><ul><li>Zyskuje cechę niebiański, czart lub obserwator, zależnie od tego, która najlepiej odpowiada sługom twojego bóstwa. Jego wygląd upodabnia się do wyglądu tych sług. Jeśli jest niebianinem, zyskuje również cechę święty, a jeśli jest czartem, cechę nieświęty.</li><li>Jego modyfikator Inteligencji wzrasta o 2, a modyfikator Mądrości o 1.</li><li>Jego stopień biegłości w Religii wzrasta do eksperta.</li><li>Może mówić językiem sług twojego bóstwa (na przykład empyriańskim w przypadku niebian, chtonicznym w przypadku demonów lub requiańskim w przypadku psychopompów).</li><li>Jego maksymalna liczba Punktów Wytrzymałości wzrasta o 20. Wzrost ten wynosi 25 na poziomie 18 i 30 na poziomie 20. Jeśli wierzchowiec ma cechę niebiański, liczba dodatkowych PW wzrasta o 5, a wierzchowiec zyskuje podatność 5 na nieświętość. Jeśli ma cechę czarta, liczba dodatkowych PW wzrasta o 5, a wierzchowiec zyskuje podatność 5 na świętość.</li><li>Zyskuje skrzydła, które zapewniają mu Szybkość lotu równą Szybkości lądowej.</li></ul>",
             "rules": {
                 "4": {
                     "prompt": "COMP.Prompt.Specialized"
@@ -42,33 +42,33 @@
         },
         "Billowing Wings": {
             "name": "Rozłożyste Skrzydła",
-            "description": "<p>Wytrenowałeś swoich skrzydlatych towarzyszy, by gromadzili powietrze w swoich skrzydłach, wzbijając skoncentrowany podmuch wiatru w kierunku przeciwników, potencjalnie ich oszałamiając.</p><p>Twoi skrzydlaci towarzysze zyskują dystansowy atak bez broni w postaci podmuchu, który zadaje 1k4 obrażeń obuchowych w zasięgu 30 stóp i posiada cechy powietrza i siłowy. Przy trafieniu krytycznym cel zostaje odepchnięty na 5 stóp. Jest to ruch wymuszony.</p>",
+            "description": "<p>Uczysz skrzydlatych towarzyszy nabierać powietrza w skrzydła i kierować podmuch wiatru na przeciwników, by wytrącić ich z równowagi.</p><p>Twoi skrzydlaci towarzysze zyskują dystansowy atak bez broni Podmuch, który zadaje 1k4 obrażeń obuchowych, ma zasięg 30 stóp oraz cechy powietrza i siłową. Przy trafieniu krytycznym cel zostaje odepchnięty o 5 stóp. Jest to ruch wymuszony.</p>",
             "rules": {
                 "1": {
-                    "text": "Przy trafieniu krytycznym cel zostaje odepchnięty na 5 stóp. Jest to ruch wymuszony.",
+                    "text": "Przy trafieniu krytycznym cel zostaje odepchnięty o 5 stóp. Jest to ruch wymuszony.",
                     "title": "Podmuch"
                 }
             }
         },
         "Bully": {
             "name": "Dręczyciel",
-            "description": "<p>Twój towarzysz terroryzuje wrogów pokazami dominacji i popycha ich po polu bitwy. Jego poziomy biegłości w Atletyce i Zastraszaniu wzrastają do poziomu eksperta (lub mistrza, jeśli był już ekspertem ze swojego typu), jego modyfikator Siły wzrasta o 1, a jego modyfikator Charyzmy wzrasta o 3.</p>"
+            "description": "<p>Twój towarzysz terroryzuje wrogów pokazami dominacji i rozpycha się na polu bitwy. Jego stopnie biegłości w Atletyce i Zastraszaniu wzrastają do eksperta (lub do mistrza, jeśli był już ekspertem ze względu na swój rodzaj), modyfikator Siły wzrasta o 1, a modyfikator Charyzmy o 3.</p>"
         },
         "Daredevil": {
             "name": "Śmiałek",
-            "description": "<p>Twój towarzysz dołącza do walki, wykonując pełne gracji skoki, nurkując w stronę przeciwnika. Zyskuje zdolność @UUID[Compendium.pf2e.classfeatures.Item.PNpmVmD21zViDtGC]{Zaprzeczenia przewadze}, więc nie jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} dla @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukrytego}, @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykrytego} lub flankujących stworzeń, chyba że poziom takiego stworzenia jest wyższy niż twój. Jego poziom biegłości w Akrobatyce wzrasta do mistrzowskiego, a jego modyfikator Zręczności wzrasta o 1. Jego poziom biegłości w obronie bez pancerza wzrasta do eksperta.</p>"
+            "description": "<p>Twój towarzysz z gracją rzuca się w wir walki, skacząc i nurkując między wrogami. Zyskuje zdolność @UUID[Compendium.pf2e.classfeatures.Item.PNpmVmD21zViDtGC]{Pozbawienie Przewagi}, dzięki której nie ma stanu @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} względem stworzeń ze stanem @UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{Ukryty} lub @UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{Niewykryty} ani względem stworzeń, które go oskrzydlają, chyba że ich poziom przewyższa twój. Jego stopień biegłości w Akrobatyce wzrasta do mistrza, a modyfikator Zręczności o 1. Jego stopień biegłości w obronie bez pancerza wzrasta do eksperta.</p>"
         },
         "Deep Diver": {
             "name": "Nurek Głębinowy",
-            "description": "<p>Twój towarzysz zyskuje szybkość pływania wynoszącą 30 stóp lub premię +10 stóp do istniejącej szybkości pływania i może oddychać pod wodą, jeśli wcześniej tego nie potrafił. Jego modyfikator Kondycji wzrasta o 1. Jego poziom biegłości w Atletyce wzrasta do mistrza, a w Ladrach wzrasta do eksperta. Ta specjalizacja może być wybrana tylko przez syrenowych towarzyszy.</p>",
+            "description": "<p>Twój towarzysz zyskuje Szybkość pływania 30 stóp lub premię statusową +10 stóp do dotychczasowej Szybkości pływania. Może też oddychać pod wodą, jeśli dotąd tego nie potrafił. Jego modyfikator Kondycji wzrasta o 1. Jego stopień biegłości w Atletyce wzrasta do mistrza, a w używaniu ladrów do eksperta. Tę specjalizację mogą wybrać wyłącznie towarzysze obdarzeni mocą marida.</p>",
             "rules": {
                 "0": {
                     "choices": {
                         "0": {
-                            "label": "Uzyskanie prędkości pływania"
+                            "label": "Zyskaj Szybkość pływania"
                         },
                         "1": {
-                            "label": "Zwiększenie dotychczasowej szybkości pływania"
+                            "label": "Zwiększ dotychczasową Szybkość pływania"
                         }
                     }
                 }
@@ -76,20 +76,20 @@
         },
         "Faithful Steed": {
             "name": "Wierny Rumak",
-            "description": "<p>Twój wierzchowiec zyskuje cechę świętości lub nieświętości, podobnie jak jego Ataki.</p>"
+            "description": "<p>Twój wierzchowiec i jego Ataki zyskują cechę święty lub nieświęty.</p>"
         },
         "Ferocious Charge": {
             "name": "Dzika Szarża",
-            "description": "<p>Towarzysz porusza się w linii prostej z dwukrotną szybkością i zadaje cios porożem, głową lub rogiem. Jeśli przemieścił się o co najmniej 20 stóp, zadaje dodatkowe 1k8 obrażeń. Obrażenia te wzrastają do 2k8, jeśli towarzysz jest wyspecjalizowany. Towarzysz może użyć Dzikiej Szarży podczas kopania, wspinania się, latania lub pływania zamiast chodzenia, jeśli posiada odpowiedni typ ruchu.</p>"
+            "description": "<p>Towarzysz wykonuje Bieg w linii prostej na odległość do dwukrotności swojej Szybkości i wykonuje Atak porożem, głową lub rogiem. Jeśli pokonał co najmniej 20 stóp, zadaje dodatkowo 1k8 obrażeń. Obrażenia te wzrastają do 2k8, jeśli towarzysz jest wyspecjalizowany. Jeśli towarzysz dysponuje odpowiednim sposobem poruszania się, podczas Dzikiej Szarży może zamiast Biegu wykonać Przekopywanie, Wspinanie, Lot lub Pływanie.</p>"
         },
         "Genie-Touched Companion": {
-            "name": "Dotknięty przez Dżina Zwierzęcy Towarzysz",
-            "description": "<p>Jeśli wybierzesz atut, który normalnie pozwoliłby ci wybrać dzikiego lub zwinnego zwierzęcego towarzysza, możesz zamiast tego wybrać, aby stał się on zwierzęcym towarzyszem dotkniętym przez dżina. Wybierając atut, należy wybrać rodzaj dżina, którego moc przepełnia towarzysza. Dżiny i ich cechy żywiołów są następujące: djinni (powietrze), efreeti (ogień), marid (woda) lub shaitan (ziemia). Towarzysz dotknięty przez dżina zwiększa swój modyfikator Mądrości o 2 oraz modyfikatory Siły, Zręczności i Kondycji o 1. Zadaje dodatkowe 3 obrażenia atakami bez broni; obrażenia te są obrażeniami od ognia w przypadku towarzysza dotkniętego przez efreeti lub tego samego typu co atak bez broni w przypadku pozostałych. Zyskuje odporność 5 na obrażenia typu zależnego od dżina: kwas dla djinni, ogień dla efreeti lub marida oraz elektryczność dla shaitana. Jeśli towarzysz jest dotknięty djinni lub efreeti, zwiększa swój poziom biegłości w Akrobatyce do eksperta; jeśli jest dotknięty maridem lub shaitanem, zwiększa swój poziom biegłości w Atletyce do eksperta. Uczy się również zaawansowanego manewru dla swojego typu. Jego ataki liczą się jako magiczne w celu ignorowania odporności i zyskują cechę żywiołu dżina.</p><p>Towarzysze dotknięci przez dżina mogą wybrać jedną z następujących opcji, gdy stają się wyspecjalizowanymi towarzyszami zwierząt.</p>",
+            "name": "Towarzysz Obdarzony Mocą Dżina",
+            "description": "<p>Gdy wybierasz atut, który zwykle pozwala zdecydować, czy zwierzęcy towarzysz stanie się dziki, czy zwinny, możesz zamiast tego uczynić go towarzyszem obdarzonym mocą dżina. W chwili wyboru atutu określ rodzaj dżina, którego moc przenika twojego towarzysza. Poszczególnym rodzajom dżinów odpowiadają następujące cechy żywiołów – dżinn (powietrze), ifryt (ogień), marid (woda) lub shaitan (ziemia). Modyfikator Mądrości towarzysza obdarzonego mocą dżina wzrasta o 2, a modyfikatory Siły, Zręczności i Kondycji o 1. Ataki bez broni towarzysza zadają 3 dodatkowe obrażenia. W przypadku towarzysza obdarzonego mocą ifryta są to obrażenia od ognia, a w pozostałych przypadkach obrażenia tego samego rodzaju co zadawane przez dany atak bez broni. Towarzysz zyskuje odporność 5 na obrażenia rodzaju zależnego od dżina – od kwasu w przypadku dżinna, od ognia w przypadku ifryta lub marida i od elektryczności w przypadku shaitana. Jeśli towarzysz otrzymał moc dżinna lub ifryta, podnieś jego stopień biegłości w Akrobatyce do eksperta. Jeśli otrzymał moc marida lub shaitana, podnieś jego stopień biegłości w Atletyce do eksperta. Uczy się także zaawansowanego manewru właściwego dla swojego rodzaju. Jego ataki uważa się za magiczne na potrzeby omijania odporności i zyskują one cechę żywiołu danego dżina.</p><p>Gdy towarzysze obdarzeni mocą dżina stają się wyspecjalizowanymi zwierzęcymi towarzyszami, mogą wybrać jedną z poniższych opcji.</p>",
             "rules": {
                 "0": {
                     "choices": {
                         "0": {
-                            "label": "Dżinni"
+                            "label": "Dżinn"
                         },
                         "1": {
                             "label": "Ifryt"
@@ -106,27 +106,27 @@
         },
         "Heightened Instincts": {
             "name": "Wzmocnione Instynkty",
-            "description": "<p>Pracowałeś nad wyostrzeniem instynktów swoich towarzyszy do nadnaturalnego poziomu. Kiedy jednemu z twoich towarzyszy uda się rzut obronny, zamiast tego otrzymuje on sukces krytyczny.</p>"
+            "description": "<p>Dzięki twoim staraniom instynkty twoich towarzyszy wyostrzyły się do nadnaturalnego poziomu. Kiedy którykolwiek z twoich towarzyszy uzyska sukces w rzucie obronnym, zamiast tego uzyskuje krytyczny sukces.</p>"
         },
         "Indomitable Animal Companion": {
             "name": "Niezłomny Zwierzęcy Towarzysz",
-            "description": "<p>Niezłomny towarzysz zwiększa swój modyfikator Kondycji o 2 oraz modyfikatory Siły, Zręczności i Mądrości o 1. Zadaje dodatkowe 3 obrażenia atakami bez broni. Zwiększa stopień biegłości w Atletyce do eksperta i stopień biegłości w ladrach do eksperta. Uczy się również zaawansowanego manewru dla swojego typu. Jeśli twój towarzysz jest Średni lub mniejszy, jego rozmiar wzrasta o jedną kategorię. Jego ataki liczą się jako magiczne dla celów ignorowania odporności.</p>"
+            "description": "<p>Modyfikator Kondycji niezłomnego towarzysza wzrasta o 2, a modyfikatory Siły, Zręczności i Mądrości o 1. Jego ataki bez broni zadają 3 dodatkowe obrażenia. Podnieś jego stopień biegłości w Atletyce i w używaniu ladrów do eksperta. Uczy się także zaawansowanego manewru właściwego dla swojego rodzaju. Jeśli twój towarzysz jest Średni lub mniejszy, jego rozmiar wzrasta o jedną kategorię. Jego ataki uważa się za magiczne na potrzeby omijania odporności.</p>"
         },
         "Mature Animal Companion": {
             "name": "Dojrzały Zwierzęcy Towarzysz",
-            "description": "<p>Kiedy zmieniasz młodego zwierzęcego towarzysza w dojrzałego zwierzęcego towarzysza:</p><ul><li>Jeśli towarzysz jest Średni lub mniejszy, powiększa się o jeden rozmiar.</li><li>Zwiększa modyfikatory Siły, Zręczności, Kondycji i Mądrości o 1.</li><li>Zwiększa rangę biegłości w Percepcji i wszystkich rzutach obronnych do poziomu eksperta. Zwiększa stopień biegłości w Zastraszaniu, Ukryciu i Przetrwaniu do wytrenowanego, a jeśli był już wytrenowany w jednej z tych umiejętności ze swojego typu, zwiększa stopień biegłości w tej umiejętności do eksperta.</li><li>Zwiększa obrażenia ataku bez broni z jednej kości do dwóch kości (np. 1k8 do 2k8).</li></ul>"
+            "description": "<p>Gdy młody zwierzęcy towarzysz staje się dojrzałym zwierzęcym towarzyszem, wprowadź następujące zmiany.</p><ul><li>Jeśli twój towarzysz jest Średni lub mniejszy, jego rozmiar wzrasta o jedną kategorię.</li><li>Zwiększ jego modyfikatory Siły, Zręczności, Kondycji i Mądrości o 1.</li><li>Podnieś jego stopień biegłości w Percepcji i wszystkich rzutach obronnych do eksperta. Zapewnij mu trening w Zastraszaniu, Ukryciu i Przetrwaniu. Jeśli ze względu na swój rodzaj miał już trening w którejś z tych umiejętności, podnieś w niej jego stopień biegłości do eksperta.</li><li>Zwiększ liczbę kości obrażeń jego ataków bez broni z jednej do dwóch (na przykład z 1k8 do 2k8).</li></ul>"
         },
         "Nature's Precision": {
             "name": "Naturalna Precyzja",
-            "description": "<p>Twoi towarzysze atakują słabe punkty wroga. Kiedy twój towarzysz atakuje @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłoniętą} istotę zwinnym lub finezyjnym atakiem bez broni, zadaje dodatkowe 1k4 obrażenia precyzyjne (2k4, jeśli zwierzęcy towarzysz jest wyspecjalizowany). Jeśli towarzysz zadaje już obrażenia precyzyjne, należy je połączyć.</p>"
+            "description": "<p>Twoi towarzysze celują w słabe punkty wrogów. Kiedy twój towarzysz wykonuje przeciwko stworzeniu ze stanem @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} Atak bez broni z cechą zwinny lub finezyjny, zadaje dodatkowo 1k4 obrażeń precyzyjnych (2k4, jeśli zwierzęcy towarzysz jest wyspecjalizowany). Jeśli towarzysz już zadaje obrażenia precyzyjne, zsumuj je.</p>"
         },
         "Nimble Animal Companion": {
             "name": "Zwinny Zwierzęcy Towarzysz",
-            "description": "<p>Aby przekształcić dojrzałego zwierzęcego towarzysza w zwinnego zwierzęcego towarzysza:</p><ul><li>Zwiększa modyfikator Zręczności o 2 oraz modyfikatory Siły, Kondycji i Mądrości o 1.</li><li>Zwiększa stopnie biegłości w Akrobatyce do poziomu eksperta.</li><li>Zadaje dodatkowe 2 obrażenia atakami bez broni. Jego ataki stają się magiczne w celu ignorowania odporności.</li><li>Uczy się zaawansowanego manewru dla swojego typu.</li></ul>"
+            "description": "<p>Aby dojrzały zwierzęcy towarzysz stał się zwinnym zwierzęcym towarzyszem, wprowadź następujące zmiany.</p><ul><li>Zwiększ jego modyfikator Zręczności o 2, a modyfikatory Siły, Kondycji i Mądrości o 1.</li><li>Podnieś jego stopień biegłości w Akrobatyce do eksperta.</li><li>Jego ataki bez broni zadają 2 dodatkowe obrażenia. Jego ataki uważa się za magiczne na potrzeby omijania odporności.</li><li>Uczy się zaawansowanego manewru właściwego dla swojego rodzaju.</li></ul>"
         },
         "Peerless Mascot": {
             "name": "Niezrównana Maskotka",
-            "description": "<p>Towarzysz dowódcy ze specjalizacją niezrównanej maskotki zyskuje następujące korzyści.</p><ul><li>Zyskuje aurę o zasięgu 30 stóp, która zapewnia takie same korzyści jak twoje sztandar, działając skutecznie jako drugi sztandar. Jeśli masz swój prawdziwy sztandar przymocowany do swojego towarzysza, aura ma zasięg 60 stóp (obejmuje to zwiększoną korzyść z aury dzięki atutowi Sprawdzony w Boju Towarzysz). Jeśli później zdobędziesz atut Chwalebny Sztandar, twój sztandar będzie miał aurę o zasięgu 100 stóp, gdy będzie przymocowany do twojego niezrównanego maskotkowego towarzysza.\n</li><li>Zyskuje cechę bestii.</li><li>Jego modyfikator Inteligencji wzrasta o 2, a modyfikator Mądrości wzrasta o 1.</li><li>Jest ekspertem w Wiedzy o Wojskowości.</li><li>Potrafi mówić w jednym języku, którym również się posługujesz (wybranym w momencie zdobycia tego atutu).</li><li>ego maksymalna liczba Punktów Wytrzymałości wzrasta o 20, osiągając 25 na 18. poziomie i 30 na 20. poziomie.</li><li><p>Opanowanie wszystkich rodzajów pól bitewnych zapewnia mu szybkość wspinaczki i pływania równą jego szybkości na lądzie; jeśli miał już szybkość większą niż szybkość na lądzie, to ma szybkość wspinaczki, pływania i szybkość na lądzie równe najwyższej szybkości, jaką posiada.</p><p></p></li></ul>",
+            "description": "<p>Towarzysz dowódcy ze specjalizacją Niezrównana Maskotka zyskuje następujące korzyści.</p><ul><li>Zyskuje aurę o promieniu 30 stóp, która zapewnia te same korzyści co twój sztandar, działając jak drugi sztandar. Jeśli przymocujesz do towarzysza swój prawdziwy sztandar, obie aury łączą się w jedną o promieniu 60 stóp (uwzględnia to zwiększenie aury z atutu Sprawdzony w Boju Towarzysz). Jeśli później zdobędziesz atut Chwalebny Sztandar, aura sztandaru będzie miała promień 100 stóp, gdy sztandar będzie przymocowany do twojej niezrównanej maskotki.</li><li>Zyskuje cechę bestii.</li><li>Jego modyfikator Inteligencji wzrasta o 2, a modyfikator Mądrości o 1.</li><li>Jest ekspertem w Wiedzy o Wojskowości.</li><li>Potrafi mówić jednym językiem, który znasz (wybierasz go w chwili zdobycia tego atutu).</li><li>Jego maksymalna liczba Punktów Wytrzymałości wzrasta o 20. Wzrost ten wynosi 25 na poziomie 18 i 30 na poziomie 20.</li><li><p>Dzięki znajomości najróżniejszych pól bitew zyskuje Szybkość wspinania i Szybkość pływania równe Szybkości lądowej. Jeśli któraś z jego Szybkości była już wyższa od lądowej, jego Szybkości wspinania, pływania i lądowa są równe najwyższej z jego Szybkości.</p><p></p></li></ul>",
             "prerequisites": [
                 {
                     "value": "Zahartowany w Boju Towarzysz"
@@ -135,27 +135,27 @@
         },
         "Racer": {
             "name": "Ścigacz",
-            "description": "<p>Twój towarzysz się ściga. Zyskuje premię +10 stóp do szybkości, szybkości pływania lub szybkości latania (do wyboru). Jego biegłość w rzutach obronnych Wytrwałość wzrasta do legendarnej, a modyfikator Kondycji wzrasta o 1.</p>"
+            "description": "<p>Twój towarzysz doskonale radzi sobie w wyścigach. Zyskuje premię statusową +10 stóp do Szybkości, Szybkości pływania lub Szybkości lotu (twój wybór). Jego stopień biegłości w rzutach obronnych na Wytrwałość wzrasta do legendy, a modyfikator Kondycji o 1.</p>"
         },
         "Running Kick": {
-            "name": "Kopnięcie w biegu",
-            "description": "<p>Towarzysz ten wykonuje Bieg do dwukrotności swojej szybkości i wykonuje atak kopytem, stopą lub szponem w dowolnym momencie ruchu. Ruch ten nie wywołuje reakcji ze strony istoty będącej celem ataku.</p>"
+            "name": "Kopnięcie w Biegu",
+            "description": "<p>Towarzysz wykonuje Bieg na odległość do dwukrotności swojej Szybkości i w dowolnym momencie tego ruchu wykonuje Atak kopytem, stopą lub szponem. Ruch ten nie wywołuje reakcji stworzenia, któremu Atak zadał obrażenia.</p>"
         },
         "Savage Animal Companion": {
             "name": "Dziki Zwierzęcy Towarzysz",
-            "description": "<p>Aby awansować dojrzałego zwierzęcego towarzysza na dzikiego zwierzęcego towarzysza, zwiększ jego modyfikator Siły o 2 oraz modyfikatory Zręczności, Kondycji i Mądrości o 1. Zadaje on dodatkowe 3 obrażenia atakami bez broni. Zwiększa stopień biegłości w Atletyce do eksperta. Uczy się również zaawansowanego manewru dla swojego typu. Jeśli twój towarzysz jest średniej wielkości lub mniejszy, rośnie o jeden rozmiar. Jego ataki stają się magiczne w celu ignorowania odporności.</p>"
+            "description": "<p>Aby dojrzały zwierzęcy towarzysz stał się dzikim zwierzęcym towarzyszem, zwiększ jego modyfikator Siły o 2, a modyfikatory Zręczności, Kondycji i Mądrości o 1. Jego ataki bez broni zadają 3 dodatkowe obrażenia. Podnieś jego stopień biegłości w Atletyce do eksperta. Uczy się także zaawansowanego manewru właściwego dla swojego rodzaju. Jeśli twój towarzysz jest Średni lub mniejszy, jego rozmiar wzrasta o jedną kategorię. Jego ataki uważa się za magiczne na potrzeby omijania odporności.</p>"
         },
         "Shade": {
-            "name": "Odcień",
-            "description": "<p><strong>Dostęp</strong> Czarownik Cieni</p><hr /><p>Postać fizyczna towarzysza składa się w całości lub częściowo z cienia. Zyskuje zdolność widzenia w ciemności, odporność 5 na wszystkie obrażenia poza obrażeniami od mocy, a w obszarach słabego światła lub ciemności może się poruszać na odległość 10 stóp zamiast 5 stóp. Jego poziom biegłości w obronie bez pancerza wzrasta do eksperta lub mistrza, jeśli jest zwinny.</p>"
+            "name": "Cień",
+            "description": "<p><strong>Dostęp</strong> Czarownik Cieni</p><hr /><p>Ciało twojego towarzysza jest w całości lub częściowo utkane z cienia. Zyskuje widzenie w ciemności i odporność 5 na wszystkie obrażenia z wyjątkiem obrażeń od mocy. W słabym świetle lub ciemności może wykonać Krok na 10 stóp zamiast 5 stóp. Jego stopień biegłości w obronie bez pancerza wzrasta do eksperta lub do mistrza, jeśli jest zwinny.</p>"
         },
         "Sinking Jaws": {
             "name": "Zatapiające Szczęki",
-            "description": "<p><strong>Wymagania</strong> Towarzysz ten chwyta lub obezwładnia istotę za pomocą szczęk lub kłów</p><hr /><p><strong>Efekt</strong> Chwycony lub obezwładniony wróg tego towarzysza otrzymuje obrażenia kłute równe poziomowi towarzysza plus modyfikator Siły (@Damage[(@actor.level + @actor.abilities.str.mod)[piercing]]).</p>"
+            "description": "<p><strong>Wymagania</strong> Stworzenie ma stan Pochwycony lub Obezwładniony za sprawą szczęk lub kłów tego towarzysza.</p><hr /><p><strong>Efekt</strong> Pochwycony lub obezwładniony wróg otrzymuje obrażenia kłute równe poziomowi towarzysza powiększonemu o jego modyfikator Siły (@Damage[(@actor.level + @actor.abilities.str.mod)[piercing]]).</p>"
         },
         "Specialized Animal Companion": {
             "name": "Wyspecjalizowany Zwierzęcy Towarzysz",
-            "description": "<p>Wyspecjalizowani zwierzęcy towarzysze są bardziej inteligentni i angażują się w bardziej złożone zachowania. Większość zwierzęcych towarzyszy może mieć tylko jedną specjalizację. Za pierwszym razem, gdy zwierzę zyskuje specjalizację, zyskuje również następujące cechy.</p><ul><li>Jego poziom biegłości w atakach bez broni wzrasta do eksperta.</li><li>Jego stopnie biegłości dla rzutów obronnych i Percepcji wzrastają do poziomu mistrzowskiego.</li><li>Zwiększa modyfikator Zręczności o 1 i modyfikator Inteligencji o 2.</li><li>Jego obrażenia od ataków bez broni wzrastają z dwóch do trzech kości, a dodatkowe obrażenia od ataków bez broni wzrastają z 2 do 4 lub z 3 do 6.</li></ul>",
+            "description": "<p>Wyspecjalizowani zwierzęcy towarzysze są inteligentniejsi i wykazują bardziej złożone zachowania. Większość zwierzęcych towarzyszy może mieć tylko jedną specjalizację. Gdy zwierzę po raz pierwszy zyskuje specjalizację, otrzymuje także następujące korzyści.</p><ul><li>Jego stopień biegłości w atakach bez broni wzrasta do eksperta.</li><li>Jego stopnie biegłości w rzutach obronnych i Percepcji wzrastają do mistrza.</li><li>Zwiększ jego modyfikator Zręczności o 1, a modyfikator Inteligencji o 2.</li><li>Liczba kości obrażeń jego ataków bez broni wzrasta z dwóch do trzech, a dodatkowe obrażenia od tych ataków wzrastają z 2 do 4 lub z 3 do 6.</li></ul>",
             "rules": {
                 "4": {
                     "prompt": "COMP.Prompt.Specialized"
@@ -163,41 +163,41 @@
             }
         },
         "Steadfast Strider": {
-            "name": "Niezłomny Spacer",
-            "description": "<p>Twój towarzysz ignoruje naturalny trudny teren i większy trudny teren z osadów lub kamieni i może poruszać się po ruchomych piaskach, błocie i podobnych powierzchniach, jakby były twarde. Zyskuje premię +2 do rzutów obronnych i rzutów na uniknięcie Pchnięcia lub Przewracania. Jego modyfikator Siły wzrasta o 1, a biegłość w Ladrach wzrasta do poziomu eksperta. Ta specjalizacja może być wybrana tylko przez towarzyszy dotkniętych przez shaitana.</p>"
+            "name": "Pewny Krok",
+            "description": "<p>Twój towarzysz ignoruje naturalny trudny i bardzo trudny teren utworzony przez osady lub skały. Może poruszać się po ruchomych piaskach, błocie i podobnych powierzchniach, jakby stanowiły twardy grunt. Zyskuje premię statusową +2 do rzutów obronnych i ST służących obronie przed Pchnięciem lub Przewracaniem. Jego modyfikator Siły wzrasta o 1, a stopień biegłości w używaniu ladrów do eksperta. Tę specjalizację mogą wybrać wyłącznie towarzysze obdarzeni mocą shaitana.</p>"
         },
         "Sweeping Tail": {
             "name": "Zamaszysty Ogon",
-            "description": "<p>Ten towarzysz wykonuje dwa ataki ogonem przeciwko różnym stworzeniom w jego zasięgu, zwiększając karę za wielokrotny atak. Trafienie powoduje odepchnięcie celu na 5 stóp lub 10 stóp w przypadku trafienia krytycznego. Jest to ruch wymuszony.</p>"
+            "description": "<p>Towarzysz wykonuje dwa Ataki ogonem przeciwko różnym stworzeniom w swoim zasięgu, zwiększając zgodnie ze zwykłymi zasadami karę za wielokrotny atak. Przy trafieniu odpycha cel o 5 stóp, a przy trafieniu krytycznym o 10 stóp. Jest to ruch wymuszony.</p>"
         },
         "Tracker": {
             "name": "Tropiciel",
-            "description": "<p>Twój towarzysz jest niesamowitym tropicielem. Może poruszać się z pełną szybkością podczas podążania za śladami. Jego poziom biegłości w Przetrwaniu wzrasta do eksperta (lub mistrza, jeśli był już ekspertem ze swojego typu), a jego modyfikator Mądrości wzrasta o 1.</p>"
+            "description": "<p>Twój towarzysz jest znakomitym tropicielem. Może poruszać się z pełną Szybkością, podążając za śladami. Jego stopień biegłości w Przetrwaniu wzrasta do eksperta (lub do mistrza, jeśli był już ekspertem ze względu na swój rodzaj), a modyfikator Mądrości wzrasta o 1.</p>"
         },
         "Unseen Animal Companion": {
-            "name": "Niewidzialny Zwierzęcy Towarzysz",
-            "description": "<p>Zwierzęcy towarzysze będący kryptydami wyglądają dość osobliwie. Często mają niesamowite cechy lub takie, które zdają się pochodzić od zupełnie innego zwierzęcia. Jeśli wybierasz atut, który zwykle pozwala ci uczynić towarzysza dzikim lub zwinnym, możesz zamiast tego uczynić go niewidzialnym zwierzęcym towarzyszem. Niewidzialny towarzysz zwiększa modyfikator Mądrości o 2, a modyfikatory Siły, Zręczności i Kondycji o 1. Jego ataki bez broni zadają 3 dodatkowe obrażenia oraz 1k4 dodatkowych obrażeń precyzyjnych odsłoniętym celom (jeśli, tak jak kot, towarzysz już zadaje obrażenia precyzyjne, zsumuj je). Zwiększ jego rangę biegłości w Ukryciu do eksperta. Uczy się także zaawansowanego manewru właściwego dla swojego rodzaju.</p>"
+            "name": "Nieuchwytny Zwierzęcy Towarzysz",
+            "description": "<p>Zwierzęcy towarzysze będący kryptydami wyglądają nieco osobliwie. Często mają niesamowite cechy lub takie, które zdają się pochodzić od innego zwierzęcia. Gdy wybierasz atut, który zwykle pozwala zdecydować, czy zwierzęcy towarzysz stanie się dziki, czy zwinny, możesz zamiast tego uczynić go nieuchwytnym zwierzęcym towarzyszem. Modyfikator Mądrości nieuchwytnego towarzysza wzrasta o 2, a modyfikatory Siły, Zręczności i Kondycji o 1. Jego ataki bez broni zadają 3 dodatkowe obrażenia, a celom ze stanem Odsłonięty zadają jeszcze 1k4 obrażeń precyzyjnych (jeśli zwierzęcy towarzysz już zadaje obrażenia precyzyjne, jak na przykład kot, zsumuj je). Podnieś jego stopień biegłości w Ukryciu do eksperta. Uczy się także zaawansowanego manewru właściwego dla swojego rodzaju.</p>"
         },
         "Vicious Rend": {
-            "name": "Podstępne Rozdarcie",
-            "description": "<p>Wykonaj dwa ataki pazurami, pięściami, szczypcami lub szponami na ten sam cel, stosując karę za wielokrotny atak. Jeśli oba ataki trafią, cel otrzyma dodatkowe obrażenia @Damage[1d6[bleed]]. Obrażenia te wzrastają do 2k6, jeśli twój towarzysz jest wyspecjalizowany.</p>"
+            "name": "Okrutne Rozdarcie",
+            "description": "<p>Wykonaj dwa Ataki pazurem, pięścią, szczypcami lub szponem przeciwko temu samemu celowi, stosując zwykłą karę za wielokrotny atak. Jeśli oba Ataki trafią, cel otrzymuje dodatkowo @Damage[1d6[bleed]] obrażeń. Obrażenia te wzrastają do 2k6, jeśli twój towarzysz jest wyspecjalizowany.</p>"
         },
         "Wildfire Scorcher": {
-            "name": "Pogromca Dzikiego Ognia",
-            "description": "<p>Twój towarzysz zyskuje odporność na ogień równą twojemu poziomowi. Każda istota, która spróbuje @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Złapać} lub chwycić twojego towarzysza, trafi twojego towarzysza atakiem bez broni do walki wręcz lub trafi twojego towarzysza atakiem z broni do walki wręcz, będąc w pobliżu twojego towarzysza, otrzymuje @Damage[2d6[fire]] obrażeń. Jego modyfikator Zręczności wzrasta o 1, a ranga biegłości wzrasta do legendarnej dla rzutów obronnych na Refleks i do eksperckiej dla obrony bez pancerza. Ta specjalizacja może być wybrana tylko przez towarzyszy dotkniętych przez efreeti.</p>"
+            "name": "Żar Pożogi",
+            "description": "<p>Twój towarzysz zyskuje odporność na ogień równą twojemu poziomowi. Każde stworzenie, które próbuje wykonać przeciwko niemu akcję @UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{Chwytanie} lub Złapanie, trafia go atakiem wręcz bez broni albo sąsiaduje z nim i trafia go Atakiem bronią do walki wręcz, otrzymuje @Damage[2d6[fire]] obrażeń. Modyfikator Zręczności towarzysza wzrasta o 1, a jego stopień biegłości w rzutach obronnych na Refleks wzrasta do legendy i w obronie bez pancerza do eksperta. Tę specjalizację mogą wybrać wyłącznie towarzysze obdarzeni mocą ifryta.</p>"
         },
         "Wind Chaser": {
-            "name": "Ścigacz Wiatru",
-            "description": "<p>Twój towarzysz zyskuje premię +20 stóp do swojej szybkości lub szybkości lotu (wybierasz, jeśli ma obie). Jego biegłość w Akrobatyce wzrasta do poziomu mistrzowskiego, a modyfikator Zręczności wzrasta o 1. Jego ranga biegłości wzrasta do legendarnej dla rzutu obronnego na Refleks i do eksperta dla obrony bez pancerza. Ta specjalizacja może być wybrana tylko przez towarzyszy dotkniętych przez djinni.</p>",
+            "name": "Łowca Wiatru",
+            "description": "<p>Twój towarzysz zyskuje premię statusową +20 stóp do Szybkości lub Szybkości lotu (wybierasz, jeśli ma obie). Jego stopień biegłości w Akrobatyce wzrasta do mistrza, a modyfikator Zręczności o 1. Jego stopień biegłości w rzutach obronnych na Refleks wzrasta do legendy, a w obronie bez pancerza do eksperta. Tę specjalizację mogą wybrać wyłącznie towarzysze obdarzeni mocą dżinna.</p>",
             "rules": {
                 "0": {
-                    "prompt": "Która szybkość powinna otrzymać premię?"
+                    "prompt": "Do której Szybkości chcesz dodać premię?"
                 }
             }
         },
         "Wrecker": {
             "name": "Rozbijacz",
-            "description": "<p>Twój towarzysz rozbija różne rzeczy. Jego ataki bez broni ignorują połowę twardości przedmiotu. Jego biegłość w Atletyce wzrasta do poziomu mistrzowskiego, a modyfikator Siły wzrasta o 1.</p>"
+            "description": "<p>Twój towarzysz rozbija przedmioty. Jego ataki bez broni ignorują połowę Twardości przedmiotu. Jego stopień biegłości w Atletyce wzrasta do mistrza, a modyfikator Siły o 1.</p>"
         }
     }
 }

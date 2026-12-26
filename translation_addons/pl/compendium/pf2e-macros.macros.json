@@ -11,34 +11,34 @@
             "name": "Pewne Uderzenie"
         },
         "Change Alliance": {
-            "name": "Zmiana sojuszu"
+            "name": "Zmień przynależność do strony konfliktu"
         },
         "Counteract": {
             "name": "Przeciwdziałanie"
         },
         "Create Aid Macro": {
-            "name": "Utwórz makro Pomocy"
+            "name": "Utwórz makro Wsparcia"
         },
         "Crescent Spray": {
-            "name": "Rozprysk Półksiężyca"
+            "name": "Salwa Półksiężyca"
         },
         "Current hero points": {
-            "name": "Aktualne punkty bohatera"
+            "name": "Aktualne Punkty Bohaterstwa"
         },
         "Dazing Blow": {
             "name": "Oszałamiający Cios"
         },
         "Disable/Enable NPC Vision": {
-            "name": "Wyłącz/Włącz wizję BN"
+            "name": "Włącz lub wyłącz widzenie BN"
         },
         "Disguise self/Shapeshifting": {
-            "name": "Przebieranie się/Zmiana kształtu"
+            "name": "Przebranie lub zmiana postaci"
         },
         "Distracting Performance": {
             "name": "Rozpraszające Występy"
         },
         "Doff party armor": {
-            "name": "Zdejmij zbroję"
+            "name": "Zdejmij pancerze członków drużyny"
         },
         "Double Slice": {
             "name": "Podwójne Cięcie"
@@ -59,7 +59,7 @@
             "name": "Grad Ciosów"
         },
         "Form Up": {
-            "name": "Formacja"
+            "name": "Ustawienie w Szyku"
         },
         "Hunted Shot": {
             "name": "Strzał Łowcy"
@@ -68,7 +68,7 @@
             "name": "Inspiracja Bohaterów / Kompozycja Fortissimo"
         },
         "Link Ranger and Animal Companion": {
-            "name": "Łączenie Łowcy i zwierzęcego towarzysza"
+            "name": "Powiąż łowcę ze zwierzęcym towarzyszem"
         },
         "Overwhelming Combination": {
             "name": "Przytłaczająca Kombinacja"
@@ -80,10 +80,10 @@
             "name": "Wyzwanie Pistolero"
         },
         "Repair for party": {
-            "name": "Zreperuj dla drużyny"
+            "name": "Napraw ekwipunek drużyny"
         },
         "Retch": {
-            "name": "Rdza"
+            "name": "Wywołaj odruch wymiotny"
         },
         "Root to Life": {
             "name": "Korzenie Życia"
@@ -92,10 +92,10 @@
             "name": "Śmiertelne Przerażenie"
         },
         "Set numbers to tokens": {
-            "name": "Ustaw liczby jako tokeny"
+            "name": "Ponumeruj tokeny"
         },
         "Show info about target effect/condition": {
-            "name": "Wyświetlanie informacji o efekcie/stanie celu"
+            "name": "Pokaż informacje o efekcie lub stanie celu"
         },
         "Slam down": {
             "name": "Powalający Cios"
@@ -104,7 +104,7 @@
             "name": "Chwytny Atak"
         },
         "Stab and Blast": {
-            "name": "Dźgnięcie i Wybuch"
+            "name": "Dźgnięcie i Strzał"
         },
         "Swipe": {
             "name": "Zamaszysty Atak"
@@ -116,7 +116,7 @@
             "name": "Cel jest Odsłonięty"
         },
         "Triggerbrand Salvo": {
-            "name": "Salwa Szaleńca"
+            "name": "Salwa Cyngla"
         },
         "Tumbling Strike": {
             "name": "Atak z Przewrotem"
@@ -128,7 +128,7 @@
             "name": "Podwójne Obalenie"
         },
         "Two-Element Infusion": {
-            "name": "Infuzja Dwuelementowa"
+            "name": "Infuzja Dwóch Żywiołów"
         },
         "Whirlwind Strike": {
             "name": "Atak Wichru"

@@ -11,7 +11,7 @@
     "entries": {
         "Masterful Animal Comanion": {
             "name": "Mistrzowski Zwierzęcy Towarzysz",
-            "description": "<p>Ta istota jest zwierzęcym towarzyszem łowcy i zyskuje korzyści swojego mistrza @UUID[Compendium.pf2e.classfeatures.RVZC4wVy5B5W2OeS]{Mistrzowskiego Łowcy}.</p>",
+            "description": "<p>To stworzenie jest zwierzęcym towarzyszem łowcy. Korzysta ze zdolności swojego mistrza o nazwie @UUID[Compendium.pf2e.classfeatures.RVZC4wVy5B5W2OeS]{Mistrzowski Łowca}.</p>",
             "rules": {
                 "3": {
                     "label": "pf2e-ranged-combat.huntPrey.huntersEdge.flurry"
@@ -32,7 +32,7 @@
         },
         "Ranger's Animal Companion": {
             "name": "Zwierzęcy Towarzysz Łowcy",
-            "description": "<p>Ta istota jest zwierzęcym towarzyszem łowcy i zyskuje korzyści swojego pana @UUID[Compendium.pf2e.actionspf2e.JYi4MnsdFu618hPm]{Naznaczoną Ofiarę} oraz jego przewagę myśliwego.</p>",
+            "description": "<p>To stworzenie jest zwierzęcym towarzyszem łowcy. Korzysta z akcji @UUID[Compendium.pf2e.actionspf2e.JYi4MnsdFu618hPm]{Naznaczona Ofiara} oraz z Przewagi Myśliwego swojego mistrza.</p>",
             "rules": {
                 "5": {
                     "label": "pf2e-ranged-combat.huntPrey.huntersEdge.flurry"

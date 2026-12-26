@@ -15,11 +15,11 @@
     "entries": {
         "Advanced Construct (CC)": {
             "name": "Zaawansowany Konstrukt (CC)",
-            "description": "<p>Aby awansować prototypowego towarzysza konstrukta na zaawansowanego towarzysza konstrukta (zazwyczaj w wyniku wyboru jednego z atutów klasowych), należy dokonać następujących zmian.</p>\n<ul>\n<li>Zwiększa modyfikatory Siły, Zręczności, Kondycji i Mądrości o 1.</li>\n<li>Zwiększa obrażenia ataku bez broni z jednej kości do dwóch kości (np. 1k8 do 2k8).</li>\n<li>Zwiększa stopień biegłości Percepcji i wszystkich rzutów obronnych do eksperckiego.</li>\n<li>Zwiększ jego biegłość w Zastraszaniu, Ukryciu i Przetrwaniu do poziomu wytrenowanego. Jeśli konstrukt jest twoją innowacją i był już wytrenowany w tych umiejętnościach dzięki modyfikacji, zwiększ jego poziom biegłości w tych umiejętnościach do eksperta.</li>\n<li>Jeśli chcesz, możesz zmienić rozmiar towarzysza na Mały, Średni lub Duży.\n<p> </p>\n</li>\n</ul>"
+            "description": "<p>Aby prototypowy towarzysz konstrukt stał się zaawansowanym towarzyszem konstruktem (zazwyczaj dzięki wybranemu atutowi klasowemu), wprowadź następujące zmiany.</p>\n<ul>\n<li>Zwiększ jego modyfikatory Siły, Zręczności, Kondycji i Mądrości o 1.</li>\n<li>Zwiększ liczbę kości obrażeń jego ataków bez broni z jednej do dwóch (na przykład z 1k8 do 2k8).</li>\n<li>Podnieś jego stopień biegłości w Percepcji i wszystkich rzutach obronnych do eksperta.</li>\n<li>Zapewnij mu trening w Zastraszaniu, Ukryciu i Przetrwaniu. Jeśli konstrukt jest twoją innowacją i dzięki modyfikacji ma już trening w tych umiejętnościach, podnieś w nich jego stopień biegłości do eksperta.</li>\n<li>Jeśli chcesz, możesz zmienić rozmiar towarzysza na Mały, Średni lub Duży.<p> </p>\n</li>\n</ul>"
         },
         "Incredible Construct (CC)": {
             "name": "Niesamowity Konstrukt (CC)",
-            "description": "<p>Aby ulepszyć zaawansowanego towarzysza konstrukcji do niesamowitego towarzysza konstrukcji, dokonaj następujących zmian.</p>\n<ul>\n<li>Zwiększa modyfikatory Siły, Zręczności, Kondycji i Mądrości o 2.</li>\n<li>Zadaje dodatkowe 2 obrażenia atakami bez broni. Jego ataki stają się magiczne, co pozwala mu ominąć odporności na ataki niemagiczne.</li>\n<li>Zwiększ jego biegłość w Atletyce i Akrobatyce do poziomu eksperta.\n<p> </p>\n</li>\n</ul>",
+            "description": "<p>Aby zaawansowany towarzysz konstrukt stał się niesamowitym towarzyszem konstruktem, wprowadź następujące zmiany.</p>\n<ul>\n<li>Zwiększ jego modyfikatory Siły, Zręczności, Kondycji i Mądrości o 2.</li>\n<li>Ataki bez broni konstruktu zadają 2 dodatkowe obrażenia. Jego ataki stają się magiczne, dzięki czemu omijają odporności na ataki niemagiczne.</li>\n<li>Podnieś jego stopień biegłości w Atletyce i Akrobatyce do eksperta.<p> </p>\n</li>\n</ul>",
             "rules": {
                 "4": {
                     "label": "Niesamowity Konstrukt"
@@ -27,28 +27,28 @@
             }
         },
         "Megaton Strike (CC)": {
-            "name": "Uderzenie Megatony (CC)",
-            "description": "<p>Aktywujesz koła zębate, materiały wybuchowe i inne ukryte mechanizmy w swojej innowacji, aby wykonać potężny atak. Wykonujesz Atak, zadając dodatkową kość obrażeń od broni. Jeśli masz co najmniej 10. poziom, możesz zwiększyć tę liczbę do dwóch dodatkowych kości, a jeśli masz co najmniej 18. poziom, możesz zwiększyć ją do trzech dodatkowych kości. Rodzaj Ataku, jaki możesz wykonać, zależy od twojej innowacji.</p>\n<ul>\n<li><strong>Pancerz</strong> Atakujesz za pomocą ataku wręcz bez broni lub bronią do walki wręcz. Aby użyć broni do walki wręcz, musisz ją wcześniej przygotować za pomocą specjalnych urządzeń podczas codziennych przygotowań.</li>\n<li><strong>Konstrukt</strong> Twoja innowacja sługus Atakuje.</li>\n<li><strong>Broń</strong> Atak innowacyjną bronią.</li>\n</ul>\n<p><strong>Niestabilna funkcja</strong> Wkładasz jeszcze więcej siły w Atak, choć ryzykujesz złamania naprężeniowe swojej innowacji. Dodaj cechę niestabilności do Uderzenia Megatony. Atak zadaje kolejną dodatkową kość obrażeń, w sumie dwie dodatkowe kości na 4. poziomie, trzy na 10. poziomie i cztery na 18. poziomie.</p>\n<p><strong>Specjalne</strong> Jeśli twoja innowacja jest sługus, może wykonać tę akcję zamiast ciebie.</p>",
+            "name": "Megatonowy Atak (CC)",
+            "description": "<p>Uruchamiasz ukryte w innowacji koła zębate, materiały wybuchowe i inne mechanizmy, by wykonać potężny atak. Wykonujesz Atak, dodając jedną kość obrażeń broni. Od poziomu 10 dodajesz dwie kości, a od poziomu 18 dodajesz trzy. Rodzaj Ataku zależy od twojej innowacji.</p>\n<ul>\n<li><strong>Pancerz</strong> Wykonujesz Atak wręcz bez broni lub bronią do walki wręcz. Aby użyć do tego broni, musisz wyposażyć ją w specjalne mechanizmy podczas codziennych przygotowań.</li>\n<li><strong>Konstrukt</strong> Twoja innowacja będąca sługusem wykonuje Atak.</li>\n<li><strong>Broń</strong> Wykonujesz Atak swoją innowacją broni.</li>\n</ul>\n<p><strong>Niestabilna funkcja</strong> Wkładasz w Atak jeszcze więcej siły, ryzykując pęknięcia w konstrukcji innowacji wskutek przeciążenia. Dodaj do Megatonowego Ataku cechę niestabilności. Atak zadaje obrażenia zwiększone o jeszcze jedną kość, co daje łącznie dwie dodatkowe kości na poziomie 4, trzy na poziomie 10 i cztery na poziomie 18.</p>\n<p><strong>Specjalne</strong> Jeśli twoja innowacja jest sługusem, może wykonać tę akcję zamiast ciebie.</p>",
             "prerequisites": [
                 {
-                    "value": "innowacje w zakresie zbroi, konstruktów lub broni"
+                    "value": "innowacja pancerza, konstruktu lub broni"
                 }
             ]
         },
         "Paragon Construct (CC)": {
-            "name": "Wzorzec Konstrukta (CC)",
-            "description": "<p>Aby ulepszyć niesamowitego towarzysza konstruktu do wzorca towarzysza konstruktu, dokonaj następujących zmian.</p>\n<ul>\n<li>Zwiększa modyfikatory Siły, Zręczności, Kondycji i Mądrości o 1.</li>\n<li>Zwiększa stopień biegłości w atakach bez broni i obronie bez pancerza do eksperta.</li>\n<li>Zwiększa stopnie biegłości w Atletyce, Akrobatyce, rzutach obronnych i Percepcji do poziomu mistrzowskiego.</li>\n<li>Zwiększa obrażenia od ataków bez broni z dwóch do trzech kości oraz dodatkowe obrażenia od ataków bez broni z 2 do 4.\n<p> </p>\n</li>\n</ul>"
+            "name": "Wzorcowy Konstrukt (CC)",
+            "description": "<p>Aby niesamowity towarzysz konstrukt stał się wzorcowym towarzyszem konstruktem, wprowadź następujące zmiany.</p>\n<ul>\n<li>Zwiększ jego modyfikatory Siły, Zręczności, Kondycji i Mądrości o 1.</li>\n<li>Podnieś jego stopień biegłości w atakach bez broni i obronie bez pancerza do eksperta.</li>\n<li>Podnieś jego stopień biegłości w Atletyce, Akrobatyce, rzutach obronnych i Percepcji do mistrza.</li>\n<li>Zwiększ liczbę kości obrażeń jego ataków bez broni z dwóch do trzech, a dodatkowe obrażenia od tych ataków z 2 do 4.<p> </p>\n</li>\n</ul>"
         },
         "Prototype Construct": {
-            "name": "Prototyp Konstrukta"
+            "name": "Prototypowy Konstrukt"
         },
         "Unarmed Strike 1": {
             "name": "Atak bez Broni 1",
-            "description": "<p>Zmień nazwę tego atutu, aby zmienić nazwę stworzonego przez niego Ataku, obraz tego atutu można również dostosować do wybranego obrazu Ataku.</p>"
+            "description": "<p>Aby zmienić nazwę Ataku tworzonego przez ten atut, zmień nazwę atutu. Możesz też zmienić ikonę atutu na tę, którą chcesz przypisać Atakowi.</p>"
         },
         "Unarmed Strike 2": {
             "name": "Atak bez Broni 2",
-            "description": "<p>Zmień nazwę tego atutu, aby zmienić nazwę stworzonego przez niego Ataku, obraz tego atutu można również dostosować do wybranego obrazu Ataku.</p>"
+            "description": "<p>Aby zmienić nazwę Ataku tworzonego przez ten atut, zmień nazwę atutu. Możesz też zmienić ikonę atutu na tę, którą chcesz przypisać Atakowi.</p>"
         }
     }
 }

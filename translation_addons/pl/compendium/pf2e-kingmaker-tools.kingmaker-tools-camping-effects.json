@@ -1,5 +1,5 @@
 {
-    "label": "Kingmaker Tools - Efekty obozowe",
+    "label": "Kingmaker Tools – Efekty obozowe",
     "mapping": {
         "name": "name",
         "description": "system.description.value",
@@ -10,107 +10,107 @@
     },
     "entries": {
         "Bolster Confidence": {
-            "name": "Zwiększenie Pewności Siebie",
-            "description": "<p><span style=\"font-family:Signika, sans-serif\">Testy związane z innymi aktywnościami podczas biwakowania otrzymują premię okolicznościową +1. Jeśli postać jest mistrzem w Występach, premia ta wynosi +2.</span></p> "
+            "name": "Dodanie Pewności Siebie",
+            "description": "<p><span style=\"font-family:Signika, sans-serif\">Do wszystkich testów wykonywanych w ramach pozostałych aktywności obozowych przysługuje premia okolicznościowa +1. Jeśli postać jest mistrzem Występów, premia wzrasta do +2.</span></p>"
         },
         "Camp Management (Critical Failure)": {
             "name": "Zarządzanie Obozem (Krytyczna Porażka)",
-            "description": "<p>Wszystkie testy związane z aktywnościami podczas biwakowania otrzymują karę okolicznościową -2 do końca trwania tego biwaku.</p> "
+            "description": "<p>Do końca tego obozowania wszystkie testy wykonywane w ramach aktywności obozowych są obciążone karą okolicznościową –2.</p>"
         },
         "Campfire Story (Critical Failure)": {
-            "name": "Opowieść Przy Ognisku (Krytyczna Porażka)",
-            "description": "<p>Twoja historia rozprasza lub niepokoi sojuszników. Każdy z nich otrzymuje karę statusową -1 do testów umiejętności, dopóki nie odpoczną lub nie rozpoczną codziennych przygotowań.</p> "
+            "name": "Opowieść przy Ognisku (Krytyczna Porażka)",
+            "description": "<p>Twoja opowieść rozprasza sojuszników lub budzi w nich niepokój. Każdy z nich otrzymuje karę statusową –1 do testów umiejętności, dopóki nie skorzysta z Relaksu lub nie rozpocznie codziennych przygotowań.</p>"
         },
         "Campfire Story (Critical Success)": {
-            "name": "Opowieść Przy Ognisku (Krytyczny Sukces)",
-            "description": "<p>Dramatycznie inspirujesz swoich sojuszników. Do końca trwania biwaku, twoi sojusznicy otrzymują premię statusową +2 do rzutów ataku, rzutów obronnych i testów umiejętności podczas walki w obozowisku. Premie wygasają zaraz po rozpoczęciu codziennych przygotowań po zakończeniu odpoczynku. Jeśli sojusznik spędził godzinę na Odpoczynku, może również raz do końca biwaku (dopóki trwa premia statusowa) powtórzyć nieudany rzut - jest to efekt szczęścia.</p>"
+            "name": "Opowieść przy Ognisku (Krytyczny Sukces)",
+            "description": "<p>Twoja opowieść rozpala w sojusznikach ducha walki. Do końca tego obozowania podczas walki na terenie obozowiska zyskują premię statusową +2 do rzutów na atak, rzutów obronnych i testów umiejętności. Premia wygasa, gdy po odpoczynku rozpoczną się codzienne przygotowania. Sojusznik, który poświęcił tę godzinę na Relaks, może dodatkowo raz do końca obozowania powtórzyć nieudany rzut w dowolnej chwili, gdy działa premia statusowa. Jest to efekt szczęścia.</p>"
         },
         "Campfire Story (Success)": {
-            "name": "Opowieść Przy Ognisku (Sukces)",
-            "description": "<p>Inspirujesz swoich sojuszników. Do końca trwania biwaku twoi sojusznicy otrzymują premię statusową +1 do rzutów ataku, rzutów obronnych i testów umiejętności podczas walki w obozowisku. Premia wygasa zaraz po rozpoczęciu codziennych przygotowań po zakończeniu odpoczynku.</p> "
+            "name": "Opowieść przy Ognisku (Sukces)",
+            "description": "<p>Dodajesz otuchy sojusznikom. Do końca tego obozowania podczas walki na terenie obozowiska zyskują premię statusową +1 do rzutów na atak, rzutów obronnych i testów umiejętności. Premia wygasa, gdy po odpoczynku rozpoczną się codzienne przygotowania.</p>"
         },
         "Enhance Campfire": {
             "name": "Wzmocnienie Ogniska",
-            "description": "<p data-pm-slice=\"1 1 []\">Wszystkie czynności związane z gotowaniem, które mają miejsce do końca sesji biwaku, zyskują +1 premie okoliczności. Premia ta wzrasta do +2, jeśli gracze mają co najmniej 11 poziom.</p>\n<p> </p>"
+            "description": "<p data-pm-slice=\"1 1 []\">Do końca tego obozowania każda osoba gotująca zyskuje premię okolicznościową +1 do wszystkich związanych z tym testów. Jeśli BG mają co najmniej 11. poziom, premia wzrasta do +2.</p>\n<p> </p>"
         },
         "Enhance Weapons": {
             "name": "Ulepszenie Broni",
-            "description": "<p data-pm-slice=\"1 1 []\">Każdy BG wybiera jedną broń wręcz. Ta broń zyskuje +1 premii okoliczności do rzutów na obrażenia podczas następnego spotkania, w którym zostanie użyta; premia ta wygasa na koniec tego spotkania lub po 24 godzinach, w zależności od tego, co nastąpi wcześniej.</p>"
+            "description": "<p data-pm-slice=\"1 1 []\">Każdy BG wybiera jedną broń do walki wręcz. W następnym starciu, w którym jej użyje, zyskuje premię okolicznościową +1 do rzutów na obrażenia tą bronią. Premia wygasa wraz z końcem tego starcia lub po 24 godzinach, w zależności od tego, co nastąpi wcześniej.</p>"
         },
         "Fortify Camp": {
             "name": "Fortyfikuj Obóz",
-            "description": "<p>Każdy na straży zyskuje  <strong>+2 premii okoliczności</strong>  do rzutów <strong>Percepcji</strong> i <strong>Inicjatywy</strong></p>"
+            "description": "<p>Każdy, kto pełni wartę, zyskuje <strong>premię okolicznościową +2</strong> do testów <strong>Percepcji</strong> i rzutów na <strong>inicjatywę</strong>.</p>"
         },
         "Healer's Blessing": {
             "name": "Błogosławieństwo Uzdrowiciela"
         },
         "Maintain Armor": {
             "name": "Konserwacja Pancerza",
-            "description": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\">Jedna postać gracza wybiera jeden pancerz lub zniszczoną tarczę. Jeśli postać wybierze pancerz, zapewnia on noszącemu tymczasowe punkty wytrzymałości równe połowie jej poziomu podczas następnej walki, w której jest noszony; tymczasowe punkty wytrzymałości wygasają po zakończeniu walki lub po 24 godzinach. Jeśli postać wybierze zniszczoną tarczę, Valerie naprawia ją, przywracając jej pełną wytrzymałość. Dodatkowa postać może wybrać pancerz lub zniszczoną tarczę, gdy drużyna osiągnie 3. poziom, a następnie ponownie co każde 2 kolejne poziomy.</span></p>"
+            "description": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\">Jeden BG wybiera pancerz lub popsutą tarczę. Osoba nosząca wybrany pancerz zyskuje w następnym starciu, w którym go nosi, tymczasowe PW w liczbie równej połowie swojego poziomu. Te tymczasowe PW przepadają wraz z końcem starcia lub po 24 godzinach. Jeśli BG wybierze popsutą tarczę, Valerie przywraca jej wszystkie PW. Gdy drużyna osiągnie 3. poziom, a następnie co 2 poziomy, kolejny BG może wybrać pancerz lub popsutą tarczę.</span></p>"
         },
         "Organize Watch (Critical Success)": {
             "name": "Organizacja Warty (Krytyczny Sukces)",
-            "description": "<p data-pm-slice=\"1 1 []\">Obozowa warta jest wydajna. Traktuj całkowity czas potrzebny na odpoczynek tak, jakby liczebność drużyny była o 1 większa, a wszystkie postacie zyskują +2 premii statusu do testów Percepcji wykonywanych podczas pełnienia warty.</p>\n<p> </p>"
+            "description": "<p data-pm-slice=\"1 1 []\">Warta w obozie przebiega sprawnie. Ustal łączny czas potrzebny na odpoczynek tak, jakby drużyna liczyła o 1 osobę więcej. Wszystkie postacie zyskują premię statusową +2 do testów Percepcji podczas swojej zmiany na warcie.</p>\n<p> </p>"
         },
         "Organize Watch (Success)": {
             "name": "Organizacja Warty (Sukces)",
-            "description": "<p data-pm-slice=\"1 1 []\">Postacie zyskują +1 premii statusu do testów Percepcji wykonywanych podczas ich zmiany na warcie.</p>"
+            "description": "<p data-pm-slice=\"1 1 []\">Postacie zyskują premię statusową +1 do testów Percepcji podczas swojej zmiany na warcie.</p>"
         },
         "Prepare Campsite (Failure)": {
             "name": "Przygotowanie Obozowiska (Porażka)",
-            "description": "<p>Wszystkie testy związane z aktywnościami podczas biwakowania otrzymują karę okolicznościową -2 do końca trwania tego biwaku.</p> "
+            "description": "<p>Do końca tego obozowania wszystkie testy wykonywane w ramach aktywności obozowych są obciążone karą okolicznościową –2.</p>"
         },
         "Provisions": {
-            "name": "Zaprowiantowanie"
+            "name": "Prowiant"
         },
         "Relaxed": {
             "name": "Zrelaksowany",
-            "description": "<p>Zyskujesz +1 premii okoliczności do następnego testu, który wykonasz w celu rozstrzygnięcia aktywności Obozowanie, pod warunkiem, że ten test odbędzie się podczas tej sesji obozowania.</p>"
+            "description": "<p>Zyskujesz premię okolicznościową +1 do następnego testu wykonywanego w ramach aktywności obozowej, o ile wykonasz go podczas tego obozowania.</p>"
         },
         "Relaxed (+1 to next campig check)": {
-            "name": "Zrelaksowany (+1 do następnego testu obozowania)"
+            "name": "Zrelaksowany (+1 do następnego testu aktywności obozowej)"
         },
         "Set Alarms": {
-            "name": "Ustawianie Alarmów",
-            "description": "<p>Podczas pierwszego ataku wrogów na obozowisko w ciągu najbliższych 24 godzin alarmy zostaną uruchomione i zaalarmują postaci graczy. Śpiące postaci nie otrzymują zwyczajnej kary statusowej -4 do inicjatywy podczas takiego ataku, podczas gdy postaci czuwające otrzymują premię okolicznościową +2 do testu inicjatywy.</p>\n<p></p>"
+            "name": "Rozstawienie Alarmów",
+            "description": "<p>Jeśli w ciągu najbliższych 24 godzin wrogowie zaatakują obozowisko, przy pierwszym takim ataku alarmy ostrzegą BG. Śpiące postacie nie otrzymują wówczas zwykłej kary statusowej –4 do rzutu na inicjatywę, a czuwające zyskują premię okolicznościową +2 do tego rzutu.</p>\n<p> </p>"
         },
         "Set Traps": {
-            "name": "Ustawianie Pułapek",
-            "description": " <p>Jeśli obozowisko zostanie zaatakowane przez wrogów w ciągu najbliższych 24 godzin, napastnicy otrzymują karę przedmiotową -1 do wszystkich rzutów ataku i testów umiejętności w pierwszej rundzie walki, gdy zmagają się z rozpraszającymi pułapkami. Każdy wróg, którego wynik inicjatywy jest niższy niż ST Złodziejstwa Trapera, jest również odsłonięty z powodu pułapek do początku swojej tury w drugiej rundzie walki.</p>"
+            "name": "Zastawienie Pułapek",
+            "description": "<p>Jeśli w ciągu najbliższych 24 godzin wrogowie zaatakują obozowisko, w pierwszej rundzie walki pułapki odwracają ich uwagę, przez co otrzymują karę z przedmiotu –1 do wszystkich rzutów na atak i testów umiejętności. Każdy wróg, którego wynik rzutu na inicjatywę jest niższy od ST Złodziejstwa osoby zastawiającej pułapki, zyskuje ponadto stan Odsłonięty do początku swojej tury w drugiej rundzie walki.</p>"
         },
         "Undead Guardians": {
             "name": "Nieumarli Strażnicy",
-            "description": "<p data-pm-slice=\"1 1 []\">Podczas każdej runda walki jeden BG może wybrać, czy chce być broniony przez nieumarłych strażników (i zyskać +1 premii statusu do KP na 1 runda), czy też chce, by wspomagali jego ataki (i zyskać +1 premii statusu do wszystkich Ataków wręcz na 1 runda).</p>",
+            "description": "<p data-pm-slice=\"1 1 []\">W każdej rundzie walki jeden BG może wybrać, czy nieumarli strażnicy mają go bronić (zyskuje premię statusową +1 do KP na 1 rundę), czy wspierać go w ataku (zyskuje premię statusową +1 do wszystkich Ataków wręcz na 1 rundę).</p>",
             "rules": {
                 "0": {
                     "choices": {
                         "0": {
-                            "label": "Obroniony"
+                            "label": "Obrona"
                         },
                         "1": {
-                            "label": "Wspomagany"
+                            "label": "Wsparcie w Ataku"
                         }
                     }
                 }
             }
         },
         "Undead Guardians - Aided": {
-            "name": "Nieumarli Strażnicy - Wspomagani"
+            "name": "Nieumarli Strażnicy – Wsparcie w Ataku"
         },
         "Undead Guardians - Defended": {
-            "name": "Nieumarli Guardians - Obronieni"
+            "name": "Nieumarli Strażnicy – Obrona"
         },
         "Water Hazards": {
-            "name": "Wodne Zagrożenia",
-            "description": "<p data-pm-slice=\"1 1 []\">Jeśli obozowisko zostanie zaatakowane przez wrogów w ciągu najbliższych 24 godzin, napastnicy otrzymują karę okolicznościową -2 do testów inicjatywy, ponieważ muszą radzić sobie z niespodziewanie głębokimi kałużami, nagłymi prądami w stojącej wodzie lub grząskimi obszarami błotnistej ziemi. Kara wzrasta do -3, gdy drużyna osiągnie 11. poziom.</p>",
+            "name": "Wodne Przeszkody",
+            "description": "<p data-pm-slice=\"1 1 []\">Jeśli w ciągu najbliższych 24 godzin wrogowie zaatakują obozowisko, otrzymują karę okolicznościową –2 do rzutów na inicjatywę. Muszą bowiem pokonać zaskakująco głębokie kałuże, nagłe prądy w stojącej wodzie lub połacie grząskiego błota. Gdy drużyna osiągnie 11. poziom, kara wzrasta do –3.</p>",
             "rules": {
                 "0": {
                     "choices": {
                         "0": {
-                            "label": "Poziom Drużyny >=11"
+                            "label": "Poziom drużyny co najmniej 11"
                         },
                         "1": {
-                            "label": "Poziom Drużyny <11"
+                            "label": "Poziom drużyny poniżej 11"
                         }
                     }
                 }
@@ -118,7 +118,7 @@
         },
         "Wilderness Survival": {
             "name": "Przetrwanie w Dziczy",
-            "description": "<p data-pm-slice=\"1 1 []\">Wszelkie próby ugotowania posiłku lub wyleczenia choroby zyskują +1 premii przedmiotu podczas tej sesji biwakowej. Jeśli poziom drużyny wynosi 11 lub więcej, premia wzrasta do +2</p>"
+            "description": "<p data-pm-slice=\"1 1 []\">Podczas tego obozowania każda postać zyskuje premię z przedmiotu +1 do wszystkich prób Przygotowania Posiłku lub Leczenia choroby. Jeśli drużyna ma co najmniej 11. poziom, premia wzrasta do +2.</p>"
         }
     }
 }

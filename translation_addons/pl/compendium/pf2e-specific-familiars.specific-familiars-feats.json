@@ -1,13 +1,13 @@
 {
-    "label": "Specyficzne Chowańce - Atuty",
+    "label": "Szczególne chowańce – Atuty",
     "mapping": {
         "name": "name",
         "description": "system.description.value"
     },
     "entries": {
         "Specific Familiar Required Abilities": {
-            "name": "Szczegółowe wymagane zdolności chowańca",
-            "description": "<p>Dodaj ten atut bonusowy do swojej postaci, aby automatycznie odjąć wymaganą liczbę zdolności dla konkretnego chowańca od całkowitej liczby zdolności chowańca podanej w jego karcie.</p><p><span style=\"text-decoration:underline\"><strong><span style=\"text-decoration:underline\">Atut jest przeznaczony dla mistrza, a nie dla chowańca.</span></strong></span></p><p>Dodaj ten atut do karty mistrza po dodaniu konkretnego chowańca do karty chowańca.<br>Zmień ten atut, gdy zmienisz rodzaj specyficznego chowańca.<br>Usuń ten atut, gdy usuniesz specyficznego chowańca.</p><p>(Ten atut powinien zostać automatycznie dodany do postaci głównej po dodaniu specyficznego chowańca w karcie chowańca)</p>"
+            "name": "Wymagane Zdolności Szczególnego Chowańca",
+            "description": "<p>Umieść ten dodatkowy atut na karcie postaci. Na karcie chowańca wymagana liczba zdolności szczególnego chowańca zostanie automatycznie odjęta od całkowitej liczby dostępnych zdolności.</p><p><span style=\"text-decoration:underline\"><strong><span style=\"text-decoration:underline\">Ten atut otrzymuje mistrz.</span></strong></span></p><p>Najpierw dodaj szczególnego chowańca na karcie chowańca, a potem ten atut na karcie mistrza.<br>Po zmianie rodzaju szczególnego chowańca wymień atut.<br>Gdy usuwasz szczególnego chowańca, usuń też atut.</p><p>(Po dodaniu zdolności szczególnego chowańca na jego karcie atut powinien automatycznie pojawić się na karcie mistrza).</p>"
         }
     }
 }

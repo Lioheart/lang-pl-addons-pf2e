@@ -8,7 +8,7 @@
 
 Jest to moduł zawierający tłumaczenia dodatkowych paczek do Pathfindera 2e.
 
-Zawiera tłumaczenia kompendium, a także kilka dodatkowych opcji, nie ujętych w podstawowym tłumaczeniu.
+Zawiera tłumaczenia kompendiów i kilka dodatkowych opcji, których nie obejmuje podstawowe tłumaczenie.
 
 ## Dodatkowe opcje
 
@@ -60,9 +60,9 @@ Pozwala oddzielić rundy za pomocą informacji na czacie.
 
 <img width="297" height="51" alt="obraz" src="https://github.com/user-attachments/assets/48f3d6f8-56a1-4e99-8a69-393b858b72c3" />
 
-### Efekty eksporacji
+### Efekty eksploracji
 
-Włącza automatyczne efekty ekspolarcji na aktorze.
+Włącza automatyczne efekty eksploracji na aktorze.
 
 ### Przygotowano akcję
 
@@ -93,6 +93,36 @@ Dodaje szybki podgląd na średnie obrażenia danej broni. Wliczone są tylko ru
 [Wykaz kompendiów, wersje źródeł i instrukcja aktualizacji](translation_addons/README.md) obejmują 78 kompendiów z 23 modułów. Babele wczytuje ich polskie wersje z `translation_addons/pl/compendium`. Odpowiedniki EN służą do kontroli zmian i przełączania języka. Moduł może działać bez zainstalowanego [tłumaczenia systemu](https://github.com/Lioheart/lang-pl-pf2e).
 
 Foundry wczytuje osobno słowniki z `lang/pl/modules` po włączeniu odpowiednich dodatków. Tłumaczenia obejmują interfejsy Animist, Award XP, Harrow Deck, Kingmaker, Tokens Characters i Wayfinder. Ustawienie tłumaczeń Babele dotyczy tylko kompendiów.
+
+### Czas trwania efektów w PF2e Automations
+
+W [polskim kompendium efektów](translation_addons/pl/compendium/pf2e-automations.effects.json) nazwy i opisy obu kart podają czas zapisany w polu `system.duration` modułu. Zmiany dotyczą wyłącznie tekstu wyświetlanego po polsku. Klucze Babele, [plik EN](translation_addons/en/compendium/pf2e-automations.effects.json) i działanie kart pozostają bez zmian.
+
+| Oryginalny klucz | Rozbieżność w EN | Nazwa i czas trwania w PL |
+| --- | --- | --- |
+| `Effect: Fleeing for 1 minute` | Nazwa mówi o 1 minucie. Opis i ustawienia efektu wskazują 1 rundę. | **Efekt: Ucieczka przez 1 rundę** |
+| `Effect: Paralyzed for 4 round` | Opis mówi o 1 rundzie. Nazwa i ustawienia efektu wskazują 4 rundy. | **Efekt: Sparaliżowany na 4 rundy** |
+
+### Inne różnice w źródłach
+
+- **Animal Companions** — w wersji 7.8 angielski [efekt wsparcia mangusty](translation_addons/en/compendium/pf2e-animal-companions.AC-effects.json) odsyła do kreta (`vvuB2kEzRYSs4IpH`). W [polskim efekcie](translation_addons/pl/compendium/pf2e-animal-companions.AC-effects.json) odsyłacz prowadzi do [karty wsparcia mangusty](translation_addons/pl/compendium/pf2e-animal-companions.AC-Support.json) (`D8uiA6qJN2NfxDjx`). Karta prowadzi z powrotem do efektu (`PL26HLGEitQSAsWV`). Poprawiono też wzmiankę o ważce w opisie jednorożca i wzmiankę o zwiadowcy przy awansie strzelca wyborowego.
+- **KCTG** — w EN Naramienniki Zielonego Druida powtarzają opis kaptura, a Pas Dziedzictwa Księżyca opis peleryny. W [polskim kompendium](translation_addons/pl/compendium/kctg-2e.kctg-2e-armaments.json) oba przedmioty mają osobne opisy oparte na ilustracjach z modułu. Uwagi dla MG i statystyki pozostały bez zmian.
+- **Kingmaker Tools** — w dzienniku przy krytycznej porażce podczas przygotowywania podstawowego posiłku brakuje nazwy stanu. Uzupełniono ją na podstawie karty efektu, która nakłada Mdłości 1.
+- **Specific Familiars** — w dwóch pierwszych naparach tapira i odpowiadających im efektach tekst `disease of poison` odczytano zgodnie z warunkami działania premii. Premia do rzutu obronnego dotyczy zarówno choroby, jak i trucizny.
+- **Thaumaturge Effects** — przy Korzyści Adepta dla Kielicha zachowano wzór dodatku na tymczasowe PW po łyku (`2 + modyfikator Charyzmy + poziom`). Różni się on od wersji systemowej.
+- **Workbench** — wprowadzenie do modyfikatora cienia w EN opisuje przemianę w mumię. W PL opisuje przemianę w cień zgodnie z dalszą częścią karty.
+
+### Terminologia i kontrola plików
+
+Nazwy porównano z [glosariuszem PF2e](https://github.com/Lioheart/lang-pl-pf2e/blob/main/GLOSARIUSZ.md) i polskimi kompendiami systemu. Przy zbieżności nazw rozstrzyga znaczenie wpisu. W KCTG `Sled` oznacza różne rodzaje sań. `Sudden Shift` to Nagła Zmiana postaci eidolona roju, a `Skeletal Giant` w Summons Assistant to Szkieletowy Olbrzym z zaklęcia przywołującego.
+
+W repozytorium brakuje angielskich odpowiedników słowników Harrow Deck, Kingmaker i Tokens Characters. Sprawdzono ich polskie teksty, klucze i zgodność z terminologią systemu. W oryginale zachowano treść licencji OGL i GNU AGPL w Kingmaker Tools, identyfikatory tłumaczeń oraz nazwy techniczne używane przez makra, m.in. w Workbench.
+
+[Test zgodności z EN](tests/test_translations.py) sprawdza strukturę plików, znaczniki, polecenia Foundry, identyfikatory UUID i zawartość nawiasów kwadratowych. W rzutach tłumaczony jest tylko podpis po `#`, np. `[[/r 1d4 #rounds]]` → `[[/r 1d4 #rundy]]`.
+
+Jedyny wyjątek dla UUID dotyczy pola `description` wpisu `Effect: Mongoose Support Benefit` w `pf2e-animal-companions.AC-effects.json`. Test wymaga odsyłacza do mangusty i sprawdza podpisy obu odsyłaczy między kartą a efektem. Na karcie kreta nadal obowiązuje identyfikator kreta. Porównanie odbywa się w pamięci, bez zapisu do plików EN.
+
+Aby sprawdzić tłumaczenia i czas trwania efektów Automations, uruchom w katalogu modułu `python3 -m unittest discover -s tests -p test_translations.py`.
 
 # Additional PF2e Features
 You can disable the translation to use the features included in this module.

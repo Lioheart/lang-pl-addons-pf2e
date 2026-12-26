@@ -1,5 +1,5 @@
 {
-    "label": "Testy PF2e – Zdolności klasowe",
+    "label": "Materiały testowe – Zdolności klasowe",
     "mapping": {
         "name": "name",
         "description": "system.description.value",
@@ -19,11 +19,11 @@
             "description": "<p>Kiedy przemykasz między śmiercionośnymi ostrzami wrogów i wykonujesz sztuczki, ryzykując życiem i zdrowiem, w twoich żyłach pulsuje dreszcz niebezpieczeństwa. Ten stan pobudzenia nazywa się adrenaliną.</p><p>@UUID[Compendium.pf2e-playtest-data.rr-playtest-effects.Item.umW1IeaFUyl4K5qT]</p><p>Zyskujesz adrenalinę, wykonując akcje z cechą ryzykowny. MG może przyznać tę cechę szczególnie niebezpiecznej akcji, takiej jak skok nad głęboką przepaścią lub sprint przez niebezpieczny teren. Takie sztuczki wymagają zwykle co najmniej jednej akcji i automatycznie zadają ci obrażenia lub grożą nimi w razie nieudanego testu umiejętności bądź rzutu obronnego.</p><p>Zyskujesz adrenalinę na początku ryzykownej akcji (przed ruchem i wszelkimi rzutami). Działa ona do początku twojej następnej tury, więc aby utrzymać jej działanie, musisz wciąż wykonywać ryzykowne akcje. Zwykle możesz zyskać i utrzymać adrenalinę tylko podczas spotkań bojowych. Tracisz ją z końcem spotkania.</p><p>Aby ułatwić ci zdobywanie adrenaliny, zyskujesz akcję @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.av2WNd6sz9r0VH4C]{Śmiała Sztuczka}. Inne akcje śmiałka, w tym niektóre atuty klasowe, wymagają, by działała na ciebie adrenalina.</p>"
         },
         "Armor Expertise": {
-            "name": "Ekspert Zbroi",
+            "name": "Biegłość w Pancerzu",
             "description": "<p>Spędzasz w pancerzu tyle czasu, że potrafisz w pełni wykorzystać zapewnianą przez niego ochronę. Twoje rangi biegłości w lekkich i średnich pancerzach oraz obronie bez pancerza wzrastają do eksperta.</p>"
         },
         "Armor Mastery": {
-            "name": "Mistrzostwo Zbroi",
+            "name": "Mistrzostwo w Pancerzu",
             "description": "<p>Coraz lepiej wykorzystujesz pancerz i z łatwością odpierasz ciosy. Twoje rangi biegłości w lekkich i średnich pancerzach oraz obronie bez pancerza wzrastają do mistrza.</p>"
         },
         "Audacious Combatant": {
@@ -56,7 +56,7 @@
         },
         "Consecrated Panoply": {
             "name": "Poświęcony Rynsztunek",
-            "description": "<p>Bez względu na to, czy czcisz jakieś bóstwo, wiesz, że przedmioty kultu budzą odrazę wielu istot, na które polujesz. Twoim narzędziem charakterystycznym są szelki lub płaszcz z pozornie niewyczerpanym zapasem amuletów i poświęconej broni, noszonych na widoku lub w ukrytych kieszeniach. Ich błogosławieństwa równie skutecznie chronią ciebie, co przeszywają twoją zdobycz.</p><p><strong>Początkowa korzyść — Amulety ochronne</strong> Gdy nosisz to narzędzie charakterystyczne, jego poświęcone amulety chronią cię przed krzywdą. Zyskujesz premię statusu +1 do rzutów obronnych przeciwko swojej zdobyczy.</p><p><strong>Wzmocnienie</strong> Zyskujesz też premię statusu +1 do rzutów obronnych przeciwko istotom o dowolnej z cech trofeum oraz przeciwko zaklęciom z dowolnej z jego tradycji.</p><p><strong>Technika pogromcy — </strong>@UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.BR1P3Dy0gjsuKu7V]{Kolec Łowiecki}</p><p><strong>Wyspecjalizowany arsenał (7. poziom)</strong> Twoje kolce łowieckie działają jak sztylety uderzeń +1. Traktuj je również jak wykonane z zimnego żelaza lub srebra, według wyboru przy Wzmocnieniu Arsenału. Na 13. poziomie działają jak sztylety większych uderzeń +2. Na 19. poziomie działają jak sztylety potężniejszych uderzeń +3, a w ramach akcji @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.Wagb9XE34NpQQ8yy]{Wzmocnienie Arsenału} możesz zdecydować, że będą traktowane jak wykonane z adamantyny zamiast zimnego żelaza lub srebra.</p>",
+            "description": "<p>Bez względu na to, czy czcisz jakieś bóstwo, wiesz, że przedmioty kultu budzą odrazę wielu istot, na które polujesz. Twoim narzędziem charakterystycznym są szelki lub płaszcz z pozornie niewyczerpanym zapasem amuletów i poświęconej broni, noszonych na widoku lub w ukrytych kieszeniach. Ich błogosławieństwa równie skutecznie chronią ciebie, co przeszywają twoją zdobycz.</p><p><strong>Początkowa korzyść — Amulety ochronne</strong> Gdy nosisz to narzędzie charakterystyczne, jego poświęcone amulety chronią cię przed krzywdą. Zyskujesz premię statusową +1 do rzutów obronnych przeciwko swojej zdobyczy.</p><p><strong>Wzmocnienie</strong> Zyskujesz też premię statusową +1 do rzutów obronnych przeciwko istotom o dowolnej z cech trofeum oraz przeciwko zaklęciom z dowolnej z jego tradycji.</p><p><strong>Technika pogromcy — </strong>@UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.BR1P3Dy0gjsuKu7V]{Kolec Łowiecki}</p><p><strong>Wyspecjalizowany arsenał (7. poziom)</strong> Twoje kolce łowieckie działają jak sztylety uderzeń +1. Traktuj je również jak wykonane z zimnego żelaza lub srebra, według wyboru przy Wzmocnieniu Arsenału. Na 13. poziomie działają jak sztylety większych uderzeń +2. Na 19. poziomie działają jak sztylety potężniejszych uderzeń +3, a w ramach akcji @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.Wagb9XE34NpQQ8yy]{Wzmocnienie Arsenału} możesz zdecydować, że będą traktowane jak wykonane z adamantyny zamiast zimnego żelaza lub srebra.</p>",
             "rules": {
                 "1": {
                     "label": "PFPT.Slayer.ConsecratedPanoply.SafeguardCharms.Reinforced.ToggleLabel"
@@ -71,11 +71,11 @@
         },
         "Daredevil Expertise": {
             "name": "Ekspercka Biegłość Śmiałka",
-            "description": "<p>Twoim brawurowym technikom trudno się przeciwstawić. Twoja ranga biegłości w ST klasy śmiałka wzrasta do eksperta.</p>"
+            "description": "<p>Twoim brawurowym technikom trudno się przeciwstawić. Twoja ranga biegłości w Klasowym ST śmiałka wzrasta do eksperta.</p>"
         },
         "Daredevil's Endurance": {
             "name": "Wytrzymałość Śmiałka",
-            "description": "<p>Przywykłeś do znoszenia ciosów i powracania po nich do zdrowia. Zyskujesz atut ogólny @UUID[Compendium.pf2e.feats-srd.Item.I0BhPWqYf1bbzEYg]{Nieugięty}. Gdy otrzymujesz leczenie dzięki akcji @UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9] lub atutowi @UUID[Compendium.pf2e.feats-srd.Item.wYerMk6F1RZb0Fwt]{Medycyna Bitewna}, zyskujesz premię okoliczności do tego leczenia równą twojemu poziomowi.</p>"
+            "description": "<p>Przywykłeś do znoszenia ciosów i powracania po nich do zdrowia. Zyskujesz atut ogólny @UUID[Compendium.pf2e.feats-srd.Item.I0BhPWqYf1bbzEYg]{Nieugięty}. Gdy otrzymujesz leczenie dzięki akcji @UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9] lub atutowi @UUID[Compendium.pf2e.feats-srd.Item.wYerMk6F1RZb0Fwt]{Medycyna Bitewna}, zyskujesz premię okolicznościową do tego leczenia równą twojemu poziomowi.</p>"
         },
         "Daredevil's Stunt": {
             "name": "Sztuczka Śmiałka",
@@ -83,15 +83,15 @@
         },
         "Daredevil’s Fortitude": {
             "name": "Wytrwałość Śmiałka",
-            "description": "<p>Wszystkie razy zebrane podczas brawurowych wyczynów zahartowały twoje ciało. Twoja ranga biegłości w rzutach obronnych na Wytrwałość wzrasta do mistrza. Gdy uzyskasz sukces w rzucie obronnym na Wytrwałość, zamiast niego uzyskujesz krytyczny sukces.</p>"
+            "description": "<p>Ciosy przyjęte podczas brawurowych wyczynów zahartowały twoje ciało. Twoja ranga biegłości w rzutach obronnych na Wytrwałość wzrasta do mistrza. Gdy uzyskasz sukces w rzucie obronnym na Wytrwałość, zamiast niego uzyskujesz krytyczny sukces.</p>"
         },
         "Deny Advantage": {
-            "name": "Odmowa Przewagi",
-            "description": "<p>Nawet gdy w twoich żyłach nie buzuje adrenalina, wrogom trudno cię zaskoczyć. Nie jesteś @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} wobec istot twojego lub niższego poziomu, które są ukryte, niewykryte, oskrzydlają cię lub korzystają z Ataku z Zaskoczenia. Mogą jednak nadal pomagać sojusznikom w oskrzydlaniu.</p>"
+            "name": "Pozbawienie Przewagi",
+            "description": "<p>Nawet gdy w twoich żyłach nie buzuje adrenalina, wrogom trudno cię zaskoczyć. Nie jesteś @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} wobec istot twojego lub niższego poziomu, które są ukryte, niewykryte, flankują cię lub korzystają z Ataku z Zaskoczenia. Mogą jednak nadal pomagać sojusznikom w oskrzydlaniu.</p>"
         },
         "Enduring Adrenaline": {
             "name": "Długotrwała Adrenalina",
-            "description": "<p>Bitewne uniesienie pozwala ci utrzymać się na nogach. Twoja ranga biegłości w ST klasy śmiałka wzrasta do mistrza. Ilekroć zyskujesz adrenalinę, otrzymujesz też tymczasowe Punkty Wytrzymałości w liczbie równej połowie twojego poziomu. Utrzymują się do początku twojej następnej tury.</p>"
+            "description": "<p>Bitewne uniesienie pozwala ci utrzymać się na nogach. Twoja ranga biegłości w Klasowym ST śmiałka wzrasta do mistrza. Ilekroć zyskujesz adrenalinę, otrzymujesz też tymczasowe Punkty Wytrzymałości w liczbie równej połowie twojego poziomu. Utrzymują się do początku twojej następnej tury.</p>"
         },
         "Evasive Reflexes": {
             "name": "Instynktowne Odruchy",
@@ -112,7 +112,7 @@
         },
         "Galvanized Mobility": {
             "name": "Zwiększona Mobilność",
-            "description": "<p>Twoim wrogom trudno cię trafić, gdy przemykasz obok nich, wykonując przewroty. Zyskujesz premię okoliczności +1 do KP przeciwko atakom wykonywanym w ramach wyzwolonych przez ciebie reakcji. Gdy działa na ciebie adrenalina, premia wzrasta do +2.</p>"
+            "description": "<p>Twoim wrogom trudno cię trafić, gdy przemykasz obok nich, wykonując przewroty. Zyskujesz premię okolicznościową +1 do KP przeciwko atakom wykonywanym w ramach wyzwolonych przez ciebie reakcji. Gdy działa na ciebie adrenalina, premia wzrasta do +2.</p>"
         },
         "Greater Persistent Focus": {
             "name": "Większe Trwałe Skupienie",
@@ -128,14 +128,14 @@
         },
         "Monster Lore": {
             "name": "Wiedza o Potworach",
-            "description": "<p>Dzięki szkoleniu i doświadczeniu masz rozległą wiedzę o niebezpiecznych potworach. Często potrafisz wyciągnąć trafne wnioski nawet o istotach, które widzisz po raz pierwszy. Zyskujesz wyszkolenie w Wiedzy o Potworach, specjalnej umiejętności Wiedzy, której możesz używać do akcji @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Przywołanie Wiedzy} na temat dowolnych istot innych niż humanoidy, zwykle jednak tylko w celu rozpoznania ich istotnych podatności, odporności i najsłabszych form obrony. Wiedzy o Potworach nie można używać do Przywołania Wiedzy na tematy inne niż istoty.</p><p>Na 3. poziomie zostajesz ekspertem w Wiedzy o Potworach, na 7. poziomie mistrzem, a na 15. poziomie osiągasz rangę legendarną.</p>"
+            "description": "<p>Dzięki szkoleniu i doświadczeniu masz rozległą wiedzę o niebezpiecznych potworach. Często potrafisz wyciągnąć trafne wnioski nawet o istotach, które widzisz po raz pierwszy. Zyskujesz trening w Wiedzy o Potworach, specjalnej umiejętności Wiedzy, której możesz używać do akcji @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{Przywołanie Wiedzy} na temat dowolnych istot innych niż humanoidy, zwykle jednak tylko w celu rozpoznania ich istotnych podatności, odporności i najsłabszych form obrony. Wiedzy o Potworach nie można używać do Przywołania Wiedzy na tematy inne niż istoty.</p><p>Na 3. poziomie zostajesz ekspertem w Wiedzy o Potworach, na 7. poziomie mistrzem, a na 15. poziomie osiągasz rangę legendarną.</p>"
         },
         "On the Hunt": {
             "name": "Na Polowaniu",
             "description": "<p>Niezależnie od tego, czy stawiasz czoła swojej zdobyczy, instynkt pogromcy pozwala ci wykorzystać każdą przewagę, a bitewne uniesienie prowadzi cię do zwycięstwa. Zyskujesz reakcję @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.O0SU1cAh8ijq7Z4J]{Na Polowaniu}.</p>"
         },
         "Perception Mastery": {
-            "name": "Mistrz Percepcji",
+            "name": "Mistrzostwo w Percepcji",
             "description": "<p>Twój zmysł obserwacji się wyostrza i dostrzegasz coraz więcej szczegółów. Twoja ranga biegłości w Percepcji wzrasta do mistrza.</p>"
         },
         "Persistent Focus": {
@@ -144,15 +144,15 @@
         },
         "Propelling Strides": {
             "name": "Rozpędzające Kroki",
-            "description": "<p>Możesz odbić się od ściany lub dużej istoty, by nabrać prędkości. Jeśli na początku akcji z cechą ruch sąsiadujesz z rekwizytem (patrz ramka), na czas tej akcji zyskujesz premię okoliczności +10 stóp do wszystkich Szybkości.</p>"
+            "description": "<p>Możesz odbić się od ściany lub dużej istoty, by nabrać prędkości. Jeśli na początku akcji z cechą ruch sąsiadujesz z rekwizytem (patrz ramka), na czas tej akcji zyskujesz premię okolicznościową +10 stóp do wszystkich Szybkości.</p>"
         },
         "Slayer Expertise": {
             "name": "Ekspercka Biegłość Pogromcy",
-            "description": "<p>Coraz sprawniej posługujesz się narzędziami. Twoja ranga biegłości w ST klasy pogromcy wzrasta do eksperta.</p>"
+            "description": "<p>Coraz sprawniej posługujesz się narzędziami. Twoja ranga biegłości w Klasowym ST pogromcy wzrasta do eksperta.</p>"
         },
         "Slayer Mastery": {
             "name": "Mistrzostwo Pogromcy",
-            "description": "<p>Nikt nie dorównuje ci w posługiwaniu się narzędziami. Twoja ranga biegłości w ST klasy pogromcy wzrasta do mistrza.</p>"
+            "description": "<p>Nikt nie dorównuje ci w posługiwaniu się narzędziami. Twoja ranga biegłości w Klasowym ST pogromcy wzrasta do mistrza.</p>"
         },
         "Slayer's Arsenal": {
             "name": "Arsenał Pogromcy",
@@ -189,7 +189,7 @@
         },
         "Warded Mail": {
             "name": "Chroniona Kolczuga",
-            "description": "<p>Twój pancerz zapewnia ci doskonałą ochronę. Leży jak ulał, dopasowuje się do twoich ruchów i powstrzymuje twoją zdobycz. Twoim narzędziem charakterystycznym jest wybrany przez ciebie powszechny pancerz 0. poziomu. W ramach akcji @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.Wagb9XE34NpQQ8yy]{Wzmocnienie Arsenału} możesz wyznaczyć inny pancerz na narzędzie charakterystyczne, przenosząc na niego specjalne modyfikacje. Zyskujesz też wyszkolenie w ciężkich pancerzach. Ilekroć zdolność klasowa zapewnia ci biegłość eksperta lub wyższą w średnich pancerzach, zyskujesz tę samą biegłość w ciężkich pancerzach.</p><p><strong>Początkowa korzyść — Wzmocnione płyty</strong> Gdy nosisz to narzędzie charakterystyczne, zyskujesz odporność na obrażenia fizyczne zadawane przez twoją zdobycz równą 2 + wartość runy mocy pancerza.</p><p><strong>Wzmocnienie</strong> Zyskujesz też odporność równą 1 + połowa twojego poziomu na jeden z rodzajów obrażeń trofeum, wybrany przy Wzmocnieniu Arsenału.</p><p><strong>Technika pogromcy — </strong>@UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.7Wyg7Z4HpK5NABep]{Pancerna Osłona}</p><p><strong>Wyspecjalizowany arsenał (7. poziom)</strong> Zyskujesz dostęp do efektów specjalizacji pancerza tego narzędzia charakterystycznego, a początkowa korzyść zapewnia odporność na wszystkie obrażenia zadawane przez twoją zdobycz. Ponadto możesz założyć lub zdjąć to narzędzie za pomocą pojedynczej akcji Interakcja.</p>",
+            "description": "<p>Twój pancerz zapewnia ci doskonałą ochronę. Leży jak ulał, dopasowuje się do twoich ruchów i powstrzymuje twoją zdobycz. Twoim narzędziem charakterystycznym jest wybrany przez ciebie powszechny pancerz 0. poziomu. W ramach akcji @UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.Wagb9XE34NpQQ8yy]{Wzmocnienie Arsenału} możesz wyznaczyć inny pancerz na narzędzie charakterystyczne, przenosząc na niego specjalne modyfikacje. Zyskujesz też trening w ciężkich pancerzach. Ilekroć zdolność klasowa zapewnia ci biegłość eksperta lub wyższą w średnich pancerzach, zyskujesz tę samą biegłość w ciężkich pancerzach.</p><p><strong>Początkowa korzyść — Wzmocnione płyty</strong> Gdy nosisz to narzędzie charakterystyczne, zyskujesz odporność na obrażenia fizyczne zadawane przez twoją zdobycz równą 2 + wartość runy mocy pancerza.</p><p><strong>Wzmocnienie</strong> Zyskujesz też odporność równą 1 + połowa twojego poziomu na jeden z rodzajów obrażeń trofeum, wybrany przy Wzmocnieniu Arsenału.</p><p><strong>Technika pogromcy — </strong>@UUID[Compendium.pf2e-playtest-data.rr-playtest-actions.Item.7Wyg7Z4HpK5NABep]{Pancerna Osłona}</p><p><strong>Wyspecjalizowany arsenał (7. poziom)</strong> Zyskujesz dostęp do efektów specjalizacji pancerza tego narzędzia charakterystycznego, a początkowa korzyść zapewnia odporność na wszystkie obrażenia zadawane przez twoją zdobycz. Ponadto możesz założyć lub zdjąć to narzędzie za pomocą pojedynczej akcji Interakcja.</p>",
             "rules": {
                 "5": {
                     "label": "PFPT.Slayer.WardedMail.FortifiedPlate.Reinforced.ToggleLabel"
@@ -197,15 +197,15 @@
             }
         },
         "Weapon Expertise": {
-            "name": "Ekspert w Broni",
+            "name": "Biegłość w Broni",
             "description": "<p><strong>Śmiałek</strong> W twoich rękach nawet prosta broń staje się groźna. Twoje rangi biegłości w broni prostej, żołnierskiej i atakach bez broni wzrastają do eksperta.</p><p><strong>Pogromca</strong> Więź łącząca cię z bronią stała się silniejsza. Twoje rangi biegłości w broni prostej, żołnierskiej i atakach bez broni wzrastają do eksperta.</p>"
         },
         "Weapon Mastery": {
-            "name": "Mistrzostwo Broni",
+            "name": "Mistrzostwo w Broni",
             "description": "<p>Osiągasz mistrzostwo w sztuce walki. Twoje rangi biegłości w broni prostej, żołnierskiej i atakach bez broni wzrastają do mistrza.</p>"
         },
         "Will Expertise": {
-            "name": "Ekspert Woli",
+            "name": "Biegłość w Woli",
             "description": "<p>Śmiałek nie ulega strachowi. Twoja ranga biegłości w rzutach obronnych na Wolę wzrasta do eksperta.</p>"
         }
     }

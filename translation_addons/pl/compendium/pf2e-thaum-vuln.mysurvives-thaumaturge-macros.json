@@ -1,8 +1,8 @@
 {
-    "label": "Makra Taumaturga",
+    "label": "Makra taumaturga autorstwa MySurvive",
     "entries": {
         "Check For Abandoned Tokens": {
-            "name": "Sprawdź, czy nie ma porzuconych tokenów"
+            "name": "Sprawdź porzucone tokeny"
         },
         "Cursed Effigy": {
             "name": "Przeklęta Kukła"
@@ -23,10 +23,10 @@
             "name": "Dostrzeżenie Słabości"
         },
         "Intensify Vulnerability": {
-            "name": "Zwiększenie Podatności"
+            "name": "Intensyfikacja Podatności"
         },
         "Intensify Vulnerability (Shield): Heal Shield": {
-            "name": "Wzmocnienie Podatności (Tarcza) – Napraw tarczę"
+            "name": "Intensyfikacja Podatności (Tarcza) – przywróć PW tarczy"
         },
         "Recall Knowledge (Esoteric Lore)": {
             "name": "Przywołanie Wiedzy (Wiedza Ezoteryczna)"

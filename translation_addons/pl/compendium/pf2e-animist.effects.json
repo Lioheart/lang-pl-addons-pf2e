@@ -10,16 +10,16 @@
     },
     "entries": {
         "Effect: Avatar Form (Devourer of Lost Time)": {
-            "name": "Efekt: Postać Awatara (Pożeracz Straconego Czasu)",
+            "name": "Efekt: Postać Awatara (Pożeracz Utraconego Czasu)",
             "rules": {
                 "0": {
                     "overrides": {
                         "strikes": {
                             "devour-potential": {
-                                "label": "Potencjał Pożerania"
+                                "label": "Pożarcie Potencjału"
                             },
                             "scream-of-loss": {
-                                "label": "Krzyk Zagubienia"
+                                "label": "Krzyk Straty"
                             }
                         }
                     }
@@ -36,7 +36,7 @@
                                 "label": "Pułapka w Lochu"
                             },
                             "deadly-darts": {
-                                "label": "Śmiercionośne Strzałki"
+                                "label": "Zabójcze Strzałki"
                             }
                         }
                     }
@@ -44,16 +44,16 @@
             }
         },
         "Effect: Avatar Form (Peaceful Reaches)": {
-            "name": "Efekt: Postać Awatara (Spokojny Dostęp)",
+            "name": "Efekt: Postać Awatara (Kraina Spokoju)",
             "rules": {
                 "0": {
                     "overrides": {
                         "strikes": {
                             "gardens-cradle": {
-                                "label": "Kołyska Ogrodowa"
+                                "label": "Kołyska Ogrodu"
                             },
                             "impose-peace": {
-                                "label": "Narzucenie Spokoju"
+                                "label": "Narzucenie Pokoju"
                             }
                         }
                     }
@@ -78,7 +78,7 @@
             }
         },
         "Effect: Avatar Form (Ringmaster of the Dark Celebration)": {
-            "name": "Efekt: Postać Awatara (Władca Pierścieni Mrocznej Celebracji)",
+            "name": "Efekt: Postać Awatara (Wodzirej Mrocznej Uczty)",
             "rules": {
                 "0": {
                     "overrides": {
@@ -95,7 +95,7 @@
             }
         },
         "Effect: Avatar Form (Tentacles from the Dark)": {
-            "name": "Efekt: Forma Awatara (Macki z Mroku)",
+            "name": "Efekt: Postać Awatara (Macki z Mroku)",
             "rules": {
                 "1": {
                     "overrides": {
@@ -109,13 +109,13 @@
             }
         },
         "Effect: Avatar Form (Whisper Hiding in Shadows)": {
-            "name": "Efekt: Avatar Form (Szept ukrywający się w cieniu)",
+            "name": "Efekt: Postać Awatara (Szept Ukryty w Cieniach)",
             "rules": {
                 "0": {
                     "overrides": {
                         "strikes": {
                             "shadowed-touch": {
-                                "label": "Cienisty Dotyk"
+                                "label": "Dotyk Cienia"
                             },
                             "whisper-of-despair ": {
                                 "label": "Szept Rozpaczy"
@@ -138,7 +138,7 @@
             "name": "Efekt: Atak Macką"
         },
         "Spell Effect: Elemental Form (Water)": {
-            "name": "Efekt Zaklęcia: Postać Żywiołu (Woda)"
+            "name": "Efekt Zaklęcia: Postać Żywiołaka (Woda)"
         }
     }
 }

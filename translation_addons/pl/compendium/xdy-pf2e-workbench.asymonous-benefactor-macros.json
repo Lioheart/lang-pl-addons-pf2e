@@ -14,16 +14,16 @@
             "name": "Nałóż stany"
         },
         "Assign Standby Spell": {
-            "name": "Przypisz zapasowe zaklęcie"
+            "name": "Przypisz Zaklęcie Gotowości"
         },
         "Automatic Arcane Cascade": {
-            "name": "Automatyczna Kaskada Tajemna"
+            "name": "Automatyczna Tajemna Kaskada"
         },
         "Avoid Notice": {
             "name": "Unikanie Wykrycia"
         },
         "BM Immunity CD": {
-            "name": "Czas niewrażliwości na Medycynę Polową"
+            "name": "Czas niewrażliwości na Medycynę Bitewną"
         },
         "Bard Songs": {
             "name": "Pieśni barda"
@@ -32,7 +32,7 @@
             "name": "Rozstrzygnij podstawowy rzut obronny"
         },
         "BattleMedicineImmunity": {
-            "name": "Niewrażliwość na Medycynę Polową"
+            "name": "Niewrażliwość na Medycynę Bitewną"
         },
         "Casters Spellbook": {
             "name": "Księga zaklęć czarującego"
@@ -92,7 +92,7 @@
             "name": "Ile tego jest?"
         },
         "Hunt Double Shared Triple Prey": {
-            "name": "Łowy – podwójna, współdzielona lub potrójna zdobycz"
+            "name": "Naznaczona Ofiara – podwójna, wspólna lub potrójna"
         },
         "Let Fate Decide": {
             "name": "Niech los zdecyduje"
@@ -116,7 +116,7 @@
             "name": "Zmienione odliczanie czasu odnowienia"
         },
         "One_for_All": {
-            "name": "Jeden za wszystkich"
+            "name": "Jeden za Wszystkich"
         },
         "Ooze Split": {
             "name": "Podział śluzu"
@@ -155,7 +155,7 @@
             "name": "ST zaklęć według rangi"
         },
         "Spellsling": {
-            "name": "Czar-amunicja"
+            "name": "Wystrzelenie Zaklęcia"
         },
         "Spellstrike": {
             "name": "Cios Zaklęciem"
@@ -173,7 +173,7 @@
             "name": "Nazwy i PW tokenów po najechaniu kursorem"
         },
         "Treat Wounds and Battle Medicine": {
-            "name": "Leczenie Ran i Medycyna Polowa"
+            "name": "Leczenie Ran i Medycyna Bitewna"
         },
         "Update Aura Radius": {
             "name": "Zmień promień aury"

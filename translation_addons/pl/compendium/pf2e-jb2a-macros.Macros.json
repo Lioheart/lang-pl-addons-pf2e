@@ -2,7 +2,7 @@
     "label": "PF2e – Makra animacji",
     "entries": {
         "Acid Flask": {
-            "name": "Kolba Kwasu"
+            "name": "Fiolka Kwasu"
         },
         "Action Counter": {
             "name": "Licznik akcji"
@@ -20,10 +20,10 @@
             "name": "Zguba"
         },
         "Bardic Cantripry": {
-            "name": "Bardowska Sztuczka"
+            "name": "Sztuczki Barda"
         },
         "Blacklist Animations": {
-            "name": "Animacje czarnej listy"
+            "name": "Wyklucz animacje"
         },
         "Bless": {
             "name": "Błogosławieństwo"
@@ -62,7 +62,7 @@
             "name": "Ciemność"
         },
         "Dazzling Flash": {
-            "name": "Oślepiający Błysk"
+            "name": "Zamraczający Błysk"
         },
         "Dimension Door": {
             "name": "Wymiarowe Drzwi"
@@ -80,7 +80,7 @@
             "name": "Przeciążony"
         },
         "Export Autorec JSON": {
-            "name": "Eksportuj Autorec JSON"
+            "name": "Eksportuj ustawienia Autorec do pliku JSON"
         },
         "Feral Shades": {
             "name": "Zdziczałe Cienie"
@@ -98,7 +98,7 @@
             "name": "Leczenie"
         },
         "Heat Haze": {
-            "name": "Cieplne Opary"
+            "name": "Falowanie Powietrza"
         },
         "Humanoid Form": {
             "name": "Humanoidalna Postać"
@@ -122,7 +122,7 @@
             "name": "Animacja Lustrzanego Odbicia"
         },
         "Opacity 1": {
-            "name": "Przezroczystość 1"
+            "name": "Krycie 1"
         },
         "Open AA": {
             "name": "Otwórz AA"
@@ -143,7 +143,7 @@
             "name": "Glif Ochronny"
         },
         "Pummeling Rubble": {
-            "name": "Burzący Gruz"
+            "name": "Grad Gruzu"
         },
         "Quickened": {
             "name": "Przyspieszony"
@@ -152,7 +152,7 @@
             "name": "Szał"
         },
         "Rebounding Toss": {
-            "name": "Odbijający Cios"
+            "name": "Rzut z Odbicia"
         },
         "Resist Energy": {
             "name": "Odporność na Energię"
@@ -167,7 +167,7 @@
             "name": "Duchowa Broń"
         },
         "Stumbling Stance": {
-            "name": "Postawa Potykająca"
+            "name": "Chwiejna Postawa"
         },
         "Sudden Charge": {
             "name": "Nagła Szarża"

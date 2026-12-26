@@ -1,28 +1,28 @@
 {
   "PF2EAXP.Award": {
     "Title": "Przyznaj PD",
-    "Header": "Wybierz poziom trudności spotkania lub wprowadź wartość niestandardową.",
+    "Header": "Wybierz poziom zagrożenia w starciu lub wpisz własną liczbę PD.",
     "Action": "Rozdziel PD",
-    "Reason": "Przyczyna",
+    "Reason": "Powód",
     "Message": "{name} otrzymuje {award} PD za {description}.",
-    "NoDestinations": "Drużyna nie ma członków",
-    "NotGMError": "Komenda /award jest dostępna tylko dla MG.",
-    "UnrecognizedWarning": "Nie można odczytać {commands}. Przykładowe polecenie to „/award 10 Wykonanie zadania”.",
+    "NoDestinations": "W drużynie nie ma żadnych postaci.",
+    "NotGMError": "Tylko MG może używać polecenia /award.",
+    "UnrecognizedWarning": "Nie udało się odczytać polecenia „{commands}”. Przykład poprawnego zapisu to „/award 10 Wykonanie zadania”.",
     "combatPopup": "Otwieraj okno po walce",
-    "combatPopupHint": "Automatycznie otwiera okno przyznawania PD po zakończeniu walki.",
+    "combatPopupHint": "Po zakończeniu walki automatycznie otwiera okno przyznawania PD.",
     "Encounters": {
-      "Encounter": "Spotkanie",
-      "Trivial": "Spotkanie (Trywialne)",
-      "Low": "Spotkanie (Niskie)",
-      "Moderate": "Spotkanie (Umiarkowane)",
-      "Severe": "Spotkanie (Ciężkie)",
-      "Extreme": "Spotkanie (Ekstremalne)"
+      "Encounter": "Starcie bojowe",
+      "Trivial": "Starcie (zagrożenie trywialne)",
+      "Low": "Starcie (zagrożenie niskie)",
+      "Moderate": "Starcie (zagrożenie umiarkowane)",
+      "Severe": "Starcie (zagrożenie poważne)",
+      "Extreme": "Starcie (zagrożenie ekstremalne)"
     },
     "Accomplishments": {
       "Accomplishment": "Osiągnięcie",
-      "Minor": "Osiągnięcie (Niewielkie)",
-      "Moderate": "Osiągnięcie (Średnie)",
-      "Major": "Osiągnięcie (Znaczące)"
+      "Minor": "Niewielkie osiągnięcie",
+      "Moderate": "Umiarkowane osiągnięcie",
+      "Major": "Znaczące osiągnięcie"
     },
     "Exp": "PD",
     "Description": "Opis",
@@ -30,13 +30,13 @@
     "Destination": "Odbiorcy"
   },
   "PF2EAXP.Welcome": {
-    "Title": "Przyznawanie PD za pomocą odnośników i poleceń",
-    "WelcomeMessage1": "Witaj w module PF2E Award Exp!",
-    "WelcomeMessage2": "W dziennikach i na czacie możesz wstawiać odnośniki do przyznawania PD.",
-    "WelcomeMessageOutput": "utworzy taki odnośnik ",
+    "Title": "Przyznawanie PD za pomocą odsyłaczy i poleceń",
+    "WelcomeMessage1": "Po raz pierwszy korzystasz z modułu PF2E Award Exp.",
+    "WelcomeMessage2": "W dziennikach i na czacie możesz wstawiać odsyłacze do przyznawania PD.",
+    "WelcomeMessageOutput": "utworzy taki aktywny odsyłacz ",
     "WelcomeEnricher": "[[/award 10 Accomplishment (Minor)]]{Niewielkie osiągnięcie}",
     "WelcomeEnricherJank": "[[/aw<span></span>ard 10 Accomplishment (Minor)]]{Niewielkie osiągnięcie}",
-    "WelcomeMessage3": "Okno przyznawania PD możesz też otworzyć poleceniem czatu z opcjonalnymi argumentami",
+    "WelcomeMessage3": "Okno przyznawania PD możesz też otworzyć na czacie za pomocą polecenia z opcjonalnymi argumentami.",
     "WelcomeCommand": "/award 10 Accomplishment (Minor)"
   }
 }

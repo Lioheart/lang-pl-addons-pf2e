@@ -1,5 +1,5 @@
 {
-    "label": "Kingmaker Tools - Konstrukcje",
+    "label": "Kingmaker Tools – Budowle",
     "mapping": {
         "name": "name",
         "tokenName": "prototypeToken.name",
@@ -10,608 +10,608 @@
         "Academy": {
             "name": "Akademia",
             "tokenName": "Akademia",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 2; <strong>Koszt</strong> 52 PB, 12 Drewno, 6 Luksusy, 12 Kamień<br /><strong>Budowa</strong> Oświata (ekspercki) ST 27<br /><strong>Modernizacja z </strong>Biblioteka<br /><strong>Modernizacja do </strong>Akademia wojskowa, Uniwersytet<br /><strong>Bonus przedmiotu</strong> +2 premii przedmiotu do Kreatywnego Rozwiązania<br /><strong>Efekty</strong> Podczas pobytu w osadzie z Akademią otrzymujesz premię +2 do testów wiedzy wykonanych w celu Przywołania Wiedzy podczas Badania, do wszystkich testów wykonanych podczas Poszukiwań oraz do Rozszyfrowania Pisma.</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 2 • <strong>Koszt</strong> 52 PZ, 12 jedn. drewna, 6 jedn. towarów luksusowych, 12 jedn. kamienia<br /><strong>Budowa</strong> Nauka (Ekspert) ST 27<br /><strong>Poprzednia budowla </strong>Biblioteka<br /><strong>Możliwe rozbudowy </strong>Akademia Wojskowa, Uniwersytet<br /><strong>Premia z przedmiotu</strong> +2 do testów aktywności „Pomysłowe Rozwiązanie”<br /><strong>Efekty</strong> W osadzie z akademią zyskujesz premię z przedmiotu +2 do testów Wiedzy służących Przywołaniu Wiedzy w trakcie Dochodzenia, wszystkich testów w ramach Badania oraz testów Rozszyfrowania pisma.</span></p>",
             "blurb": "Budynek, Gmach"
         },
         "Alchemy Laboratory": {
-            "name": "Laboratorium alchemiczne",
-            "tokenName": "Laboratorium alchemiczne",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 18 PB, 2 Ruda, 5 Kamień<br /><strong>Budowa</strong> Przemysł (wytrenowany) ST 16<br /><strong>Bonus przedmiotu</strong> +1 premii przedmiotu do Wyburzenia<br /><strong>Efekty</strong> W celu określenia, które przedmioty alchemiczne są łatwo dostępne w sprzedaży w danej osadzie, należy traktować poziom osady jako o jeden poziom wyższy od jej rzeczywistego poziomu. Efekt ten kumuluje się maksymalnie trzy razy. Próby Identyfikacji Alchemii w każdej osadzie posiadającej co najmniej jedno laboratorium alchemiczne otrzymują premię +1 do przedmiotu.</span></p>",
+            "name": "Laboratorium Alchemiczne",
+            "tokenName": "Laboratorium Alchemiczne",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 18 PZ, 2 jedn. rudy, 5 jedn. kamienia<br /><strong>Budowa</strong> Przemysł (Trening) ST 16<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Rozbiórka”<br /><strong>Efekty</strong> Przy ustalaniu, jakie przedmioty alchemiczne są łatwo dostępne w sprzedaży, traktuj poziom osady jako wyższy o jeden. Efekt ten kumuluje się do trzech razy. W osadzie z co najmniej jednym laboratorium alchemicznym testy Identyfikacji Alchemii otrzymują premię z przedmiotu +1.</span></p>",
             "blurb": "Budynek"
         },
         "Arcanist's Tower": {
             "name": "Wieża Arkanisty",
             "tokenName": "Wieża Arkanisty",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 30 PB, 6 Ruda<br /><strong>Budowa</strong> Magia (wytrenowany) ST 20<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Stłumienie Zamieszek używając Magii<br /><strong>Efekty</strong> W celu określenia, które tajemnicze przedmioty magiczne są łatwo dostępne w sprzedaży w danej osadzie, traktuj poziom osady jako o jeden wyższy od jej rzeczywistego poziomu. Efekt ten kumuluje się maksymalnie trzy razy. Przebywając w osadzie, w której znajduje się wieża arkanisty, otrzymujesz premię +1 do rzutów na Pożyczenie Zaklęcia Tajemnego lub Naukę Zaklęcia.</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 30 PZ, 6 jedn. rudy<br /><strong>Budowa</strong> Magia (Trening) ST 20<br /><strong>Premia z przedmiotu</strong> +1 do testów Magii w ramach aktywności „Łagodzenie Niepokoju”<br /><strong>Efekty</strong> Przy ustalaniu, jakie przedmioty związane z magią tajemną są łatwo dostępne w sprzedaży, traktuj poziom osady jako wyższy o jeden. Efekt ten kumuluje się do trzech razy. W osadzie z wieżą arkanisty zyskujesz premię z przedmiotu +1 do testów w ramach akcji Pożyczanie Tajemnego Zaklęcia i Nauka Zaklęcia.</span></p>",
             "blurb": "Budynek"
         },
         "Arena": {
             "name": "Arena",
             "tokenName": "Arena",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 4; <strong>Koszt</strong> 40 PB, 6 Drewno, 12 Kamień<br /><strong>Budowa</strong> Wojskowość (ekspercki) ST 26<br /><strong>Bonus przedmiotu</strong> +2 premii przedmiotu do Obchody Świąt i do testów Wojskowości wykonane w celu Stłumienia Zamieszek<br /><strong>Efekty</strong> Arena pozwala ci na bardziej efektywne doskonalenie atutów bojowych podczas pobytu w osadzie; zajmuje to tylko 5 dni zamiast tygodnia przerwy.</span></p>",
-            "blurb": "Budynek, Podwórze"
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 4 • <strong>Koszt</strong> 40 PZ, 6 jedn. drewna, 12 jedn. kamienia<br /><strong>Budowa</strong> Wojskowość (Ekspert) ST 26<br /><strong>Premia z przedmiotu</strong> +2 do testów aktywności „Obchody Święta” oraz testów Wojskowości w ramach aktywności „Łagodzenie Niepokoju”<br /><strong>Efekty</strong> Dzięki arenie możesz szybciej zmienić atuty związane z walką, szkoląc się w tej osadzie. Zajmuje to tylko 5 dni przestoju zamiast tygodnia.</span></p>",
+            "blurb": "Gmach, Plac"
         },
         "Bank": {
             "name": "Bank",
             "tokenName": "Bank",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 28 PB, 4 Ruda, 6 Kamień<br /><strong>Budowa</strong> Handel (wytrenowany) ST 20<br /><strong>Bonus przedmiotu</strong> +1 premii przedmiotu do Skorzystania ze Skarbca<br /><strong>Efekty</strong> Działalność w zakresie przywództwa w zakresie inwestycji kapitałowych może być wykorzystywana wyłącznie w obszarze wpływów osady posiadającej bank.</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 28 PZ, 4 jedn. rudy, 6 jedn. kamienia<br /><strong>Budowa</strong> Handel (Trening) ST 20<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Skorzystaj ze Skarbca”<br /><strong>Efekty</strong> Aktywność przywódczą „Inwestycja Kapitałowa” można podjąć tylko w strefie wpływów osady z bankiem.</span></p>",
             "blurb": "Budynek"
         },
         "Bank (V&K)": {
             "name": "Bank (V&K)",
             "tokenName": "Bank",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 28 PB, 4 Ruda, 6 Kamień<br /><strong>Budowa</strong> Handel (wytrenowany) ST 20<br /><strong>Bonus przedmiotu</strong> +1 premii przedmiotu do Skorzystania ze Skarbca, Inwestycji Kapitałowych i Zbierania Podatków<br /><strong>Efekty</strong> Działalność w zakresie przywództwa w zakresie inwestycji kapitałowych może być wykorzystywana wyłącznie w obszarze wpływów osady posiadającej bank.</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 28 PZ, 4 jedn. rudy, 6 jedn. kamienia<br /><strong>Budowa</strong> Handel (Trening) ST 20<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Skorzystaj ze Skarbca”, „Inwestycja Kapitałowa” i „Zbieranie Podatków”<br /><strong>Efekty</strong> Aktywność przywódczą „Inwestycja Kapitałowa” można podjąć tylko w strefie wpływów osady z bankiem.</span></p>",
             "blurb": "Budynek"
         },
         "Barracks": {
             "name": "Koszary",
             "tokenName": "Koszary",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 6 PB, 2 Drewno, 1 Kamień<br /><strong>Budowa</strong> Obrona ST 16<br /><strong>Modernizacja do </strong>Garnizon\n<br /><strong>Bonus przedmiotu</strong> +1 premii przedmiotu do Obsadzania Armii, Regeneracji Armii lub Rekrutacji Armii (patrz załącznik 3)<br /><strong>Efekty</strong> Koszary stanowią wsparcie w rekrutacji armii i pomagają żołnierzom w regeneracji po bitwie. Za pierwszym razem, gdy zbudujesz koszary w dowolnej osadzie, zmniejsz Niepokój o 1.</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 6 PZ, 2 jedn. drewna, 1 jedn. kamienia<br /><strong>Budowa</strong> Obrona ST 16<br /><strong>Możliwe rozbudowy </strong>Garnizon<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Obsadzanie Umocnień”, „Odtworzenie Sił Armii” lub „Rekrutacja Armii” (zob. dodatek 3)<br /><strong>Efekty</strong> Koszary ułatwiają rekrutację armii i pomagają żołnierzom odzyskać siły po bitwie. Gdy po raz pierwszy wybudujesz koszary w danej osadzie, zmniejsz Niepokój o 1.</span></p>",
             "blurb": "Budynek, Mieszkalny"
         },
         "Brewery": {
             "name": "Browar",
             "tokenName": "Browar",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 6 PB, 2 Drewno<br /><strong>Budowa</strong> Rolnictwo ST 15<br /><strong>Bonus przedmiotu</strong> +1 premii przedmiotu do Zawarcia Umowy Handlowej<br /><strong>Efekty</strong> Kiedy budujesz browar, zmniejsz Niepokój o 1, o ile w osadzie znajduje się mniej niż 4 browary.</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 6 PZ, 2 jedn. drewna<br /><strong>Budowa</strong> Rolnictwo ST 15<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Zawarcie Umowy Handlowej”<br /><strong>Efekty</strong> Gdy wybudujesz browar, zmniejsz Niepokój o 1, o ile w osadzie jest wtedy mniej niż 4 browary.</span></p>",
             "blurb": "Budynek"
         },
         "Bridge": {
             "name": "Most",
             "tokenName": "Most",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> —; <strong>Koszt</strong> 6 PB, 1 Drewno</span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Budowa</strong> Inżynieria ST 16<br /></span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Efekty</strong> Most pozwala osadzie na wyspie wywierać wpływ (patrz Wpływ), znosi karę handlową dla osad na wyspach (patrz Granice lądowe) i umożliwia łatwe przemieszczanie się przez powiązaną z nią granicę wodną (patrz Poruszanie się po siatce miejskiej). Mosty można budować wyłącznie na granicach wodnych. Budując most, zaznacz pole „Most” na jednej z granic wodnych na swojej siatce miejskiej, aby wskazać jego lokalizację.</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> — • <strong>Koszt</strong> 6 PZ, 1 jedn. drewna</span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Budowa</strong> Inżynieria ST 16<br /></span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Efekty</strong> Most pozwala osadzie na wyspie wywierać wpływ (zob. „Wpływy”), znosi karę do Handlu dla osad na wyspach (zob. „Granice lądowe”) i ułatwia przekraczanie danej granicy wodnej (zob. „Poruszanie się po planie osady”). Mosty można budować wyłącznie na granicach wodnych. Po wybudowaniu mostu zaznacz pole „Most” przy odpowiedniej granicy wodnej na planie osady.</span></p>",
             "blurb": "Infrastruktura"
         },
         "Bridge, Stone": {
-            "name": "Most, Kamień",
-            "tokenName": "Most, Kamień",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> —; <strong>Koszt</strong> 6 PB, 1 Kamień</span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Budowa</strong> Inżynieria ST 16<br /></span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Efekty</strong> Most pozwala osadzie na wyspie wywierać wpływ (patrz Wpływ), znosi karę handlową dla osad na wyspach (patrz Granice lądowe) i umożliwia łatwe przemieszczanie się przez powiązaną z nią granicę wodną (patrz Poruszanie się po siatce miejskiej). Mosty można budować wyłącznie na granicach wodnych. Budując most, zaznacz pole „Most” na jednej z granic wodnych na swojej siatce miejskiej, aby wskazać jego lokalizację.</span></p>",
+            "name": "Kamienny Most",
+            "tokenName": "Kamienny Most",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> — • <strong>Koszt</strong> 6 PZ, 1 jedn. kamienia</span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Budowa</strong> Inżynieria ST 16<br /></span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Efekty</strong> Most pozwala osadzie na wyspie wywierać wpływ (zob. „Wpływy”), znosi karę do Handlu dla osad na wyspach (zob. „Granice lądowe”) i ułatwia przekraczanie danej granicy wodnej (zob. „Poruszanie się po planie osady”). Mosty można budować wyłącznie na granicach wodnych. Po wybudowaniu mostu zaznacz pole „Most” przy odpowiedniej granicy wodnej na planie osady.</span></p>",
             "blurb": "Infrastruktura"
         },
         "Castle": {
             "name": "Zamek",
             "tokenName": "Zamek",
-            "publicNotes": "<hr />\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 4; <strong>Koszt</strong> 54 PB, 12 Drewno, 12 Kamień<br /><strong>Budowa</strong> Obrona (ekspercki), Przemysł (ekspercki), Magia (ekspercki) lub Rządzenie (ekspercki) ST 26<br /><strong>Modernizacja z  </strong>Ratusz<br /><strong>Modernizacja do </strong>Pałac<br /><strong>Bonus przedmiotu</strong> +2 premii przedmiotu do Nowego Przywództwa, Przysięgi Wierności, Wysłania Wysłannika Dyplomatycznego i +2 premii przedmiotu do Obsadzania Armii, Regeneracji Armii lub Rekrutacji Armii (zobacz załącznik 3: Wojskowość)<br /><strong>Efekty</strong> Za każdym razem, gdy budujesz zamek w pierwszej turze królestwa, zmniejsz Niepokój o 1k4. Zamek w stolicy pozwala przywódcom bohaterów wykonać 3 działania przywódcze podczas fazy działań w turze królestwa zamiast 2.</span></p>",
-            "blurb": "Budynek, Gmach, Sławny, Niesławny"
+            "publicNotes": "<hr />\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 4 • <strong>Koszt</strong> 54 PZ, 12 jedn. drewna, 12 jedn. kamienia<br /><strong>Budowa</strong> Obrona (Ekspert), Przemysł (Ekspert), Magia (Ekspert) lub Rządzenie (Ekspert), ST 26<br /><strong>Poprzednia budowla </strong>Ratusz<br /><strong>Możliwe rozbudowy </strong>Pałac<br /><strong>Premia z przedmiotu</strong> +2 do testów aktywności „Zmiana Przywództwa”, „Przysięga Wierności” i „Wysłanie Poselstwa” oraz +2 do testów aktywności „Obsadzanie Umocnień”, „Odtworzenie Sił Armii” lub „Rekrutacja Armii” (zob. dodatek 3 „Wojskowość”)<br /><strong>Efekty</strong> Gdy wybudujesz pierwszy zamek w danej turze królestwa, zmniejsz Niepokój o 1k4. Zamek w stolicy pozwala BG pełniącym funkcje przywódcze podjąć 3 aktywności przywódcze zamiast 2 w fazie aktywności tury królestwa.</span></p>",
+            "blurb": "Budynek, Gmach, Sławny, Okryty niesławą"
         },
         "Castle (V&K)": {
             "name": "Zamek (V&K)",
             "tokenName": "Zamek",
-            "publicNotes": "<hr /><p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 4; <strong>Koszt</strong> 54 PB, 12 Drewno, 12 Kamień<br /><strong>Budowa</strong> Obrona (ekspercki), Przemysł (ekspercki), Magia (ekspercki) lub Rządzenie (ekspercki) ST 26<br /><strong>Modernizacja z </strong>Ratusz<br /><strong>Modernizacja do </strong>Pałac<br /><strong>Item Bonus</strong> +2 premii przedmiotu do Nowego Przywództwa, Przysięgi Wierności, Wysłania Wysłannika Dyplomatycznego, Zarządzanie Umowami Handlowymi, Zmiani Stolicy i +2 premii przedmiotu do Obsadzania Armii, Regeneracji Armii lub Rekrutacji Armii<br /><strong>Efekty</strong> Za każdym razem, gdy budujesz zamek w pierwszej turze królestwa, zmniejsz Niepokój o 1k4.</span></p><p>Osada z zamkiem zyskuje dwie akcje osadnicze na turę i zwiększa limit akcji obywatelskich na turę w tej osadzie z jednej do trzech.</p><p>Jeśli w ciągu jednej tury w osadzie wykonuje się trzy działania związane z budową struktur (niezależnie od tego, czy są to działania osady, czy działania przywódcy), co najmniej jedno z nich musi być wykorzystane do budowy struktury o cesze infrastruktury.</p><p>Jeśli osada osiągnęła rozmiar miasta, produkuje jedną kostkę zasobów na turę. Jeśli osiągnęła rozmiar metropolii, liczba ta wzrasta do dwóch kostek zasobów na turę. Jeśli osiągnęła rozmiar metropolii, liczba ta wzrasta do trzech kostek zasobów na turę. Te kostki zasobów są dodatkiem do jednej kostki zasobów, którą miasto lub metropolia generuje samodzielnie.</p>",
-            "blurb": "Budynek, Gmach, Sławny, Niesławny"
+            "publicNotes": "<hr /><p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 4 • <strong>Koszt</strong> 54 PZ, 12 jedn. drewna, 12 jedn. kamienia<br /><strong>Budowa</strong> Obrona (Ekspert), Przemysł (Ekspert), Magia (Ekspert) lub Rządzenie (Ekspert), ST 26<br /><strong>Poprzednia budowla </strong>Ratusz<br /><strong>Możliwe rozbudowy </strong>Pałac<br /><strong>Premia z przedmiotu</strong> +2 do testów aktywności „Zmiana Przywództwa”, „Przysięga Wierności”, „Wysłanie Poselstwa”, „Zarządzaj Umowami Handlowymi” i „Przeniesienie Stolicy” oraz +2 do testów aktywności „Obsadzanie Umocnień”, „Odtworzenie Sił Armii”, „Rekrutacja Armii” lub „Ponowne Szkolenie”<br /><strong>Efekty</strong> Gdy wybudujesz pierwszy zamek w danej turze królestwa, zmniejsz Niepokój o 1k4.</span></p><p>Osada z zamkiem zyskuje dwie akcje osady na turę, a limit aktywności osadniczych w tej osadzie wzrasta z jednej do trzech na turę.</p><p>Jeśli w jednej turze podejmiesz w osadzie trzy aktywności „Wzniesienie Budowli” (w ramach akcji osady lub akcji przywódcy), co najmniej jedną z nich musisz przeznaczyć na budowlę z cechą Infrastruktura.</p><p>Po osiągnięciu rozmiaru miasteczka osada zapewnia jedną Kość Zasobów na turę. Miasto zapewnia dwie, a metropolia trzy Kości Zasobów na turę. Miasta i metropolie doliczają te kości do jednej Kości Zasobów przysługującej im z racji rozmiaru.</p>",
+            "blurb": "Budynek, Gmach, Sławny, Okryty niesławą"
         },
         "Cathedral": {
             "name": "Katedra",
             "tokenName": "Katedra",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 4; <strong>Koszt</strong> 58 PB, 20 Drewno, 20 Kamień<br /><strong>Budowa</strong> Wiara (mistrzowski) ST 34<br /><strong>Modernizacja do </strong>Świątynia<br /><strong>Bonus przedmiotu</strong> +3 premii przedmiotu do Obchodów Świąt, Zapewnianiu Opieki i Naprawy Reputacji (Korupcja)<br /><strong>Efekty</strong> Kiedy po raz pierwszy budujesz katedrę w swojej turze, zmniejsz Niepokój o 4. Przebywając w osadzie z katedrą, otrzymujesz premię +3 do testów Wiedzy i Religii wykonywanych w celu Przywołania Wiedzy podczas Śledztwa oraz do wszystkich testów związanych z wiarą wykonywanych podczas Badań. Aby określić, jakie boskie przedmioty magiczne są dostępne w sprzedaży w danej osadzie, traktuj jej poziom jako o trzy poziomy wyższy od rzeczywistego. Efekt ten nie kumuluje się z podobnym efektem przyznawanym przez kapliczki lub świątynie.</span></p>",
-            "blurb": "Budynek, Gmach, Sławny, Niesławny"
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 4 • <strong>Koszt</strong> 58 PZ, 20 jedn. drewna, 20 jedn. kamienia<br /><strong>Budowa</strong> Folklor (Mistrz) ST 34<br /><strong>Poprzednia budowla </strong>Świątynia<br /><strong>Premia z przedmiotu</strong> +3 do testów aktywności „Obchody Święta”, „Opieka nad Mieszkańcami” i „Odbudowa Reputacji” (Korupcja)<br /><strong>Efekty</strong> Gdy wybudujesz pierwszą katedrę w danej turze, zmniejsz Niepokój o 4. W osadzie z katedrą zyskujesz premię z przedmiotu +3 do testów Wiedzy i Religii służących Przywołaniu Wiedzy w trakcie Dochodzenia oraz do wszystkich testów dotyczących wiary w ramach Badania. Przy ustalaniu, jakie przedmioty związane z magią boską można kupić w osadzie, traktuj jej poziom jako wyższy o trzy. Efekt ten nie kumuluje się z podobnym efektem kapliczek ani świątyń.</span></p>",
+            "blurb": "Budynek, Gmach, Sławny, Okryty niesławą"
         },
         "Cemetery": {
             "name": "Cmentarz",
             "tokenName": "Cmentarz",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 4 PB, 1 Kamień<br /><strong>Budowa</strong> Wiara ST 15<br /><strong>Efekty</strong> Zapewnienie obywatelom miejsca, w którym mogą pochować i upamiętnić swoich zmarłych bliskich, pomaga złagodzić Niepokój wynikający z niebezpiecznych wydarzeń. Jeśli w osadzie znajduje się co najmniej jeden cmentarz, zmniejsz Niepokój wynikający z niebezpiecznych wydarzeń w tej konkretnej osadzie o 1 (maksymalnie do 4 dla czterech cmentarzy). Obecność cmentarza zapewnia dodatkowe efekty podczas niektórych wydarzeń w królestwie.</span></p>",
-            "blurb": "Podwórze"
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 4 PZ, 1 jedn. kamienia<br /><strong>Budowa</strong> Folklor ST 15<br /><strong>Efekty</strong> Możliwość pochowania i upamiętnienia bliskich pomaga mieszkańcom znieść skutki niebezpiecznych wydarzeń. Jeśli w osadzie jest co najmniej jeden cmentarz, za każdy cmentarz zmniejsz o 1 przyrost Niepokoju wywołany niebezpiecznym wydarzeniem w tej osadzie (maksymalnie o 4 za cztery cmentarze). Obecność cmentarza ma też dodatkowe skutki podczas niektórych wydarzeń w królestwie.</span></p>",
+            "blurb": "Plac"
         },
         "Construction Yard": {
-            "name": "Plac budowy",
-            "tokenName": "Plac budowy",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 4; <strong>Koszt</strong> 40 PB, 10 Drewno, 10 Kamień<br /><strong>Budowa</strong> Inżynieria ST 27 <br /><strong>Bonus przedmiotu</strong> +1 premii przedmiotu do Budowy Struktury i do Naprawy Reputacji (Rozkład)</span></p>",
-            "blurb": "Podwórze"
+            "name": "Plac Budowy",
+            "tokenName": "Plac Budowy",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 4 • <strong>Koszt</strong> 40 PZ, 10 jedn. drewna, 10 jedn. kamienia<br /><strong>Budowa</strong> Inżynieria ST 27 <br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Wzniesienie Budowli” i „Odbudowa Reputacji” (Rozpad)</span></p>",
+            "blurb": "Plac"
         },
         "Construction Yard (V&K)": {
-            "name": "Plac budowy (V&K)",
-            "tokenName": "Plac budowy",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 4; <strong>Koszt</strong> 40 PB, 10 Drewno, 10 Kamień<br /><strong>Budowa</strong> Inżynieria ST 27 <br /><strong>Bonus przedmiotu</strong> +1 premii przedmiotu do Budowania Dróg, Budowania Struktur, Nawadniania i Naprawy Reputacji (Rozkład)</span></p><p><span style=\"font-family:Arial,sans-serif\">Osada posiadająca co najmniej jedną stocznię budowlaną zwiększa limit PB na turę dla każdej budowli o dwa punkty dla tej osady. W przypadku budowli o cesze „mieszkalna” limit ten zwiększa się o trzy punkty. W przypadku budowli o cesze „budowla” limit zwiększa się tylko o jeden punkt, a nie o dwa. Jeśli wykorzystuje się zdolność pałacu do budowy budowli w innej osadzie, stosuje się limit PB dla osady, w której znajduje się pałac.</span></p>",
-            "blurb": "Podwórze"
+            "name": "Plac Budowy (V&K)",
+            "tokenName": "Plac Budowy",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 4 • <strong>Koszt</strong> 40 PZ, 10 jedn. drewna, 10 jedn. kamienia<br /><strong>Budowa</strong> Inżynieria ST 27 <br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Budowa Dróg”, „Wzniesienie Budowli”, „Nawadnianie” i „Odbudowa Reputacji” (Rozpad)</span></p><p><span style=\"font-family:Arial,sans-serif\">W osadzie z co najmniej jednym placem budowy limit PZ, które można przeznaczyć w jednej turze na pojedynczą budowlę, wzrasta o dwa. W przypadku budowli z cechą Mieszkalny limit wzrasta zamiast tego o trzy, a w przypadku budowli z cechą Gmach tylko o jeden. Jeśli dzięki zdolności pałacu wznosisz budowlę w innej osadzie, obowiązuje limit PZ osady, w której stoi pałac.</span></p>",
+            "blurb": "Plac"
         },
         "Dump": {
             "name": "Wysypisko",
             "tokenName": "Wysypisko",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 4 PB<br /><strong>Budowa</strong> Przemysł ST 16<br /><strong>Bonus przedmiotu</strong> +1 premii przedmiotu do Wyburzenia<br /><strong>Efekty</strong> Niektóre zdarzenia mają bardziej niebezpieczny wpływ na osady, które nie posiadają wysypiska śmieci. Wysypisko nie może znajdować się w bloku, w którym znajdują się jakiekolwiek budynki mieszkalne.</span></p>",
-            "blurb": "Podwórze"
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 4 PZ<br /><strong>Budowa</strong> Przemysł ST 16<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Rozbiórka”<br /><strong>Efekty</strong> Niektóre wydarzenia mają groźniejsze skutki w osadach bez wysypiska. Wysypisko nie może się znajdować w jednym kwartale z budowlą o cesze Mieszkalny.</span></p>",
+            "blurb": "Plac"
         },
         "Embassy": {
             "name": "Ambasada",
             "tokenName": "Ambasada",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 2; <strong>Koszt</strong> 26 PB, 10 Drewno, 6 Luksusy, 4 Kamień<br /><strong>Budowa</strong> Polityka ST 24<br /><strong>Bonus Przedmiotu</strong> +1 premii przedmiotu do Wysłania Wysłannika Dyplomatycznego i Wsparcia Zewnętrznego</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 2 • <strong>Koszt</strong> 26 PZ, 10 jedn. drewna, 6 jedn. towarów luksusowych, 4 jedn. kamienia<br /><strong>Budowa</strong> Polityka ST 24<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Wysłanie Poselstwa” i „Prośba o Pomoc Zagraniczną”</span></p>",
             "blurb": "Budynek"
         },
         "Festival Hall": {
-            "name": "Hala festiwalowa",
-            "tokenName": "Hala festiwalowa",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 7 PB, 3 Drewno<br /><strong>Budowa</strong> Sztuka ST 18<br /><strong>Modernizacja do </strong>Teatr<br /><strong>Bonus przedmiotu</strong> +1 premii przedmiotu do Obchodów Świąt</span></p>",
+            "name": "Sala Uroczystości",
+            "tokenName": "Sala Uroczystości",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 7 PZ, 3 jedn. drewna<br /><strong>Budowa</strong> Sztuka ST 18<br /><strong>Możliwe rozbudowy </strong>Teatr<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Obchody Święta”</span></p>",
             "blurb": "Budynek"
         },
         "Festival Hall (V&K)": {
-            "name": "Hala festiwalowa (V&K)",
-            "tokenName": "Hala festiwalowa",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 7 PB, 3 Drewno<br /><strong>Budowa</strong> Sztuka ST 18<br /><strong>Modernizacja do </strong>Teatr<br /><strong>Bonus przedmiotu</strong> +1 premii przedmiotu do Obchodów Świąt i Stłumienia Zamieszek używając Sztuki</span></p>",
+            "name": "Sala Uroczystości (V&K)",
+            "tokenName": "Sala Uroczystości",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 7 PZ, 3 jedn. drewna<br /><strong>Budowa</strong> Sztuka ST 18<br /><strong>Możliwe rozbudowy </strong>Teatr<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Obchody Święta” i testów Sztuki w ramach aktywności „Łagodzenie Niepokoju”</span></p>",
             "blurb": "Budynek"
         },
         "Fishing Fleets": {
-            "name": "Floty rybackie",
-            "tokenName": "Floty rybackie",
-            "publicNotes": "<p><span style=\"font-family:Roboto, sans-serif\"><strong style=\"box-sizing:border-box;user-select:text;scrollbar-width:initial;scrollbar-color:initial;color:rgb(25, 24, 19);font-family:Roboto, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">Ilość pól</strong> -; <strong style=\"box-sizing:border-box;user-select:text;scrollbar-width:initial;scrollbar-color:initial;color:rgb(25, 24, 19);font-family:Roboto, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">Koszt</strong> 10 PB, 2 Drewno<br style=\"box-sizing:border-box;user-select:text;scrollbar-width:initial;scrollbar-color:initial;color:rgb(25, 24, 19);font-family:Roboto, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" /><strong style=\"box-sizing:border-box;user-select:text;scrollbar-width:initial;scrollbar-color:initial;color:rgb(25, 24, 19);font-family:Roboto, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">Budowa</strong> Żegluga (ekspercki) ST 20, Molo lub Nabrzeże, Osada musi mieć heks zawierający duży zbiornik wodny w swoim zasięgu<br style=\"box-sizing:border-box;user-select:text;scrollbar-width:initial;scrollbar-color:initial;color:rgb(25, 24, 19);font-family:Roboto, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" /><strong style=\"box-sizing:border-box;user-select:text;scrollbar-width:initial;scrollbar-color:initial;color:rgb(25, 24, 19);font-family:Roboto, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">Bonus przedmiotu</strong> +1 premia przedmiotu do Wędkarstwa i Odpoczynku i Relaksu używając Żeglugi<br style=\"box-sizing:border-box;user-select:text;scrollbar-width:initial;scrollbar-color:initial;color:rgb(25, 24, 19);font-family:Roboto, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" /><strong style=\"box-sizing:border-box;user-select:text;scrollbar-width:initial;scrollbar-color:initial;color:rgb(25, 24, 19);font-family:Roboto, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">Efekty</strong> Flota Rybacka zmniejsza zużycie swojej Osady o jeden punkt. Osada może posiadać zazwyczaj tylko jedną Flotę Rybacką. Jeśli Królestwo posiada umiejętność Mistrzowską Żegluga, a Osada posiada zarówno Nabrzeże, jak i drugi heks zawierający duży zbiornik wodny w swoim zasięgu wpływów, może zbudować drugą Flotę Rybacką. Jeśli królestwo posiada umiejętność „Legendarna Żegluga”, a osada ma zarówno nabrzeże, jak i trzeci heks zawierający duży zbiornik wodny w swoim zasięgu wpływów, może zbudować trzecią flotę rybacką. Poszczególne heksy mogą być zaliczane tylko do jednej osady w celu tworzenia flot rybackich.</span></p><p></p>",
+            "name": "Floty Rybackie",
+            "tokenName": "Floty Rybackie",
+            "publicNotes": "<p><span style=\"font-family:Roboto, sans-serif\"><strong style=\"box-sizing:border-box;user-select:text;scrollbar-width:initial;scrollbar-color:initial;color:rgb(25, 24, 19);font-family:Roboto, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">Liczba działek</strong> — • <strong style=\"box-sizing:border-box;user-select:text;scrollbar-width:initial;scrollbar-color:initial;color:rgb(25, 24, 19);font-family:Roboto, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">Koszt</strong> 10 PZ, 2 jedn. drewna<br style=\"box-sizing:border-box;user-select:text;scrollbar-width:initial;scrollbar-color:initial;color:rgb(25, 24, 19);font-family:Roboto, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" /><strong style=\"box-sizing:border-box;user-select:text;scrollbar-width:initial;scrollbar-color:initial;color:rgb(25, 24, 19);font-family:Roboto, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">Budowa</strong> Żegluga (Ekspert), ST 20. Osada musi mieć pomost lub nabrzeże oraz heks z dużym zbiornikiem wodnym w swojej strefie wpływów.<br style=\"box-sizing:border-box;user-select:text;scrollbar-width:initial;scrollbar-color:initial;color:rgb(25, 24, 19);font-family:Roboto, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" /><strong style=\"box-sizing:border-box;user-select:text;scrollbar-width:initial;scrollbar-color:initial;color:rgb(25, 24, 19);font-family:Roboto, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">Premia z przedmiotu</strong> +1 do testów aktywności „Wędkarstwo” i testów Żeglugi w ramach aktywności „Odpoczynek i Rozrywka”<br style=\"box-sizing:border-box;user-select:text;scrollbar-width:initial;scrollbar-color:initial;color:rgb(25, 24, 19);font-family:Roboto, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\" /><strong style=\"box-sizing:border-box;user-select:text;scrollbar-width:initial;scrollbar-color:initial;color:rgb(25, 24, 19);font-family:Roboto, sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">Efekty</strong> Flota rybacka zmniejsza Zużycie osady o jeden. Zwykle osada może mieć tylko jedną flotę rybacką. Jeśli królestwo ma stopień Mistrza w Żegludze, a osada ma nabrzeże i drugi heks z dużym zbiornikiem wodnym w strefie wpływów, można zbudować drugą flotę. Jeśli królestwo ma stopień Legendy w Żegludze, a osada ma nabrzeże i trzeci taki heks w strefie wpływów, można zbudować trzecią flotę. Na potrzeby flot rybackich każdy heks można przypisać tylko jednej osadzie.</span></p><p></p>",
             "blurb": "Infrastruktura"
         },
         "Foundry": {
-            "name": "Huta",
-            "tokenName": "Huta",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 2; <strong>Koszt</strong> 16 PB, 5 Drewno, 2 Ruda, 3 Kamień<br /><strong>Budowa</strong> Przemysł (wytrenowany) ST 18<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Utworzenia Miejsca Pracy (kopalnia)<br /><strong>Efekty</strong> Przetwarzając rudę w hucie, Twoje osady stają się bardziej wydajne w magazynowaniu towarów Twojego królestwa. Każda huta w Twoim królestwie zwiększa maksymalną pojemność towarów rudy o 1. Huta nie może dzielić bloku z budynkiem mieszkalnym.</span></p>",
+            "name": "Odlewnia",
+            "tokenName": "Odlewnia",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 2 • <strong>Koszt</strong> 16 PZ, 5 jedn. drewna, 2 jedn. rudy, 3 jedn. kamienia<br /><strong>Budowa</strong> Przemysł (Trening) ST 18<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Utworzenie Miejsca Pracy” (kopalnia)<br /><strong>Efekty</strong> Przetwarzanie rudy w odlewni usprawnia przechowywanie towarów w osadach królestwa. Każda odlewnia w królestwie zwiększa o 1 maksymalny zapas rudy. Odlewnia nie może się znajdować w jednym kwartale z budowlą o cesze Mieszkalny.</span></p>",
             "blurb": "Budynek"
         },
         "Garrison": {
             "name": "Garnizon",
             "tokenName": "Garnizon",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 2; <strong>Koszt</strong> 28 PB, 6 Drewno, 3 Kamień<br /><strong>Budowa</strong> Wojskowość (wytrenowany) ST 20<br /><strong>Modernizacja z </strong>Koszary<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Wyposażenia Armii lub Szkolenia Armii (patrz załącznik 3: Wojskowość)<br /><strong>Efekty</strong> Garnizon pomaga wyposażać armie w nowy sprzęt lub szkolić je. Kiedy budujesz garnizon, zmniejsz Niepokój o 1.</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 2 • <strong>Koszt</strong> 28 PZ, 6 jedn. drewna, 3 jedn. kamienia<br /><strong>Budowa</strong> Wojskowość (Trening) ST 20<br /><strong>Poprzednia budowla </strong>Koszary<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Wyposażenie Armii” lub „Szkolenie Armii” (zob. dodatek 3 „Wojskowość”)<br /><strong>Efekty</strong> Garnizon ułatwia wyposażanie armii w nowy sprzęt i szkolenie żołnierzy. Gdy wybudujesz garnizon, zmniejsz Niepokój o 1.</span></p>",
             "blurb": "Budynek, Mieszkalny"
         },
         "Garrison (V&K)": {
             "name": "Garnizon (V&K)",
             "tokenName": "Garnizon",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 2; <strong>Koszt</strong> 28 PB, 6 Drewno, 3 Kamień<br /><strong>Budowa</strong> Wojskowość (wytrenowany) ST 20<br /><strong>Modernizacja z </strong>Koszary<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Umocnienia Heksa, Wyposażenia Armii lub Szkolenia Armii<br /><strong>Efekty</strong> Garnizon pomaga wyposażać armie w nowy sprzęt lub szkolić je. Kiedy budujesz garnizon, zmniejsz Niepokój o 1.</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 2 • <strong>Koszt</strong> 28 PZ, 6 jedn. drewna, 3 jedn. kamienia<br /><strong>Budowa</strong> Wojskowość (Trening) ST 20<br /><strong>Poprzednia budowla </strong>Koszary<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Umocnienie Heksu”, „Wyposażenie Armii” lub „Szkolenie Armii”<br /><strong>Efekty</strong> Garnizon ułatwia wyposażanie armii w nowy sprzęt i szkolenie żołnierzy. Gdy wybudujesz garnizon, zmniejsz Niepokój o 1.</span></p>",
             "blurb": "Budynek, Mieszkalny"
         },
         "General Store": {
-            "name": "Sklep ogólny",
-            "tokenName": "Sklep ogólny",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 8 PB, 1 Drewno<br /><strong>Budowa</strong> Handel ST 15<br /><strong>Modernizacja do</strong> Sklep luksusowy, Rynek<br /><strong>Efekty</strong> Osada bez sklepu wielobranżowego lub targowiska zmniejsza swój efektywny poziom o 2 w celu określenia, jakie przedmioty można w niej nabyć.</span></p>",
+            "name": "Sklep Wielobranżowy",
+            "tokenName": "Sklep Wielobranżowy",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 8 PZ, 1 jedn. drewna<br /><strong>Budowa</strong> Handel ST 15<br /><strong>Możliwe rozbudowy</strong> Sklep z Towarami Luksusowymi, Targowisko<br /><strong>Efekty</strong> Jeśli w osadzie nie ma ani sklepu wielobranżowego, ani targowiska, przy ustalaniu, jakie przedmioty można tam kupić, traktuj jej poziom jako niższy o 2.</span></p>",
             "blurb": "Budynek"
         },
         "Gladiatorial Arena": {
             "name": "Arena Gladiatorów",
             "tokenName": "Arena Gladiatorów",
-            "publicNotes": "<p><strong>Ilość pól</strong> 4; <strong>Koszt</strong> 58 PB, 10 Drewno, 30 Kamień<br /><strong>Budowa</strong> Wojskowość (mistrzowski) ST 34<br /><strong>Modernizacja z</strong> Arena<br /><strong>Bonus przedmiotu</strong> +3 premia przedmiotu do Obchodów Świąt, Wynajęcia Poszukiwaczy Przygód i do testów Wojskowości wykonane w celu Stłumienia Zamieszek<br /><strong>Efekty</strong> Arena gladiatorów pozwala postaci gracza w osadzie na bardziej efektywne ponowne szkolenie się w zakresie umiejętności związanych z walką (według uznania MG); zajmuje to tylko 4 dni zamiast tygodnia przerwy w grze.</p>",
-            "blurb": "Gmach, Sławny, Niesławny, Podwórze"
+            "publicNotes": "<p><strong>Liczba działek</strong> 4 • <strong>Koszt</strong> 58 PZ, 10 jedn. drewna, 30 jedn. kamienia<br /><strong>Budowa</strong> Wojskowość (Mistrz) ST 34<br />Poprzednia budowla – Arena<br /><strong>Premia z przedmiotu</strong> +3 do testów aktywności „Obchody Święta” i „Wynajęcie Poszukiwaczy Przygód” oraz testów Wojskowości w ramach aktywności „Łagodzenie Niepokoju”<br /><strong>Efekty</strong> Dzięki arenie gladiatorów BG w tej osadzie może szybciej zmienić atuty związane z walką (według uznania MG). Ponowne szkolenie zajmuje tylko 4 dni przestoju zamiast tygodnia.</p>",
+            "blurb": "Gmach, Sławny, Okryty niesławą, Plac"
         },
         "Granary": {
             "name": "Spichlerz",
             "tokenName": "Spichlerz",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 12 PB, 2 Drewno<br /><strong>Budowa</strong> Rolnictwo ST 15<br /><strong>Efekty</strong> Każdy spichlerz w twoim królestwie zwiększa maksymalną pojemność towarów spożywczych o 1.</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 12 PZ, 2 jedn. drewna<br /><strong>Budowa</strong> Rolnictwo ST 15<br /><strong>Efekty</strong> Każdy spichlerz w królestwie zwiększa o 1 maksymalny zapas żywności.</span></p>",
             "blurb": "Budynek"
         },
         "Granary (V&K)": {
             "name": "Spichlerz (V&K)",
             "tokenName": "Spichlerz",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 12 PB, 2 Drewno<br /></span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Budowa</strong> Rolnictwo (wytrenowany) ST 15</span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Bonus przedmiotu:</strong> +1 premia przedmiotu do Utworzenia Gruntów Rolnych</span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Efekty</strong> Każdy spichlerz w twoim królestwie zwiększa maksymalną pojemność towarów spożywczych o 1.</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 12 PZ, 2 jedn. drewna<br /></span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Budowa</strong> Rolnictwo (Trening) ST 15</span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Utworzenie Gruntów Rolnych”</span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Efekty</strong> Każdy spichlerz w królestwie zwiększa o 1 maksymalny zapas żywności.</span></p>",
             "blurb": "Budynek"
         },
         "Guildhall": {
-            "name": "Hala gildii",
-            "tokenName": "Hala gildii",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 2; <strong>Koszt</strong> 34 PB, 8 Drewno<br /><strong>Budowa</strong> Handel (ekspercki) ST 20<br /><strong>Modernizacja z </strong>Sklep handlowy<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do testów Gospodarki związane z konkretną działalnością handlową cechu<br /><strong>Efekty</strong> Budując siedzibę cechu, należy określić, dla jakiej organizacji (np. piekarzy, sklepikarzy, kowali itp.) pełni ona funkcję centrali. Przebywając w osadzie posiadającej siedzibę cechu, otrzymujesz premię +1 do wszystkich związanych z tym cechą testów umiejętności związanych z Zarabianiem lub Naprawami.</span></p>",
+            "name": "Siedziba Gildii",
+            "tokenName": "Siedziba Gildii",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 2 • <strong>Koszt</strong> 34 PZ, 8 jedn. drewna<br /><strong>Budowa</strong> Handel (Ekspert) ST 20<br /><strong>Poprzednia budowla </strong>Sklep Branżowy<br /><strong>Premia z przedmiotu</strong> +1 do testów umiejętności opartych na Gospodarce i związanych z branżą danej gildii<br /><strong>Efekty</strong> Budując siedzibę gildii, określ, jakiej organizacji ma służyć (np. piekarzy, kupców spożywczych lub kowali). W osadzie z siedzibą gildii zyskujesz premię z przedmiotu +1 do wszystkich związanych z tą branżą testów umiejętności w ramach akcji Zarabianie lub Naprawa.</span></p>",
             "blurb": "Budynek"
         },
         "Herbalist": {
             "name": "Zielarz",
             "tokenName": "Zielarz",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 10 PB, 1 Drewno<br /><strong>Budowa</strong> Przyrodnictwo ST 15<br /><strong>Modernizacja z </strong>Szpital<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Zapewnianie Opieki</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 10 PZ, 1 jedn. drewna<br /><strong>Budowa</strong> Przyrodnictwo ST 15<br /><strong>Możliwe rozbudowy </strong>Szpital<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Opieka nad Mieszkańcami”</span></p>",
             "blurb": "Budynek"
         },
         "Hospital": {
             "name": "Szpital",
             "tokenName": "Szpital",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 2; <strong>Koszt</strong> 30 PB, 10 Drewno, 6 Kamień<br /><strong>Budowa</strong> Obrona (ekspercki) ST 26<br /><strong>Modernizacja z </strong>Zielarz<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Zapewnianie Opieki i Stłumienia Zamieszek<br /><strong>Efekty</strong> Podczas pobytu w osadzie ze szpitalem otrzymujesz premię +2 do testów Medycyny w zakresie Leczenia Chorób i Leczenia Ran.</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 2 • <strong>Koszt</strong> 30 PZ, 10 jedn. drewna, 6 jedn. kamienia<br /><strong>Budowa</strong> Obrona (Ekspert) ST 26<br /><strong>Poprzednia budowla </strong>Zielarz<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Opieka nad Mieszkańcami” i „Łagodzenie Niepokoju”<br /><strong>Efekty</strong> W osadzie ze szpitalem zyskujesz premię z przedmiotu +2 do testów Medycyny w ramach akcji Leczenie choroby i Leczenie Ran.</span></p>",
             "blurb": "Budynek"
         },
         "Houses": {
             "name": "Domy",
             "tokenName": "Domy",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 3 PB, 1 Drewno<br /><strong>Budowa</strong> Przemysł ST 15<br /><strong>Modernizacja z </strong>Kamienica<br /><strong>Modernizacja do</strong> Posiadłość, Sierociniec<br /><strong>Efekty</strong> Za każdym razem, gdy budujesz domy w swojej turze Królestwa, zmniejsz Niepokoje o 1.</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 3 PZ, 1 jedn. drewna<br /><strong>Budowa</strong> Przemysł ST 15<br /><strong>Poprzednia budowla </strong>Kamienica<br /><strong>Możliwe rozbudowy</strong> Rezydencja, Sierociniec<br /><strong>Efekty</strong> Gdy wybudujesz pierwsze domy w danej turze królestwa, zmniejsz Niepokój o 1.</span></p>",
             "blurb": "Budynek, Mieszkalny"
         },
         "Illicit Market": {
-            "name": "Nielegalny rynek",
-            "tokenName": "Nielegalny rynek",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 50 PB, 5 Drewno<br /><strong>Budowa</strong> Intryga (wytrenowany) ST 22<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Niejawnych Interesów<br /><strong>Ruina</strong> +1 Przestępczość<br /><strong>Efekty</strong> Za każdym razem, gdy budujesz domy w swojej turze Królestwa, zmniejsz Niepokoje o 1. Poziom osady traktuj jako o jeden wyższy od rzeczywistego poziomu w celu określenia, jakie przedmioty są łatwo dostępne do sprzedaży w tej osadzie. Efekt ten kumuluje się maksymalnie trzy razy.</span></p>",
-            "blurb": "Budynek, Niesławny"
+            "name": "Czarny Rynek",
+            "tokenName": "Czarny Rynek",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 50 PZ, 5 jedn. drewna<br /><strong>Budowa</strong> Intrygi (Trening) ST 22<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Potajemne Interesy”<br /><strong>Ruina</strong> Przestępczość +1<br /><strong>Efekty</strong> Przy ustalaniu, jakie przedmioty są łatwo dostępne w sprzedaży, traktuj poziom osady jako wyższy o jeden. Efekt ten kumuluje się do trzech razy.</span></p>",
+            "blurb": "Budynek, Okryty niesławą"
         },
         "Inn": {
             "name": "Zajazd",
             "tokenName": "Zajazd",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 10 PB, 2 Drewno<br /><strong>Budowa</strong> Handel ST 15<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Wynajęcia Poszukiwaczy Przygód</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 10 PZ, 2 jedn. drewna<br /><strong>Budowa</strong> Handel ST 15<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Wynajęcie Poszukiwaczy Przygód”</span></p>",
             "blurb": "Budynek, Mieszkalny"
         },
         "Inn (V&K)": {
             "name": "Zajazd (V&K)",
             "tokenName": "Zajazd",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 10 PB, 2 Drewno<br /><strong>Budowa</strong> Handel ST 15<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Wynajęcia Poszukiwaczy Przygód i Wyczyszczenia Heks używając Eksploracji</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 10 PZ, 2 jedn. drewna<br /><strong>Budowa</strong> Handel ST 15<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Wynajęcie Poszukiwaczy Przygód” i testów Eksploracji w ramach aktywności „Oczyszczenie Heksu”</span></p>",
             "blurb": "Budynek, Mieszkalny"
         },
         "Jail": {
             "name": "Więzienie",
             "tokenName": "Więzienie",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 14 PB, 4 Drewno, 2 Ruda, 4 Kamień<br /><strong>Budowa</strong> Obrona ST 16<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Stłumienia Zamieszek użewając Intrygi<br /><strong>Efekty</strong> Za każdym razem, gdy po raz pierwszy budujesz więzienie w turze królestwa, zmniejsz poziom Przestępczości o 1.</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 14 PZ, 4 jedn. drewna, 2 jedn. rudy, 4 jedn. kamienia<br /><strong>Budowa</strong> Obrona ST 16<br /><strong>Premia z przedmiotu</strong> +1 do testów Intryg w ramach aktywności „Łagodzenie Niepokoju”<br /><strong>Efekty</strong> Gdy wybudujesz pierwsze więzienie w danej turze królestwa, zmniejsz Przestępczość o 1.</span></p>",
             "blurb": "Budynek"
         },
         "Keep": {
             "name": "Twierdza",
             "tokenName": "Twierdza",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 2; <strong>Koszt</strong> 32 PB, 8 Drewno, 8 Kamień<br /><strong>Budowa</strong> Obrona (wytrenowany) ST 18<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Rozmieszczenia Armii, Obsadzania Armii lub Szkolenia Armii (zobacz załącznik 3: Wojskowość)<br /><strong>Efekty</strong> Za każdym razem, gdy budujesz twierdzę w swojej turze Królestwa, zmniejsz Niepokoje o 1.</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 2 • <strong>Koszt</strong> 32 PZ, 8 jedn. drewna, 8 jedn. kamienia<br /><strong>Budowa</strong> Obrona (Trening) ST 18<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Przemieszczenie Armii”, „Obsadzanie Umocnień” lub „Szkolenie Armii” (zob. dodatek 3 „Wojskowość”)<br /><strong>Efekty</strong> Gdy wybudujesz pierwszą twierdzę w danej turze królestwa, zmniejsz Niepokój o 1.</span></p>",
             "blurb": "Budynek, Gmach"
         },
         "Library": {
             "name": "Biblioteka",
             "tokenName": "Biblioteka",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 6 PB, 4 Drewno, 2 Kamień<br /><strong>Budowa</strong> Oświata (wytrenowany) ST 16<br /><strong>Modernizacja do </strong>Akademia<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Odpoczynku i Relaksu używając Oświaty<br /><strong>Efekty</strong> Podczas pobytu w osadzie z biblioteką otrzymujesz premię +1 do testów Wiedzy w zakresie Przywoływania wiedzy podczas prowadzenia Śledztwa, a także do testów Badań i Rozszyfrowywania pism.</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 6 PZ, 4 jedn. drewna, 2 jedn. kamienia<br /><strong>Budowa</strong> Nauka (Trening) ST 16<br /><strong>Możliwe rozbudowy </strong>Akademia<br /><strong>Premia z przedmiotu</strong> +1 do testów Nauki w ramach aktywności „Odpoczynek i Rozrywka”<br /><strong>Efekty</strong> W osadzie z biblioteką zyskujesz premię z przedmiotu +1 do testów Wiedzy służących Przywołaniu Wiedzy w trakcie Dochodzenia oraz do testów w ramach akcji Badanie i Rozszyfrowanie pisma.</span></p>",
             "blurb": "Budynek"
         },
         "Library (V&K)": {
             "name": "Biblioteka (V&K)",
             "tokenName": "Biblioteka",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 6 PB, 4 Drewno, 2 Kamień<br /><strong>Budowa</strong> Oświata (wytrenowany) ST 16<br /><strong>Modernizacja do </strong>Akademia<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Kreatywnego Rozwiązania i Odpoczynku i Relaksu używając Oświaty<br /><strong>Efekty</strong> Podczas pobytu w osadzie z biblioteką otrzymujesz premię +1 do testów Wiedzy w zakresie Przywoływania wiedzy podczas prowadzenia Śledztwa, a także do testów Badań i Rozszyfrowywania pism.</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 6 PZ, 4 jedn. drewna, 2 jedn. kamienia<br /><strong>Budowa</strong> Nauka (Trening) ST 16<br /><strong>Możliwe rozbudowy </strong>Akademia<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Pomysłowe Rozwiązanie” i testów Nauki w ramach aktywności „Odpoczynek i Rozrywka”<br /><strong>Efekty</strong> W osadzie z biblioteką zyskujesz premię z przedmiotu +1 do testów Wiedzy służących Przywołaniu Wiedzy w trakcie Dochodzenia oraz do testów w ramach akcji Badanie i Rozszyfrowanie pisma.</span></p>",
             "blurb": "Budynek"
         },
         "Lumberyard": {
             "name": "Tartak",
             "tokenName": "Tartak",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 2; <strong>Koszt</strong> 16 PB, 5 Drewno, 1 Ruda<br /><strong>Budowa</strong> Przemysł (wytrenowany) ST 18<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Utworzenia Miejsca Pracy (obóz drwali)<br /><strong>Efekty</strong> Każdy tartak w twoim królestwie zwiększa maksymalną pojemność towaru „Drewno” o 1. Tartak musi być zbudowany na działce przy granicy wodnej, zarówno po to, aby zapewnić mu źródło energii do napędzania pił do obróbki drewna, jak i, co ważniejsze, aby ułatwić transport drzew do tartaku.</span></p>",
-            "blurb": "Podwórze"
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 2 • <strong>Koszt</strong> 16 PZ, 5 jedn. drewna, 1 jedn. rudy<br /><strong>Budowa</strong> Przemysł (Trening) ST 18<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Utworzenie Miejsca Pracy” (obóz drwali)<br /><strong>Efekty</strong> Każdy tartak w królestwie zwiększa o 1 maksymalny zapas drewna. Tartak trzeba wybudować na działce przylegającej do granicy wodnej. Woda napędza piły do obróbki drewna, a przede wszystkim ułatwia spławianie kłód do tartaku.</span></p>",
+            "blurb": "Plac"
         },
         "Luxury Store": {
-            "name": "Sklep luksusowy",
-            "tokenName": "Sklep luksusowy",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 28 PB, 10 Drewno, 6 Luksusowe<br /><strong>Budowa</strong> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=31\">Handel</a> (ekspercki) ST 22<br /><strong>Modernizacja z </strong>Sklep ogólny<br /><strong>Modernizacja do </strong>Sklep magiczny<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Zawarcia Umowy Handlowej<br /><strong>Efekty</strong> Luksusowy sklep musi być zbudowany na działce, na której znajduje się rezydencja lub szlachecka willa. Aby określić, jakie luksusowe przedmioty magiczne (podlegające zatwierdzeniu przez MG) są łatwo dostępne w sprzedaży w danej osadzie, należy traktować poziom osady jako o jeden poziom wyższy od jej rzeczywistego poziomu. Efekt ten kumuluje się do trzech razy i nakłada się na inne sklepy, które działają w ten sposób dla bardziej szczegółowych kategorii przedmiotów magicznych.</span></p>",
+            "name": "Sklep z Towarami Luksusowymi",
+            "tokenName": "Sklep z Towarami Luksusowymi",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 28 PZ, 10 jedn. drewna, 6 jedn. towarów luksusowych<br /><strong>Budowa</strong> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=31\">Handel</a> (Ekspert), ST 22<br /><strong>Poprzednia budowla </strong>Sklep Wielobranżowy<br /><strong>Możliwe rozbudowy </strong>Sklep Magiczny<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Zawarcie Umowy Handlowej”<br /><strong>Efekty</strong> Sklep z towarami luksusowymi trzeba wybudować w kwartale, w którym stoi rezydencja lub willa szlachecka. Przy ustalaniu, jakie luksusowe przedmioty magiczne (za zgodą MG) są łatwo dostępne w sprzedaży, traktuj poziom osady jako wyższy o jeden. Efekt ten kumuluje się do trzech razy, ale pokrywa się z podobnymi efektami sklepów specjalizujących się w węższych kategoriach przedmiotów magicznych.</span></p>",
             "blurb": "Budynek"
         },
         "Magic Shop": {
-            "name": "Sklep magiczny",
-            "tokenName": "Sklep magiczny",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 44 PB, 8 Drewno, 6 Luksusowe, 6 Kamień<br /><strong>Budowa</strong> Magia (ekspercki) ST 24<br /><strong>Modernizacja z </strong>Sklep luksusowy<br /><strong>Modernizacja do </strong>Sklep okultystyczny<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Nadprzyrodzonego Rozwiązania<br /><strong>Efekty</strong> W celu określenia, jakie magiczne przedmioty są łatwo dostępne w sprzedaży w danej osadzie, należy traktować poziom osady jako o jeden poziom wyższy od jej rzeczywistego poziomu. Efekt ten kumuluje się maksymalnie trzy razy i nakłada się na inne sklepy, które działają w ten sposób w przypadku bardziej szczegółowych kategorii magicznych przedmiotów.</span></p>",
+            "name": "Sklep Magiczny",
+            "tokenName": "Sklep Magiczny",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 44 PZ, 8 jedn. drewna, 6 jedn. towarów luksusowych, 6 jedn. kamienia<br /><strong>Budowa</strong> Magia (Ekspert) ST 24<br /><strong>Poprzednia budowla </strong>Sklep z Towarami Luksusowymi<br /><strong>Możliwe rozbudowy </strong>Sklep Okultystyczny<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Nadprzyrodzone Rozwiązanie”<br /><strong>Efekty</strong> Przy ustalaniu, jakie przedmioty magiczne są łatwo dostępne w sprzedaży, traktuj poziom osady jako wyższy o jeden. Efekt ten kumuluje się do trzech razy, ale pokrywa się z podobnymi efektami sklepów specjalizujących się w węższych kategoriach przedmiotów magicznych.</span></p>",
             "blurb": "Budynek"
         },
         "Magic Shop (V&K)": {
-            "name": "Sklep magiczny (V&K)",
-            "tokenName": "Sklep magiczny",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 44 PB, 8 Drewno, 6 Luksusowe, 6 Kamień<br /><strong>Budowa</strong> Magia (ekspercki) ST 24<br /><strong>Modernizacja z </strong>Sklep luksusowy<br /><strong>Modernizacja do </strong>Sklep okultystyczny<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Nadprzyrodzonego Rozwiązania i Prognozowania<br /><strong>Efekty</strong> W celu określenia, jakie magiczne przedmioty są łatwo dostępne w sprzedaży w danej osadzie, należy traktować poziom osady jako o jeden poziom wyższy od jej rzeczywistego poziomu. Efekt ten kumuluje się maksymalnie trzy razy i nakłada się na inne sklepy, które działają w ten sposób w przypadku bardziej szczegółowych kategorii magicznych przedmiotów.</span></p>",
+            "name": "Sklep Magiczny (V&K)",
+            "tokenName": "Sklep Magiczny",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 44 PZ, 8 jedn. drewna, 6 jedn. towarów luksusowych, 6 jedn. kamienia<br /><strong>Budowa</strong> Magia (Ekspert) ST 24<br /><strong>Poprzednia budowla </strong>Sklep z Towarami Luksusowymi<br /><strong>Możliwe rozbudowy </strong>Sklep Okultystyczny<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Nadprzyrodzone Rozwiązanie” i „Odczytywanie Znaków”<br /><strong>Efekty</strong> Przy ustalaniu, jakie przedmioty magiczne są łatwo dostępne w sprzedaży, traktuj poziom osady jako wyższy o jeden. Efekt ten kumuluje się do trzech razy, ale pokrywa się z podobnymi efektami sklepów specjalizujących się w węższych kategoriach przedmiotów magicznych.</span></p>",
             "blurb": "Budynek"
         },
         "Magical Streetlamps": {
-            "name": "Magiczne latarnie uliczne",
-            "tokenName": "Magiczne latarnie uliczne",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> —; <strong>Koszt</strong> 20 PB<br /><strong>Budowa</strong> Magia (ekspercki) ST 20<br /><strong>Efekty</strong> Magiczne latarnie zapewniają nocne oświetlenie całej sieci miejskiej. Aby zbudować magiczne latarnie, zaznacz pole wyboru „magiczne latarnie” w sieci miejskiej. Za pierwsze zbudowanie magicznych latarni w turze królestwa zmniejsz poziom Przestępczości o 1.</span></p>",
+            "name": "Magiczne Latarnie Uliczne",
+            "tokenName": "Magiczne Latarnie Uliczne",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> — • <strong>Koszt</strong> 20 PZ<br /><strong>Budowa</strong> Magia (Ekspert) ST 20<br /><strong>Efekty</strong> Magiczne latarnie uliczne oświetlają nocą cały obszar objęty planem osady. Po ich wybudowaniu zaznacz odpowiednie pole na planie. Gdy postawisz pierwsze magiczne latarnie uliczne w danej turze królestwa, zmniejsz Przestępczość o 1.</span></p>",
             "blurb": "Infrastruktura"
         },
         "Mansion": {
-            "name": "Posiadłość",
-            "tokenName": "Posiadłość",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 10 PB, 6 Drewno, 6 Luksusowe, 3 Kamień<br /><strong>Budowa </strong>Przemysł (wytrenowany) ST 20<br /><strong>Modernizacja z </strong>Domy<br /><strong>Modernizacja do </strong>Szlachecka willa<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Poprawy Komfortu Życia</span></p>",
+            "name": "Rezydencja",
+            "tokenName": "Rezydencja",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 10 PZ, 6 jedn. drewna, 6 jedn. towarów luksusowych, 3 jedn. kamienia<br /><strong>Budowa </strong>Przemysł (Trening) ST 20<br /><strong>Poprzednia budowla </strong>Domy<br /><strong>Możliwe rozbudowy </strong>Willa Szlachecka<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Poprawa Komfortu Życia”</span></p>",
             "blurb": "Budynek, Mieszkalny"
         },
         "Marketplace": {
-            "name": "Rynek",
-            "tokenName": "Rynek",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 2; <strong>Koszt</strong> 48 PB, 4 Drewno</span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Budowa</strong> Handel (wytrenowany) ST 19</span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Modernizacja z</strong> Sklep ogólny</span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Zawarcia Umowy Handlowej</span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Efekty</strong> Miasto bez sklepu wielobranżowego lub targowiska zmniejsza swój poziom skuteczności w celu określenia, jakie przedmioty można tam kupić, o 2.</span></p>",
+            "name": "Targowisko",
+            "tokenName": "Targowisko",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 2 • <strong>Koszt</strong> 48 PZ, 4 jedn. drewna</span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Budowa</strong> Handel (Trening) ST 19</span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Poprzednia budowla</strong> Sklep Wielobranżowy</span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Zawarcie Umowy Handlowej”</span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Efekty</strong> Jeśli w miasteczku nie ma ani sklepu wielobranżowego, ani targowiska, przy ustalaniu, jakie przedmioty można tam kupić, traktuj jego poziom jako niższy o 2.</span></p>",
             "blurb": "Budynek, Mieszkalny"
         },
         "Menagerie": {
             "name": "Menażeria",
             "tokenName": "Menażeria",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 4; <strong>Koszt</strong> 26 PB, 14 Drewno, 10 Ruda, 10 Kamień<br /><strong>Budowa</strong> Przyrodnictwo (ekspercki) ST 30<br /><strong>Modernizacja z </strong>Park<br /><strong>Bonus przedmiotu</strong> +2 premia przedmiotu do Odpoczynku i Relaksu używając Przyrodnictwa<br /><strong>Efekty</strong> Menażeria zazwyczaj zawiera wybrane zwierzęta poziomu 5 lub niższego. Jeśli twoja drużyna schwyta żywą istotę poziomu 6 lub wyższego i będzie w stanie przetransportować ją do osady posiadającej menażerię, możesz dodać tę istotę do menażerii, o ile poziom twojego królestwa jest co najmniej o 4 wyższy od poziomu tej istoty. Za każdym razem, gdy takie stworzenie zostanie dodane do menażerii, otrzymujesz 1 punkt Sławy lub Niesławy (w zależności od sytuacji) lub zmniejszasz o 1 wybraną przez siebie Ruinę.<br />W menażerii można umieszczać wyłącznie stworzenia o modyfikatorze Inteligencji wynoszącym –4 lub –5. Królestwo otrzymuje 1 punkt Niepokoju na początku swojej tury za każde inteligentne stworzenie (wszystkie stworzenia o modyfikatorze Inteligencji wynoszącym –3 lub więcej) znajdujące się w menażerii.</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 4 • <strong>Koszt</strong> 26 PZ, 14 jedn. drewna, 10 jedn. rudy, 10 jedn. kamienia<br /><strong>Budowa</strong> Przyrodnictwo (Ekspert) ST 30<br /><strong>Poprzednia budowla </strong>Park<br /><strong>Premia z przedmiotu</strong> +2 do testów Przyrodnictwa w ramach aktywności „Odpoczynek i Rozrywka”<br /><strong>Efekty</strong> W menażerii trzyma się zwykle zwierzęta poziomu 5 lub niższego. Jeśli drużyna schwyta żywe stworzenie poziomu 6 lub wyższego i zdoła przewieźć je do osady z menażerią, możecie je w niej umieścić, o ile poziom królestwa przewyższa poziom stworzenia o co najmniej 4. Za każde takie stworzenie zyskujecie 1 punkt Sławy lub Niesławy (odpowiednio do sytuacji) albo zmniejszacie o 1 wybraną kategorię Ruiny.<br />W menażerii należy trzymać wyłącznie stworzenia o modyfikatorze Inteligencji –4 lub –5. Na początku każdej tury królestwa zwiększ Niepokój o 1 za każde rozumne stworzenie wystawione na pokaz w menażerii (czyli takie, którego modyfikator Inteligencji wynosi –3 lub więcej).</span></p>",
             "blurb": "Budynek, Gmach"
         },
         "Military Academy": {
-            "name": "Akademia wojskowa",
-            "tokenName": "Akademia wojskowa",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 2; <strong>Koszt</strong> 36 PB, 12 Drewno, 6 Ruda, 10 Kamień<br /><strong>Budowa</strong> Wojskowość (ekspercki) ST 30<br /><strong>Modernizacja z </strong>Akademia<br /><strong>Bonus przedmiotu</strong> +2 premia przedmiotu do Przysięgi Wierności używając Wojskowości, +2 premia przedmiotu do Szkolenia Armii (zobacz załącznik 3: Wojskowość)</span></p>",
+            "name": "Akademia Wojskowa",
+            "tokenName": "Akademia Wojskowa",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 2 • <strong>Koszt</strong> 36 PZ, 12 jedn. drewna, 6 jedn. rudy, 10 jedn. kamienia<br /><strong>Budowa</strong> Wojskowość (Ekspert) ST 30<br /><strong>Poprzednia budowla </strong>Akademia<br /><strong>Premia z przedmiotu</strong> +2 do testów Wojskowości w ramach aktywności „Przysięga Wierności” oraz +2 do testów aktywności „Szkolenie Armii” (zob. dodatek 3 „Wojskowość”)</span></p>",
             "blurb": "Budynek, Gmach"
         },
         "Mill": {
             "name": "Młyn",
             "tokenName": "Młyn",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 6 PB, 2 Drewno, 1 Kamień<br /><strong>Budowa</strong> Przemysł (wytrenowany) ST 16<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Żniw<br /><strong>Efekty</strong> Jeśli osada zawiera co najmniej jeden młyn zbudowany na działce przylegającej do granicy wodnej, zwiększona wydajność tych młynów zmniejsza zużycie osady o 1 (do minimum 0).</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 6 PZ, 2 jedn. drewna, 1 jedn. kamienia<br /><strong>Budowa</strong> Przemysł (Trening) ST 16<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Żniwa”<br /><strong>Efekty</strong> Jeśli w osadzie jest co najmniej jeden młyn na działce przylegającej do granicy wodnej, większa wydajność takich młynów zmniejsza Zużycie osady o 1 (minimum 0).</span></p>",
             "blurb": "Budynek"
         },
         "Mint": {
             "name": "Mennica",
             "tokenName": "Mennica",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 30 PB, 12 Drewno, 20 Ruda, 16 Kamień<br /><strong>Budowa</strong> Handel (mistrzowski) ST 34<br /><strong>Bonus przedmiotu</strong> +3 premia przedmiotu do Inwestycji Kapitałowych, Zbierania Podatków i Naprawy Reputacji (Przestępczość)</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 30 PZ, 12 jedn. drewna, 20 jedn. rudy, 16 jedn. kamienia<br /><strong>Budowa</strong> Handel (Mistrz) ST 34<br /><strong>Premia z przedmiotu</strong> +3 do testów aktywności „Inwestycja Kapitałowa”, „Zbieranie Podatków” i „Odbudowa Reputacji” (Przestępczość)</span></p>",
             "blurb": "Budynek, Gmach"
         },
         "Monument": {
             "name": "Pomnik",
             "tokenName": "Pomnik",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 6 PB, 1 Kamień<br /><strong>Budowa</strong> Sztuka (wytrenowany) ST 18<br /><strong>Efekt</strong> Za każdym razem, gdy budujesz pomnik w swojej turze Królestwa, zmniejsz Niepokoje o 1 i zmniejsz o 1 jedną wybraną Ruinę.</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 6 PZ, 1 jedn. kamienia<br /><strong>Budowa</strong> Sztuka (Trening) ST 18<br /><strong>Efekt</strong> Gdy wybudujesz pierwszy pomnik w danej turze królestwa, zmniejsz Niepokój o 1 i wybraną kategorię Ruiny o 1.</span></p>",
             "blurb": "Budynek, Gmach"
         },
         "Monument (V&K)": {
             "name": "Pomnik (V&K)",
             "tokenName": "Pomnik",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 6 PB, 1 Kamień<br /></span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Budowa</strong> Sztuka (wytrenowany) ST 18<br /></span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Bonus przedmiotu </strong>+1 premia przedmiotu do Stworzenia Arcydzieła</span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Efekt: </strong>Za każdym razem, gdy po raz pierwszy budujesz pomnik w swojej turze Królestwa, zmniejsz Niepokoje o 1 i zmniejsz o 1 jedną wybraną Ruinę.</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 6 PZ, 1 jedn. kamienia<br /></span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Budowa</strong> Sztuka (Trening) ST 18<br /></span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Premia z przedmiotu </strong>+1 do testów aktywności „Stworzenie Arcydzieła”</span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Efekt </strong>Gdy wybudujesz pierwszy pomnik w danej turze królestwa, zmniejsz Niepokój o 1 i wybraną kategorię Ruiny o 1.</span></p>",
             "blurb": "Budynek, Gmach"
         },
         "Museum": {
             "name": "Muzeum",
             "tokenName": "Muzeum",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 2; <strong>Koszt</strong> 30 PB, 6 Drewno, 2 Kamień<br /><strong>Budowa</strong> Eksploracja (wytrenowany) ST 20<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Odpoczynku i Relaksu używając Sztuki<br /><strong>Efekty</strong> Magiczny przedmiot poziomu 6 lub wyższego, który ma szczególne znaczenie lub stanowi ważną wartość historyczną lub regionalną (według uznania MG), może zostać przekazany do muzeum. Za każdym razem, gdy taki przedmiot zostanie przekazany, zmniejsz poziom Niepokoju o 1. Jeśli przedmiot ten zostanie później usunięty z ekspozycji, zwiększ poziom Niepokoju o 1.</span></p>",
-            "blurb": "Budynek, Sławny, Niesławny"
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 2 • <strong>Koszt</strong> 30 PZ, 6 jedn. drewna, 2 jedn. kamienia<br /><strong>Budowa</strong> Eksploracja (Trening) ST 20<br /><strong>Premia z przedmiotu</strong> +1 do testów Sztuki w ramach aktywności „Odpoczynek i Rozrywka”<br /><strong>Efekty</strong> Możesz podarować muzeum przedmiot magiczny poziomu 6 lub wyższego, jeśli ma szczególne znaczenie lub dużą wartość historyczną albo regionalną (według uznania MG). Za każdy taki dar zmniejsz Niepokój o 1. Jeśli później usuniesz przedmiot z wystawy, zwiększ Niepokój o 1.</span></p>",
+            "blurb": "Budynek, Sławny, Okryty niesławą"
         },
         "Noble Villa": {
-            "name": "Szlachecka willa",
-            "tokenName": "Szlachecka willa",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 2; <strong>Koszt</strong> 24 PB, 10 Drewno, 6 Luksusowe, 8 Kamień<br /><strong>Budowa</strong> Polityka (ekspercki) ST 19<br /><strong>Modernizacja z </strong>Posiadłość<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Poprawy Komfortu Życia i Stłumienia Zamieszek używając Polityki<br /><strong>Efekty</strong> Za każdym razem, gdy po raz pierwszy budujesz szlachecką willę w swojej turze Królestwa, zmniejsz Niepokoje o 2.</span></p>",
+            "name": "Willa Szlachecka",
+            "tokenName": "Willa Szlachecka",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 2 • <strong>Koszt</strong> 24 PZ, 10 jedn. drewna, 6 jedn. towarów luksusowych, 8 jedn. kamienia<br /><strong>Budowa</strong> Polityka (Ekspert) ST 19<br /><strong>Poprzednia budowla </strong>Rezydencja<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Poprawa Komfortu Życia” i testów Polityki w ramach aktywności „Łagodzenie Niepokoju”<br /><strong>Efekty</strong> Gdy wybudujesz pierwszą willę szlachecką w danej turze królestwa, zmniejsz Niepokój o 2.</span></p>",
             "blurb": "Budynek, Mieszkalny"
         },
         "Occult Shop": {
-            "name": "Sklep okultystyczny",
-            "tokenName": "Sklep okultystyczny",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 38 PB, 12 Drewno, 12 Luksusowe, 6 Kamień<br /><strong>Budowa</strong> Magia (mistrzowski) ST 32<br /><strong>Modernizacja z </strong>Sklep magiczny<br /><strong>Bonus przedmiotu</strong> +2 premia przedmiotu do Prognozowania<br /><strong>Efekty</strong> W celu określenia, jakie okultystyczne przedmioty magiczne są łatwo dostępne w sprzedaży w danej osadzie, traktuj poziom osady jako o jeden poziom wyższy od jej rzeczywistego poziomu. Efekt ten kumuluje się do trzech razy i nakłada się na inne sklepy, które działają w ten sposób w przypadku bardziej szczegółowych kategorii przedmiotów magicznych. Przebywając w osadzie, w której znajduje się sklep okultystyczny, otrzymujesz premię +2 do wszystkich testów związanych z Badaniem tajemniczych przedmiotów lub Przywoływaniem wiedzy na ten temat.</span></p>",
+            "name": "Sklep Okultystyczny",
+            "tokenName": "Sklep Okultystyczny",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 38 PZ, 12 jedn. drewna, 12 jedn. towarów luksusowych, 6 jedn. kamienia<br /><strong>Budowa</strong> Magia (Mistrz) ST 32<br /><strong>Poprzednia budowla </strong>Sklep Magiczny<br /><strong>Premia z przedmiotu</strong> +2 do testów aktywności „Odczytywanie Znaków”<br /><strong>Efekty</strong> Przy ustalaniu, jakie przedmioty związane z magią okultystyczną są łatwo dostępne w sprzedaży, traktuj poziom osady jako wyższy o jeden. Efekt ten kumuluje się do trzech razy, ale pokrywa się z podobnymi efektami sklepów specjalizujących się w węższych kategoriach przedmiotów magicznych. W osadzie ze sklepem okultystycznym zyskujesz premię z przedmiotu +2 do wszystkich testów w ramach akcji Badanie lub Przywołanie Wiedzy, gdy dotyczą zagadnień ezoterycznych.</span></p>",
             "blurb": "Budynek"
         },
         "Occult Shop (V&K)": {
-            "name": "Sklep okultystyczny (V&K)",
-            "tokenName": "Sklep okultystyczny",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 38 PB, 12 Drewno, 12 Luksusowe, 6 Kamień<br /><strong>Budowa</strong> Magia (mistrzowski) ST 32<br /><strong>Modernizacja z </strong>Sklep magiczny<br /><strong>Bonus przedmiotu</strong> +2 premia przedmiotu do Prognozowania i Nadprzyrodzonego Rozwiązania<br /><strong>Efekty</strong> W celu określenia, jakie okultystyczne przedmioty magiczne są łatwo dostępne w sprzedaży w danej osadzie, traktuj poziom osady jako o jeden poziom wyższy od jej rzeczywistego poziomu. Efekt ten kumuluje się do trzech razy i nakłada się na inne sklepy, które działają w ten sposób w przypadku bardziej szczegółowych kategorii przedmiotów magicznych. Przebywając w osadzie, w której znajduje się sklep okultystyczny, otrzymujesz premię +2 do wszystkich testów związanych z Badaniem tajemniczych przedmiotów lub Przywoływaniem wiedzy na ten temat.</span></p>",
+            "name": "Sklep Okultystyczny (V&K)",
+            "tokenName": "Sklep Okultystyczny",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 38 PZ, 12 jedn. drewna, 12 jedn. towarów luksusowych, 6 jedn. kamienia<br /><strong>Budowa</strong> Magia (Mistrz) ST 32<br /><strong>Poprzednia budowla </strong>Sklep Magiczny<br /><strong>Premia z przedmiotu</strong> +2 do testów aktywności „Odczytywanie Znaków” i „Nadprzyrodzone Rozwiązanie”<br /><strong>Efekty</strong> Przy ustalaniu, jakie przedmioty związane z magią okultystyczną są łatwo dostępne w sprzedaży, traktuj poziom osady jako wyższy o jeden. Efekt ten kumuluje się do trzech razy, ale pokrywa się z podobnymi efektami sklepów specjalizujących się w węższych kategoriach przedmiotów magicznych. W osadzie ze sklepem okultystycznym zyskujesz premię z przedmiotu +2 do wszystkich testów w ramach akcji Badanie lub Przywołanie Wiedzy, gdy dotyczą zagadnień ezoterycznych.</span></p>",
             "blurb": "Budynek"
         },
         "Opera House": {
             "name": "Opera",
             "tokenName": "Opera",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 2; <strong>Koszt</strong> 40 PB, 20 Drewno, 18 Luksusowe, 16 Kamień<br /><strong>Budowa</strong> Sztuka (mistrzowski) ST 34<br /><strong>Modernizacja z </strong>Teatr<br /><strong>Bonus przedmiotu</strong> +3 premia przedmiotu do Obchodów Świąt i Stworzenia Arcydzieła<br /><strong>Efekty</strong> Za każdym razem, gdy po raz pierwszy budujesz operę w swojej turze królestwa, zmniejszaj Niepokój o 4. Przebywając w osadzie z operą, otrzymujesz premię +3 do testów Występów wykonanych w celu Zarabiania.</span></p>",
-            "blurb": "Budynek, Gmach, Sławny, Niesławny"
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 2 • <strong>Koszt</strong> 40 PZ, 20 jedn. drewna, 18 jedn. towarów luksusowych, 16 jedn. kamienia<br /><strong>Budowa</strong> Sztuka (Mistrz) ST 34<br /><strong>Poprzednia budowla </strong>Teatr<br /><strong>Premia z przedmiotu</strong> +3 do testów aktywności „Obchody Święta” i „Stworzenie Arcydzieła”<br /><strong>Efekty</strong> Gdy wybudujesz pierwszą operę w danej turze królestwa, zmniejsz Niepokój o 4. W osadzie z operą zyskujesz premię z przedmiotu +3 do testów Występów w ramach akcji Zarabianie.</span></p>",
+            "blurb": "Budynek, Gmach, Sławny, Okryty niesławą"
         },
         "Orphanage": {
             "name": "Sierociniec",
             "tokenName": "Sierociniec",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 6 PB, 2 Drewno<br /><strong>Budowa</strong> Przemysł ST 16<br /><strong>Modernizacja z </strong>Domy<br /><strong>Efekty</strong> Za każdym razem, gdy po raz pierwszy budujesz sierociniec w turze Królestwa, zmniejsz Niepokoje o 1.</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 6 PZ, 2 jedn. drewna<br /><strong>Budowa</strong> Przemysł ST 16<br /><strong>Poprzednia budowla </strong>Domy<br /><strong>Efekty</strong> Gdy wybudujesz pierwszy sierociniec w danej turze królestwa, zmniejsz Niepokój o 1.</span></p>",
             "blurb": "Budynek, Mieszkalny"
         },
         "Palace": {
             "name": "Pałac",
             "tokenName": "Pałac",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 4; <strong>Koszt</strong> 108 PB, 20 Drewno, 12 Luksusowe, 15 Ruda, 20 Kamień<br /><strong>Budowa</strong> Obrona (mistrzowski), Przemysł (mistrzowski), Magia (mistrzowski) lub Rządzenie (mistrzowski) ST 34<br /><strong>Modernizacja z</strong> Zamek<br /><strong>Bonus przedmiotu</strong> +3 premia przedmiotu do Nowego Przywództwa, Przysięgi Wierności i Wysłania Wysłannika Dyplomatycznego i +3 premia przedmiotu do Obsadzania Armii, Regeneracji Armii lub Rekrutacji Armii (zobacz załącznik 3: Wojskowość)<br /><strong>Efekty</strong> Pałac można zbudować tylko w stolicy. Przy pierwszym zbudowaniu pałacu zmniejsz Niepokoje o 10.<br />Jeśli przeniesiesz swoją stolicę, pałac pozostawiony w tej stolicy pełni funkcję szlacheckiej willi zajmującej 4 działki. (Jeśli przedstawisz to poprzez umieszczenie dwóch szlacheckich willi na tych działkach, pamiętaj, aby zaznaczyć, że stanowią one jeden budynek, a nie dwie oddzielne konstrukcje). <br />Pałac w stolicy pozwala przywódcom bohaterów wykonywać 3 działania przywódcze podczas fazy działań w turze królestwa zamiast tylko 2. Ponadto, gdy królestwo posiada pałac, bohater pełniący rolę przywódczą władcy otrzymuje premię +3 do testów wykonywanych w celu rozstrzygnięcia akcji Przywództwa.</span></p>",
-            "blurb": "Budynek, Gmach, Sławny, Niesławny"
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 4 • <strong>Koszt</strong> 108 PZ, 20 jedn. drewna, 12 jedn. towarów luksusowych, 15 jedn. rudy, 20 jedn. kamienia<br /><strong>Budowa</strong> Obrona (Mistrz), Przemysł (Mistrz), Magia (Mistrz) lub Rządzenie (Mistrz), ST 34<br /><strong>Poprzednia budowla</strong> Zamek<br /><strong>Premia z przedmiotu</strong> +3 do testów aktywności „Zmiana Przywództwa”, „Przysięga Wierności” i „Wysłanie Poselstwa” oraz +3 do testów aktywności „Obsadzanie Umocnień”, „Odtworzenie Sił Armii” lub „Rekrutacja Armii” (zob. dodatek 3 „Wojskowość”)<br /><strong>Efekty</strong> Pałac możesz wybudować tylko w stolicy. Gdy wybudujesz pierwszy pałac, zmniejsz Niepokój o 10.<br />Po Przeniesieniu Stolicy pałac pozostawiony w dawnej stolicy działa jak willa szlachecka zajmująca 4 działki. Jeśli dla zobrazowania tego umieścisz na tych działkach dwie wille szlacheckie, zaznacz, że stanowią jeden budynek. <br />Pałac w stolicy pozwala BG pełniącym funkcje przywódcze podjąć 3 aktywności przywódcze zamiast 2 w fazie aktywności tury królestwa. Ponadto gdy królestwo ma już pałac, BG pełniący funkcję władcy zyskuje premię z przedmiotu +3 do testów rozstrzygających aktywności przywódcze.</span></p>",
+            "blurb": "Budynek, Gmach, Sławny, Okryty niesławą"
         },
         "Palace (V&K)": {
             "name": "Pałac (V&K)",
             "tokenName": "Pałac",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 4; <strong>Koszt</strong> 108 PB, 20 Drewno, 12 Luksusowe, 15 Ruda, 20 Kamień<br /><strong>Budowa</strong> Obrona (mistrzowski), Przemysł (mistrzowski), Magia (mistrzowski) lub Rządzenie (mistrzowski) ST 34<br /><strong>Modernizacja z</strong> Zamek<br /><strong>Bonus przedmiotu</strong> +3 premia przedmiotu do Nowego Przywództwa, Przysięgi Wierności i Wysłania Wysłannika Dyplomatycznego, Zarządzania Umowami Handlowymi, Zmiani Stolicy i +3 premia przedmiotu do Obsadzania Armii, Regeneracji Armii lub Rekrutacji Armii i Przetrenowania<br /><strong>Efekty</strong> Pałac można zbudować tylko w stolicy. Przy pierwszym zbudowaniu pałacu zmniejsz Niepokoje o 10.<br />Jeśli przeniesiesz swoją stolicę, pałac pozostawiony w tej stolicy pełni funkcję szlacheckiej willi zajmującej 4 działki. (Jeśli przedstawisz to poprzez umieszczenie dwóch szlacheckich willi na tych działkach, pamiętaj, aby zaznaczyć, że stanowią one jeden budynek, a nie dwie oddzielne konstrukcje).<br />Gdy twoje królestwo posiada pałac, postać gracza pełniąca rolę przywódczą otrzymuje premię +3 do testów związanych z akcjami Przywództwa.</span></p><p>Osada z pałacem zyskuje dwie akcje osadnicze na turę i zwiększa limit działań obywatelskich na turę w tej osadzie z jednego do trzech.</p><p>Jeśli przywódca wykorzystuje akcję „Budowa struktury” w osadzie z pałacem podczas swojej tury, akcja „Budowa struktury” może zostać wykorzystana do budowy struktury w dowolnej innej osadzie, ignorując limit działań obywatelskich na turę obowiązujący w tej osadzie. Budowa ta jest natomiast wliczana do limitu działań obywatelskich na turę obowiązującego w osadzie z pałacem, a do rzutu wykorzystuje się premię przedmiotową osady z pałacem.</p><p>Jeśli przywódca używa akcji „Budowa struktury”, aby zbudować w swojej turze kolejną osadę, a w tej turze w osadzie pałacowej wykonano dwie akcje „Budowa struktury”, co najmniej jedna z nich musi zostać wykorzystana do budowy struktury o cesze „Infrastruktura”.</p><p>Jeśli w ciągu jednej tury w osadzie pałacu wykonane zostaną trzy akcje budowy budowli (niezależnie od tego, czy wykorzystano do tego akcje osady, czy akcje przywódcy), co najmniej jedna z nich musi zostać wykorzystana do budowy budowli o cesze infrastruktury.</p><p>Jeśli osada osiągnęła rozmiar Miasteczka, produkuje jedną kostkę zasobów na turę. Jeśli osiągnęła rozmiar Miasta, liczba ta wzrasta do dwóch kostek zasobów na turę. Jeśli osiągnęła rozmiar Metropolii, liczba ta wzrasta do czterech kostek zasobów na turę. Te kostki zasobów są dodatkiem do jednej kostki zasobów, którą samo Miasto lub Metropolia generuje samodzielnie.</p><p>Tylko stolica królestwa może budować lub posiadać pałac. Jeśli osada niebędąca stolicą posiada pałac, należy go zastąpić zamkiem (a nie dwiema willami szlacheckimi, jak określono w opisie struktury pałacu). Jeśli królestwo później wykorzysta zdolność „Przeniesienie stolicy”, aby przenieść stolicę do tej osady, należy zastąpić zamek w tej osadzie pałacem.</p><p></p>",
-            "blurb": "Budynek, Gmach, Sławny, Niesławny"
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 4 • <strong>Koszt</strong> 108 PZ, 20 jedn. drewna, 12 jedn. towarów luksusowych, 15 jedn. rudy, 20 jedn. kamienia<br /><strong>Budowa</strong> Obrona (Mistrz), Przemysł (Mistrz), Magia (Mistrz) lub Rządzenie (Mistrz), ST 34<br /><strong>Poprzednia budowla</strong> Zamek<br /><strong>Premia z przedmiotu</strong> +3 do testów aktywności „Zmiana Przywództwa”, „Przysięga Wierności”, „Wysłanie Poselstwa”, „Zarządzaj Umowami Handlowymi” i „Przeniesienie Stolicy” oraz +3 do testów aktywności „Obsadzanie Umocnień”, „Odtworzenie Sił Armii”, „Rekrutacja Armii” lub „Ponowne Szkolenie”<br /><strong>Efekty</strong> Pałac możesz wybudować tylko w stolicy. Gdy wybudujesz pierwszy pałac, zmniejsz Niepokój o 10.<br />Po Przeniesieniu Stolicy pałac pozostawiony w dawnej stolicy działa jak willa szlachecka zajmująca 4 działki. Jeśli dla zobrazowania tego umieścisz na tych działkach dwie wille szlacheckie, zaznacz, że stanowią jeden budynek. <br />Gdy królestwo ma już pałac, BG pełniący funkcję władcy zyskuje premię z przedmiotu +3 do testów rozstrzygających aktywności przywódcze.</span></p><p>Osada z pałacem zyskuje dwie akcje osady na turę, a limit aktywności osadniczych w tej osadzie wzrasta z jednej do trzech na turę.</p><p>Jeśli przywódca w swojej turze podejmuje w osadzie z pałacem aktywność „Wzniesienie Budowli”, może dzięki niej wznieść budowlę w dowolnej innej osadzie, pomijając jej limit aktywności osadniczych na turę. Budowa wlicza się wtedy do limitu aktywności osadniczych osady z pałacem, a do rzutu stosuje się premię z przedmiotu tej właśnie osady.</p><p>Jeśli przywódca w swojej turze wykorzysta aktywność „Wzniesienie Budowli” w innej osadzie, a w osadzie z pałacem w tej samej turze podjęto dwie aktywności „Wzniesienie Budowli”, co najmniej jedną z tych dwóch aktywności trzeba przeznaczyć na budowlę z cechą Infrastruktura.</p><p>Jeśli w jednej turze podejmiesz w osadzie z pałacem trzy aktywności „Wzniesienie Budowli” (w ramach akcji osady lub akcji przywódcy), co najmniej jedną z nich musisz przeznaczyć na budowlę z cechą Infrastruktura.</p><p>Po osiągnięciu rozmiaru miasteczka osada zapewnia jedną Kość Zasobów na turę. Miasto zapewnia dwie, a metropolia cztery Kości Zasobów na turę. Miasta i metropolie doliczają te kości do jednej Kości Zasobów przysługującej im z racji rozmiaru.</p><p>Tylko stolica królestwa może wybudować lub posiadać pałac. Jeżeli pałac znajdzie się w osadzie innej niż stolica, zastąp go zamkiem. W tym wariancie pomiń zasadę o dwóch willach szlacheckich z opisu pałacu. Jeśli później przeniesiesz stolicę do tej osady w ramach aktywności „Przeniesienie Stolicy”, zastąp tamtejszy zamek pałacem.</p><p></p>",
+            "blurb": "Budynek, Gmach, Sławny, Okryty niesławą"
         },
         "Park": {
             "name": "Park",
             "tokenName": "Park",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 5 PB<br /><strong>Budowa</strong> Przyrodnictwo ST 18<br /><strong>Modernizacja z </strong>Menażeria<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Odpoczynku i Relaksu używając Przyrodnictwa<br /><strong>Efekty</strong> Za każdym razem, gdy budujesz park w swojej turze Królestwa, zmniejsz Niepokoje o 1.</span></p>",
-            "blurb": "Podwórze"
+            "publicNotes": "<hr />\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 5 PZ<br /><strong>Budowa</strong> Przyrodnictwo ST 18<br /><strong>Możliwe rozbudowy </strong>Menażeria<br /><strong>Premia z przedmiotu</strong> +1 do testów Przyrodnictwa w ramach aktywności „Odpoczynek i Rozrywka”<br /><strong>Efekty</strong> Gdy założysz pierwszy park w danej turze królestwa, zmniejsz Niepokój o 1.</span></p>",
+            "blurb": "Plac"
         },
         "Paved Streets": {
-            "name": "Brukowane ulice",
-            "tokenName": "Brukowane ulice",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> —; <strong>Koszt</strong> 12 PB, 6 Kamień<br /><strong>Budowa</strong> Przemysł (wytrenowany) ST 19<br /><strong>Efekty</strong> Przejście z jednej działki do sąsiedniej w sieci miejskiej zajmuje postaci tylko 5 minut, jeśli porusza się po utwardzonych ulicach. Aby zbudować utwardzone ulice, zaznacz pole wyboru „utwardzone ulice” w sieci miejskiej.</span></p>",
+            "name": "Brukowane Ulice",
+            "tokenName": "Brukowane Ulice",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> — • <strong>Koszt</strong> 12 PZ, 6 jedn. kamienia<br /><strong>Budowa</strong> Przemysł (Trening) ST 19<br /><strong>Efekty</strong> Przejście brukowanymi ulicami z jednej działki na sąsiednią na planie osady zajmuje postaci tylko 5 minut. Gdy wybrukujesz ulice, zaznacz odpowiednie pole na planie osady.</span></p>",
             "blurb": "Infrastruktura"
         },
         "Pier": {
-            "name": "Molo",
-            "tokenName": "Molo",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 16 PB, 2 Drewno<br /><strong>Budowa</strong> Żegluga ST 18<br /><strong>Modernizacja do </strong>Nabrzeże<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Wędkarstwa<br /><strong>Efekty</strong> Molo musi być zbudowane na działce przy granicy z wodą.</span></p>",
-            "blurb": "Podwórze"
+            "name": "Pomost",
+            "tokenName": "Pomost",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 16 PZ, 2 jedn. drewna<br /><strong>Budowa</strong> Żegluga ST 18<br /><strong>Możliwe rozbudowy </strong>Nabrzeże<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Wędkarstwo”<br /><strong>Efekty</strong> Pomost trzeba wybudować na działce przylegającej do granicy wodnej.</span></p>",
+            "blurb": "Plac"
         },
         "Pier (V&K)": {
-            "name": "Molo (V&K)",
-            "tokenName": "Molo (V&K)",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 16 PB, 2 Drewno<br /><strong>Budowa</strong> Żegluga ST 18<br /><strong>Modernizacja do </strong>Nabrzeże<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Wędkarstwa<br /><strong>Efekty</strong> Molo musi być zbudowane na działce przy granicy z wodą.</span><span style=\"font-family:Arial,sans-serif\">Osada z co najmniej jednym pomostem zmniejsza swoją Konsumpcję o jeden punkt.</span></p>",
-            "blurb": "Podwórze"
+            "name": "Pomost (V&K)",
+            "tokenName": "Pomost (V&K)",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 16 PZ, 2 jedn. drewna<br /><strong>Budowa</strong> Żegluga ST 18<br /><strong>Możliwe rozbudowy </strong>Nabrzeże<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Wędkarstwo”<br /><strong>Efekty</strong> Pomost trzeba wybudować na działce przylegającej do granicy wodnej. </span><span style=\"font-family:Arial,sans-serif\">Jeśli w osadzie jest co najmniej jeden pomost, jej Zużycie zmniejsza się o jeden.</span></p>",
+            "blurb": "Plac"
         },
         "Printing House": {
             "name": "Drukarnia",
             "tokenName": "Drukarnia",
-            "publicNotes": "<p><strong>Ilość pól</strong> 2; <strong>Koszt</strong> 48 PB, 14 Drewno, 12 Luksusowe<br /><strong>Budowa</strong> Przemysł (mistrzowski) ST 27<br /><strong>Bonus przedmiotu</strong> +2 premia przedmiotu do Poprawy Komfortu Życia i Stłumienia Zamieszek<br /><strong>Efekty</strong> Bohater przebywający w osadzie, w której znajduje się drukarnia, otrzymuje premię +2 do testów Zbierania informacji lub Badań nad dowolnym tematem w bibliotece lub podobnej instytucji.</p>",
+            "publicNotes": "<p><strong>Liczba działek</strong> 2 • <strong>Koszt</strong> 48 PZ, 14 jedn. drewna, 12 jedn. towarów luksusowych<br /><strong>Budowa</strong> Przemysł (Mistrz) ST 27<br /><strong>Premia z przedmiotu</strong> +2 do testów aktywności „Poprawa Komfortu Życia” i „Łagodzenie Niepokoju”<br /><strong>Efekty</strong> W osadzie z drukarnią BG zyskuje premię z przedmiotu +2 do testów Zbierania informacji lub Badania dowolnego tematu w bibliotece bądź podobnej budowli.</p>",
             "blurb": "Budynek, Gmach"
         },
         "Rubble": {
             "name": "Gruz",
             "tokenName": "Gruz",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> <br /><strong>Efekty</strong> Gruz powstaje przypadkowo, na przykład w wyniku niektórych wydarzeń w królestwie lub nieudanej akcji rozbiórki. Nie można budować na działce, na której znajduje się gruz; należy go usunąć poprzez udaną akcję Wyburzenia.</span></p>",
-            "blurb": "Podwórze"
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> <br /><strong>Efekty</strong> Gruz powstaje przypadkowo, na przykład wskutek niektórych wydarzeń w królestwie lub nieudanej aktywności „Rozbiórka”. Na działce pokrytej gruzem nie można budować. Aby go usunąć, trzeba z powodzeniem przeprowadzić Rozbiórkę.</span></p>",
+            "blurb": "Plac"
         },
         "Sacred Grove": {
             "name": "Święty Gaj",
             "tokenName": "Święty Gaj",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 36 PB<br /><strong>Budowa</strong> Przyrodnictwo (wytrenowany) ST 20<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Stłumienia Zamieszek używając Wiary<br /><strong>Efekty</strong> W celu określenia, jakie przedmioty magiczne pierwotnej magii są łatwo dostępne w sprzedaży w danej osadzie, należy traktować poziom osady jako o jeden poziom wyższy od jej rzeczywistego poziomu. Efekt ten kumuluje się maksymalnie trzy razy.</span></p>",
-            "blurb": "Podwórze"
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 36 PZ<br /><strong>Budowa</strong> Przyrodnictwo (Trening) ST 20<br /><strong>Premia z przedmiotu</strong> +1 do testów Folkloru w ramach aktywności „Łagodzenie Niepokoju”<br /><strong>Efekty</strong> Przy ustalaniu, jakie przedmioty związane z magią pierwotną są łatwo dostępne w sprzedaży, traktuj poziom osady jako wyższy o jeden. Efekt ten kumuluje się do trzech razy.</span></p>",
+            "blurb": "Plac"
         },
         "Secure Warehouse": {
-            "name": "Bezpieczny magazyn",
-            "tokenName": "Bezpieczny magazyn",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 2; <strong>Koszt</strong> 24 PB, 6 Drewno, 4 Ruda, 6 Kamień<br /><strong>Budowa</strong> Przemysł (ekspercki) ST 22<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Stworzenia Towarów Luksusowych<br /><strong>Efekty</strong> Każdy bezpieczny magazyn w twoim królestwie zwiększa maksymalną pojemność towarów luksusowych o 1.</span></p>",
+            "name": "Strzeżony Magazyn",
+            "tokenName": "Strzeżony Magazyn",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 2 • <strong>Koszt</strong> 24 PZ, 6 jedn. drewna, 4 jedn. rudy, 6 jedn. kamienia<br /><strong>Budowa</strong> Przemysł (Ekspert) ST 22<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Wytwarzanie Towarów Luksusowych”<br /><strong>Efekty</strong> Każdy strzeżony magazyn w królestwie zwiększa o 1 maksymalny zapas towarów luksusowych.</span></p>",
             "blurb": "Budynek"
         },
         "Sewer System": {
-            "name": "System kanalizacyjny",
-            "tokenName": "System kanalizacyjny",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> —; <strong>Koszt</strong> 24 PB, 8 Drewno, 8 Kamień<br /><strong>Budowa</strong> Inżynieria (ekspercki) ST 23<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Niejawnych Interesów<br /><strong>Efekty</strong> System kanalizacyjny zmniejsza Konsumpcje osady o 1. Posiadanie systemu kanalizacyjnego może również wpływać na niektóre wydarzenia w królestwie. Aby zbudować system kanalizacyjny, zaznacz pole wyboru „System kanalizacyjny” w sekcji „Siatka miejska”. (W przypadku metropolii infrastruktura ta automatycznie obejmuje wszystkie siatki miejskie).</span></p>",
+            "name": "Kanalizacja",
+            "tokenName": "Kanalizacja",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> — • <strong>Koszt</strong> 24 PZ, 8 jedn. drewna, 8 jedn. kamienia<br /><strong>Budowa</strong> Inżynieria (Ekspert) ST 23<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Potajemne Interesy”<br /><strong>Efekty</strong> Kanalizacja zmniejsza Zużycie osady o 1. Jej obecność może też wpłynąć na przebieg niektórych wydarzeń w królestwie. Po wybudowaniu kanalizacji zaznacz odpowiednie pole na planie osady. W metropolii ta infrastruktura automatycznie obejmuje wszystkie plany osady.</span></p>",
             "blurb": "Infrastruktura"
         },
         "Shrine": {
             "name": "Kapliczka",
             "tokenName": "Kapliczka",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 8 PB, 2 Drewno, 1 Kamień<br /><strong>Budowa</strong> Wiara (wytrenowany) ST 15<br /><strong>Modernizacja do </strong>Świątynia<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Obchodów Świąt<br /><strong>Efekty</strong> Przy ustalaniu, jakie boskie przedmioty magiczne są łatwo dostępne w sprzedaży w danej osadzie, traktuj poziom osady jako o jeden poziom wyższy od jej rzeczywistego poziomu. Efekt ten kumuluje się maksymalnie trzy razy, ale nie kumuluje się z tym samym efektem przyznawanym przez świątynie lub katedry.</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 8 PZ, 2 jedn. drewna, 1 jedn. kamienia<br /><strong>Budowa</strong> Folklor (Trening) ST 15<br /><strong>Możliwe rozbudowy </strong>Świątynia<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Obchody Święta”<br /><strong>Efekty</strong> Przy ustalaniu, jakie przedmioty związane z magią boską są łatwo dostępne w sprzedaży, traktuj poziom osady jako wyższy o jeden. Efekt ten kumuluje się do trzech razy, ale nie kumuluje się z takim samym efektem świątyń ani katedr.</span></p>",
             "blurb": "Budynek"
         },
         "Smithy": {
             "name": "Kuźnia",
             "tokenName": "Kuźnia",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 8 PB, 2 Drewno, 1 Ruda, 1 Kamień<br /><strong>Budowa</strong> Przemysł (wytrenowany) ST 18<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Handlu Towarami, +1 premia przedmiotu do Wyposażenia Armii (zobacz załącznik 3: Wojskowość)<br /><strong>Efekty</strong> Podczas pobytu w osadzie z kuźnią otrzymujesz premię +1 do testów Rzemiosła związanych z obróbką metalu.</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 8 PZ, 2 jedn. drewna, 1 jedn. rudy, 1 jedn. kamienia<br /><strong>Budowa</strong> Przemysł (Trening) ST 18<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Handel Towarami” oraz +1 do testów aktywności „Wyposażenie Armii” (zob. dodatek 3 „Wojskowość”)<br /><strong>Efekty</strong> W osadzie z kuźnią zyskujesz premię z przedmiotu +1 do testów Wytwarzania związanych z obróbką metalu.</span></p>",
             "blurb": "Budynek"
         },
         "Smithy (V&K)": {
             "name": "Kuźnia (V&K)",
             "tokenName": "Kuźnia",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 8 PB, 2 Drewno, 1 Ruda, 1 Kamień<br /><strong>Budowa</strong> Przemysł (wytrenowany) ST 18<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Handlu Towarami, +1 premia przedmiotu do Wyposażenia Armii, +1 premia przedmiotu do Wyczyszczenia Heksu używając Inżynerii<br /><strong>Efekty</strong> Podczas pobytu w osadzie z kuźnią otrzymujesz premię +1 do testów Rzemiosła związanych z obróbką metalu.</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 8 PZ, 2 jedn. drewna, 1 jedn. rudy, 1 jedn. kamienia<br /><strong>Budowa</strong> Przemysł (Trening) ST 18<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Handel Towarami”, +1 do testów aktywności „Wyposażenie Armii” i +1 do testów Inżynierii w ramach aktywności „Oczyszczenie Heksu”<br /><strong>Efekty</strong> W osadzie z kuźnią zyskujesz premię z przedmiotu +1 do testów Wytwarzania związanych z obróbką metalu.</span></p>",
             "blurb": "Budynek"
         },
         "Specialized Artisan": {
-            "name": "Wyspecjalizowany rzemieślnik",
-            "tokenName": "Wyspecjalizowany rzemieślnik",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 10 PB, 4 Drewno, 1 Luksusowe<br /><strong>Budowa</strong> Handel (ekspercki) ST 19<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Stworzenia Towarów Luksusowych<br /><strong>Efekty</strong> Podczas pobytu w osadzie specjalizującej się w rzemiośle otrzymujesz premię +1 do testów Rzemiosła wykonywanych w celu wytworzenia specjalistycznych przedmiotów, takich jak biżuteria.</span></p>",
+            "name": "Wyspecjalizowany Rzemieślnik",
+            "tokenName": "Wyspecjalizowany Rzemieślnik",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 10 PZ, 4 jedn. drewna, 1 jedn. towarów luksusowych<br /><strong>Budowa</strong> Handel (Ekspert) ST 19<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Wytwarzanie Towarów Luksusowych”<br /><strong>Efekty</strong> W osadzie z wyspecjalizowanym rzemieślnikiem zyskujesz premię z przedmiotu +1 do testów Wytwarzania specjalistycznych wyrobów, takich jak biżuteria.</span></p>",
             "blurb": "Budynek"
         },
         "Stable": {
             "name": "Stajnia",
             "tokenName": "Stajnia",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 10 PB, 2 Drewno<br /><strong>Budowa</strong> Przyrodnictwo (wytrenowany) ST 18<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Zawarcia Umowy Handlowej</span></p>",
-            "blurb": "Podwórze"
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 10 PZ, 2 jedn. drewna<br /><strong>Budowa</strong> Przyrodnictwo (Trening) ST 18<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Zawarcie Umowy Handlowej”</span></p>",
+            "blurb": "Plac"
         },
         "Stockyard": {
-            "name": "Zagroda",
-            "tokenName": "Zagroda",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 4; <strong>Koszt</strong> 20 PB, 4 Drewno<br /><strong>Budowa</strong> Przemysł ST 18<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Gromadzenia Żywego Inwentarza<br /><strong>Efekty</strong> Osada posiadająca co najmniej jedną zagrodę dla bydła zmniejsza swoją Konsumpcję o 1.</span></p>",
-            "blurb": "Podwórze"
+            "name": "Zagroda dla Zwierząt",
+            "tokenName": "Zagroda dla Zwierząt",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 4 • <strong>Koszt</strong> 20 PZ, 4 jedn. drewna<br /><strong>Budowa</strong> Przemysł ST 18<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Gromadzenie Żywego Inwentarza”<br /><strong>Efekty</strong> Jeśli w osadzie jest co najmniej jedna zagroda dla zwierząt, jej Zużycie zmniejsza się o 1.</span></p>",
+            "blurb": "Plac"
         },
         "Stonemason": {
             "name": "Kamieniarz",
             "tokenName": "Kamieniarz",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 2; <strong>Koszt</strong> 16 PB, 2 Drewno<br /><strong>Budowa</strong> Przemysł (wytrenowany) ST 18<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Utworzenia Miejsca Pracy (kamieniołom).<br /><strong>Efekty</strong> Każdy kamieniarz w twoim królestwie zwiększa maksymalną pojemność towarów kamiennych o 1.</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 2 • <strong>Koszt</strong> 16 PZ, 2 jedn. drewna<br /><strong>Budowa</strong> Przemysł (Trening) ST 18<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Utworzenie Miejsca Pracy” (kamieniołom)<br /><strong>Efekty</strong> Każdy kamieniarz w królestwie zwiększa o 1 maksymalny zapas kamienia.</span></p>",
             "blurb": "Budynek"
         },
         "Tannery": {
             "name": "Garbarnia",
             "tokenName": "Garbarnia",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 6 PB, 2 Drewno<br /><strong>Budowa</strong> Przemysł (wytrenowany) ST 18<br /><strong>Bonus przedmiotu</strong> +1 do Handlu Towarami<br /><strong>Efekty</strong> Garbarnia nie może dzielić bloku z żadną zabudową mieszkalną, z wyjątkiem kamienic.</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 6 PZ, 2 jedn. drewna<br /><strong>Budowa</strong> Przemysł (Trening) ST 18<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Handel Towarami”<br /><strong>Efekty</strong> Garbarnia może się znajdować w jednym kwartale z budowlami o cesze Mieszkalny tylko wtedy, gdy są to kamienice.</span></p>",
             "blurb": "Budynek"
         },
         "Tavern, Dive": {
-            "name": "Tawerna, speluna",
-            "tokenName": "Tawerna, speluna",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 12 PB, 1 Drewno<br /><strong>Budowa</strong> Handel (wytrenowany) ST 15<br /><strong>Modernizacja do</strong> Tawerna, popularna<br /><strong>Efekty</strong> Kiedy po raz pierwszy budujesz małą tawernę w turze Królestwa, zmniejsz Niepokoje o 1, ale zwiększ Przestępczość o 1.</span></p>",
+            "name": "Tawerna – Speluna",
+            "tokenName": "Tawerna – Speluna",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 12 PZ, 1 jedn. drewna<br /><strong>Budowa</strong> Handel (Trening) ST 15<br /><strong>Możliwe rozbudowy</strong> Popularna Tawerna<br /><strong>Efekty</strong> Gdy wybudujesz pierwszą spelunę w danej turze królestwa, zmniejsz Niepokój o 1, ale zwiększ Przestępczość o 1.</span></p>",
             "blurb": "Budynek"
         },
         "Tavern, Dive (V&K)": {
-            "name": "Tawerna, speluna (V&K)",
-            "tokenName": "Tawerna, speluna",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 12 PB, 1 Drewno<br /></span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Budowa</strong> Handel (wytrenowany) ST 15<br /></span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Modernizacja do</strong> Tawerna, popularna</span></p>\n<p><strong>Bonus przedmiotu</strong>:<strong> </strong>+1 premia przedmiotu do Wyczyszczenia Heksa używając Eksploracji</p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Efekty</strong> Kiedy po raz pierwszy budujesz małą tawernę w turze Królestwa, zmniejsz Niepokoje o 1, ale zwiększ Przestępczość o 1.</span></p>",
+            "name": "Tawerna – Speluna (V&K)",
+            "tokenName": "Tawerna – Speluna",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 12 PZ, 1 jedn. drewna<br /></span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Budowa</strong> Handel (Trening) ST 15<br /></span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Możliwe rozbudowy</strong> Popularna Tawerna</span></p>\n<p><strong>Premia z przedmiotu</strong><strong> </strong>+1 do testów Eksploracji w ramach aktywności „Oczyszczenie Heksu”</p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Efekty</strong> Gdy wybudujesz pierwszą spelunę w danej turze królestwa, zmniejsz Niepokój o 1, ale zwiększ Przestępczość o 1.</span></p>",
             "blurb": "Budynek"
         },
         "Tavern, Luxury": {
-            "name": "Tawerna, luksusowa",
-            "tokenName": "Tawerna, luksusowa",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 2; <strong>Koszt</strong> 48 PB, 10 Drewno, 8 Luksusowe, 8 Kamień<br /><strong>Budowa</strong> Handel (mistrzowski) ST 26<br /><strong>Modernizacja z </strong>Tawerna, popularna<br /><strong>Modernizacja do </strong>Tawerna, światowej klasy<br /><strong>Bonus przedmiotu</strong> +2 premia przedmiotu do Wynajęcia Poszukiwaczy Przygód i Odpoczynku i Relaksu używając Handlu<br /><strong>Efekty</strong> Kiedy po raz pierwszy budujesz luksusową tawernę w turze Królestwa, zmniejsz Niepokoje o 1k4+1. Jeśli próbujesz wykonać test Występów, aby uzyskać dochód w osadzie z luksusową tawerną, otrzymujesz premię +2 do testu. Wszystkie testy Zbierania Informacji w osadzie z co najmniej jedną luksusową tawerną otrzymują premię +2.</span></p>",
+            "name": "Luksusowa Tawerna",
+            "tokenName": "Luksusowa Tawerna",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 2 • <strong>Koszt</strong> 48 PZ, 10 jedn. drewna, 8 jedn. towarów luksusowych, 8 jedn. kamienia<br /><strong>Budowa</strong> Handel (Mistrz) ST 26<br /><strong>Poprzednia budowla </strong>Popularna Tawerna<br /><strong>Możliwe rozbudowy </strong>Tawerna Światowej Klasy<br /><strong>Premia z przedmiotu</strong> +2 do testów aktywności „Wynajęcie Poszukiwaczy Przygód” i testów Handlu w ramach aktywności „Odpoczynek i Rozrywka”<br /><strong>Efekty</strong> Gdy wybudujesz pierwszą luksusową tawernę w danej turze królestwa, zmniejsz Niepokój o 1k4+1. W osadzie z luksusową tawerną zyskujesz premię z przedmiotu +2 do testów Występów w ramach akcji Zarabianie. Jeśli w osadzie jest co najmniej jedna luksusowa tawerna, wszystkie testy Zbierania informacji otrzymują premię z przedmiotu +2.</span></p>",
             "blurb": "Budynek, Sławny"
         },
         "Tavern, Luxury (V&K)": {
-            "name": "Tawerna, luksusowa (V&K)",
-            "tokenName": "Tawerna, luksusowa",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 2; <strong>Koszt</strong> 48 PB, 10 Drewno, 8 Luksusowe, 8 Kamień<br /><strong>Budowa</strong> Handel (mistrzowski) ST 26<br /><strong>Modernizacja z </strong>Tawerna, popularna<br /><strong>Modernizacja do </strong>Tawerna, światowej klasy<br /><strong>Bonus przedmiotu</strong> +2 premia przedmiotu do Wynajęcia Poszukiwaczy Przygód i Odpoczynku, Rozpoznania Heksu, Odpoczynku i Relaksu używając Handlu<br /><strong>Efekty</strong> Kiedy po raz pierwszy budujesz luksusową tawernę w turze Królestwa, zmniejsz Niepokoje o 1k4+1. Jeśli próbujesz wykonać test Występów, aby uzyskać dochód w osadzie z luksusową tawerną, otrzymujesz premię +2 do testu. Wszystkie testy Zbierania Informacji w osadzie z co najmniej jedną luksusową tawerną otrzymują premię +2.</span></p>",
+            "name": "Luksusowa Tawerna (V&K)",
+            "tokenName": "Luksusowa Tawerna",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 2 • <strong>Koszt</strong> 48 PZ, 10 jedn. drewna, 8 jedn. towarów luksusowych, 8 jedn. kamienia<br /><strong>Budowa</strong> Handel (Mistrz) ST 26<br /><strong>Poprzednia budowla </strong>Popularna Tawerna<br /><strong>Możliwe rozbudowy </strong>Tawerna Światowej Klasy<br /><strong>Premia z przedmiotu</strong> +2 do testów aktywności „Wynajęcie Poszukiwaczy Przygód” i „Rozpoznanie Heksu” oraz testów Handlu w ramach aktywności „Odpoczynek i Rozrywka”<br /><strong>Efekty</strong> Gdy wybudujesz pierwszą luksusową tawernę w danej turze królestwa, zmniejsz Niepokój o 1k4+1. W osadzie z luksusową tawerną zyskujesz premię z przedmiotu +2 do testów Występów w ramach akcji Zarabianie. Jeśli w osadzie jest co najmniej jedna luksusowa tawerna, wszystkie testy Zbierania informacji otrzymują premię z przedmiotu +2.</span></p>",
             "blurb": "Budynek, Sławny"
         },
         "Tavern, Popular": {
-            "name": "Tawerna, popularna",
-            "tokenName": "Tawerna, popularna",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 24 PB, 6 Drewno, 2 Kamień<br /><strong>Budowa</strong> Handel (ekspercki) ST 18<br /><strong>Modernizacja z </strong>Tawerna, speluna<br /><strong>Modernizacja do </strong>Tawerna, luksusowa<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Wynajęcia Poszukiwaczy Przygód i Odpoczynku i Relaksu używając Handlu<br /><strong>Efekty</strong> Kiedy po raz pierwszy budujesz popularną tawernę w turze Królestwa, zmniejsz Niepokoje o 2. Jeśli próbujesz wykonać test Występów, aby Zarabiać w osadzie z popularną tawerną, otrzymujesz premię +1 do testu. Wszystkie testy Zbierania Informacji w osadzie z co najmniej jedną popularną tawerną otrzymują premię +1.</span></p>",
+            "name": "Popularna Tawerna",
+            "tokenName": "Popularna Tawerna",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 24 PZ, 6 jedn. drewna, 2 jedn. kamienia<br /><strong>Budowa</strong> Handel (Ekspert) ST 18<br /><strong>Poprzednia budowla </strong>Tawerna – Speluna<br /><strong>Możliwe rozbudowy </strong>Luksusowa Tawerna<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Wynajęcie Poszukiwaczy Przygód” i testów Handlu w ramach aktywności „Odpoczynek i Rozrywka”<br /><strong>Efekty</strong> Gdy wybudujesz pierwszą popularną tawernę w danej turze królestwa, zmniejsz Niepokój o 2. W osadzie z popularną tawerną zyskujesz premię z przedmiotu +1 do testów Występów w ramach akcji Zarabianie. Jeśli w osadzie jest co najmniej jedna popularna tawerna, wszystkie testy Zbierania informacji otrzymują premię z przedmiotu +1.</span></p>",
             "blurb": "Budynek"
         },
         "Tavern, Popular (V&K)": {
-            "name": "Tawerna, popularna (V&K)",
-            "tokenName": "Tawerna, popularna",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 24 PB, 6 Drewno, 2 Kamień<br /><strong>Budowa</strong> Handel (ekspercki) ST 18<br /><strong>Modernizacja z </strong>Tawerna, speluna<br /><strong>Modernizacja do </strong>Tawerna, luksusowa<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Wynajęcia Poszukiwaczy Przygód, Rozpoznania Heksu i Odpoczynku i Relaksu używając Handlu<br /><strong>Efekty</strong> Kiedy po raz pierwszy budujesz popularną tawernę w turze Królestwa, zmniejsz Niepokoje o 2. Jeśli próbujesz wykonać test Występów, aby Zarabiać w osadzie z popularną tawerną, otrzymujesz premię +1 do testu. Wszystkie testy Zbierania Informacji w osadzie z co najmniej jedną popularną tawerną otrzymują premię +1.</span></p>",
+            "name": "Popularna Tawerna (V&K)",
+            "tokenName": "Popularna Tawerna",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 24 PZ, 6 jedn. drewna, 2 jedn. kamienia<br /><strong>Budowa</strong> Handel (Ekspert) ST 18<br /><strong>Poprzednia budowla </strong>Tawerna – Speluna<br /><strong>Możliwe rozbudowy </strong>Luksusowa Tawerna<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Wynajęcie Poszukiwaczy Przygód” i „Rozpoznanie Heksu” oraz testów Handlu w ramach aktywności „Odpoczynek i Rozrywka”<br /><strong>Efekty</strong> Gdy wybudujesz pierwszą popularną tawernę w danej turze królestwa, zmniejsz Niepokój o 2. W osadzie z popularną tawerną zyskujesz premię z przedmiotu +1 do testów Występów w ramach akcji Zarabianie. Jeśli w osadzie jest co najmniej jedna popularna tawerna, wszystkie testy Zbierania informacji otrzymują premię z przedmiotu +1.</span></p>",
             "blurb": "Budynek"
         },
         "Tavern, World-Class": {
-            "name": "Tawerna, światowej klasy",
-            "tokenName": "Tawerna, światowej klasy",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 2; <strong>Koszt</strong> 64 PB, 18 Drewno, 15 Luksusowe, 15 Kamień<br /><strong>Budowa</strong> Handel (mistrzowski) ST 34<br /><strong>Modernizacja z </strong>Tawerna, luksusowa<br /><strong>Bonus przedmiotu</strong> +3 premia przedmiotu do Wynajęcia Poszukiwaczy Przygód i Odpoczynku i Relaksu używając Handlu i Naprawy Reputacji (Konflikt)<br /><strong>Efekty</strong> Kiedy po raz pierwszy zbudujesz światowej klasy tawernę w turze Królestwa, zmniejsz Niepokoje o 2k4. Jeśli spróbujesz wykonać test Występów, aby Zarabiać w osadzie ze światowej klasy tawerną, otrzymasz premię +3 do testu. Wszystkie testy Zbierania Informacji w osadzie ze światowej klasy tawerną otrzymują premię +3.</span></p>",
+            "name": "Tawerna Światowej Klasy",
+            "tokenName": "Tawerna Światowej Klasy",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 2 • <strong>Koszt</strong> 64 PZ, 18 jedn. drewna, 15 jedn. towarów luksusowych, 15 jedn. kamienia<br /><strong>Budowa</strong> Handel (Mistrz) ST 34<br /><strong>Poprzednia budowla </strong>Luksusowa Tawerna<br /><strong>Premia z przedmiotu</strong> +3 do testów aktywności „Wynajęcie Poszukiwaczy Przygód”, testów Handlu w ramach aktywności „Odpoczynek i Rozrywka” i testów aktywności „Odbudowa Reputacji” (Niesnaski)<br /><strong>Efekty</strong> Gdy wybudujesz pierwszą tawernę światowej klasy w danej turze królestwa, zmniejsz Niepokój o 2k4. W osadzie z tawerną światowej klasy zyskujesz premię z przedmiotu +3 do testów Występów w ramach akcji Zarabianie. Jeśli w osadzie jest co najmniej jedna tawerna światowej klasy, wszystkie testy Zbierania informacji otrzymują premię z przedmiotu +3.</span></p>",
             "blurb": "Budynek, Gmach, Sławny"
         },
         "Tavern, World-Class (V&K)": {
-            "name": "Tawerna, światowej klasy (V&K)",
-            "tokenName": "Tawerna, światowej klasy",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 2; <strong>Koszt</strong> 64 PB, 18 Drewno, 15 Luksusowe, 15 Kamień<br /><strong>Budowa</strong> Handel (mistrzowski) ST 34<br /><strong>Modernizacja z </strong>Tawerna, luksusowa<br /><strong>Bonus przedmiotu</strong> +3 premia przedmiotu do Wynajęcia Poszukiwaczy Przygód i Odpoczynku i Relaksu używając Handlu, Rozpoznania Heksu i Naprawy Reputacji (Konflikt)<br /><strong>Efekty</strong> Kiedy po raz pierwszy zbudujesz światowej klasy tawernę w turze Królestwa, zmniejsz Niepokoje o 2k4. Jeśli spróbujesz wykonać test Występów, aby Zarabiać w osadzie ze światowej klasy tawerną, otrzymasz premię +3 do testu. Wszystkie testy Zbierania Informacji w osadzie ze światowej klasy tawerną otrzymują premię +3.</span></p>",
+            "name": "Tawerna Światowej Klasy (V&K)",
+            "tokenName": "Tawerna Światowej Klasy",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 2 • <strong>Koszt</strong> 64 PZ, 18 jedn. drewna, 15 jedn. towarów luksusowych, 15 jedn. kamienia<br /><strong>Budowa</strong> Handel (Mistrz) ST 34<br /><strong>Poprzednia budowla </strong>Luksusowa Tawerna<br /><strong>Premia z przedmiotu</strong> +3 do testów aktywności „Wynajęcie Poszukiwaczy Przygód”, testów Handlu w ramach aktywności „Odpoczynek i Rozrywka” oraz testów aktywności „Rozpoznanie Heksu” i „Odbudowa Reputacji” (Niesnaski)<br /><strong>Efekty</strong> Gdy wybudujesz pierwszą tawernę światowej klasy w danej turze królestwa, zmniejsz Niepokój o 2k4. W osadzie z tawerną światowej klasy zyskujesz premię z przedmiotu +3 do testów Występów w ramach akcji Zarabianie. Jeśli w osadzie jest co najmniej jedna tawerna światowej klasy, wszystkie testy Zbierania informacji otrzymują premię z przedmiotu +3.</span></p>",
             "blurb": "Budynek, Gmach, Sławny"
         },
         "Temple": {
             "name": "Świątynia",
             "tokenName": "Świątynia",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 2; <strong>Koszt</strong> 32 PB, 6 Drewno, 6 Kamień<br /><strong>Budowa</strong> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=24\">Wiara</a> (wytrenowany) ST 23<br /><strong>Modernizacja z </strong>Kapliczka<br /><strong>Modernizacja do </strong>Katedra<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Obchodów Świąt i Zapewnienia Opieki<br /><strong>Efekty</strong> Za każdym razem, gdy po raz pierwszy budujesz świątynię w turze Królestwa, zmniejsz Niepokoje o 2. Poziom osady traktuj jako o jeden poziom wyższy od rzeczywistego poziomu w celu określenia, jakie boskie przedmioty magiczne są łatwo dostępne do sprzedaży w tej osadzie. Efekt ten kumuluje się maksymalnie trzy razy, ale nie kumuluje się z tym samym efektem przyznawanym przez kapliczki lub katedry.</span></p>",
-            "blurb": "Budynek, Sławny, Niesławny"
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 2 • <strong>Koszt</strong> 32 PZ, 6 jedn. drewna, 6 jedn. kamienia<br /><strong>Budowa</strong> <a href=\"https://2e.aonprd.com/Skills.aspx?ID=24\">Folklor</a> (Trening), ST 23<br /><strong>Poprzednia budowla </strong>Kapliczka<br /><strong>Możliwe rozbudowy </strong>Katedra<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Obchody Święta” i „Opieka nad Mieszkańcami”<br /><strong>Efekty</strong> Gdy wybudujesz pierwszą świątynię w danej turze królestwa, zmniejsz Niepokój o 2. Przy ustalaniu, jakie przedmioty związane z magią boską są łatwo dostępne w sprzedaży, traktuj poziom osady jako wyższy o jeden. Efekt ten kumuluje się do trzech razy, ale nie kumuluje się z takim samym efektem kapliczek ani katedr.</span></p>",
+            "blurb": "Budynek, Sławny, Okryty niesławą"
         },
         "Tenement": {
             "name": "Kamienica",
             "tokenName": "Kamienica",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 1 PB, 1 Drewno<br /><strong>Budowa</strong> Przemysł ST 14<br /><strong>Modernizacja do </strong>Domy<br /><strong>Ruina</strong> +1 do Ruiny według własnego wyboru<br /><strong>Efekty</strong> Za każdym razem, gdy po raz pierwszy budujesz kamienice w każdej turze Królestwa, zmniejsz Niepokoje o 1.</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 1 PZ, 1 jedn. drewna<br /><strong>Budowa</strong> Przemysł ST 14<br /><strong>Możliwe rozbudowy </strong>Domy<br /><strong>Ruina</strong> +1 do wybranej kategorii Ruiny<br /><strong>Efekty</strong> Gdy wybudujesz pierwszą kamienicę w danej turze królestwa, zmniejsz Niepokój o 1.</span></p>",
             "blurb": "Budynek, Mieszkalny"
         },
         "Theater": {
             "name": "Teatr",
             "tokenName": "Teatr",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 2; <strong>Koszt</strong> 24 PB, 8 Drewno, 3 Kamień<br /><strong>Budowa</strong> Sztuka (ekspercki) ST 26<br /><strong>Modernizacja z </strong>Hala festiwalowa<br /><strong>Modernizacja do</strong> Opera<br /><strong>Bonus przedmiotu</strong> +2 premia przedmiotu do Obchodów Świąt.<br /><strong>Efekty</strong> Za każdym razem, gdy budujesz teatr w swojej turze Królestwa, zmniejszaj Niepokoje o 1. Będąc w osadzie z teatrem, otrzymujesz premię +2 do testów Występów wykonanych w celu Zarabiania.</span></p>",
+            "publicNotes": "<hr />\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 2 • <strong>Koszt</strong> 24 PZ, 8 jedn. drewna, 3 jedn. kamienia<br /><strong>Budowa</strong> Sztuka (Ekspert) ST 26<br /><strong>Poprzednia budowla </strong>Sala Uroczystości<br /><strong>Możliwe rozbudowy</strong> Opera<br /><strong>Premia z przedmiotu</strong> +2 do testów aktywności „Obchody Święta”<br /><strong>Efekty</strong> Gdy wybudujesz pierwszy teatr w danej turze królestwa, zmniejsz Niepokój o 1. W osadzie z teatrem zyskujesz premię z przedmiotu +2 do testów Występów w ramach akcji Zarabianie.</span></p>",
             "blurb": "Budynek"
         },
         "Thieves' Guild": {
-            "name": "Gildia złodziei",
-            "tokenName": "Gildia złodziei",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 25 PB, 4 Drewno<br /><strong>Budowa</strong> Intryga (wytrenowany) ST 20<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Infiltracji<br /><strong>Ruina</strong> +1 Przestępczość<br /><strong>Efekty</strong> Podczas pobytu w osadzie gildii złodziei otrzymujesz premię +1 do Tworzenia Fałszerstw.</span></p>",
-            "blurb": "Budynek, Niesławny"
+            "name": "Gildia Złodziei",
+            "tokenName": "Gildia Złodziei",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 25 PZ, 4 jedn. drewna<br /><strong>Budowa</strong> Intrygi (Trening) ST 20<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Infiltracja”<br /><strong>Ruina</strong> Przestępczość +1<br /><strong>Efekty</strong> W osadzie z gildią złodziei zyskujesz premię z przedmiotu +1 do testów Fałszerstwa.</span></p>",
+            "blurb": "Budynek, Okryty niesławą"
         },
         "Town Hall": {
             "name": "Ratusz",
             "tokenName": "Ratusz",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 2; <strong>Koszt</strong> 22 PB, 4 Drewno, 4 Kamień<br /><strong>Budowa</strong> Obrona (wytrenowany), Przemysł (wytrenowany), Magia (wytrenowany) lub Rządzenie (wytrenowany) ST 16<br /><strong>Modernizacja do</strong> Zamek<br /><strong>Efekty</strong> Za każdym razem, gdy po raz pierwszy budujesz ratusz w turze królestwa, zmniejsz Niepokoje o 1. Ratusz w stolicy pozwala przywódcom bohaterów wykonać 3 akcje Przywództwa podczas fazy Akcji w turze królestwa zamiast tylko 2.</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 2 • <strong>Koszt</strong> 22 PZ, 4 jedn. drewna, 4 jedn. kamienia<br /><strong>Budowa</strong> Obrona (Trening), Przemysł (Trening), Magia (Trening) lub Rządzenie (Trening), ST 16<br /><strong>Możliwe rozbudowy</strong> Zamek<br /><strong>Efekty</strong> Gdy wybudujesz pierwszy ratusz w danej turze królestwa, zmniejsz Niepokój o 1. Ratusz w stolicy pozwala BG pełniącym funkcje przywódcze podjąć 3 aktywności przywódcze zamiast 2 w fazie aktywności tury królestwa.</span></p>",
             "blurb": "Budynek, Gmach"
         },
         "Town Hall (V&K)": {
             "name": "Ratusz (V&K)",
             "tokenName": "Ratusz",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 2; <strong>Koszt</strong> 22 PB, 4 Drewno, 4 Kamień<br /></span></p><p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Budowa</strong> Obrona (wytrenowany), Przemysł (wytrenowany), Magia (wytrenowany) lub Rządzenie (wytrenowany) ST 16</span></p><p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Bonus przedmiotu</strong>: +1 premia przedmiotu do Zarządzania Umowami Handlowymi i Przeszkolenia</span></p><p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Modernizacja do</strong> Zamek</span></p><p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Efekty</strong> Za każdym razem, gdy po raz pierwszy budujesz ratusz w danej turze królestwa, zmniejsz Niepokój o 1.</span></p><p>Osada z ratuszem zyskuje jedną akcję osadniczą na turę i zwiększa limit akcji obywatelskich na turę w tej osadzie z jednej do dwóch.</p><p>Jeśli w ciągu jednej tury w osadzie wykonuje się dwie akcje budowy struktury (niezależnie od tego, czy korzysta się z akcji osady, czy akcji przywódcy), co najmniej jedna z nich musi zostać wykorzystana do budowy struktury z cechą infrastruktury.</p><p>Jeśli osada osiągnęła rozmiar Miasta, produkuje jedną kostkę zasobów na turę.</p><p></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 2 • <strong>Koszt</strong> 22 PZ, 4 jedn. drewna, 4 jedn. kamienia<br /></span></p><p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Budowa</strong> Obrona (Trening), Przemysł (Trening), Magia (Trening) lub Rządzenie (Trening), ST 16</span></p><p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Zarządzaj Umowami Handlowymi” i „Ponowne Szkolenie”</span></p><p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Możliwe rozbudowy</strong> Zamek</span></p><p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Efekty</strong> Gdy wybudujesz pierwszy ratusz w danej turze królestwa, zmniejsz Niepokój o 1. </span></p><p>Osada z ratuszem zyskuje jedną akcję osady na turę, a limit aktywności osadniczych w tej osadzie wzrasta z jednej do dwóch na turę.</p><p>Jeśli w jednej turze podejmiesz w osadzie dwie aktywności „Wzniesienie Budowli” (w ramach akcji osady lub akcji przywódcy), co najmniej jedną z nich musisz przeznaczyć na budowlę z cechą Infrastruktura.</p><p>Po osiągnięciu rozmiaru miasteczka osada zapewnia jedną Kość Zasobów na turę.</p><p></p>",
             "blurb": "Budynek, Gmach"
         },
         "Trade Shop": {
-            "name": "Sklep handlowy",
-            "tokenName": "Sklep handlowy",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 10 PB, 2 Drewno<br /><strong>Budowa</strong> Handel (wytrenowany) ST 18<br /><strong>Modernizacja do</strong> Hala gildii<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Zakupu Towarów<br /><strong>Efekty</strong> Budując sklep, należy określić jego rodzaj, np. piekarnia, stolarz, krawiec itp. Przebywając w osadzie, w której znajduje się sklep, otrzymujesz premię +1 do wszystkich związanych z nim testów Rzemiosła.</span></p>",
+            "name": "Sklep Branżowy",
+            "tokenName": "Sklep Branżowy",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 10 PZ, 2 jedn. drewna<br /><strong>Budowa</strong> Handel (Trening) ST 18<br /><strong>Możliwe rozbudowy</strong> Siedziba Gildii<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Zakup Towarów”<br /><strong>Efekty</strong> Budując sklep branżowy, określ jego specjalność. Może to być np. piekarnia, stolarnia lub zakład krawiecki. W osadzie z takim sklepem zyskujesz premię z przedmiotu +1 do wszystkich testów Rzemiosła związanych z tą branżą.</span></p>",
             "blurb": "Budynek"
         },
         "University": {
             "name": "Uniwersytet",
             "tokenName": "Uniwersytet",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 4; <strong>Koszt</strong> 78 PB, 18 Drewno, 18 Luksusowe, 18 Kamień<br /><strong>Budowa</strong> Oświata (mistrzowski) ST 34<br /><strong>Modernizacja z </strong>Akademia<br /><strong>Bonus przedmiotu</strong> +3 premia przedmiotu do Kreatywnego Rozwiązania<br /><strong>Efekty</strong> Podczas pobytu w osadzie z uniwersytetem otrzymujesz premię +3 do testów Wiedzy w zakresie Przywołanie Wiedzy podczas prowadzenia dochodzenia, testów Badań (Gamemastery Guide 154) oraz Rozszyfrowywania Pism.</span></p>",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 4 • <strong>Koszt</strong> 78 PZ, 18 jedn. drewna, 18 jedn. towarów luksusowych, 18 jedn. kamienia<br /><strong>Budowa</strong> Nauka (Mistrz) ST 34<br /><strong>Poprzednia budowla </strong>Akademia<br /><strong>Premia z przedmiotu</strong> +3 do testów aktywności „Pomysłowe Rozwiązanie”<br /><strong>Efekty</strong> W osadzie z uniwersytetem zyskujesz premię z przedmiotu +3 do testów Wiedzy służących Przywołaniu Wiedzy w trakcie Dochodzenia, testów Badania (Gamemastery Guide, s. 154) oraz testów Rozszyfrowania pisma.</span></p>",
             "blurb": "Budynek, Gmach, Sławny"
         },
         "Wall, Stone": {
-            "name": "Mur, kamienny",
-            "tokenName": "Mur, kamienny",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> —; <strong>Koszt</strong> 4 PB, 8 Kamień<br /><strong>Budowa</strong> Obrona (wytrenowany) ST 20<br /><strong>Modernizacja z </strong>Mur, drewniany<br /><strong>Efekty</strong> Wzdłuż granicy twojej osady budowany jest kamienny mur. Za każdym razem, gdy budujesz kamienny mur w każdej osadzie, zmniejsz poziom Niepokoju o 1. Kiedy budujesz kamienny mur, wybierz granicę na swojej siatce miejskiej i zaznacz odpowiednie pole wyboru; jeśli modernizujesz drewniany mur, odznacz to pole.</span></p>",
+            "name": "Kamienny Mur",
+            "tokenName": "Kamienny Mur",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> — • <strong>Koszt</strong> 4 PZ, 8 jedn. kamienia<br /><strong>Budowa</strong> Obrona (Trening) ST 20<br /><strong>Poprzednia budowla </strong>Drewniana Palisada<br /><strong>Efekty</strong> Kamienny mur wznosi się wzdłuż granicy osady. Gdy po raz pierwszy wybudujesz kamienny mur w danej osadzie, zmniejsz Niepokój o 1. Po budowie wybierz granicę na planie osady i zaznacz odpowiednie pole. Jeśli mur zastąpił drewnianą palisadę, usuń zaznaczenie z pola palisady.</span></p>",
             "blurb": "Infrastruktura"
         },
         "Wall, Wooden": {
-            "name": "Mur, drewniany",
-            "tokenName": "Mur, drewniany",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> —; <strong>Koszt</strong> 2 PB, 4 Drewno<br /><strong>Budowa</strong> Obrona ST 15<br /><strong>Modernizacja do </strong>Mur, kamienny<br /><strong>Efekty</strong> Wzdłuż granicy twojej osady budowana jest drewniany mur. Za każdym razem, gdy budujesz drewniany mur w każdej osadzie, zmniejsz Niepokoje o 1. Kiedy budujesz drewniany mur, wybierz granicę na swojej Siatce Miejskiej i zaznacz odpowiednie pole wyboru.</span></p>",
+            "name": "Drewniana Palisada",
+            "tokenName": "Drewniana Palisada",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> — • <strong>Koszt</strong> 2 PZ, 4 jedn. drewna<br /><strong>Budowa</strong> Obrona ST 15<br /><strong>Możliwe rozbudowy </strong>Kamienny Mur<br /><strong>Efekty</strong> Drewnianą palisadę wznosi się wzdłuż granicy osady. Gdy po raz pierwszy wybudujesz drewnianą palisadę w danej osadzie, zmniejsz Niepokój o 1. Po budowie wybierz granicę na planie osady i zaznacz odpowiednie pole.</span></p>",
             "blurb": "Infrastruktura"
         },
         "Watchtower": {
             "name": "Strażnica",
             "tokenName": "Strażnica",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 12 PB, 4 Drewno</span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Budowa</strong> Obrona (wytrenowany) ST 18</span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do testów w celu rozstrzygnięcia zdarzeń mających wpływ na osadę.</span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"></span><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Efekty</strong> Za pierwszym razem, gdy budujesz wieżę strażniczą w każdej turze Królestwa, zmniejsz Niepokoje o 1.</span></p>",
+            "publicNotes": "<hr />\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 12 PZ, 4 jedn. drewna</span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Budowa</strong> Obrona (Trening) ST 18</span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Premia z przedmiotu</strong> +1 do testów rozstrzygających wydarzenia dotyczące osady</span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"></span><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Efekty</strong> Gdy wybudujesz pierwszą strażnicę w danej turze królestwa, zmniejsz Niepokój o 1.</span></p>",
             "blurb": "Budynek"
         },
         "Watchtower, Stone": {
-            "name": "Strażnica, kamień",
-            "tokenName": "Strażnica, kamień",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 1; <strong>Koszt</strong> 12 PB, 4 Kamień</span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Budowa</strong> Obrona (wytrenowany) ST 18</span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do testów w celu rozstrzygnięcia zdarzeń mających wpływ na osadę.</span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"></span><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Efekty</strong> Za pierwszym razem, gdy budujesz wieżę strażniczą w każdej turze Królestwa, zmniejsz Niepokoje o 1.</span></p>",
+            "name": "Kamienna Strażnica",
+            "tokenName": "Kamienna Strażnica",
+            "publicNotes": "<hr />\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> 12 PZ, 4 jedn. kamienia</span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Budowa</strong> Obrona (Trening) ST 18</span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Premia z przedmiotu</strong> +1 do testów rozstrzygających wydarzenia dotyczące osady</span></p>\n<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"></span><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Efekty</strong> Gdy wybudujesz pierwszą strażnicę w danej turze królestwa, zmniejsz Niepokój o 1.</span></p>",
             "blurb": "Budynek"
         },
         "Waterfront (Corner)": {
-            "name": "Nabrzeże (Narożnik)",
+            "name": "Nabrzeże (narożnik)",
             "tokenName": "Nabrzeże",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 4; <strong>Koszt</strong> 90 PB, 10 Drewno<br /><strong>Budowa</strong> Żegluga (ekspercki) ST 24<br /><strong>Modernizacja z </strong>Molo<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Wędkarstwa, Zawarcia Umowy Handlowej i Odpoczynku i Relaksu używając Żeglugi<br /><strong>Efekty</strong> Nabrzeże musi być zbudowane przy granicy wodnej. Osada posiadająca co najmniej jedno nabrzeże zwiększa swój poziom efektywny o 1 w celu określenia poziomu przedmiotów, które można w niej nabyć; premia ta kumuluje się z podobnymi premiami w osadzie.</span></p>",
-            "blurb": "Podwórze"
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 4 • <strong>Koszt</strong> 90 PZ, 10 jedn. drewna<br /><strong>Budowa</strong> Żegluga (Ekspert) ST 24<br /><strong>Poprzednia budowla </strong>Pomost<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Wędkarstwo” oraz testów Żeglugi w ramach aktywności „Zawarcie Umowy Handlowej” i „Odpoczynek i Rozrywka”<br /><strong>Efekty</strong> Nabrzeże trzeba wybudować przy granicy wodnej. Jeśli w osadzie jest co najmniej 1 nabrzeże, przy ustalaniu poziomu przedmiotów dostępnych w sprzedaży traktuj poziom osady jako wyższy o 1. Premia ta kumuluje się z podobnymi premiami w osadzie.</span></p>",
+            "blurb": "Plac"
         },
         "Waterfront (Corner) (V&K)": {
-            "name": "Nabrzeże (Narożnik) (V&K)",
+            "name": "Nabrzeże (narożnik) (V&K)",
             "tokenName": "Nabrzeże",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 4; <strong>Koszt</strong> 90 PB, 10 Drewno<br /><strong>Budowa</strong> Żegluga (ekspercki) ST 24<br /><strong>Modernizacja z </strong>Molo<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Wędkarstwa, Zawarcia Umowy Handlowej i Odpoczynku i Relaksu używając Żeglugi<br /><strong>Efekty</strong> Nabrzeże musi być zbudowane przy granicy wodnej. Osada posiadająca co najmniej jedno nabrzeże zwiększa swój poziom efektywny o 1 w celu określenia poziomu przedmiotów, które można w niej nabyć; premia ta kumuluje się z podobnymi premiami w osadzie.</span><span style=\"font-family:Arial,sans-serif\">Osada posiadająca co najmniej jedną linię brzegową zmniejsza swoją Konsumpcję o dwa punkty. Obniżenie to nie kumuluje się z obniżeniem Konsumpcji wynikającym z posiadania Mola.</span></p>",
-            "blurb": "Podwórze"
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 4 • <strong>Koszt</strong> 90 PZ, 10 jedn. drewna<br /><strong>Budowa</strong> Żegluga (Ekspert) ST 24<br /><strong>Poprzednia budowla </strong>Pomost<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Wędkarstwo” oraz testów Żeglugi w ramach aktywności „Zawarcie Umowy Handlowej” i „Odpoczynek i Rozrywka”<br /><strong>Efekty</strong> Nabrzeże trzeba wybudować przy granicy wodnej. Jeśli w osadzie jest co najmniej 1 nabrzeże, przy ustalaniu poziomu przedmiotów dostępnych w sprzedaży traktuj poziom osady jako wyższy o 1. Premia ta kumuluje się z podobnymi premiami w osadzie. </span><span style=\"font-family:Arial,sans-serif\">Osada z co najmniej jednym nabrzeżem zmniejsza swoje Zużycie o dwa. To obniżenie nie kumuluje się ze zmniejszeniem Zużycia dzięki pomostowi.</span></p>",
+            "blurb": "Plac"
         },
         "Waterfront (Side)": {
-            "name": "Nabrzeże (Bok)",
+            "name": "Nabrzeże (bok)",
             "tokenName": "Nabrzeże",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 4; <strong>Koszt</strong> 90 PB, 10 Drewno<br /><strong>Budowa</strong> Żegluga (ekspercki) ST 24<br /><strong>Modernizacja z </strong>Molo<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Wędkarstwa, Zawarcia Umowy Handlowej i Odpoczynku i Relaksu używając Żeglugi<br /><strong>Efekty</strong> Nabrzeże musi być zbudowane przy granicy wodnej. Osada posiadająca co najmniej jedno nabrzeże zwiększa swój poziom efektywny o 1 w celu określenia poziomu przedmiotów, które można w niej nabyć; premia ta kumuluje się z podobnymi premiami w osadzie.</span></p>",
-            "blurb": "Podwórze"
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 4 • <strong>Koszt</strong> 90 PZ, 10 jedn. drewna<br /><strong>Budowa</strong> Żegluga (Ekspert) ST 24<br /><strong>Poprzednia budowla </strong>Pomost<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Wędkarstwo” oraz testów Żeglugi w ramach aktywności „Zawarcie Umowy Handlowej” i „Odpoczynek i Rozrywka”<br /><strong>Efekty</strong> Nabrzeże trzeba wybudować przy granicy wodnej. Jeśli w osadzie jest co najmniej 1 nabrzeże, przy ustalaniu poziomu przedmiotów dostępnych w sprzedaży traktuj poziom osady jako wyższy o 1. Premia ta kumuluje się z podobnymi premiami w osadzie.</span></p>",
+            "blurb": "Plac"
         },
         "Waterfront (Side) (V&K)": {
-            "name": "Nabrzeże (Bok) (V&K)",
+            "name": "Nabrzeże (bok) (V&K)",
             "tokenName": "Nabrzeże",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Ilość pól</strong> 4; <strong>Koszt</strong> 90 PB, 10 Drewno<br /><strong>Budowa</strong> Żegluga (ekspercki) ST 24<br /><strong>Modernizacja z </strong>Molo<br /><strong>Bonus przedmiotu</strong> +1 premia przedmiotu do Wędkarstwa, Zawarcia Umowy Handlowej i Odpoczynku i Relaksu używając Żeglugi<br /><strong>Efekty</strong> Nabrzeże musi być zbudowane przy granicy wodnej. Osada posiadająca co najmniej jedno nabrzeże zwiększa swój poziom efektywny o 1 w celu określenia poziomu przedmiotów, które można w niej nabyć; premia ta kumuluje się z podobnymi premiami w osadzie.</span><span style=\"font-family:Arial,sans-serif\">Osada posiadająca co najmniej jedną linię brzegową zmniejsza swoją Konsumpcję o dwa punkty. Obniżenie to nie kumuluje się z obniżeniem Konsumpcji wynikającym z posiadania Mola.</span></p>",
-            "blurb": "Podwórze"
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 4 • <strong>Koszt</strong> 90 PZ, 10 jedn. drewna<br /><strong>Budowa</strong> Żegluga (Ekspert) ST 24<br /><strong>Poprzednia budowla </strong>Pomost<br /><strong>Premia z przedmiotu</strong> +1 do testów aktywności „Wędkarstwo” oraz testów Żeglugi w ramach aktywności „Zawarcie Umowy Handlowej” i „Odpoczynek i Rozrywka”<br /><strong>Efekty</strong> Nabrzeże trzeba wybudować przy granicy wodnej. Jeśli w osadzie jest co najmniej 1 nabrzeże, przy ustalaniu poziomu przedmiotów dostępnych w sprzedaży traktuj poziom osady jako wyższy o 1. Premia ta kumuluje się z podobnymi premiami w osadzie. </span><span style=\"font-family:Arial,sans-serif\">Osada z co najmniej jednym nabrzeżem zmniejsza swoje Zużycie o dwa. To obniżenie nie kumuluje się ze zmniejszeniem Zużycia dzięki pomostowi.</span></p>",
+            "blurb": "Plac"
         }
     }
 }

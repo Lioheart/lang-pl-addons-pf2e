@@ -14,18 +14,18 @@
     },
     "entries": {
         "2yWSBNLWWYXXSfKZ": {
-            "name": "Efekt: Linia krwi zadająca dodatkowe obrażenia"
+            "name": "Efekt: Dodatkowe obrażenia z linii krwi"
         },
         "4Lgd0gFHaPLp93RB": {
             "name": "Efekt Zaklęcia: Podatność na Oszołomienie"
         },
         "Antagonize": {
-            "name": "Zniechęcanie",
-            "description": "Jego stan Przestraszony nie może spaść poniżej 1 na koniec swojej tury, dopóki nie wykona wrogiej akcji przeciwko tobie lub nie będzie mógł cię obserwować lub wyczuwać przez co najmniej 1 rundę."
+            "name": "Rozjuszenie",
+            "description": "Wartość stanu Przestraszony nie może spaść poniżej 1 na koniec tury celu, dopóki cel nie wykona wrogiej akcji przeciwko tobie lub nie straci możliwości obserwowania cię i wyczuwania przez co najmniej 1 rundę."
         },
         "Aura: Bane": {
             "name": "Aura: Zguba",
-            "description": "<p>Aura dla @UUID[Compendium.pf2e.spells-srd.Item.7ZinJNzxq0XF0oMx].</p>"
+            "description": "<p>Aura zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.7ZinJNzxq0XF0oMx]{Zguba}.</p>"
         },
         "Aura: Courageous Anthem": {
             "name": "Aura: Hymn Odwagi",
@@ -35,7 +35,7 @@
             "name": "Aura: Pustynny Wiatr"
         },
         "Aura: Lantern Intensify Vulnerability": {
-            "name": "Aura: Zwiększenie Podatności Latarni"
+            "name": "Aura: Intensyfikacja Podatności (Latarnia)"
         },
         "Aura: Protector's Sphere": {
             "name": "Aura: Sfera Obrońcy",
@@ -50,7 +50,7 @@
             "description": "<p>Aura dla @UUID[Compendium.pf2e.spells-srd.Item.Xxdwkt0EEDgP1LGc].</p>"
         },
         "Aura: Triple Time": {
-            "name": "Aura: Potrójny Czas",
+            "name": "Aura: Takt na Trzy",
             "description": "<p>Aura dla @UUID[Compendium.pf2e.spells-srd.Item.c8R2fpk88fBwJ1ie].</p>"
         },
         "Avoid Notice": {
@@ -58,7 +58,7 @@
             "description": "<p>@UUID[Compendium.pf2e.actionspf2e.Item.IE2nThCmoyhQA0Jn]</p>"
         },
         "CUMpeosjhqDpj4KK": {
-            "name": "Efekt: Linia krwi zadająca dodatkowe obrażenia",
+            "name": "Efekt: Dodatkowe obrażenia z linii krwi",
             "rules": {
                 "0": {
                     "label": "Pozytywne"
@@ -81,20 +81,20 @@
             "description": "<p>@UUID[Compendium.pf2e.actionspf2e.Item.Yb0C1uLzeHrVLl7a]</p>"
         },
         "Effect: +1 status bonus to AC": {
-            "name": "Efekt: +1 premii statusowej do KP"
+            "name": "Efekt: Premia statusowa +1 do KP"
         },
         "Effect: -1 status bonus to AC": {
-            "name": "Efekt: -1 premii statusowej do KP"
+            "name": "Efekt: Modyfikator statusowy -1 do KP"
         },
         "Effect: Aberrant Whispers Immunity": {
-            "name": "Efekt: Odporność na Wynaturzone Szepty",
-            "description": "<p>Przyznane, gdy ktoś używa @UUID[Compendium.pf2e.spells-srd.qhJfRnkCRrMI4G1O].</p>"
+            "name": "Efekt: Niewrażliwość na Wynaturzone Szepty",
+            "description": "<p>Otrzymujesz ten efekt po użyciu zaklęcia @UUID[Compendium.pf2e.spells-srd.qhJfRnkCRrMI4G1O].</p>"
         },
         "Effect: Actor's hunted prey": {
             "name": "Efekt: Naznaczona Ofiara postaci"
         },
         "Effect: Additional bludgeoning damage bloodline": {
-            "name": "Efekt: Dodatkowa linia krwi zadająca obrażenia obuchowe"
+            "name": "Efekt: Dodatkowe obrażenia obuchowe z linii krwi"
         },
         "Effect: Agitate": {
             "name": "Efekt: Pobudzenie"
@@ -105,45 +105,45 @@
         },
         "Effect: Allegro": {
             "name": "Efekt: Allegro",
-            "description": "Przyznane, gdy ktoś używa @UUID[Compendium.pf2e.spells-srd.Item.IQchIYUwbsVTa9Mc] na tobie, zyskuje stan Przyspieszony i może użyć dodatkowej akcji, aby wykonać Atak, Bieg lub Krok."
+            "description": "Gdy ktoś użyje na tobie @UUID[Compendium.pf2e.spells-srd.Item.IQchIYUwbsVTa9Mc], zyskujesz stan Przyspieszony. Dodatkową akcję możesz wykorzystać na Atak, Bieg lub Krok."
         },
         "Effect: Armor in Earth": {
-            "name": "Efekt: Zbroja z Ziemi",
-            "description": "<p>Noszony pancerz - @UUID[Compendium.pf2e-automations.equipment.Item.TDvicwRah0zBhsYg]</p>"
+            "name": "Efekt: Pancerz z Ziemi",
+            "description": "<p>Noszony pancerz – @UUID[Compendium.pf2e-automations.equipment.Item.TDvicwRah0zBhsYg]</p>"
         },
         "Effect: Aromatic Lure (Critical Failure)": {
             "name": "Efekt: Aromatyczna Przynęta (Krytyczna Porażka)",
-            "description": "<p>Jesteś @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 4} i przemieszczasz się do wybranej lokalizacji najbardziej bezpośrednią możliwą drogą przez 1 rundę, omijając wszelkie oczywiste zagrożenia i wrogów na drodze. Jeśli istota dotrze do celu, musi pozostać w tym miejscu przez [[/r 1d4 #rounds]]{1k4 rund}, ale poza tym może działać normalnie.</p>"
+            "description": "<p>Masz stan @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 4}. Przez 1 rundę przemieszczasz się najkrótszą możliwą drogą do wybranego miejsca, omijając oczywiste zagrożenia i wrogów. Jeśli tam dotrzesz, musisz pozostać na miejscu przez [[/r 1d4 #rundy]]{1k4 rund}, ale poza tym możesz działać normalnie.</p>"
         },
         "Effect: Aromatic Lure (Failure)": {
             "name": "Efekt: Aromatyczna Przynęta (Porażka)",
-            "description": "<p>Jesteś @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 2} i poruszasz się w kierunku wybranej lokalizacji najbardziej bezpośrednią możliwą drogą przez 1 rundę, omijając wszelkie oczywiste zagrożenia i wrogów na drodze.</p>"
+            "description": "<p>Masz stan @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 2}. Przez 1 rundę przemieszczasz się najkrótszą możliwą drogą w kierunku wybranego miejsca, omijając oczywiste zagrożenia i wrogów.</p>"
         },
         "Effect: Aromatic Lure (Success)": {
             "name": "Efekt: Aromatyczna Przynęta (Sukces)",
-            "description": "<p>Rozpraszają cię kuszące zapachy, przez co stajesz się @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1} na 1 rundę.</p>"
+            "description": "<p>Kuszące zapachy rozpraszają cię. Na 1 rundę zyskujesz stan @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1}.</p>"
         },
         "Effect: Befuddle (Critical Failure)": {
             "name": "Efekt: Zdezorientowanie (Krytyczna Porażka)",
-            "description": "<p>Zasiewasz ziarno dezorientacji w umyśle swojej ofiary, powodując, że jej działania i myśli stają się niezdarne.</p>\n<strong>Krytyczna Porażka</strong>  Cel jest @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 3}, @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 3} oraz @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany}"
+            "description": "<p>Mącisz celowi w głowie, przez co jego ruchy i myśli stają się niezborne.</p>\n<strong>Krytyczna porażka</strong> Cel zyskuje stany @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 3}, @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 3} i @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany}."
         },
         "Effect: Befuddle (Failure)": {
             "name": "Efekt: Zdezorientowanie (Porażka)",
-            "description": "<p>Zasiewasz ziarno dezorientacji w umyśle swojej ofiary, powodując, że jej działania i myśli stają się niezdarne.</p>\n<strong>Porażka</strong>  Cel jest @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2}, @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 2}"
+            "description": "<p>Mącisz celowi w głowie, przez co jego ruchy i myśli stają się niezborne.</p>\n<strong>Porażka</strong> Cel zyskuje stany @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 2} i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 2}."
         },
         "Effect: Befuddle (Success)": {
-            "name": "Efekt: Zdezorientowanie (Porażka)",
-            "description": "<p>Zasiewasz ziarno dezorientacji w umyśle swojej ofiary, powodując, że jej działania i myśli stają się niezdarne.</p>\n<strong>Sukces</strong>  Cel jest @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1}, @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1}"
+            "name": "Efekt: Zdezorientowanie (Sukces)",
+            "description": "<p>Mącisz celowi w głowie, przez co jego ruchy i myśli stają się niezborne.</p>\n<strong>Sukces</strong> Cel zyskuje stany @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} i @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1}."
         },
         "Effect: Bell Intensify Vulnerability": {
-            "name": "Efekt: Zwiększenie Podatności Dzwonka"
+            "name": "Efekt: Intensyfikacja Podatności (Dzwon)"
         },
         "Effect: Bell Intensify Vulnerability Activation": {
-            "name": "Efekt: Aktywacja Zwiększenia Podatności Dzwonka"
+            "name": "Efekt: Aktywacja Intensyfikacji Podatności (Dzwon)"
         },
         "Effect: Bend Time": {
             "name": "Efekt: Zakrzywianie Czasu",
-            "description": "<p> W tej turze jesteś @UUID[Compendium.pf2e.conditionitems.nlCjDvLMf2EkV2dl]. Możesz użyć swojej dodatkowej akcji, aby Biec.</p>"
+            "description": "<p>W tej turze masz stan @UUID[Compendium.pf2e.conditionitems.nlCjDvLMf2EkV2dl]. Dodatkową akcję możesz wykorzystać na Bieg.</p>"
         },
         "Effect: Blazing Armory": {
             "name": "Efekt: Płonąca Zbrojownia"
@@ -153,27 +153,27 @@
             "description": "<p>Jesteś @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2] przez 1 minutę.</p>"
         },
         "Effect: Blindpepper Bomb (Critical Failure)": {
-            "name": "Efekt: Bomba z pieprzem (Krytyczna Porażka)"
+            "name": "Efekt: Bomba Pieprzowa (Krytyczna Porażka)"
         },
         "Effect: Cat's Eye Elixir": {
-            "name": "Efekt: Eliksir Kocie Oko"
+            "name": "Efekt: Eliksir Kociego Oka"
         },
         "Effect: Chalice Intensify Vulnerability": {
-            "name": "Efekt: Zwiększenie Podatności Kielicha"
+            "name": "Efekt: Intensyfikacja Podatności (Kielich)"
         },
         "Effect: Chalice Intensify Vulnerability Activation": {
-            "name": "Efekt: Aktywacja Zwiększenia Podatności Kielicha"
+            "name": "Efekt: Aktywacja Intensyfikacji Podatności (Kielich)"
         },
         "Effect: Channeling Block": {
-            "name": "Efekt: Kanalizacja Bloku",
-            "description": "<p>Przyznany przez @UUID[Compendium.pf2e.feats-srd.Item.75Y1Lk9JE3q1vDA2]</p>\n<p>Rzuć 1k8 za każdy poziom zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz] lub @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs] i zwiększ Twardość tarczy o sumę wyników dla tego bloku.</p>"
+            "name": "Efekt: Blok Wzmocniony Boską Energią",
+            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e.feats-srd.Item.75Y1Lk9JE3q1vDA2].</p>\n<p>Rzuć 1k8 za każdą rangę zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz] lub @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]. Na potrzeby tego bloku zwiększ Twardość tarczy o sumę wyników.</p>"
         },
         "Effect: Chaotic Spell": {
-            "name": "Efekt: Chaotyczny Czar",
-            "description": "<p>Rodzaj obrażeń rzucanego zaklęcia zmienia się na rodzaj powiązany z wynikiem rzutu, a każda istota, która otrzymała obrażenia od zaklęcia, otrzymuje dodatkowy efekt wymieniony w tabeli.</p>\n<p><strong>1 (Kwas):</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}</p>\n<p><strong>2 (Zimno):</strong> -10 stóp kary do wszystkich szybkości do końca następnej tury</p>\n<p><strong>3 (Elektryczność):</strong> @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} do końca następnej tury</p>\n<p><strong>4 (Ogień):</strong> Trwałe obrażenia od ognia równe randze zaklęcia</p>\n<p><strong>5 (Moc):</strong> Bez dodatkowego efektu</p>\n<p><strong>6 (Dźwiękowe):</strong>@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ogłuchły} przez 2 rundy</p>",
+            "name": "Efekt: Chaotyczne Zaklęcie",
+            "description": "<p>Rodzaj obrażeń rzucanego zaklęcia zmienia się na rodzaj powiązany z wynikiem rzutu, a każda istota, która otrzymała obrażenia od zaklęcia, otrzymuje dodatkowy efekt wymieniony w tabeli.</p>\n<p><strong>1 (Kwas):</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}</p>\n<p><strong>2 (Zimno):</strong> -10 stóp kary do wszystkich szybkości do końca następnej tury</p>\n<p><strong>3 (Elektryczność):</strong> @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} do końca następnej tury</p>\n<p><strong>4 (Ogień):</strong> Trwałe obrażenia od ognia równe randze zaklęcia</p>\n<p><strong>5 (Moc):</strong> Bez dodatkowego efektu</p>\n<p><strong>6 (Dźwiękowe): </strong>@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ogłuchły} przez 2 rundy</p>",
             "rules": {
                 "6": {
-                    "text": "<p>Każda istota, która otrzyma obrażenia od zaklęcia, otrzymuje wymieniony dodatkowy efekt.</p><p><strong>1 (Kwas):</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}</p>\n<p><strong>2 (Zimno):</strong> -10 stóp kary do wszystkich szybkości do końca następnej tury</p>\n<p><strong>3 (Elektryczność):</strong> @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} do końca następnej tury</p>\n<p><strong>4 (Ogień):</strong> Trwałe obrażenia od ognia równe randze zaklęcia</p>\n<p><strong>5 (Moc):</strong> Bez dodatkowego efektu</p>\n<p><strong>6 (Dźwiękowe):</strong>@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ogłuchły} przez 2 rundy</p>"
+                    "text": "<p>Każda istota, która otrzyma obrażenia od zaklęcia, otrzymuje wymieniony dodatkowy efekt.</p><p><strong>1 (Kwas):</strong> @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1}</p>\n<p><strong>2 (Zimno):</strong> -10 stóp kary do wszystkich szybkości do końca następnej tury</p>\n<p><strong>3 (Elektryczność):</strong> @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty} do końca następnej tury</p>\n<p><strong>4 (Ogień):</strong> Trwałe obrażenia od ognia równe randze zaklęcia</p>\n<p><strong>5 (Moc):</strong> Bez dodatkowego efektu</p>\n<p><strong>6 (Dźwiękowe): </strong>@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{Ogłuchły} przez 2 rundy</p>"
                 }
             },
             "badges": [
@@ -186,7 +186,7 @@
             ]
         },
         "Effect: Clumsy 1 round": {
-            "name": "Efekt: Niezdarny 1 runda",
+            "name": "Efekt: Niezdarny przez 1 rundę",
             "description": "<p>Jesteś @UUID[Compendium.pf2e.conditionitems.i3OJZU2nk64Df3xm] przez 1 rundę.</p>"
         },
         "Effect: Clumsy for 1 round": {
@@ -194,7 +194,7 @@
             "description": "<p>Jesteś @UUID[Compendium.pf2e.conditionitems.i3OJZU2nk64Df3xm] przez 1 rundę.</p>"
         },
         "Effect: Clumsy while Immobilized": {
-            "name": "Efekt: Niezdarność podczas Unieruchomienia"
+            "name": "Efekt: Niezdarny podczas Unieruchomienia"
         },
         "Effect: Concealed": {
             "name": "Efekt: Przysłonięty",
@@ -202,23 +202,23 @@
         },
         "Effect: Concealed for 1 round": {
             "name": "Efekt: Przysłonięty przez 1 rundę",
-            "description": "<p>Jesteś @UUID[Compendium.pf2e.conditionitems.DmAIPqOBomZ7H95W] przez 1 rundę, ale nie możesz używać przysłonięcia do @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa].</p>"
+            "description": "<p>Przez 1 rundę masz stan @UUID[Compendium.pf2e.conditionitems.DmAIPqOBomZ7H95W]. To przysłonięcie nie pozwala ci jednak skorzystać z akcji @UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa].</p>"
         },
         "Effect: Consult The Stars": {
             "name": "Efekt: Konsultacja z Gwiazdami"
         },
         "Effect: Critically Successful Feint on ": {
-            "name": "Efekt: Krytycznie udany test Finty"
+            "name": "Efekt: Finta (Krytyczny Sukces) – cel: "
         },
         "Effect: Dash of Herbs Immunity": {
-            "name": "Efekt: Niepodatność na Szczyptę Ziół"
+            "name": "Efekt: Niewrażliwość na Szczyptę Ziół"
         },
         "Effect: Dazzled for 1 round": {
             "name": "Efekt: Zamroczony na 1 rundę",
             "description": "<p>Jesteś @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh] przez 1 rundę.</p>"
         },
         "Effect: Deactivated Regeneration": {
-            "name": "Efekt: Dezaktywacja Regeneracji"
+            "name": "Efekt: Wyłączona Regeneracja"
         },
         "Effect: Deafened for 1 round": {
             "name": "Efekt: Ogłuchły na 1 rundę",
@@ -229,11 +229,11 @@
             "description": "<p>Jesteś @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR] przez 10 minut.</p>"
         },
         "Effect: Deafness Immunity 1 minute": {
-            "name": "Efekt: Niewrażliwość na Głuchotę 1 minuta"
+            "name": "Efekt: Niewrażliwość na Głuchotę przez 1 minutę"
         },
         "Effect: Demoralize Immunity 10 minutes": {
-            "name": "Efekt: Odporność na Demoralizację przez 10 minut",
-            "description": "<p>Przyznawany, gdy ktoś użyje na tobie @UUID[Compendium.pf2e.actionspf2e.2u915NdUyQan6uKF], czyniąc cię tymczasowo odpornym na Demoralizację na czas jej trwania.</p>"
+            "name": "Efekt: Niewrażliwość na Demoralizację przez 10 minut",
+            "description": "<p>Gdy ktoś użyje na tobie akcji @UUID[Compendium.pf2e.actionspf2e.2u915NdUyQan6uKF], zyskujesz tymczasową niewrażliwość na Demoralizację na czas działania tego efektu.</p>"
         },
         "Effect: Desert Wind": {
             "name": "Efekt: Pustynny Wiatr"
@@ -242,7 +242,7 @@
             "name": "Efekt: Obrażenia Pustynnego Wiatru",
             "rules": {
                 "2": {
-                    "label": "Pojedynczy Cel Pustynnego Wiatru"
+                    "label": "Pustynny Wiatr – pojedynczy cel"
                 }
             }
         },
@@ -262,40 +262,40 @@
         },
         "Effect: Feint (Critical Success) from ": {
             "name": "Efekt: Finta (Krytyczny Sukces) od ",
-            "description": "<p>Postać zostaje oszukana, ale tylko na chwilę. Do końca twojej następnej tury postać jest odsłonięta względem następnego ataku w walce wręcz.</p>"
+            "description": "<p>Postać daje się na chwilę zmylić. Do końca twojej następnej tury jest Odsłonięta względem najbliższego wymierzonego w nią ataku wręcz.</p>"
         },
         "Effect: Feint (Success) from ": {
             "name": "Efekt: Finta (Sukces) od ",
-            "description": "<p>Postać zostaje oszukana, ale tylko na chwilę. Postać jest odsłonięta wzgledem kolejnego ataku w walce wręcz.</p>"
+            "description": "<p>Postać daje się na chwilę zmylić. Jest Odsłonięta względem najbliższego wymierzonego w nią ataku wręcz.</p>"
         },
         "Effect: Fleeing for 1 minute": {
-            "name": "Efekt: Ucieczka przez 1 minutę",
-            "description": "<p>Jesteś @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D] przez 1 rundę.</p>"
+            "name": "Efekt: Ucieczka przez 1 rundę",
+            "description": "<p>Przez 1 rundę masz stan @UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D].</p>"
         },
         "Effect: Game Hunter Immunity": {
-            "name": "Efekt: Niepodatność na Łowcę Bestii"
+            "name": "Efekt: Niewrażliwość na Łowcę Bestii"
         },
         "Effect: Goblin Song Immunity": {
-            "name": "Efekt: Niepodatność na Pieśń Goblinów"
+            "name": "Efekt: Niewrażliwość na Pieśń Goblinów"
         },
         "Effect: Grabbed until end of attacker next turn": {
             "name": "Efekt: Pochwycony do końca następnej tury atakującego",
-            "description": "<p>Cel jest @UUID[Compendium.pf2e.conditionitems.kWc1fhmv9LBiTuei] do końca twojej następnej tury, chyba że się poruszysz lub twój cel @UUID[Compendium.pf2e.actionspf2e.SkZAQRkLLkmBQNB9]{Ucieknie}.</p>"
+            "description": "<p>Cel ma stan @UUID[Compendium.pf2e.conditionitems.kWc1fhmv9LBiTuei] do końca twojej następnej tury, chyba że się poruszysz lub cel wcześniej @UUID[Compendium.pf2e.actionspf2e.SkZAQRkLLkmBQNB9]{Ucieknie}.</p>"
         },
         "Effect: Hardwood Armor": {
             "name": "Efekt: Pancerz z Twardego Drewna",
-            "description": "<p>Noszony pancerz - @UUID[Compendium.pf2e-automations.equipment.Item.9jbCQQAzUbXNGzZq]</p>"
+            "description": "<p>Noszony pancerz – @UUID[Compendium.pf2e-automations.equipment.Item.9jbCQQAzUbXNGzZq]</p>"
         },
         "Effect: Haste": {
             "name": "Efekt: Przyspieszenie",
-            "description": "Przyznany, gdy ktoś użyje @UUID[Compendium.pf2e.spells-srd.Item.o6YCGx4lycsYpww4] na tobie, zyskuje stan Przyspieszony i może użyć dodatkowej akcji co rundę tylko dla akcji Ataku i Biegu."
+            "description": "Gdy ktoś użyje na tobie @UUID[Compendium.pf2e.spells-srd.Item.o6YCGx4lycsYpww4], zyskujesz stan Przyspieszony. W każdej rundzie możesz wykorzystać dodatkową akcję wyłącznie na Atak lub Bieg."
         },
         "Effect: Immobilized for 1 round": {
             "name": "Efekt: Unieruchomiony na 1 rundę",
             "description": "<p>Jesteś @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe] przez 1 rundę.</p>"
         },
         "Effect: Impose Order (Psychic)": {
-            "name": "Efekt: Nałożenie Porządku (Psionik)"
+            "name": "Efekt: Narzucenie Porządku (Psionik)"
         },
         "Effect: Jinx Critical Failure": {
             "name": "Efekt: Fatum (Krytyczna Porażka)",
@@ -306,11 +306,11 @@
             "description": "<p>Przyznany przez @UUID[Compendium.pf2e.actionspf2e.hFRHPBj6wjAayNtW].</p>"
         },
         "Effect: Jinx Immunity": {
-            "name": "Efekt: Odporność na Fatum",
-            "description": "<p>Przyznane, gdy ktoś użyje @UUID[Compendium.pf2e.actionspf2e.hFRHPBj6wjAayNtW] na tobie.</p>"
+            "name": "Efekt: Niewrażliwość na Fatum",
+            "description": "<p>Otrzymujesz ten efekt, gdy ktoś użyje na tobie @UUID[Compendium.pf2e.actionspf2e.hFRHPBj6wjAayNtW].</p>"
         },
         "Effect: Lantern Intensify Vulnerability (Target)": {
-            "name": "Efekt: Zwiększenie Podatności Latarni (Cel)"
+            "name": "Efekt: Intensyfikacja Podatności (Latarnia – cel)"
         },
         "Effect: Life Link": {
             "name": "Efekt: Więzy Życia"
@@ -320,36 +320,36 @@
             "description": "<p>Jesteś @UUID[Compendium.pf2e.conditionitems.MIRkyAjyBeXivMa7] przez 1 rundę.</p>"
         },
         "Effect: Master Strike Immunity": {
-            "name": "Efekt: Niepodatność na Mistrzowskie Uderzenie"
+            "name": "Efekt: Niewrażliwość na Mistrzowskie Uderzenie"
         },
         "Effect: Metal Carapace": {
-            "name": "Efekt: Metalowy Karapaks",
-            "description": "<p>Noszony pancerz - @UUID[Compendium.pf2e-automations.equipment.Item.A0AP7oLqdRwOCje7]</p>"
+            "name": "Efekt: Metalowy Pancerz",
+            "description": "<p>Noszony pancerz – @UUID[Compendium.pf2e-automations.equipment.Item.A0AP7oLqdRwOCje7]</p>"
         },
         "Effect: Mighty Rage": {
             "name": "Efekt: Potężny Szał",
-            "description": "Pierwszy Atak wykonany podczas pierwszej tury zadaje dodatkowe obrażenia równe wartości @UUID[Compendium.pf2e.actionspf2e.Item.Ah5g9pDwWF9b9VW9]."
+            "description": "Twój pierwszy Atak w pierwszej turze zadaje dodatkowe obrażenia równe obrażeniom z akcji @UUID[Compendium.pf2e.actionspf2e.Item.Ah5g9pDwWF9b9VW9]."
         },
         "Effect: Mirror Intensify Vulnerability": {
-            "name": "Efekt: Zwiększenie Podatności Lusterka"
+            "name": "Efekt: Intensyfikacja Podatności (Lustro)"
         },
         "Effect: Neutral Alliance": {
-            "name": "Efekt: Neutralny Sojusznik"
+            "name": "Efekt: Neutralny Sojusz"
         },
         "Effect: Off-Guard 1 round (start)": {
-            "name": "Efekt: Odsłonięty 1 runda (start)",
+            "name": "Efekt: Odsłonięty na 1 rundę (początek tury)",
             "description": "<p>Jesteś @UUID[Compendium.pf2e.conditionitems.AJh5ex99aV6VTggg] przez 1 rundę.</p>"
         },
         "Effect: Off-Guard Tumble Behind": {
-            "name": "Efekt: Odsłonięty - Przeturlanie za Plecy"
+            "name": "Efekt: Odsłonięty po Przewrocie za Plecy"
         },
         "Effect: Paralyzed for 1 round": {
-            "name": "Efekt Sparaliżowany na 1 rundę",
+            "name": "Efekt: Sparaliżowany na 1 rundę",
             "description": "<p>Jesteś @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF] przez 1 rundę.</p>"
         },
         "Effect: Paralyzed for 4 round": {
-            "name": "Efekt Sparaliżowany na 4 rundy",
-            "description": "<p>Jesteś @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF] przez 1 rundę.</p>"
+            "name": "Efekt: Sparaliżowany na 4 rundy",
+            "description": "<p>Jesteś @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF] przez 4 rundy.</p>"
         },
         "Effect: Phantom Pain (Critical Failure)": {
             "name": "Efekt: Fantomowy Ból (Krytyczna Porażka)"
@@ -371,32 +371,32 @@
         },
         "Effect: Raise a Tome": {
             "name": "Efekt: Podniesienie Tomu",
-            "description": "Podnosisz trzymaną książkę i otwierasz ją, aby się bronić i przyspieszyć naukę. Książka pozostaje podniesiona do początku twojej następnej tury. Gdy masz podniesioną książkę, zyskujesz premię okoliczności +2 do KP i premię okoliczności +1 do Przywołania Wiedzy, aby zidentyfikować stworzenia korzystające z umiejętności związanej z tematem książki (Arkana, jeśli korzystasz z księgi zaklęć). Premia ta jest dodatkiem do wszelkich premii przedmiotów, które ta książka normalnie daje do tego testu.",
+            "description": "Unosisz trzymaną księgę i otwierasz ją, by się osłonić i szybciej znaleźć potrzebne informacje. Księga pozostaje uniesiona do początku twojej następnej tury. Dopóki ją tak trzymasz, zyskujesz premię okolicznościową +2 do KP i premię okolicznościową +1 do Przywołania Wiedzy w celu rozpoznania stworzeń za pomocą umiejętności związanej z tematyką księgi (Arkana w przypadku księgi zaklęć). Premia ta sumuje się z premią z przedmiotu, którą księga zwykle zapewnia do tego testu.",
             "rules": {
                 "2": {
-                    "prompt": "Wybierz temat Tomu"
+                    "prompt": "Wybierz tematykę tomu"
                 }
             }
         },
         "Effect: Red-Gold Mortality": {
             "name": "Efekt: Czerwono-Złota Śmiertelność",
-            "description": "Kiedy cel odzyska Punkty Wytrzymałości, np. dzięki efektowi leczenia lub zdolności takiej jak szybkie leczenie lub regeneracji, musi wykonać rzut obronny na Wolę przeciwko Twojej klasowej wartości ST, aby określić skutki, a następnie znak zanika. W przeciwnym razie znak zanika po 1 minucie."
+            "description": "Gdy cel ma odzyskać Punkty Wytrzymałości, na przykład dzięki efektowi leczenia lub zdolności takiej jak szybkie leczenie czy regeneracja, wykonuje rzut obronny na Wolę przeciwko twojemu Klasowemu ST. Wynik rzutu określa skutki, po czym znak znika. Jeśli do tego nie dojdzie, znak znika po 1 minucie."
         },
         "Effect: Remorseless Lash": {
             "name": "Efekt: Bezlitosna Chłosta",
-            "description": "Jego stan Przestraszony nie może spaść poniżej 1"
+            "description": "Wartość stanu Przestraszony nie może spaść poniżej 1."
         },
         "Effect: Restrained until end of attacker next turn": {
             "name": "Efekt: Obezwładniony do końca następnej tury atakującego",
-            "description": "<p>Celem jest @UUID[Compendium.pf2e.conditionitems.VcDeM8A5oI6VqhbM] do końca twojej następnej tury, chyba że się poruszysz lub twój cel @UUID[Compendium.pf2e.actionspf2e.SkZAQRkLLkmBQNB9]{Ucieknie}.</p>"
+            "description": "<p>Cel ma stan @UUID[Compendium.pf2e.conditionitems.VcDeM8A5oI6VqhbM] do końca twojej następnej tury, chyba że się poruszysz lub cel wcześniej @UUID[Compendium.pf2e.actionspf2e.SkZAQRkLLkmBQNB9]{Ucieknie}.</p>"
         },
         "Effect: Rousing Splash Immunity 10 minutes": {
-            "name": "Efekt: Niepodatność na Gromki Plusk 10 minut",
-            "description": "<p>Przyznawane, gdy ktoś użyje na tobie @UUID[Compendium.pf2e.spells-srd.Item.zhDIiQlJmrd4UDNC].</p>"
+            "name": "Efekt: Niewrażliwość na Gromki Plusk przez 10 minut",
+            "description": "<p>Otrzymujesz ten efekt, gdy ktoś użyje na tobie @UUID[Compendium.pf2e.spells-srd.Item.zhDIiQlJmrd4UDNC].</p>"
         },
         "Effect: Rusty Metal Carapace Shield": {
-            "name": "Efekt: Zardzewiała Tarcza z Metalowego Karapaksu",
-            "description": "<p>Założona tarcza - @UUID[Compendium.pf2e-automations.equipment.Item.Yr9yCuJiAlFh3QEB]</p>"
+            "name": "Efekt: Zardzewiała Tarcza z Metalowego Pancerza",
+            "description": "<p>Założona tarcza – @UUID[Compendium.pf2e-automations.equipment.Item.Yr9yCuJiAlFh3QEB]</p>"
         },
         "Effect: Scouting (Scout Dedication)": {
             "name": "Efekt: Zwiad (Archetyp Zwiadowcy)"
@@ -409,11 +409,11 @@
         },
         "Effect: Skunk Bomb (Critical Failure)": {
             "name": "Efekt: Skunksowa Bomba (Krytyczna Porażka)",
-            "description": "<p>Jesteś @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3] podczas  @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18].</p>"
+            "description": "<p>Masz stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3], dopóki masz stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18].</p>"
         },
         "Effect: Skunk Bomb (Failure)": {
             "name": "Efekt: Skunksowa Bomba (Porażka)",
-            "description": "<p>Jesteś @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3] podczas  @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18].</p>"
+            "description": "<p>Masz stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3], dopóki masz stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18].</p>"
         },
         "Effect: Sleep (Critical Failure)": {
             "name": "Efekt: Sen (Krytyczna Porażka)"
@@ -443,19 +443,19 @@
         },
         "Effect: Spike Skin": {
             "name": "Efekt: Kolczasta Skóra",
-            "description": "Dotykasz chętnej istoty, sprawiając, że jej skóra twardnieje i tworzy kolczaste wypustki. Cel zyskuje odporność 4 na wszystkie obrażenia fizyczne (z wyjątkiem adamantyny). Za każdym razem, gdy istota zada celowi obrażenia atakiem bez broni lub bronią białą bez zasięgu, atakująca istota otrzymuje obrażenia @Damage[(floor((@item.level -8)/2)*2+2)[piercing]].\n\nCzas trwania tego impulsu wynosi 10 minut, ale za każdym razem, gdy cel otrzyma obrażenia fizyczne, czas ten skraca się o 1 minutę. Cel jest tymczasowo odporny na ten impuls przez 1 godzinę. Ponowne użycie Kolczastej Skóry kończy działanie poprzedniego impulsu.\n\n<strong>Poziom (+2)</strong> Odporność i obrażenia wzrastają o 2."
+            "description": "Dotykasz chętnego stworzenia. Jego skóra twardnieje i pokrywa się kolcami. Cel zyskuje odporność 4 na wszystkie obrażenia fizyczne z wyjątkiem obrażeń od adamantyny. Za każdym razem, gdy stworzenie zada celowi obrażenia atakiem bez broni lub bronią do walki wręcz bez cechy zasięg, samo otrzymuje @Damage[(floor((@item.level -8)/2)*2+2)[piercing]] obrażeń.\n\nImpuls trwa 10 minut. Za każdym razem, gdy cel otrzymuje obrażenia fizyczne, czas działania skraca się o 1 minutę. Cel zyskuje tymczasową niewrażliwość na ten impuls na 1 godzinę. Ponowne użycie Kolczastej Skóry kończy działanie poprzedniej.\n\nPoziom (+2) Odporność i obrażenia wzrastają o 2."
         },
         "Effect: Spike Skin Immunity": {
-            "name": "Efekt: Niepodatność na Kolczastą Skórę"
+            "name": "Efekt: Niewrażliwość na Kolczastą Skórę"
         },
         "Effect: Steal Shadow": {
             "name": "Efekt: Kradzież Cienia"
         },
         "Effect: Stumbling Stance (Off-guard)": {
-            "name": "Efekt: Postawa Potykająca (Odsłonięty)"
+            "name": "Efekt: Chwiejna Postawa (Odsłonięty)"
         },
         "Effect: Stupefied 2 for 1 round (start)": {
-            "name": "Efekt: Ogłupiony 2 na 1 rundę (start)",
+            "name": "Efekt: Ogłupiony 2 na 1 rundę (początek tury)",
             "description": "<p>Jesteś @UUID[Compendium.pf2e.conditionitems.e1XGnhKNSQIm5IXg] przez 1 rundę.</p>"
         },
         "Effect: Stupefied 4": {
@@ -467,7 +467,7 @@
             "description": "<p>Jesteś @UUID[Compendium.pf2e.conditionitems.e1XGnhKNSQIm5IXg] przez 1 rundę.</p>"
         },
         "Effect: Stupefied for 1 round (start)": {
-            "name": "Efekt: Ogłupiony na 1 rundę (start)",
+            "name": "Efekt: Ogłupiony na 1 rundę (początek tury)",
             "description": "<p>Jesteś @UUID[Compendium.pf2e.conditionitems.e1XGnhKNSQIm5IXg] przez 1 rundę.</p>"
         },
         "Effect: Stupefied for 2 round": {
@@ -476,10 +476,10 @@
         },
         "Effect: Subsist (Failure)": {
             "name": "Efekt: Przeżycie (Porażka)",
-            "description": "<p>Jesteś @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw], dopóki nie zdobędziesz wystarczającej ilości pożywienia i schronienia.</p>"
+            "description": "<p>Masz stan @UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw], dopóki nie zapewnisz sobie dość żywności i odpowiedniego schronienia.</p>"
         },
         "Effect: Successful Feint on ": {
-            "name": "Efekt: Udany test Finty"
+            "name": "Efekt: Finta (Sukces) – cel: "
         },
         "Effect: Target Desert Wind": {
             "name": "Efekt: Cel Pustynnego Wiatru"
@@ -491,7 +491,7 @@
             "name": "Efekt: Podróż na Wierzchowcu",
             "rules": {
                 "0": {
-                    "prompt": "Wybierz Wierzchowca",
+                    "prompt": "Wybierz wierzchowca",
                     "choices": {
                         "0": {
                             "label": "Wierzchowiec 35 stóp"
@@ -505,26 +505,26 @@
         },
         "Effect: Vigilant Eye (Armor)": {
             "name": "Efekt: Czujne Oko (Pancerz)",
-            "description": "Nie jesteś Odsłonięty przed ukrytymi lub niewykrytymi stworzeniami na poziom oczu lub niższym, ani przed stworzeniami na poziom oczu lub niższym, które używają ataku z zaskoczenia, ale nadal możesz zostać otoczony."
+            "description": "Nie masz stanu Odsłonięty względem Ukrytych ani Niewykrytych stworzeń, których poziom nie przekracza poziomu oka. Dotyczy to również stworzeń na takim poziomie, które korzystają z Ataku z Zaskoczenia. Nadal można cię jednak flankować."
         },
         "Effect: Vigilant Eye (Weapon)": {
             "name": "Efekt: Czujne Oko (Broń)",
-            "description": "Kiedy wykonujesz Atak bronią przeciwko celowi, który jest Przysłonięty, niewidoczny lub niewykrywalny, ST twojego płaskiego testu na trafienie wynosi 4, jeśli cel jest przysłonięty, lub 10, jeśli jest niewidoczny lub niewykrywalny."
+            "description": "Gdy wykonujesz tą bronią Atak przeciwko celowi ze stanem Przysłonięty, Ukryty lub Niewykryty, ST płaskiego testu na wybranie tego celu wynosi 4 dla celu Przysłoniętego albo 10 dla celu Ukrytego lub Niewykrytego."
         },
         "Effect: Vigilant Eye Greater (Weapon)": {
-            "name": "Efekt: Większe Czujne Oko (Broń)",
-            "description": "Kiedy wykonujesz Atak bronią przeciwko celowi, który jest Przysłonięty, niewidoczny lub niewykrywalny, ST twojego płaskiego testu na trafienie wynosi 3, jeśli cel jest przysłonięty, lub 9, jeśli jest niewidoczny lub niewykrywalny."
+            "name": "Efekt: Czujne Oko (Większe) – broń",
+            "description": "Gdy wykonujesz tą bronią Atak przeciwko celowi ze stanem Przysłonięty, Ukryty lub Niewykryty, ST płaskiego testu na wybranie tego celu wynosi 3 dla celu Przysłoniętego albo 9 dla celu Ukrytego lub Niewykrytego."
         },
         "Effect: Vigilant Eye Major (Weapon)": {
-            "name": "Efekt: Potężniejsze Czujne Oko (Broń)",
-            "description": "Kiedy wykonujesz Atak bronią przeciwko celowi, który jest Przysłonięty, niewidoczny lub niewykrywalny, ST twojego płaskiego testu na trafienie wynosi 2, jeśli cel jest przysłonięty, lub 8, jeśli jest niewidoczny lub niewykrywalny."
+            "name": "Efekt: Czujne Oko (Potężniejsze) – broń",
+            "description": "Gdy wykonujesz tą bronią Atak przeciwko celowi ze stanem Przysłonięty, Ukryty lub Niewykryty, ST płaskiego testu na wybranie tego celu wynosi 2 dla celu Przysłoniętego albo 8 dla celu Ukrytego lub Niewykrytego."
         },
         "Effect: Vision of Death": {
             "name": "Efekt: Wizja Śmierci"
         },
         "Effect: Wooden Shield": {
             "name": "Efekt: Drewniana Tarcza",
-            "description": "<p>Założona tarcza - @UUID[Compendium.pf2e-automations.equipment.Item.gkqzWcFgbib1BFne]</p>"
+            "description": "<p>Założona tarcza – @UUID[Compendium.pf2e-automations.equipment.Item.gkqzWcFgbib1BFne]</p>"
         },
         "Feat Effect: Intimidating Strike": {
             "name": "Efekt atutu: Zastraszający Atak"
@@ -534,17 +534,17 @@
             "description": "<p>@UUID[Compendium.pf2e.actionspf2e.Item.tfa4Sh7wcxCEqL29]</p>"
         },
         "Frightful Presence Immunity": {
-            "name": "Niepodatność na Przerażającą Obecność"
+            "name": "Niewrażliwość na Przerażającą Obecność"
         },
         "Hustle": {
             "name": "Pęd",
             "description": "<p>@UUID[Compendium.pf2e.actionspf2e.Item.JuqmIAnkL9hVGai8]</p>"
         },
         "Ill Omen Immunity": {
-            "name": "Niepodatność na Zły Omen"
+            "name": "Niewrażliwość na Zły Omen"
         },
         "Immunity to bane": {
-            "name": "Odporność na zgubę"
+            "name": "Niewrażliwość na Zgubę"
         },
         "Investigate": {
             "name": "Dochodzenie",
@@ -570,7 +570,7 @@
         },
         "Refocus": {
             "name": "Ponowne Skupienie",
-            "description": "<p>@UUID[Compendium.pf2e.actionspf2e.Item.OSefkMgojBLqmRDh]</p>"
+            "description": "<p>@UUID[Compendium.pf2e.actionspf2e.Item.OSefkMgojBLqmRDh]{Ponowne Skupienie}</p>"
         },
         "Repeat A Spell": {
             "name": "Powtórzenie Zaklęcia",
@@ -585,7 +585,7 @@
             "description": "<p>@UUID[Compendium.pf2e.actionspf2e.Item.TiNDYUGlMmxzxBYU]</p>"
         },
         "Spell Effect: Aberrant Form": {
-            "name": "Efekt zaklęcia: Wynaturzona Forma",
+            "name": "Efekt Zaklęcia: Wynaturzona Forma",
             "rules": {
                 "0": {
                     "prompt": "Wybierz efekt."
@@ -593,7 +593,7 @@
             }
         },
         "Spell Effect: Adapt Self": {
-            "name": "Efekt zaklęcia: Adaptacja Siebie",
+            "name": "Efekt Zaklęcia: Przystosowanie Ciała",
             "rules": {
                 "0": {
                     "prompt": "Wybierz efekt."
@@ -601,7 +601,7 @@
             }
         },
         "Spell Effect: Aerial Form": {
-            "name": "Efekt zaklęcia: Powietrzna Postać",
+            "name": "Efekt Zaklęcia: Powietrzna Postać",
             "rules": {
                 "0": {
                     "prompt": "Wybierz efekt."
@@ -609,7 +609,7 @@
             }
         },
         "Spell Effect: Angel Form": {
-            "name": "Efekt zaklęcia: Anielska Postać",
+            "name": "Efekt Zaklęcia: Anielska Postać",
             "rules": {
                 "0": {
                     "prompt": "Wybierz efekt."
@@ -617,7 +617,7 @@
             }
         },
         "Spell Effect: Animal Form": {
-            "name": "Efekt zaklęcia: Zwierzęca Postać",
+            "name": "Efekt Zaklęcia: Zwierzęca Postać",
             "rules": {
                 "0": {
                     "prompt": "Wybierz efekt."
@@ -639,7 +639,7 @@
             }
         },
         "Spell Effect: Daemon Form": {
-            "name": "Efekt Zaklęcia: Demoniczna Postać",
+            "name": "Efekt Zaklęcia: Postać Daemona",
             "rules": {
                 "0": {
                     "prompt": "Wybierz efekt."
@@ -742,10 +742,10 @@
         },
         "Spell Effect: Synesthesia": {
             "name": "Efekt Zaklęcia: Synestezja",
-            "description": "Zmysły celu zostają nagle zmienione w nieoczekiwany sposób, powodując, że przetwarza on dźwięki jako wybuchy kolorów, zapachy jako dźwięki i tak dalej. Ma to trzy skutki, a cel musi wykonać rzut obronny na Wolę. Z powodu rozproszenia uwagi cel musi wykonać rzut @Check[type:flat|dc:5] za każdym razem, gdy używa akcji koncentracji, w przeciwnym razie akcja kończy się niepowodzeniem i zostaje zmarnowana. Trudności celu w przetwarzaniu bodźców wizualnych sprawiają, że wszystkie stworzenia i obiekty są @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W] wobec niego. Stworzenie ma trudności z poruszaniem się, co sprawia, że jest @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarne 3} i otrzymuje karę statusową -10 stóp do swojej szybkości.",
+            "description": "Zmysły celu nagle zaczynają działać inaczej. Dźwięki odbiera jako rozbłyski barw, zapachy jako dźwięki i tak dalej. Ma to trzy skutki. Cel musi wykonać rzut obronny na Wolę. Za każdym razem, gdy wykonuje akcję z cechą koncentracja, rozproszenie zmusza go do wykonania testu @Check[type:flat|dc:5]. W razie niepowodzenia akcja przepada bez efektu. Trudności z przetwarzaniem bodźców wzrokowych sprawiają, że wszystkie stworzenia i obiekty mają względem celu stan @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]. Cel ma też trudności z poruszaniem się, przez co zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 3} i otrzymuje karę statusową -10 stóp do wszystkich Szybkości.",
             "rules": {
                 "1": {
-                    "text": "Musi zakończyć się sukcesem @Check[type:flat|dc:5|name:Synesthesia], w przeciwnym razie akcja zakończy się niepowodzeniem i zostanie zmarnowana."
+                    "text": "Wymagany jest udany test @Check[type:flat|dc:5|name:Synesthesia]. W razie niepowodzenia akcja przepada bez efektu."
                 }
             }
         },
@@ -753,10 +753,10 @@
             "name": "Efekt Zaklęcia: Niewrażliwość na Translokację"
         },
         "Stance: Haft Striker": {
-            "name": "Postawa: Uderzenie Rękojeścią",
+            "name": "Postawa: Walka Drzewcem",
             "rules": {
                 "0": {
-                    "label": "Rękojeść"
+                    "label": "Drzewce"
                 }
             }
         },
@@ -765,7 +765,7 @@
             "description": "<p>@UUID[Compendium.pf2e.actionspf2e.Item.EA5vuSgJfiHH7plD]</p>"
         },
         "UQEqBomwGFkTOomK": {
-            "name": "Efekt: Linia krwi zadająca dodatkowe obrażenia"
+            "name": "Efekt: Dodatkowe obrażenia z linii krwi"
         },
         "VlCgSdh6nl5NowJl": {
             "name": "Efekt Zaklęcia: Podatność na Oszołomienie"
@@ -776,7 +776,7 @@
         },
         "cO2uqFHFoSxJdNNc": {
             "name": "Efekt: Ogłupiony na 1 minutę",
-            "description": "<p>Jesteś @UUID[Compendium.pf2e.conditionitems.e1XGnhKNSQIm5IXg]{Ogłypiony 2} przez 1 minutę.</p>"
+            "description": "<p>Jesteś @UUID[Compendium.pf2e.conditionitems.e1XGnhKNSQIm5IXg]{Ogłupiony 2} przez 1 minutę.</p>"
         },
         "iykn477haVn2qI6y": {
             "name": "Efekt: Oślepiony na 1 rundę",

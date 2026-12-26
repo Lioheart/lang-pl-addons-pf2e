@@ -6,76 +6,76 @@
     },
     "entries": {
         "Accelerated Mobility": {
-            "name": "Przyspieszona Mobilność",
-            "description": "<p>Napędzane nogi, wydajne przekładnie w kołach lub bieżnikach lub dodatkowe wzmacniacze sprawiają, że konstrukcja jest szybsza. Szybkość innowacji wzrasta do 40 stóp.</p>"
+            "name": "Zwiększona Mobilność",
+            "description": "<p>Nogi z siłownikami, wydajne przekładnie kół lub gąsienic albo dodatkowe silniki przyspieszają ruch konstruktu. Szybkość twojej innowacji wzrasta do 40 stóp.</p>"
         },
         "Advanced Weaponry": {
             "name": "Zaawansowana Broń",
-            "description": "<p>Wzmocniłeś uzbrojenie swojego konstrukta. Wybierz jeden z nieuzbrojonych ataków swojego konstrukta, aby otrzymać jedną początkową modyfikację broni, wybraną z listy na stronie 18 lub z innych początkowych modyfikacji broni, do których masz dostęp. Atak bez broni musi spełniać wszystkie wymagania dla wybranej cechy (np. być atakiem wręcz dla postaci oplatającej), a ponieważ jest to atak bez broni, nigdy nie może spełnić niektórych wymagań, takich jak bycie prostą bronią dla złożonej prostoty.</p>\n<p><em>Uwaga: Modyfikacje Broni nie są obecnie dostępne w tym module lub systemie, elementy reguł Ataku na odpowiedniej funkcji mogą zostać zmodyfikowane w celu zastosowania modyfikacji.</em></p>"
+            "description": "<p>Ulepszasz uzbrojenie konstruktu. Wybierz jeden z jego ataków bez broni i nadaj mu jedną początkową modyfikację broni z listy na stronie 18 lub spośród innych dostępnych ci początkowych modyfikacji broni. Atak bez broni musi spełniać wszystkie wymagania wybranych cech (na przykład Oplątująca Forma wymaga ataku wręcz). Niektórych wymagań atak bez broni nie może nigdy spełnić, na przykład Złożona Prostota wymaga broni prostej.</p>\n<p><em>Uwaga. Modyfikacje broni nie są obecnie dostępne w tym module ani w systemie. Aby je zastosować, możesz edytować elementy reguł Ataku w odpowiedniej zdolności.</em></p>"
         },
         "Amphibious Construct": {
-            "name": "Konstrukt Amfibijny",
-            "description": "<p>Zwiększona pływalność, stery i środki napędowe, takie jak falisty ogon lub potężne śmigło, sprawiają, że twoja konstrukcja może podróżować w wodzie. Twoja innowacja zyskuje szybkość pływania wynoszącą 25 stóp.</p>"
+            "name": "Konstrukt Ziemnowodny",
+            "description": "<p>Większa wyporność, stery i napęd w postaci płetwy ogonowej lub potężnej śruby pozwalają konstruktowi poruszać się w wodzie. Twoja innowacja zyskuje Szybkość pływania 25 stóp.</p>"
         },
         "Antimagic Construction": {
             "name": "Konstrukcja Antymagiczna",
-            "description": "<p>Niezależnie od tego, czy użyłeś sprytnej adaptacji magicznego niebiańskiego metalu znanego jako noqual, czy też stworzyłeś magiczne zabezpieczenia całkowicie według własnego pomysłu, uczyniłeś swoją innowację wysoce odporną na zaklęcia. Twoja innowacyjna konstrukcja zyskuje premię +2 do wszystkich rzutów obronnych i KP przeciwko zaklęciom.</p>"
+            "description": "<p>Dzięki pomysłowemu wykorzystaniu noqualu, niebiańskiego metalu tłumiącego magię, albo magicznym zabezpieczeniom własnego pomysłu twoja innowacja jest wyjątkowo odporna na czary. Twoja innowacja konstruktu zyskuje premię okolicznościową +2 do wszystkich rzutów obronnych i KP przeciwko czarom.</p>"
         },
         "Climbing Limbs": {
             "name": "Kończyny Wspinaczkowe",
-            "description": "<p>Dzięki kończynom zdolnym do chwytania lub przyssania, twój konstrukt staje się zdolnym wspinaczem. Twoja innowacja zyskuje szybkość wspinaczki równą połowie jej szybkości lądowej.</p>"
+            "description": "<p>Kończyny wyposażone w pazury lub przyssawki pozwalają konstruktowi sprawnie się wspinać. Twoja innowacja zyskuje Szybkość wspinania równą połowie Szybkości lądowej.</p>"
         },
         "Durable Construction": {
             "name": "Wytrzymała Konstrukcja",
-            "description": "<p>Twoja innowacja jest solidnie zbudowana; może przyjąć znaczne obrażenia, zanim zostanie zniszczona. Zwiększ jego maksymalne PW o swój poziom.</p>"
+            "description": "<p>Solidna konstrukcja sprawia, że twoja innowacja może znieść wiele ciosów, zanim ulegnie zniszczeniu. Zwiększ jej maksymalną liczbę PW o swój poziom.</p>"
         },
         "Flight Chassis": {
-            "name": "Podwozie Lotnicze",
-            "description": "<p>Możesz wyposażyć swoją konstrukcję w zdolność latania, np. dodać wirniki lub wyposażyć ją w skrzydła i lekką konstrukcję. Twoja innowacja zyskuje szybkość lotu wynoszącą 25 stóp.</p>"
+            "name": "Konstrukcja Lotna",
+            "description": "<p>Wyposażasz konstrukt w mechanizm umożliwiający lot, na przykład dodajesz wirniki lub nadajesz mu lekką konstrukcję ze skrzydłami. Twoja innowacja zyskuje Szybkość lotu 25 stóp.</p>"
         },
         "Increased Size": {
             "name": "Zwiększony Rozmiar",
-            "description": "<p>Zbudowałeś swoją innowację konstrukcyjną większą niż inne. Twój konstrukt jest Duży. Jeśli posiadasz tę modyfikację, a twoja innowacja konstrukcyjna stanie się zaawansowanym towarzyszem konstrukcyjnym lub w inny sposób zyska zdolność stania się dużą, możesz natychmiast zmienić zwiększony rozmiar na inną początkową modyfikację konstrukcyjną.</p>"
+            "description": "<p>Twoja innowacja konstruktu jest większa niż większość innych. Konstrukt ma rozmiar Duży. Jeśli masz tę modyfikację, a twoja innowacja stanie się zaawansowanym towarzyszem konstruktem lub w inny sposób zyska możliwość osiągnięcia rozmiaru Dużego, możesz natychmiast zamienić Zwiększony Rozmiar na inną początkową modyfikację konstruktu.</p>"
         },
         "Manual Dexterity": {
             "name": "Zdolności Manualne",
-            "description": "<p>Twój innowacyjny konstrukt ma przegubowe ręce lub podobne kończyny o znacznej zręczności manualnej. Może wykonywać czynności manipulacyjne za pomocą maksymalnie dwóch kończyn. Jak zwykle w przypadku towarzysza, nadal nie może władać bronią ani trzymać przedmiotów, które nie mają cechy towarzysza, i nie może aktywować przedmiotów.</p>"
+            "description": "<p>Twoja innowacja konstruktu ma dłonie z ruchomymi stawami lub podobne, bardzo sprawne kończyny. Może używać maksymalnie dwóch kończyn, by wykonywać akcje z cechą manipulacji. Jak każdy towarzysz nadal nie może posługiwać się bronią ani przedmiotami trzymanymi w dłoni, jeśli nie mają cechy towarzysza. Nie może też aktywować przedmiotów.</p>"
         },
         "Marvelous Gears": {
-            "name": "Wspaniałe Zębatki",
-            "description": "<p>Twoja innowacja zyskuje biegłość ekspercką w Zastraszaniu, Ukryciu i Przetrwaniu. W przypadku każdej z tych umiejętności, w której była już ekspertem (na przykład z powodu bycia zaawansowanym konstruktem towarzyszącym), zyskuje biegłość mistrzowską. Jeśli posiadasz zdolność klasową rewolucyjna innowacja, biegłości te zostają ulepszone do poziomu mistrzowskiego lub legendarnego, jeśli twoja innowacja konstruktu była już ekspertem. Aby wybrać tę modyfikację, musisz posiadać modyfikację cudowne zębatki.</p>"
+            "name": "Wspaniałe Przekładnie",
+            "description": "<p>Twoja innowacja osiąga stopień eksperta w Zastraszaniu, Ukryciu i Przetrwaniu. W każdej z tych umiejętności, w której była już ekspertem (na przykład jako zaawansowany towarzysz konstrukt), osiąga zamiast tego stopień mistrza. Jeśli masz zdolność klasową Rewolucyjna Innowacja, te stopnie biegłości wzrastają do mistrza lub do legendy, jeśli twoja innowacja konstruktu była już ekspertem. Aby wybrać tę modyfikację, musisz mieć modyfikację Niezwykłe Przekładnie.</p>"
         },
         "Miracle Gears": {
             "name": "Cudowne Przekładnie",
-            "description": "<p>W miarę doskonalenia kory mózgowej innowacji staje się ona coraz bardziej inteligentna. Jego modyfikator Inteligencji wzrasta o 2 i uczy się wybranego przez ciebie języka spośród tych, które znasz. Twój konstrukt zyskuje możliwość korzystania z akcji wymagających większej inteligencji, takich jak @Compendium[pf2e.actionspf2e.Coerce]{Przymuszanie} i @Compendium[pf2e.actionspf2e.d9gbpiQjChYDYA2L]{Odszyfrowanie pisma}. Wreszcie, twój konstrukt staje się legendarny w dwóch wybranych umiejętnościach opartych na Inteligencji lub Charyzmie. Aby wybrać tę modyfikację, musisz posiadać modyfikację wspaniałe zębatki.</p>"
+            "description": "<p>Udoskonalenie ośrodka sterującego twojej innowacji znacznie zwiększa jej inteligencję. Jej modyfikator Inteligencji wzrasta o 2, a innowacja uczy się wybranego przez ciebie języka spośród tych, które znasz. Konstrukt może wykonywać akcje wymagające większej Inteligencji, takie jak @Compendium[pf2e.actionspf2e.Coerce]{Przymuszenie} i @Compendium[pf2e.actionspf2e.d9gbpiQjChYDYA2L]{Rozszyfrowanie pisma}. Ponadto osiąga stopień legendy w dwóch wybranych przez ciebie umiejętnościach opartych na Inteligencji lub Charyzmie. Aby wybrać tę modyfikację, musisz mieć modyfikację Wspaniałe Przekładnie.</p>"
         },
         "Projectile Launcher": {
             "name": "Wyrzutnia Pocisków",
-            "description": "<p>Twój konstrukt ma zamontowaną wyrzutnię strzałek, wbudowane działko lub podobne uzbrojenie. Twoja innowacja zyskuje dystansowy atak bez broni, który zadaje 1k4 obuchowe lub kłute obrażenia (wybierasz, kiedy wybierasz tę modyfikację). Atak ma cechę siłowy i przyrost zasięgu wynoszący 30 stóp.</p>"
+            "description": "<p>Twój konstrukt ma zamontowaną wyrzutnię rzutek, wbudowane działo lub podobne uzbrojenie. Twoja innowacja zyskuje dystansowy atak bez broni zadający 1k4 obrażeń obuchowych lub kłutych (wybierasz rodzaj obrażeń przy wyborze modyfikacji). Atak ma cechę siłową i przyrost zasięgu 30 stóp.</p>"
         },
         "Resistant Coating": {
-            "name": "Odporna Powłoka",
-            "description": "<p>Twoja innowacja jest trudna do zniszczenia w jakikolwiek sposób. Zyskuje odporność 5 na wszystkie obrażenia (z wyjątkiem adamantyny).</p>"
+            "name": "Powłoka Ochronna",
+            "description": "<p>Twoją innowację trudno uszkodzić w jakikolwiek sposób. Zyskuje odporność 5 na wszystkie obrażenia (z wyjątkiem obrażeń od adamantyny).</p>"
         },
         "Runic Keystone": {
-            "name": "Kamień Runiczny",
-            "description": "<p>Włączyłeś do swojej innowacji urządzenie podobne do kamienia runicznego, dzięki czemu może ono posiadać runę właściwości, nawet jeśli nie jest to broń ani zbroja. Runa właściwości zbroi wpływa na samą innowację, jeśli miałaby ona wpływ na osobę noszącą zbroję. Runa właściwości broni nadaje właściwości, które normalnie nadawałaby broni, atakom nieuzbrojonym twojej innowacji, zgodnie ze wszystkimi normalnymi wymaganiami (na przykład runa dekapitacji miałaby zastosowanie tylko do ataków nieuzbrojoną bronią do walki wręcz); jeśli runa wpływa tylko na ataki dystansowe, nie ma żadnego efektu, chyba że twoja innowacja ma wbudowany atak dystansowy (na przykład z początkowej modyfikacji wyrzutni pocisków). Jeśli runa wpływa na fizyczny kształt lub wygląd samej broni lub zbroi, jak w przypadku runy maskarady, runa nie ma żadnego efektu, gdy jest wyryta w konstrukcji.</p>\n<p><em>Uwaga: Pozostaje to bez automatyzacji do czasu ukończenia ulepszeń run systemowych.</em></p>"
+            "name": "Runiczny Zwornik",
+            "description": "<p>Wbudowujesz w innowację urządzenie podobne do kamienia runicznego. Dzięki niemu może ona pomieścić runę właściwości, choć nie jest bronią ani pancerzem. Runa właściwości pancerza działa na samą innowację, jeżeli normalnie działałaby na osobę noszącą pancerz. Runa właściwości broni nadaje atakom bez broni innowacji takie same właściwości, jakie zwykle nadaje broni. Obowiązują wszystkie zwykłe wymagania (na przykład Runa Dekapitacji zadziała tylko w przypadku ataków wręcz bez broni zadających obrażenia cięte). Jeśli runa działa wyłącznie na ataki dystansowe, innowacja musi mieć wbudowany atak dystansowy (na przykład z początkowej modyfikacji Wyrzutnia Pocisków), by odnieść z niej korzyść. Runa zmieniająca fizyczny kształt lub wygląd samej broni albo pancerza, na przykład Runa Maskarady, nie działa po wyryciu na konstrukcie.</p>\n<p><em>Uwaga. Ta modyfikacja pozostaje bez automatyzacji do czasu ukończenia prac nad obsługą run w systemie.</em></p>"
         },
         "Sensory Array": {
-            "name": "Układ Sensoryczny",
-            "description": "<p>Dodatkowe urządzenia sensoryczne zapewniają innowacyjności widzenie w słabym świetle i ciemności, a także nieprecyzyjny zmysł drżenia o zasięgu do 30 stóp.</p>"
+            "name": "Zestaw Czujników",
+            "description": "<p>Dodatkowe czujniki zapewniają twojej innowacji widzenie w słabym świetle, widzenie w ciemności oraz nieprecyzyjne wyczucie drgań o zasięgu 30 stóp.</p>"
         },
         "Turret Configuration": {
             "name": "Konfiguracja Wieżyczki",
-            "description": "<p>Twoja innowacja może przekształcić się z mobilnego konstruktu w stacjonarną wieżyczkę. Twój konstrukt-towarzysz może przekształcić się jako pojedyncza akcja, która ma cechę manipulowania, zmieniając się w wieżyczkę w swojej przestrzeni (lub przekształcając się z wieżyczki w normalną konfigurację). Gdy jest wieżyczką, twoja innowacja jest @Compendium[pf2e.conditionitems.Immobilized]{Unieruchomiona}, ale kość obrażeń z jego wyrzutni pocisków wzrasta do 1k6, a przyrost zasięgu wzrasta do 60 stóp. Musisz posiadać modyfikację wyrzutni pocisków, aby wybrać tę modyfikację.</p>\n<p><em>Uwaga: Jeśli zmieniono nazwę Wyrzutni Pocisków, należy zmodyfikować selektor elementu reguły na nową nazwę.</em></p>"
+            "description": "<p>Twoja innowacja może zmieniać się z ruchomego konstruktu w nieruchomą wieżyczkę. W ramach pojedynczej akcji z cechą manipulacji twój towarzysz konstrukt może na zajmowanym polu zmienić się w wieżyczkę lub powrócić z tej postaci do zwykłej konfiguracji. W postaci wieżyczki innowacja ma stan @Compendium[pf2e.conditionitems.Immobilized]{Unieruchomiony}, ale kość obrażeń wyrzutni pocisków wzrasta do 1k6, a przyrost zasięgu do 60 stóp. Aby wybrać tę modyfikację, musisz mieć modyfikację Wyrzutnia Pocisków.</p>\n<p><em>Uwaga. Po zmianie nazwy przełomowego ulepszenia Wyrzutnia Pocisków trzeba odpowiednio zmienić selektor w elemencie reguły tej modyfikacji.</em></p>"
         },
         "Wall Configuration": {
             "name": "Konfiguracja Ściany",
-            "description": "<p>Twoja innowacja może przekształcić się z mobilnej konstrukcji w stacjonarną placówkę na polu bitwy. Może się ona rozwinąć w ramach 2 akcji z cechą manipulacji, zmieniając swoją zwykłą postać w cienką, prostą ścianę z metalu i kół zębatych o wysokości do 10 stóp i długości do 30 stóp. Ściana musi rozciągać się przez oryginalną przestrzeń innowacji. Podczas gdy twój konstrukt jest ścianą, nie może wykonywać żadnych akcji poza użyciem tej samej czynności do ponownej transformacji i nie może się łatwo bronić, co czyni go @Compendium[pf2e.conditionitems.Off-Guard]{Odsłoniętym} i daje mu dodatkową karę -2 do KP. Ściana blokuje linię wzroku i efekt, chyba że innowacja ma połowę swojego maksymalnego PW lub mniej, w którym to momencie dziury w ścianie pozwalają stworzeniom widzieć przez nią i atakować z ukrycia, a Malutkie stworzenia mogą się przez nią prześlizgnąć.</p>"
+            "description": "<p>Twoja innowacja może zmieniać się z ruchomego konstruktu w nieruchome umocnienie polowe. W ramach aktywności za 2 akcje z cechą manipulacji może rozłożyć się ze zwykłej postaci w cienką, prostą ścianę z metalu i kół zębatych o wysokości do 10 stóp i długości do 30 stóp. Ściana musi przebiegać przez pole pierwotnie zajmowane przez innowację. W postaci ściany konstrukt nie może wykonywać żadnych akcji poza ponownym użyciem tej samej aktywności, by powrócić do zwykłej postaci. Trudno mu się bronić, więc ma stan @Compendium[pf2e.conditionitems.Off-Guard]{Odsłonięty} i otrzymuje dodatkową karę statusową –2 do KP. Ściana blokuje linię wzroku i linię efektu, dopóki innowacji nie pozostanie połowa maksymalnej liczby PW lub mniej. Wówczas otwory w ścianie pozwalają stworzeniom przez nią patrzeć i atakować z osłony, a Malutkim stworzeniom także się przeciskać.</p>"
         },
         "Wonder Gears": {
-            "name": "Cudowne Zębatki",
-            "description": "<p>Mapujesz specjalistyczne umiejętności na surową inteligencję swojego konstruktu. Twoja innowacja zostaje wytrenowana w Zastraszaniu, Ukryciu i Przetrwaniu.</p>"
+            "name": "Niezwykłe Przekładnie",
+            "description": "<p>Programujesz wyspecjalizowane umiejętności w prostym umyśle konstruktu. Twoja innowacja zyskuje trening w Zastraszaniu, Ukryciu i Przetrwaniu.</p>"
         }
     }
 }
