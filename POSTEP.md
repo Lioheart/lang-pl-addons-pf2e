@@ -1,5 +1,19 @@
 # Postęp tłumaczenia dodatków PF2e
 
+## Korekta językowa i terminologiczna po aktualizacji
+
+Kontrola automatyczna objęła **18 122 pola tekstowe w 129 plikach**. Wskazane rozbieżności sprawdzono w kontekście opisów i zasad gry. Punktem odniesienia były glosariusze, interfejs i kompendia z projektu `lang-pl-pf2e`. Dla Harrow Deck, Kingmaker i Tokens Characters brakowało lokalnych słowników EN, więc sprawdzono polskie teksty na podstawie kluczy i terminologii systemu.
+
+| Zakres | Pliki | Pola tekstowe | Poprawione pola |
+| --- | ---: | ---: | ---: |
+| Interfejs modułu tłumaczenia i 31 dodatków | 32 | 8596 | 1373 |
+| 79 kompendiów i 18 plików z nazwami folderów | 97 | 9526 | 89 |
+| **Razem** | **129** | **18 122** | **1462** |
+
+Zmiany w 41 plikach dotyczą m.in. nazw umiejętności królestwa, opisów stanów i testów stabilizacji, aktywacji reliktów oraz etykiet ikon akcji dla czytników ekranu. Poza tabelą poprawiono też trzy nazwy wyświetlane z [manifestu](module.json).
+
+[Testy tłumaczeń](tests/test_translations.py) porównują m.in. 147 wspólnych nazw w interfejsie i kompendiach Kingmaker Tools oraz Kineticist’s Companion. Osobno sprawdzono ładowanie słowników przez Foundry i przetwarzanie przez Babele próby 1704 dokumentów z 21 kompendiów dodatków.
+
 ## Aktualizacja z 26 grudnia 2026 r.
 
 [Wykaz 46 dodatków](translation_addons/README.md) zawiera wersje, zakresy zgodności i odsyłacze do słowników. W bieżącej synchronizacji są 34 moduły.

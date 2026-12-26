@@ -116,7 +116,7 @@
         "resistanceLabel": "Odporności: ",
         "immunityLabel": "Niewrażliwości: ",
         "except": "z wyjątkiem: ",
-        "doublevs": "Podwójne przeciw: ",
+        "doublevs": "Podwójna wartość dla: ",
         "highestWeaknessLabel": "Największa Podatność"
       },
       "degreeOfSuccess": {
@@ -150,7 +150,7 @@
       "effect": {
         "name": "Efekt Ezoterycznego Strażnika"
       },
-      "flavor": "Kiedy pomyślnie zastosujesz antytetyczny materiał przeciwko stworzeniu, zabezpieczasz się również przed jego kolejnymi atakami. Gdy powiedzie ci się test na Wykorzystanie Podatności, zyskujesz premię +1 do swojego KP przeciwko następnemu atakowi istoty i premię +1 do następnego rzutu obronnego przeciwko tej istocie; jeśli powiedzie ci się krytycznie, premie te wynoszą +2. Możesz uzyskać te bonusy tylko raz dziennie przeciwko konkretnej istocie, a korzyść kończy się, jeśli ponownie Wykorzystasz Podatność."
+      "flavor": "Gdy skutecznie zastosujesz przeciwstawną substancję przeciw stworzeniu, chronisz się też przed jego kolejnymi atakami. Sukces w teście Wykorzystania Podatności daje ci premię statusową +1 do KP przeciw następnemu atakowi tego stworzenia oraz premię statusową +1 do następnego rzutu obronnego przeciw niemu. Przy krytycznym sukcesie obie premie wynoszą +2. Przeciw danemu stworzeniu możesz uzyskać te premie tylko raz dziennie. Korzyść wygasa, gdy ponownie użyjesz Wykorzystania Podatności."
     },
     "diverseLore": {
       "name": "Rozległa Wiedza (Diverse Lore)",
@@ -159,8 +159,8 @@
       "recallKnowledgeNote": "Wędrowne studia bohatera oznaczają, że słyszał on plotki lub teorie na niemal każdy temat... choć trzeba przyznać, że ich źródła nie zawsze są najbardziej wiarygodne. Postać może przyjąć karę -2 do testu Przywoływania Wiedzy z Wiedzą Ezoteryczną, aby przywołać wiedzę na dowolny temat, nie tylko na tematy dostępne dla Wiedzy Ezoterycznej."
     },
     "sharedWarding": {
-      "name": "Współdzielona Ochrona (Shared Warding)",
-      "flavor": "Chronisz swoich sojuszników przed atakami wrogów za każdym razem, gdy sam stosujesz te zabezpieczenia. Kiedy zyskujesz premię do KP i rzutów obronnych dzięki Ezoterycznemu Strażnikowi, możesz przyznać tę samą premię wszystkim sojusznikom w promieniu 30 stóp.",
+      "name": "Wspólna Ochrona (Shared Warding)",
+      "flavor": "Gdy chronisz siebie, możesz też osłonić sojuszników przed atakami wrogów. Kiedy Ezoteryczny Strażnik zapewnia ci premię statusową do KP i rzutów obronnych, możesz przyznać tę samą premię wszystkim sojusznikom w promieniu 30 stóp.",
       "prompt": "Czy chcesz zastosować efekt Ezoteryczny Strażnik na wszystkich sojusznikach w promieniu 30 stóp?"
     },
     "shareWeakness": {
@@ -195,7 +195,7 @@
     "recallKnowledge": {
       "name": "Przywołanie Wiedzy",
       "dialog": {
-        "request": "Ktoś prosi o sprawdzenie wiedzy za pomocą umiejętności Wiedza Ezoteryczna.",
+        "request": "Poproszono o test Przywołania Wiedzy z użyciem Wiedzy Ezoterycznej.",
         "featRefLabel": "Odniesienia do Akcji/Atutu:",
         "dcRefLabel": "Odniesienia do ST:",
         "rollSettings": "Ustawienia rzutu",
@@ -243,20 +243,20 @@
       "chalice": {
         "drink": {
           "dialog": {
-            "choose": "Wybierz Łyk z Kielicha lub Opróżnij Kielich. Wybierz sąsiadującego sojusznika, aby podać mu płyn, lub nie wybieraj żadnych tokenów, aby samemu napić się płynu.",
-            "cooldown": "Czas odnowienia uzupełnienia kielicha: ",
-            "title": "Wypij z Kielicha"
+            "choose": "Wybierz, czy wziąć łyk z kielicha, czy go opróżnić. Aby podać płyn sąsiadującemu sojusznikowi, obierz go za cel. Aby wypić płyn samemu, nie wybieraj żadnego żetonu.",
+            "cooldown": "Czas do ponownego napełnienia kielicha: ",
+            "title": "Napij się z Kielicha"
           },
           "chat": {
-            "reduceStunned": "Zmniejsza wartość stanu ogłuszenia, jeśli ma on wartość, ale nie czas trwania. Możesz także zmniejszyć stan wysączenia o 1 raz dziennie, gdy pijesz z kielicha.",
-            "counteract": "Rzuć testem przeciwdziałania przeciwko każdej truciźnie, chorobie i klątwie wpływającej na pijącego.",
-            "counteractLevel": "Poziom przeciwdziałania Kielichowi:"
+            "reduceStunned": "Zmniejsz wartość stanu Ogłuszony, jeśli stan ma wartość liczbową zamiast czasu trwania. Raz dziennie podczas picia z kielicha możesz też zmniejszyć o 1 wartość stanu Wysączony.",
+            "counteract": "Wykonaj osobny test Przeciwdziałania przeciw każdej truciźnie, chorobie i klątwie działającej na pijącego.",
+            "counteractLevel": "Poziom Przeciwdziałania kielicha:"
           }
         }
       },
       "lantern": {
         "ruleElements": {
-          "light": "Światło utensylium Latarni",
+          "light": "Światło Latarni",
           "brightLight": "Wskaźnik jasnego światła",
           "isLit": "Zapalona Latarnia",
           "inLight": "W świetle latarni"
@@ -274,19 +274,19 @@
       },
       "tome": {
         "ruleElements": {
-          "recallKnowledge": "Tom – Przypomnienie Wiedzy",
-          "recallKnowledgeParagon": "Tom – Przypomnienie Wiedzy Wzorca",
-          "recallKnowledgeAdeptSuccess": "Tom – sukces Adepta w Przypomnieniu Wiedzy",
+          "recallKnowledge": "Utensylium Tomu – Przywołanie Wiedzy",
+          "recallKnowledgeParagon": "Utensylium Tomu – Przywołanie Wiedzy (Wzorzec)",
+          "recallKnowledgeAdeptSuccess": "Utensylium Tomu – sukces Adepta w Przywołaniu Wiedzy",
           "esotericLoreInitiative": "Tom – inicjatywa Wzorca z Wiedzy Ezoterycznej",
           "dailyPreparationFirstSkill": "Biegłość w pierwszej umiejętności",
           "dailyPreparationSecondSkill": "Biegłość w drugiej umiejętności"
         },
         "dailyPreparationDialog": {
-          "title": "Codzienne przygotowania z Tomem",
-          "prompt": "Czy chcesz zmienić umiejętności zapewniane przez Tom?",
-          "warningNoTome": "Nie skonfigurowano jeszcze Tomu."
+          "title": "Codzienne przygotowania z Utensylium Tomu",
+          "prompt": "Czy chcesz zmienić umiejętności zapewniane przez Utensylium Tomu?",
+          "warningNoTome": "Nie skonfigurowano jeszcze Utensylium Tomu."
         },
-        "intensifyFlavor": "<strong>Intensyfikacja Podatności – Tom.</strong><br>Moc twojego tomu pozwala odczytać bieżące działania stworzenia i zapisać jego przyszłe poczynania. Gdy używasz Intensyfikacji Podatności, rzuć k20 i zachowaj wynik. Do początku swojej następnej tury możesz użyć go zamiast nowego rzutu k20 na atak, gdy wykonujesz Uderzenie przeciwko celowi Wykorzystania Podatności. To efekt szczęścia.",
+        "intensifyFlavor": "<strong>Intensyfikacja Podatności – Tom.</strong><br>Moc twojego tomu pozwala odczytać bieżące działania stworzenia i zapisać jego przyszłe poczynania. Gdy używasz Intensyfikacji Podatności, rzuć k20 i zachowaj wynik. Do początku swojej następnej tury możesz użyć go zamiast nowego rzutu k20 na atak, gdy wykonujesz Atak przeciwko celowi Wykorzystania Podatności. To efekt szczęścia.",
         "applyRecallKnowledgeResultButton": "Zastosuj wynik Adepta Tomu"
       },
       "weapon": {
@@ -321,10 +321,10 @@
         "name": "Powstrzymanie Amuletem",
         "resistanceValueLabel": "Wartość odporności Powstrzymania:",
         "allTriggeringDamage": "do wszystkich wyzwalających obrażeń",
-        "description": "Siłą prezentujesz swój amulet, aby odwrócić od siebie obrażenia. Ty lub sojusznik znajdujący się w promieniu 15 stóp zyskujecie odporność na wszystkie obrażenia przeciwko obrażeniom wyzwalającym. Odporność jest równa 2 + twój poziom.",
+        "description": "Zdecydowanym gestem unosisz amulet, by odeprzeć zagrożenie. Ty lub wybrany sojusznik w promieniu 15 stóp zyskujecie odporność na wszystkie typy obrażeń, która działa tylko na obrażenia wyzwalające reakcję. Wartość odporności wynosi 2 + twój poziom.",
         "adeptBenefitLabel": "Korzyść Adepta",
         "lingeringResistanceValue": "Utrzymująca się wartość odporności:",
-        "paragonBenefitLabel": "Korzyść Mistrza",
+        "paragonBenefitLabel": "Korzyść Wzorca",
         "selectAllies": "Kliknij ikonę, aby wybrać, kto powinien skorzystać z Powstrzymania Amuletem",
         "selectDamageType": "Wybierz typ obrażeń, aby zastosować utrzymującą się odporność:",
         "noResistances": "Brak odporności na obrażenia, aby zastosować utrzymującą się odporność."

@@ -9,7 +9,7 @@
         "name": "Kiedy przymocowany przedmiot jest wyposażony",
         "hint": "Wybierz, które przedmioty uznać za wyposażone, gdy postać korzysta ze sprzętu, do którego je przymocowano. Elementy reguł niewyposażonych przedmiotów są pomijane. Domyślnie dotyczy to tylko zainstalowanego wyposażenia. Pozostałe opcje obejmują całe wyposażenie albo wszystkie przymocowane przedmioty.",
         "default": "Domyślnie",
-        "equipment": "Wyposażenie",
+        "equipment": "Ekwipunek",
         "any": "Dowolny przedmiot"
       }
     }

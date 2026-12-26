@@ -10,8 +10,8 @@
     "module-settings": {
       "automation": {
         "limit-range": {
-          "name": "Zautomatyzuj zakres limitów przywołań",
-          "hint": "Ogranicza zasięg zaklęć, które mają określony zasięg, a także wyświetla granicę tego zasięgu"
+          "name": "Automatycznie ograniczaj zasięg przywołania",
+          "hint": "Pokazuje granicę zasięgu i pilnuje jej przy zaklęciach o określonym zasięgu."
         }
       },
       "config": {
@@ -21,27 +21,27 @@
         }
       },
       "name-ownership": {
-        "name": "Dodaj imię Przywołującego do imienia przywołanej istoty",
-        "hint": "Modyfikuje nazwę przywoływanej postaci, aby wskazywała, kto ją przywołał, np. „Goblin Ezrena” itp."
+        "name": "Dodaj imię przywołującego do nazwy przywołanej istoty",
+        "hint": "Zmienia nazwę przywołanej istoty, aby było widać, kto ją przywołał, np. „Goblin Ezrena”."
       },
       "effect-ownership": {
-        "name": "Dodaje efekt \"Właściciela\"",
-        "hint": "Dodaje efekt do przywołań z ikoną tokena, który je przywołał dla łatwiejszego śledzenia"
+        "name": "Dodaj efekt wskazujący właściciela przywołanej istoty",
+        "hint": "Ułatwia śledzenie przywołań, dodając przywołanym istotom efekt z ikoną żetonu przywołującego."
       },
       "house-rule": {
         "rank-upgrade": {
-          "name": "[Zasada domowa] Zaklęcia przywołania mają rangę + 1",
-          "hint": "Ostrzeżenie: Nie biorę żadnej odpowiedzialności za to, jak może to wpłynąć na balans waszych gier. Ta zasada traktuje zaklęcia przywołania tak, jakby były o 1 rangę wyższe ze względu na to, jakie stworzenia przywołują"
+          "name": "[Zasada domowa] Zwiększ rangę zaklęć przywołujących o 1",
+          "hint": "Uwaga! Autor modułu nie odpowiada za wpływ tej zasady na równowagę gry. Przy określaniu, które stworzenia można przywołać, traktuj zaklęcie tak, jakby jego ranga była o 1 wyższa."
         },
         "scale-to-max-summon-level-for-rank": {
-          "name": "[Zasada domowa] Zaklęcia przywołania skalują się do maksymalnego poziomu",
-          "hint": "Ostrzeżenie: Nie biorę odpowiedzialności za to, jak może to wpłynąć na balans gry. Wykorzystuje to kod Skalowania poziomu w PF2e Workbench do skalowania stworzeń przywoływanych za pomocą tradycyjnych zaklęć przywoływania (np. Przywołanie zwierząt itp.) do statystyk stworzenia o najwyższym poziomie, jakie może przywołać zaklęcie."
+          "name": "[Zasada domowa] Dostosuj przywołane stworzenia do maksymalnego poziomu",
+          "hint": "Uwaga! Autor modułu nie odpowiada za wpływ tej zasady na równowagę gry. Moduł korzysta z funkcji skalowania poziomu w PF2e Workbench. Statystyki stworzeń przywołanych zwykłymi zaklęciami przywołującymi (np. zaklęciem przywołującym zwierzęta) dostosowuje do najwyższego poziomu stworzenia, na jaki pozwala ranga zaklęcia."
         }
       },
       "necromancer": {
         "handle-living-graveyard-movement": {
-          "name": "[Nekromanta] Obsługa ruchu Żywego Cmentarzyska",
-          "hint": "Jeśli opcja jest włączona, po przeniesieniu Żywego Cmentarzyska zostanie wysłana wiadomość na czacie, która po kliknięciu spowoduje pojawienie się niewolnika (zgodnie z zasadami)."
+          "name": "[Nekromanta] Obsługuj ruch Żywego Cmentarza",
+          "hint": "Gdy Żywy Cmentarz się przemieści, na czacie pojawi się wiadomość. Kliknij ją, aby zgodnie z zasadami utworzyć sługę na cmentarzu."
         },
         "thrall": {
           "auto-expire": {
@@ -86,17 +86,17 @@
       },
       "reminder": {
         "message": {
-          "name": "[Przypomnienie] Otrzymaj przypomnienie o sługusach danego walczącego",
-          "hint": "Otrzymuj prywatne powiadomienie na czacie o sługusach danego uczestnika walki na początku każdej rundy"
+          "name": "[Przypomnienie] Przypominaj o sługusach uczestnika walki",
+          "hint": "Na początku każdej rundy wysyła na czacie prywatne przypomnienie o sługusach uczestnika walki."
         }
       }
     },
     "message": {
       "living-graveyard": {
-        "thralls": "Żywe Cmentarzysko przemieściło się. Jeśli pochodziło z Podtrzymywania, czy chcesz przywołać 3 nowych niewolników wzdłuż jego trasy?",
+        "thralls": "Żywy Cmentarz się przemieścił. Jeśli był to skutek Podtrzymania, czy chcesz przywołać na jego trasie 3 nowych sług?",
         "summon": "Przywołaj!"
       },
-      "wooden-double": "Obrażenia zadawane przez Drewniany Duplikat przenoszone na rzucającego zaklęcie"
+      "wooden-double": "Przenieś obrażenia Drewnianego Duplikatu na rzucającego"
     },
     "notification": {
       "summoner": {
@@ -143,27 +143,27 @@
       "dancing-weapon": {
         "choose": "Wybierz broń",
         "title": "Wybierz Tańczące Ostrze",
-        "damage-types": "Rodzaje obrażeń"
+        "damage-types": "Typy obrażeń"
       },
       "duplicate-foe": "Czy cel nie wykonał rzutu obronnego?",
       "telekinetic-hand": "Czy chcesz, aby przywołana ręka była niewidoczna?",
       "disable-specific": {
         "title": "Wybierz źródła przywołań, które chcesz wyłączyć",
-        "search": "Szukaj...",
+        "search": "Szukaj…",
         "button": {
           "title": "Skonfiguruj aktywne wyzwalacze przywołań",
           "hint": "Skonfiguruj, które źródła przywoływania są aktywne"
         }
       },
       "create-thrall": {
-        "title": "Stwórz Sługę",
+        "title": "Stworzenie Sługi",
         "options": {
           "two": "{iconSummon} Przywołaj sługi ({cnt})",
           "one": "{iconSummon} Przywołaj sługi ({cnt}{s}) i {iconCommand} rozkaż słudze"
         }
       },
       "horde-of-underlings": {
-        "title": "Horda Sług"
+        "title": "Horda Podwładnych"
       },
       "thrall-destroyed": {
         "title": "Zniszczyć sługę?",
@@ -267,12 +267,12 @@
           "name": "Właściciel przywołanego stwora"
         },
         "thrall-expiration": {
-          "name": "Efekt: Wygasanie Zniewolenia",
-          "description": "Mierzy czas pozostały do wygaśnięcia niewoli."
+          "name": "Efekt: Czas istnienia sługi",
+          "description": "Pokazuje, ile czasu pozostało do zniknięcia tego sługi."
         },
         "rule-elements": {
           "name": "Efekt: Elementy reguł",
-          "description": "Efekt ten dodaje różne elementy reguł do konkretnego przywołania, aby dodać automatyzację, taką jak uderzenia itp."
+          "description": "Ten efekt dodaje przywołanej istocie elementy reguł, które automatyzują między innymi Ataki."
         },
         "duplicate-foe": {
           "name": "Efekt: Duplikacja Wroga",
@@ -306,7 +306,7 @@
     "traits": {
       "thrall": {
         "label": "Sługa",
-        "description": "Bezmyślni nieumarli, których możesz tworzyć jako nekromanta, to słudzy. Zaklęcia i zdolności tworzące sługi mają cechę sługa."
+        "description": "Bezmyślni nieumarli, których możesz tworzyć jako nekromanta, to słudzy. Zaklęcia i zdolności tworzące takich nieumarłych mają cechę „sługa”."
       }
     }
   }

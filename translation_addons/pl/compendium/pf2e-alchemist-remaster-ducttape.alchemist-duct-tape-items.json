@@ -35,7 +35,7 @@
         },
         "Quick Vial": {
             "name": "Szybka Fiolka",
-            "description": "<p>W tej maleńkiej szklanej fiolce znajdują się lotne związki chemiczne, które w razie potrzeby możesz wykorzystać do ataku. Bomba zadaje obrażenia od kwasu oraz obrażenia rozpryskowe od kwasu.</p>"
+            "description": "<p>Ta niewielka szklana fiolka zawiera niestabilne substancje chemiczne, które w razie potrzeby można wykorzystać do ataku. Bomba zadaje obrażenia od kwasu oraz obrażenia rozpryskowe od kwasu.</p>"
         },
         "Quick vial injury poison (*Temporary)": {
             "name": "Trucizna z Szybkiej Fiolki działająca przez zranienie (*tymczasowa)",

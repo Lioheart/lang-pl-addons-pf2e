@@ -27,7 +27,7 @@
         },
         "Cursed Effigy": {
             "name": "Przeklęta Kukła",
-            "description": "<p><strong>Wymagania</strong> Twoją ostatnią akcją był udany Atak przeciwko celowi akcji Wykorzystanie Podatności. Atak zadał obrażenia fizyczne.</p>\n<hr />\n<p>Po ataku zbierasz odrobinę krwi, odcięte włosy lub inny fragment ciała stworzenia. Wplatasz go w przygotowaną wcześniej lalkę, papierową figurkę lub inną podobiznę, tworząc magiczną więź, przez którą trudniej oprzeć się twoim zdolnościom. Dopóki Wykorzystujesz Podatność tego stworzenia, otrzymuje ono karę statusową –2 do rzutów obronnych przeciwko zdolnościom taumaturga lub przedmiotom wykorzystującym twój ST klasy taumaturga.</p>"
+            "description": "<p><strong>Wymagania</strong> Twoją ostatnią akcją był udany Atak przeciwko celowi akcji Wykorzystanie Podatności. Atak zadał obrażenia fizyczne.</p>\n<hr />\n<p>Po ataku zbierasz odrobinę krwi, odcięte włosy lub inny fragment ciała stworzenia. Wplatasz go w przygotowaną wcześniej lalkę, papierową figurkę lub inną podobiznę, tworząc magiczną więź, przez którą trudniej oprzeć się twoim zdolnościom. Dopóki Wykorzystujesz Podatność tego stworzenia, otrzymuje ono karę statusową –2 do rzutów obronnych przeciwko zdolnościom taumaturga lub przedmiotom wykorzystującym twoje Klasowe ST taumaturga.</p>"
         },
         "Effect: Amulet's Abeyance": {
             "name": "Efekt: Powstrzymanie Amuletem",

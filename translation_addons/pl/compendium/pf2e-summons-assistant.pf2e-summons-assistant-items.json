@@ -13,7 +13,7 @@
         "Actions": "Akcje",
         "Chromatic Wall": "Chromatyczna Ściana",
         "Effects": "Efekty",
-        "Incarnate": "Wcielenie",
+        "Incarnate": "Inkarnacja",
         "Spells": "Zaklęcia"
     },
     "entries": {
@@ -117,7 +117,7 @@
         },
         "Effect: Plant Banner": {
             "name": "Efekt: Osadzenie Sztandaru",
-            "description": "<p>Efekt zapewnia @UUID[Compendium.pf2e.feats-srd.Item.xEeCaJsQeDtRAVk1]{Osadzenie Sztandaru}</p>\n<p>Zyskujesz 4 tymczasowe PW. Liczba ta wzrasta o 4 na 4. poziomie postaci, która osadziła sztandar, a następnie co 4 poziomy tej postaci.</p>"
+            "description": "<p>Źródło efektu: @UUID[Compendium.pf2e.feats-srd.Item.xEeCaJsQeDtRAVk1]{Osadzenie Sztandaru}</p>\n<p>Zyskujesz 4 tymczasowe PW. Liczba ta wzrasta o 4 na 4. poziomie postaci, która osadziła sztandar, a następnie co 4 poziomy tej postaci.</p>"
         },
         "Effect: Servitor's Protection": {
             "name": "Efekt: Ochrona Sługi",

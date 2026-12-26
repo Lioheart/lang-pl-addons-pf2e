@@ -48,7 +48,7 @@
         "Checks": "Dostępne testy"
       },
       "Modifier": {
-        "Weakness": "Słabości",
+        "Weakness": "Podatności",
         "Resistance": "Odporności"
       },
       "ToggleDiscovered": "Zmień stan odkrycia (ujawnia graczom)",
@@ -124,7 +124,7 @@
       "OpponentForward": "Przesuń przeciwników naprzód",
       "RevealNext": "Pokaż graczom następną przeszkodę",
       "NextRound": "Następna runda",
-      "PartySize": "Wielkość drużyny",
+      "PartySize": "Liczebność drużyny",
       "LengthHint": "Liczba przeszkód w tym pościgu wynosi {count}. GM Core zaleca 6 dla krótkiego pościgu, 8 dla średniego i 10 dla długiego.",
       "Reset": "Zresetuj",
       "ResetConfirm": "Przywrócić początkowe pozycje, punkty pościgu i rundy dla tego rodzaju pościgu?",
@@ -313,16 +313,16 @@
       "CheckLabel": "Etykieta (opcjonalna)",
       "AllChecks": "Wszystkie testy",
       "CheckGroups": "Grupy testów",
-      "CheckGroupsHint": "Każda grupa składa się z pogrubionej etykiety i listy testów. Na grupę oznaczoną jako „Discovery” nie wpływają słabości ani odporności.",
+      "CheckGroupsHint": "Każdą grupę tworzą pogrubiona etykieta i lista testów. Na grupę oznaczoną jako „Discovery” nie wpływają podatności ani odporności.",
       "GroupLabel": "Etykieta grupy (np. Influence Skills)",
       "AddGroup": "Dodaj grupę",
       "RemoveGroup": "Usuń grupę",
       "AddCheck": "Dodaj test",
       "RemoveCheck": "Usuń test",
-      "Modifiers": "Słabości i odporności",
+      "Modifiers": "Podatności i odporności",
       "ModifiersHint": "Opisz każdą z nich jednym zdaniem po angielsku. Zwrot „by X” ustala wartość (domyślnie 2), a podanie testów umiejętności (np. „Diplomacy checks”) ogranicza działanie do tych testów. Poniżej zobaczysz, jak moduł odczyta każde zdanie.",
       "ModifierPlaceholder": "Flattery lowers the DC of Diplomacy checks by 2.",
-      "AddModifier": "Dodaj słabość lub odporność",
+      "AddModifier": "Dodaj podatność lub odporność",
       "Thresholds": "Progi",
       "InfluenceThresholdsHint": "Co zyskują BG po osiągnięciu kolejnych progów wpływu. Progi zostaną uporządkowane przy zapisie.",
       "InfluenceUnit": "Wpływ",
@@ -420,7 +420,7 @@
       "Hacking": "Karta hakowania"
     },
     "Bastion": {
-      "Heading": "Bastion of Blasphemies",
+      "Heading": "Bastion Bluźnierstw",
       "ReadOnly": "Zarządzanie w panelu kampanii Bastion of Blasphemies",
       "Setting": {
         "Name": "Pokaż badania z Bastion of Blasphemies",

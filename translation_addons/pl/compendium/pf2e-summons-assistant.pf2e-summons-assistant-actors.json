@@ -27,7 +27,7 @@
         "Deific Herald": "Zwiastun Bóstwa",
         "Elemental Herald": "Herold Żywiołów",
         "Holy Host": "Święty Zastęp",
-        "Incarnate": "Wcielenie",
+        "Incarnate": "Inkarnacja",
         "Kaiju": "Kaiju",
         "Kineticist": "Kinetyk",
         "Light": "Światło",
@@ -368,8 +368,8 @@
                     "description": "<p><strong>Przybycie</strong> (ogień) <em>Potok Magmy</em> Herold ognia napływa jako żywa magma, zadając @Damage[10d6[fire]] obrażeń i @Damage[3d6[persistent,fire]] obrażeń wszystkim wrogom w obszarze @Template[emanation|distance:60] (@Check[reflex|basic:true|dc:resolve(@actor.system.resources.dc.value)|name:Elemental Herald Fire Arrive|traits:fire]).</p>"
                 },
                 "Flame Vortex (Depart)": {
-                    "name": "Wir Płomieni (Odejście)",
-                    "description": "<p><strong>Odejście</strong> (ogień) <em>Wir Płomieni</em> Tuż przed zniknięciem herold ognia wiruje, tworząc słup płomieni. Każdy wróg na linii długości 60 stóp otrzymuje @Damage[6d6[fire]] obrażeń i @Damage[3d6[persistent,fire]] obrażeń (@Check[reflex|basic:true|dc:resolve(@actor.system.resources.dc.value)|name:Elemental Herald Fire Depart|traits:fire]).</p>"
+                    "name": "Ognisty Wir (Odejście)",
+                    "description": "<p><strong>Odejście</strong> (ogień) <em>Ognisty Wir</em> Tuż przed zniknięciem herold ognia wiruje, tworząc słup płomieni. Każdy wróg na linii długości 60 stóp otrzymuje @Damage[6d6[fire]] obrażeń i @Damage[3d6[persistent,fire]] obrażeń (@Check[reflex|basic:true|dc:resolve(@actor.system.resources.dc.value)|name:Elemental Herald Fire Depart|traits:fire]).</p>"
                 }
             }
         },
@@ -492,7 +492,7 @@
                 },
                 "Ignite the Sun": {
                     "name": "Zapłon Słońca",
-                    "description": "<p>Ilekroć stworzenie znajdzie się wewnątrz miniaturowego słońca, otrzymuje @Damage[(7d6)[fire]|options:area-damage] obrażeń i wykonuje rzut obronny @Check[reflex|dc:resolve(@actor.flags.pf2e-summons-assistant.dc)|basic|options:area-effect] przeciwko twojemu ST klasy. Dane stworzenie może otrzymać te obrażenia najwyżej raz na rundę.</p>"
+                    "description": "<p>Ilekroć stworzenie znajdzie się wewnątrz miniaturowego słońca, otrzymuje @Damage[(7d6)[fire]|options:area-damage] obrażeń i wykonuje rzut obronny @Check[reflex|dc:resolve(@actor.flags.pf2e-summons-assistant.dc)|basic|options:area-effect] przeciwko twojemu Klasowemu ST. Dane stworzenie może otrzymać te obrażenia najwyżej raz na rundę.</p>"
                 },
                 "Light": {
                     "name": "Światło",
@@ -668,7 +668,7 @@
             "items": {
                 "Detonate Mine": {
                     "name": "Detonacja Miny",
-                    "description": "<p><span class=\"action-glyph\">1</span> lub <span class=\"action-glyph\">r</span></p><hr><p><strong>Wymagania</strong> W odległości do 150 stóp znajduje się rozstawiona przez ciebie mina.</p><p>Wystarczy myśl, by zdetonować rozstawioną przez ciebie minę w odległości do 150 stóp. Eksplozja obejmuje obszar @Template[type:burst|distance:10]. Mina zadaje, według twojego wyboru, 2k6 obrażeń od ognia lub 2k6 obrażeń kłutych (@Damage[(1+ceil(@actor.level/2))d6[fire]]). Stworzenia w obszarze mogą wykonać rzut obronny @Check[reflex|dc:resolve(@actor.system.resources.dc.value)|basic] przeciwko twojemu ST klasy.</p><hr><p>Możesz użyć Detonacji Miny jako reakcji z poniższym wyzwalaczem.</p><p><strong>Wyzwalacz</strong> Stworzenie wchodzi na pole w promieniu 10 stóp od rozstawionej przez ciebie miny albo opuszcza takie pole. Jeśli mina ma większy promień wybuchu, użyj go jako tej odległości.</p><hr><p>Na 3. poziomie i co 2 poziomy później obrażenia wzrastają o [[/r 1d6]].<br>Na 10. poziomie promień wybuchu wzrasta do @Template[type:burst|distance:15], a na 15. poziomie do @Template[type:burst|distance:20].</p>",
+                    "description": "<p><span class=\"action-glyph\">1</span> lub <span class=\"action-glyph\">r</span></p><hr><p><strong>Wymagania</strong> W odległości do 150 stóp znajduje się rozstawiona przez ciebie mina.</p><p>Wystarczy myśl, by zdetonować rozstawioną przez ciebie minę w odległości do 150 stóp. Eksplozja obejmuje obszar @Template[type:burst|distance:10]. Mina zadaje, według twojego wyboru, 2k6 obrażeń od ognia lub 2k6 obrażeń kłutych (@Damage[(1+ceil(@actor.level/2))d6[fire]]). Stworzenia w obszarze mogą wykonać rzut obronny @Check[reflex|dc:resolve(@actor.system.resources.dc.value)|basic] przeciwko twojemu Klasowemu ST.</p><hr><p>Możesz użyć Detonacji Miny jako reakcji z poniższym wyzwalaczem.</p><p><strong>Wyzwalacz</strong> Stworzenie wchodzi na pole w promieniu 10 stóp od rozstawionej przez ciebie miny albo opuszcza takie pole. Jeśli mina ma większy promień wybuchu, użyj go jako tej odległości.</p><hr><p>Na 3. poziomie i co 2 poziomy później obrażenia wzrastają o [[/r 1d6]].<br>Na 10. poziomie promień wybuchu wzrasta do @Template[type:burst|distance:15], a na 15. poziomie do @Template[type:burst|distance:20].</p>",
                     "rules": {
                         "0": {
                             "label": "Modyfikator typu obrażeń",

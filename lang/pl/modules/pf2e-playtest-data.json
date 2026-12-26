@@ -30,7 +30,7 @@
           "Label": "Krwawa Strudzina",
           "Note": "Jeśli twoja zdobycz jest odporna na obrażenia fizyczne od tego charakterystycznego narzędzia, ignorujesz tyle punktów odporności, ile wynosi 1 + liczba kości obrażeń broni.",
           "Reinforced": {
-            "ToggleLabel": "Krwawa Strudzina – wzmocnione pierwsze Uderzenie"
+            "ToggleLabel": "Krwawa Strudzina – wzmocniony pierwszy Atak"
           }
         },
         "Label": "Ostrze Łaknące Krwi",
@@ -118,7 +118,7 @@
       "Relentless": "Akcje z cechą nieustępliwy to techniki wyćwiczone do tego stopnia, że stosujesz je odruchowo. Dodatkową akcję ze zdolności Na Polowaniu możesz wykorzystać na dowolną akcję z tą cechą. W przypadku aktywności za 2 lub 3 akcje uzupełnij ją odpowiednio jedną lub dwiema zwykłymi akcjami.",
       "Risky": "Akcje z tą cechą zapewniają ci adrenalinę do początku twojej następnej tury. Zyskujesz ją na początku ryzykownej akcji, zanim się poruszysz lub wykonasz jakikolwiek rzut. Zachowujesz ją nawet wtedy, gdy związany z akcją atak lub test umiejętności zakończy się porażką.",
       "Rune": "Kowal run nie rzuca zaklęć, ale za pomocą run wywołuje rozmaite efekty magiczne. Runy można nakładać przez <strong>rytowanie</strong> lub <strong>kreślenie</strong>. Runy wyryte w trakcie eksploracji pozostają na stałe, a nakreślone znikają z końcem twojej następnej tury. Działają tak samo. Niektóre zdolności dotyczą nosicieli run, czyli stworzeń mających twoją runę na ciele lub na trzymanym wyposażeniu.",
-      "Thrall": "Słudzy to nieumarli, którzy nie są poplecznikami z cechą przywołany. Nie wykonują akcji, ale możesz wykorzystywać ich do różnych zdolności. O ile nie wskazano inaczej, sługa jest Mały lub Średni (wybierasz przy tworzeniu) i musi powstać na wolnym polu. Może pomagać w oskrzydlaniu tak, jakby mógł wykonywać Uderzenia wręcz bez broni. Ma 1 PW. Ataki zawsze go trafiają, a wszystkie jego rzuty obronne kończą się porażką. Jest niewrażliwy na krwawienie, efekty śmierci, choroby, efekty mentalne i trucizny. Jeśli efekt odwołuje się do jego poziomu, przyjmij poziom −1. Zaklęcia i zdolności tworzące sługi mają cechę sługa."
+      "Thrall": "Słudzy to nieumarli, którzy nie są sługusami z cechą przywołany. Nie wykonują akcji, ale możesz wykorzystywać ich do różnych zdolności. O ile nie wskazano inaczej, sługa jest Mały lub Średni (wybierasz przy tworzeniu) i musi powstać na wolnym polu. Może pomagać w oskrzydlaniu tak, jakby mógł wykonywać Ataki wręcz bez broni. Ma 1 PW. Ataki zawsze go trafiają, a wszystkie jego rzuty obronne kończą się porażką. Jest niewrażliwy na krwawienie, efekty śmierci, choroby, efekty mentalne i trucizny. Jeśli efekt odwołuje się do jego poziomu, przyjmij poziom −1. Zaklęcia i zdolności tworzące sługi mają cechę sługa."
     }
   }
 }

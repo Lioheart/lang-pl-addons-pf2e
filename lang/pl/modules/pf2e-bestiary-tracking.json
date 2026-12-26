@@ -112,7 +112,7 @@
       "Saves": {
         "Title": "Rzuty obronne",
         "Fortitude": {
-          "Short": "Wytr."
+          "Short": "Wyt"
         },
         "Reflex": {
           "Short": "Refleks"
@@ -121,7 +121,7 @@
           "Short": "Wola"
         }
       },
-      "Speeds": "Szybkości",
+      "Speeds": "Rodzaje Szybkości",
       "Attributes": "Modyfikatory atrybutów",
       "Perception": "Percepcja",
       "Senses": "Zmysły",
@@ -129,7 +129,7 @@
       "Languages": "Języki",
       "Skills": "Umiejętności",
       "Actions": "Akcje",
-      "Passives": "Pasywne",
+      "Passives": "Zdolności pasywne",
       "Save": "Zapisz",
       "Close": "Zamknij",
       "Except": "z wyjątkiem",
@@ -176,7 +176,7 @@
       },
       "Category": {
         "Creatures": "Stworzenia",
-        "NPC": "Galeria BNów",
+        "NPC": "Galeria BN-ów",
         "Hazards": "Zagrożenia"
       },
       "Welcome": {
@@ -194,8 +194,8 @@
           "ToggleInformationTip": "Przełączaj znane informacje o poszczególnych potworach w miarę zdobywania informacji przez graczy.",
           "ToggleMisinformationTip": "Przełączanie błędnych informacji w polu. Wprowadź fałszywe informacje i usuń je w ten sam sposób.",
           "RecallKnowledgeRulesTitle": "Zasady Przywołania Wiedzy",
-          "RecallKnowledgeJournalMissing": "Przeciągnij dziennik tutaj, aby dać graczom link do swoich zasad Przywoływania Wiedzy.",
-          "RecallKnowledgeAttachedNotification": "Dodałeś link do swoich zasad Przywoływania Wiedzy."
+          "RecallKnowledgeJournalMissing": "Przeciągnij tu dziennik, aby udostępnić graczom odnośnik do własnych zasad Przywołania Wiedzy.",
+          "RecallKnowledgeAttachedNotification": "Dodano odnośnik do własnych zasad Przywołania Wiedzy."
         }
       },
       "ReturnMessages": {
@@ -251,7 +251,7 @@
         "NPCSimpleText": "Prosty przełącznik BN",
         "Dispositions": "Nastawienia",
         "Height": "Wysokość",
-        "Weight": "Szerokość",
+        "Weight": "Waga",
         "Personality": "Osobowość",
         "Appearance": "Wygląd",
         "Background": "Przeszłość",
@@ -307,10 +307,10 @@
         "Complex": "Złożone",
         "StealthTitle": "Ukrycie",
         "DescriptionTitle": "Opis",
-        "DisableTitle": "Wyłącz",
-        "ResetTitle": "Zresetuj",
+        "DisableTitle": "Unieszkodliwienie",
+        "ResetTitle": "Przywrócenie",
         "RoutineTitle": "Rutyna",
-        "Hardness": "Twardość"
+        "Hardness": "TW"
       },
       "Lore": {
         "Public": "Opis",
@@ -435,7 +435,7 @@
             "High": "Wysokie",
             "Moderate": "Umiarkowane",
             "Low": "Niskie",
-            "Terrible": "Koszmarny"
+            "Terrible": "Koszmarne"
           },
           "ShortOptions": {
             "Extreme": "Ekst.",
@@ -461,7 +461,7 @@
         "UsedSections": {
           "Name": "Używane sekcje bestiariusza",
           "Creature": "Stworzenia",
-          "NPC": "Galeria BNów",
+          "NPC": "Galeria BN-ów",
           "Hazard": "Zagrożenia",
           "Position": "Sekcje Pozycja"
         },
@@ -476,14 +476,14 @@
           "Level": "Poziom stworzenia",
           "Languages": "Znane języki",
           "Height": "Wysokość",
-          "Weight": "Szerokość",
+          "Weight": "Waga",
           "Birthplace": "Miejsce urodzenia"
         },
         "DetailedInformation": {
           "Name": "Przełączniki szczegółowych informacji",
-          "ExceptionsDoubleVs": "(NPO) Wyjątki i podwójne",
+          "ExceptionsDoubleVs": "Wyjątki i podwojenia niewrażliwości, podatności i odporności",
           "AttackTraits": "Cechy ataku",
-          "DamageTypes": "Rodzaje obrażeń",
+          "DamageTypes": "Typy obrażeń",
           "AbilityTraits": "Cechy zdolności",
           "IWR": "Niewrażliwości, Podatności, Odporności"
         },
@@ -506,17 +506,17 @@
           "IconInput": "Ikona {attitude}",
           "SizeNormal": "Normalny",
           "SizeLarge": "Duży",
-          "SizeHuge": "Ogromny"
+          "SizeHuge": "Wielki"
         },
         "DefeatedModes": {
           "None": "Brak",
-          "StrikeThrough": "Atak przez",
-          "CrossedOut": "Przekreślony"
+          "StrikeThrough": "Przekreślenie tekstu",
+          "CrossedOut": "Oznaczenie krzyżykiem"
         },
         "HideAbilityDescriptions": "Ukryj opisy zdolności",
         "HideTips": "Ukryj wskazówki powitalne Bestiariusza",
         "HideWelcome": "Ukryj wiadomość powitalną",
-        "DefeatedSetting": "Oznaczenie pokonanego BN'a"
+        "DefeatedSetting": "Oznaczanie pokonanych BN-ów"
       },
       "BestiaryAppearance": {
         "Name": "Wygląd bestiariusza",
@@ -560,7 +560,7 @@
           "Attacks": "Ataki",
           "Actions": "Akcje",
           "Spells": "Zaklęcia",
-          "IWR": "NPO na obrażeniach"
+          "IWR": "Ujawniaj niewrażliwości, podatności i odporności po zadaniu obrażeń"
         },
         "HiddenSettings": {
           "Name": "Domyślnie ukryte przed graczami",
@@ -590,7 +590,7 @@
           "HP": "PW",
           "Saves": "Rzuty obronne",
           "IWR": "Niewrażliwości, Podatności, Odporności",
-          "Speeds": "Szybkości",
+          "Speeds": "Rodzaje Szybkości",
           "Senses": "Zmysły",
           "Skills": "Umiejętności",
           "Attacks": "Ataki",
@@ -604,12 +604,12 @@
           "Personality": "Osobowość",
           "Background": "Przeszłość",
           "Height": "Wysokość",
-          "Weight": "Szerokość",
+          "Weight": "Waga",
           "Premise": "Założenia (wpływy)",
           "Hardness": "Twardość",
-          "Disable": "Wyłącz",
+          "Disable": "Unieszkodliwienie",
           "Routine": "Rutyna",
-          "Reset": "Zresetuj",
+          "Reset": "Przywrócenie",
           "Initiative": "Inicjatywa",
           "Stealth": "Ukrycie"
         }
@@ -665,7 +665,7 @@
         "Hint": "Automatyczne dodawanie nowych wrogów do Bestiariusza podczas wybranego etapu walki.",
         "Choices": {
           "Never": "Nigdy",
-          "StartOfCombat": "Na poczatku walki",
+          "StartOfCombat": "Na początku walki",
           "CreatureDefeated": "Kiedy stworzenie zostanie pokonane"
         }
       },
@@ -721,13 +721,13 @@
         "TargetAlreadyInBestiary": "To stworzenie jest już w bestiariuszu!"
       },
       "ResetBestiary": {
-        "Title": "Reset Bestiariusza",
+        "Title": "Zresetuj bestiariusz",
         "Text": "Spowoduje to usunięcie wszystkich aktualnych danych z bestiariusza. Czy na pewno chcesz to zrobić?"
       },
       "DeactivateModule": {
-        "GMOnly": "To makro może być używane tylko przez MG.",
+        "GMOnly": "Tylko MG może użyć tego makra.",
         "Title": "Dezaktywacja PF2E Bestiary Tracking",
-        "Name": "Dezaktywacja modułu Bestiariusza",
+        "Name": "Wyłącz moduł Bestiary Tracking",
         "Text": {
           "FirstPart": "Spowoduje to dezaktywację modułu i bezpieczne przechowywanie danych Bestiariusza w folderze dziennika BestiaryTracking bestiariusza.",
           "SecondPart": "Jeśli usuniesz zawartość tego folderu i ponownie aktywujesz moduł, dane Bestiariusza znikną.",

@@ -27,16 +27,16 @@
           "hint": "Wymaga JB2A Premium dla niektórych lub wszystkich części tej funkcji."
         },
         "new-feature": {
-          "hint": "Nowa funkcjonalność!"
+          "hint": "Nowa funkcja!"
         }
       },
       "enabled": {
         "name": "Włącz moduł",
-        "hint": "Włącza funkcjonalność modułu"
+        "hint": "Włącza funkcje modułu."
       },
       "actor-settings": {
         "player-enabled": {
-          "name": "Włączenie przycisku ustawień aktorów dla graczy",
+          "name": "Pokaż graczom przycisk ustawień postaci",
           "hint": "Pozwala graczom zobaczyć przycisk ustawień aktora, aby dostosować takie rzeczy jak trafienia krytyczne."
         },
         "hide-button-text": {
@@ -45,14 +45,14 @@
         }
       },
       "headers": {
-        "dmg-numbers": "Liczby obrażeń",
+        "dmg-numbers": "Wartości obrażeń",
         "check-animations": {
           "title": "Testy i animacje ataków",
-          "sfx": "SFX dla testów"
+          "sfx": "Dźwięki testów"
         },
-        "screen-shake": "Drgania ekranu podczas obrażeń",
+        "screen-shake": "Drgania ekranu po otrzymaniu obrażeń",
         "token-dmg-shake": {
-          "title": "Potrząsanie tokenami podczas zadawania obrażeń"
+          "title": "Drgania żetonu po otrzymaniu obrażeń"
         },
         "shake-on-attack": "Drgania ekranu podczas ataku",
         "rotate": "Obrót",
@@ -68,8 +68,8 @@
         "fromSoftware": {
           "title": "From Software",
           "elden-ring": {
-            "title": "Wyskakujące okienka Elden Ring",
-            "noun-verbed": "Rzeczownik odmieniony",
+            "title": "Komunikaty w stylu Elden Ring",
+            "noun-verbed": "Komunikat o zakończeniu starcia",
             "death": "Umarłeś"
           }
         },
@@ -81,45 +81,45 @@
       },
       "dmg-numbers": {
         "enabled": {
-          "name": "Włącz liczby obrażeń",
-          "hint": "Pokaż liczbę obrażeń"
+          "name": "Wyświetlaj wartości obrażeń",
+          "hint": "Pokazuje liczbę zadanych obrażeń."
         },
         "on-apply-or-roll": {
-          "name": "Pokaż na...",
-          "hint": "[UWAGA] Jeśli wybierzesz opcję „Zastosuj”, moduł ten ujawni zarówno odporność/podatność, jak gracze widzą ostateczną liczbę, i zignoruje ustawienie „Podziel liczby” w toyr, aby wyświetlić tylko 1 liczbę",
+          "name": "Moment wyświetlenia",
+          "hint": "[UWAGA] Gdy wybierzesz „Zadaj obrażenia”, gracze zobaczą ostateczną wartość obrażeń i mogą z niej wywnioskować wartość odporności lub podatności. Moduł pominie ustawienie „Podział obrażeń” i wyświetli tylko 1 liczbę.",
           "choices": {
-            "apply": "Zastosuj obrażenia",
+            "apply": "Zadaj obrażenia",
             "roll": "Rzut"
           }
         },
         "font-size": {
           "name": "Rozmiar czcionki",
-          "hint": "Domyślny rozmiar czcionki obrażeń"
+          "hint": "Domyślny rozmiar czcionki dla wartości obrażeń"
         },
         "max-font-scale": {
           "name": "Maksymalna skala czcionki",
-          "hint": "Maksymalny rozmiar do skalowania czcionki obrażeń"
+          "hint": "Maksymalne powiększenie czcionki dla wartości obrażeń"
         },
         "top-offset": {
-          "name": "Przesunięcie w Y",
+          "name": "Przesunięcie w pionie",
           "hint": "Przesunięcie procentowe od góry tokena dla obrażeń, wprowadzane jako liczba całkowita (np. 70 to 70%)"
         },
         "jitter": {
-          "name": "% Rozrzutu",
-          "hint": "Jak bardzo tekst obrażeń poruszy się wokół punktu odrodzenia (0 = nie porusza się, 1 oznacza, że może odrodzić się na krawędziach tokena)"
+          "name": "Rozrzut (%)",
+          "hint": "Określa, jak daleko od środka żetonu może pojawić się wartość obrażeń. Przy 0 pojawia się pośrodku, przy 1 może pojawić się nawet na krawędzi żetonu."
         },
         "number-scale-type": {
-          "name": "Skala na...",
-          "hint": "Na podstawie czego skalować rozmiar Numerów Obrażeń?",
+          "name": "Podstawa skalowania",
+          "hint": "Wybierz, od czego ma zależeć rozmiar liczb pokazujących obrażenia.",
           "choices": {
-            "percentRemainingHealth": "% pozostałe PW",
+            "percentRemainingHealth": "% pozostałych PW",
             "percentMaxHealth": "% maks. PW",
             "none": "—"
           }
         },
         "damage-split": {
-          "name": "Podział numerów według",
-          "hint": "Jak rozdzielić obrażenia z rzutu (Brak: tylko suma, Według typu: według typu obrażeń, Wszystkie: rozdziela wszystkie terminy). Uwaga: to ustawienie nie ma wpływu, jeśli opcja „Pokaż” jest ustawiona na „Zastosuj obrażenia”",
+          "name": "Podział obrażeń",
+          "hint": "Opcja „Brak” pokazuje tylko sumę obrażeń, „Według typu obrażeń” rozdziela je według typu, a „Wszystkie” pokazuje każdy składnik rzutu osobno. Ustawienie nie działa po wybraniu opcji „Zadaj obrażenia”.",
           "choices": {
             "none": "Brak",
             "by-damage-type": "Według typu obrażeń",
@@ -131,8 +131,8 @@
           "hint": "Ile czasu upłynie do wygaśnięcia tekstu obrażeń (w sekundach)"
         },
         "wait-time-between-numbers": {
-          "name": "Czas pomiędzy #s (ms)",
-          "hint": "Jak długo w milisekundach gra powinna czekać pomiędzy kolejnymi obrażeniami, zanim pojawi się następne."
+          "name": "Odstęp między liczbami (ms)",
+          "hint": "Czas w milisekundach od wyświetlenia jednej wartości obrażeń do wyświetlenia następnej."
         },
         "show-only-GM": {
           "name": "Tylko MG",
@@ -164,9 +164,9 @@
           "name": "Wyświetl jako...",
           "hint": "Liczby pokazują wynik k20 + modyfikatory, wynik pokazuje sukces krytyczny, sukces itp., a wynik bez krytycznych trafień bojowych pokazuje wynik bez krytycznych trafień bojowych i trafień mających na celu kompatybilność z animacjami pf2e.",
           "choices": {
-            "numbers": "Numer wyniku",
-            "outcome-except-combat-crits": "Wynik bez trafień krytycznych w walce",
-            "outcome": "Wynik"
+            "numbers": "Wynik liczbowy",
+            "outcome-except-combat-crits": "Stopień sukcesu bez wyników krytycznych w walce",
+            "outcome": "Stopień sukcesu"
           }
         },
         "color-scheme": {
@@ -179,11 +179,11 @@
         },
         "sfx": {
           "enabled": {
-            "name": "Włącz funkcję SFX dla testów",
+            "name": "Włącz efekty dźwiękowe testów",
             "hint": "Wybierz, czy odtwarzać efekty dźwiękowe podczas sprawdzania wyników"
           },
           "check-or-attack": {
-            "name": "Odtwórz SFX na tych rzutach...",
+            "name": "Odtwarzaj dźwięki przy rzutach",
             "hint": "Wybierz, czy mają być odtwarzane efekty dźwiękowe dla rzutów ataku, samych testów, czy obu tych opcji",
             "choices": {
               "both": "Wszystko",
@@ -192,52 +192,52 @@
             }
           },
           "options": {
-            "name": "Odtwórz dla wyników...",
-            "hint": "Wybierz jakie efekty dźwiękowe mają być odtwarzane i kiedy. (brak - brak efektów dźwiękowych, sukces lub porażka - odtwarzanie efektów dźwiękowych sukcesu przy każdym sukcesie i porażki przy każdej porażce, tylko krytyczne - odtwarzanie tylko przy krytycznym sukcesie lub porażce)",
+            "name": "Odtwarzaj dźwięki dla wyników",
+            "hint": "Wybierz, kiedy odtwarzać dźwięki. „Brak” wycisza wszystkie wyniki. „Sukces lub porażka” odtwarza dźwięk sukcesu przy każdym sukcesie i dźwięk porażki przy każdej porażce. „Tylko sukcesy i porażki krytyczne” ogranicza dźwięki do wyników krytycznych.",
             "choices": {
               "none": "Brak",
               "all": "Wszystkie",
               "success-or-fail": "Sukces lub porażka",
-              "crits-only": "Tylko krytyki"
+              "crits-only": "Tylko sukcesy i porażki krytyczne"
             }
           },
           "show-on-token-type": {
-            "name": "Odtwórz dla tych aktorów...",
-            "hint": "Wybierz, czy chcesz grać sfx dla graczy, NPC lub obu",
+            "name": "Odtwarzaj dźwięki dla postaci",
+            "hint": "Wybierz, czy efekty dźwiękowe mają towarzyszyć działaniom BG, BN czy obu grup.",
             "choices": {
-              "pc": "Gracze",
-              "npc": "Bohaterowie Niezależni",
-              "pc+npc": "Gracze i BNowie"
+              "pc": "BG",
+              "npc": "BN",
+              "pc+npc": "BG i BN"
             }
           },
           "volume": {
             "name": "Głośność SFX",
-            "hint": "Jak głośne są efekty dźwiękowe"
+            "hint": "Głośność efektów dźwiękowych"
           },
           "file": {
             "criticalSuccess": {
-              "name": "SFX Krytycznego Sukcesu",
-              "hint": "Wybierz SFX (Uwaga. to nie robi nic dla ustawień „Sukces lub porażka”)"
+              "name": "Dźwięk krytycznego sukcesu",
+              "hint": "Wybierz dźwięk. Przy ustawieniu „Sukces lub porażka” ten wybór nie ma znaczenia."
             },
             "success": {
-              "name": "SFX Sukcesu",
-              "hint": "Wybierz SFX (Uwaga. używany jako Sukces w ustawieniu \"Sukces lub porażka\")"
+              "name": "Dźwięk sukcesu",
+              "hint": "Wybierz dźwięk sukcesu. Przy ustawieniu „Sukces lub porażka” usłyszysz go również po krytycznym sukcesie."
             },
             "failure": {
-              "name": "SFX Porażki",
-              "hint": "Wybierz SFX (Uwaga. używany jako Porażka w ustawieniu \"Sukces lub porażka\")"
+              "name": "Dźwięk porażki",
+              "hint": "Wybierz dźwięk porażki. Przy ustawieniu „Sukces lub porażka” usłyszysz go również po krytycznej porażce."
             },
             "criticalFailure": {
-              "name": "SFX Krytycznej Porażki",
-              "hint": "Wybierz SFX (Uwaga. to nie robi nic dla ustawień „Sukces lub porażka”)"
+              "name": "Dźwięk krytycznej porażki",
+              "hint": "Wybierz dźwięk. Przy ustawieniu „Sukces lub porażka” ten wybór nie ma znaczenia."
             }
           }
         }
       },
       "shake-on-attack": {
         "enabled": {
-          "name": "Włącz drżenie podczas ataku",
-          "hint": "Trzęsie ekranem podczas ataku, trzęsie się bardziej podczas trafienia krytycznego"
+          "name": "Włącz drgania ekranu podczas ataku",
+          "hint": "Podczas ataku ekran drży. Przy trafieniu krytycznym drgania są silniejsze."
         },
         "type": {
           "name": "Włącz dla",
@@ -251,12 +251,12 @@
       },
       "screen-shake": {
         "enabled": {
-          "name": "Włącz drżenie podczas obrażeń",
+          "name": "Włącz drgania ekranu po otrzymaniu obrażeń",
           "hint": "Wstrząsa ekranem podczas zadawania obrażeń za pomocą przycisku zadawania obrażeń w pf2e"
         },
         "duration": {
           "name": "Czas trwania",
-          "hint": "Jak długo należy potrząsać ekranem w MS"
+          "hint": "Czas drgania ekranu w milisekundach"
         },
         "intensity-max": {
           "name": "Intensywność",
@@ -267,47 +267,47 @@
           "hint": "Jak powinna być skalowana intensywność drgań ekranu? Brak - po prostu używa wartości maksymalnej, % Aktualnego PW - skaluje od aktualnego PW, % Maksymalnego PW - skaluje od maksymalnego PW",
           "choices": {
             "max": "Brak",
-            "%-current-hp": "% aktualnego PW",
+            "%-current-hp": "% bieżących PW",
             "%-max-hp": "% maks. PW"
           }
         },
         "intensity-include-temp-hp": {
           "name": "Skalowanie obejmuje tymczasowe PW",
-          "hint": "Jeśli wybrałeś intensywność, która skaluje się w zależności od PW, włączenie tej opcji spowoduje, że będzie ona uwzględniać tymczasowe PW"
+          "hint": "Jeśli intensywność drgań zależy od PW, uwzględnia również tymczasowe PW."
         },
         "gm-enabled": {
           "name": "Włącz dla MG",
-          "hint": "Powoduje, że MG doświadcza drgań ekranu dla wszystkich aktorów i ich tokenów, które nie mają właściciela gracza."
+          "hint": "Ekran MG drży także przy postaciach i żetonach, których właścicielem nie jest żaden gracz."
         }
       },
       "token-dmg-shake": {
         "enabled": {
-          "name": "Włączenie wstrząsania tokenem przy obrażeniach",
-          "hint": "Kiedy zadajesz obrażenia tokenowi, powoduje to jego drżenie (Uwaga: może to działać nieoczekiwanie, jeśli masz niestabilne połączenie internetowe; jeśli tokeny zostaną ukryte, musisz przywrócić ich przezroczystość do oczekiwanej wartości)."
+          "name": "Włącz drgania żetonu po otrzymaniu obrażeń",
+          "hint": "Żeton drży, gdy reprezentowana przez niego postać otrzymuje obrażenia. Przy niestabilnym połączeniu z internetem animacja może nie działać poprawnie. Jeśli żeton zniknie, przywróć mu wcześniejszą przezroczystość."
         },
         "distance": {
-          "name": "Odległość wstrząsów",
-          "hint": "Odległość jako % szerokości tokena"
+          "name": "Amplituda drgań",
+          "hint": "Odległość wyrażona jako procent szerokości żetonu"
         },
         "shakes": {
-          "name": "Liczba wstrząsów",
-          "hint": "Liczba wstrząsów tokena podczas przyjmowania obrażeń"
+          "name": "Liczba drgań",
+          "hint": "Ile razy żeton zadrży po otrzymaniu obrażeń"
         },
         "duration": {
           "name": "Czas trwania",
-          "hint": "Czas (ms), przez który token się trzęsie"
+          "hint": "Czas drgania żetonu w milisekundach"
         },
         "only-temp-hp-disable-shake": {
-          "name": "Tymczasowe PW pochłania wstrząsy?",
-          "hint": "Włącz tę opcję, jeśli chcesz, aby token nie drżał, jeśli wszystkie zadane obrażenia dotyczą tylko tymczasowego PW"
+          "name": "Pomiń drgania przy utracie tylko tymczasowych PW",
+          "hint": "Żeton nie drży, jeśli wszystkie obrażenia pochłonęły tymczasowe PW."
         },
         "scaling": {
           "type": {
-            "name": "Skala na...",
-            "hint": "Z czego skalować wstrząsy",
+            "name": "Podstawa skalowania",
+            "hint": "Wybierz, od czego ma zależeć siła drgań.",
             "choices": {
-              "no": "Z niczego",
-              "%-current-hp": "% aktualnego PW",
+              "no": "Bez skalowania",
+              "%-current-hp": "% bieżących PW",
               "%-max-hp": "% maks. PW"
             }
           }
@@ -356,12 +356,12 @@
           "hint": "Ile czasu zajmuje tokenowi obrócenie się w kierunku wroga w sekundach (domyślnie 0,5 s, całkowity czas obracania się i zawracania wynosi 1,5 x czas podany tutaj)."
         },
         "scale-on-size": {
-          "name": "Czas trwania skali w zależności od rozmiaru",
-          "hint": "Obrót może trwać dłużej w zależności od rozmiaru atakującego (w zależności od liczby pól, które zajmuje)"
+          "name": "Dostosuj czas obrotu do rozmiaru",
+          "hint": "Im więcej pól zajmuje atakujący, tym dłużej trwa obrót."
         },
         "default-rotation": {
           "name": "Domyślny obrót",
-          "hint": "Domyślny obrót tokenów, chyba że zostanie zastąpiony"
+          "hint": "Domyślny kąt obrotu żetonów, dla których nie ustawiono innej wartości."
         }
       },
       "critical": {
@@ -417,7 +417,7 @@
           "choices": {
             "pc": "Gracze",
             "npc": "Bohaterowie Niezależni",
-            "pc+npc": "Gracze i BNowie"
+            "pc+npc": "BG i BN"
           }
         },
         "default-img": {
@@ -458,19 +458,19 @@
         },
         "burrow-anim": {
           "enabled": {
-            "name": "Włącz animację ruchu podziemnego",
-            "hint": "Po włączeniu używa *nowej* animacji zakopywania JB2a podczas przesuwania zakopanego tokena (ukrywając go pomiędzy przekopywaniem)."
+            "name": "Włącz animację przekopywania się",
+            "hint": "Podczas ruchu pod ziemią odtwarza *nową* animację przekopywania się z JB2A. Między animacjami żeton jest ukryty."
           },
           "depth": {
-            "name": "Głębokość ruchu podziemnego",
-            "hint": "Najniższa wysokość, na jakiej można ustawić token, aby przestał wyświetlać animację kopania (-10 oznacza, że wysokość musi wynosić >= -10, aby wyświetlić animację)"
+            "name": "Głębokość przekopywania się",
+            "hint": "Najniższe położenie żetonu, przy którym animacja jest widoczna. Dla wartości -10 wysokość musi wynosić >= -10."
           }
         }
       },
       "finishing-move": {
         "enabled": {
           "name": "Włącz ciosy kończące",
-          "hint": "Kiedy używasz akcji i masz włączony element HUD, daje ci to fajny odczyt akcji."
+          "hint": "Po włączeniu tej opcji na pasku żetonu użycie akcji wyświetla jej nazwę na ekranie."
         },
         "enabled-players": {
           "name": "Włącz dla graczy",
@@ -486,33 +486,33 @@
         },
         "quality": {
           "name": "Jakość tekstu",
-          "hint": "Ustaw jakość tekstu Ciosu Kończącego (1 - najniższa, 5 - najwyższa)"
+          "hint": "Ustaw jakość tekstu ciosu kończącego (1 – najniższa, 5 – najwyższa)."
         },
         "mode": {
-          "name": "Kiedy pokazywać ruchy",
-          "hint": "Nie wymaga przełączania HUD",
+          "name": "Kiedy wyświetlać ciosy kończące",
+          "hint": "Nie wymaga włączania na pasku żetonu",
           "choices": {
-            "toggled": "Zawsze pokazuj na przełączniku",
+            "toggled": "Zawsze po włączeniu na pasku żetonu",
             "always": "Zawsze pokazuj",
             "always-if-seen": "👀 Wiadomość",
-            "if-seen-or-toggle": "👀 Wiadomość LUB przełączony",
-            "if-seen-and-toggle": "👀 Wiadomość I przełączony"
+            "if-seen-or-toggle": "👀 Wiadomość lub włączona opcja",
+            "if-seen-and-toggle": "👀 Wiadomość i włączona opcja"
           }
         },
         "show-for": {
           "pcs": {
-            "name": "Pokaz dla graczy",
-            "hint": "Pokaż wizualizację ciosu kończącego dla graczy"
+            "name": "Pokaż dla BG",
+            "hint": "Pokaż efekt ciosu kończącego dla BG"
           },
           "npcs": {
-            "name": "Pokaz dla postaci niezależnych",
-            "hint": "Pokaż wizualizację ciosu kończącego dla BNów"
+            "name": "Pokaż dla BN",
+            "hint": "Pokaż efekt ciosu kończącego dla BN-ów"
           }
         },
         "show-on": {
           "actions": {
-            "name": "Na każdy rodzaj akcji",
-            "hint": "Pokaż na dowolnym typie akcji (z wyłączeniem zaklęć i ataków)",
+            "name": "Wszystkie rodzaje akcji",
+            "hint": "Wyświetlaj przy dowolnej akcji z wyjątkiem zaklęć i ataków.",
             "one": {
               "name": "[Akcje] Pokaż 1 akcję",
               "hint": "Pokaż jedną akcję"
@@ -535,34 +535,34 @@
             }
           },
           "spells": {
-            "name": "Na zaklęciach",
-            "hint": "Pokaż na zaklęciach",
+            "name": "Zaklęcia",
+            "hint": "Wyświetlaj przy zaklęciach",
             "ranked": {
-              "name": "Na rangach zaklęć",
-              "hint": "Pokaż zaklęcia zajmujące miejsca na zaklęcia"
+              "name": "Zaklęcia z komórek zaklęć",
+              "hint": "Wyświetlaj przy zaklęciach zużywających komórki zaklęć"
             },
             "cantrips": {
-              "name": "Na sztuczkach",
-              "hint": "Pokaż na sztuczkach"
+              "name": "Sztuczki",
+              "hint": "Wyświetlaj przy sztuczkach"
             }
           },
           "attacks": {
-            "name": "Na atakach",
-            "hint": "Pokaż na atakach"
+            "name": "Ataki",
+            "hint": "Wyświetlaj przy atakach"
           }
         },
         "duration": {
           "end": {
-            "name": "Końcowy czas trwania",
-            "hint": "Czas wyświetlania całego tekstu na ekranie na końcu w ms"
+            "name": "Czas wyświetlania pełnego tekstu",
+            "hint": "Jak długo po zakończeniu animacji cały tekst ma pozostać na ekranie (w ms)"
           },
           "word": {
-            "name": "Czas trwania wyrazów",
-            "hint": "Jak długo czekać przed wyświetleniem następnego słowa w ms"
+            "name": "Odstęp między słowami",
+            "hint": "Czas w milisekundach do wyświetlenia kolejnego słowa"
           }
         },
         "sound-effect": {
-          "name": "Cios Kończący SFX",
+          "name": "Dźwięk ciosu kończącego",
           "hint": "Efekt dźwiękowy odtwarzany dla każdego pojawiającego się słowa",
           "volume": {
             "name": "Głośność SFX",
@@ -573,8 +573,8 @@
       "from-software": {
         "noun-verbed": {
           "enabled": {
-            "name": "Pokazać na koniec spotkania?",
-            "hint": "Pokaż „Wróg wyeliminowany” lub jakikolwiek inny tekst dodany na koniec spotkania."
+            "name": "Wyświetlaj na koniec starcia",
+            "hint": "Po zakończeniu starcia wyświetla komunikat „Wróg pokonany” lub własny tekst."
           },
           "type": {
             "name": "Typ efektu",
@@ -585,8 +585,8 @@
             }
           },
           "xp-threshold": {
-            "name": "Próg PD na koniec spotkania",
-            "hint": "Próg PD spotkania, aby wyświetlić tekst zakończenia spotkania (ustaw na 0, aby zawsze wyświetlać). [Trywialny: <= 40, Niski: 60, Umiarkowany: 80, Poważny: 120, Ekstremalny: 160]."
+            "name": "Próg PD dla komunikatu o zakończeniu starcia",
+            "hint": "Minimalna liczba PD za starcie, przy której pojawi się komunikat końcowy. Wpisz 0, aby wyświetlać go zawsze. [Trywialny: <= 40, Niski: 60, Umiarkowany: 80, Poważny: 120, Ekstremalny: 160]"
           },
           "font-size": {
             "name": "Rozmiar czcionki",
@@ -594,10 +594,10 @@
           },
           "sound-effect": {
             "name": "SFX",
-            "hint": "Efekt dźwiękowy do odtworzenia dla „Rzeczownika odmienionego\"",
+            "hint": "Dźwięk komunikatu o zakończeniu starcia",
             "volume": {
               "name": "Głośność SFX",
-              "hint": "Głośność odtwarzania efektu dźwiękowego dla „Rzeczownika odmienionego\""
+              "hint": "Głośność dźwięku komunikatu o zakończeniu starcia"
             }
           },
           "duration": {
@@ -606,14 +606,14 @@
           },
           "text": {
             "name": "Tekst",
-            "hint": "Tekst do wyświetlenia dla rzeczownika odmienionego",
-            "default": "Wróg wyeliminowany"
+            "hint": "Tekst komunikatu o zakończeniu starcia",
+            "default": "Wróg pokonany"
           }
         },
         "death": {
           "enabled": {
             "name": "Pokaż przy śmierci",
-            "hint": "Pokazuje tę wiadomość graczowi, gdy jego postać przypisana do gracza umrze."
+            "hint": "Wyświetla graczowi komunikat, gdy umrze przypisana do niego postać."
           },
           "type": {
             "name": "Typ",
@@ -629,10 +629,10 @@
           },
           "sound-effect": {
             "name": "SFX",
-            "hint": "Efekt dźwiękowy do odtworzenia dla \"Umarłeś\"",
+            "hint": "Dźwięk komunikatu „Umarłeś”",
             "volume": {
               "name": "Głośność SFX",
-              "hint": "Głośność odtwarzania efektu dźwiękowego dla „Umarłeś\""
+              "hint": "Głośność dźwięku komunikatu „Umarłeś”"
             }
           },
           "duration": {
@@ -641,7 +641,7 @@
           },
           "text": {
             "name": "Tekst",
-            "hint": "Tekst do wyświetlenia dla \"Umarłeś\"",
+            "hint": "Tekst komunikatu „Umarłeś”",
             "default": "Umarłeś"
           }
         }
@@ -691,8 +691,8 @@
         }
       },
       "debug-mode": {
-        "name": "Tryb debugowania",
-        "hint": "Niech konsola odbiera komunikaty dla różnych rzeczy"
+        "name": "Tryb diagnostyczny",
+        "hint": "Wyświetla w konsoli informacje o działaniu modułu."
       }
     },
     "menu": {
@@ -731,8 +731,8 @@
           "import": "Importuj"
         },
         "notification": {
-          "success": "Ustawienia Pf2e RPG zaimportowane!",
-          "failure": "Import ustawień PF2e RPG nie powiódł się :("
+          "success": "Zaimportowano ustawienia PF2e RPG!",
+          "failure": "Nie udało się zaimportować ustawień PF2e RPG."
         }
       },
       "actor-settings": {

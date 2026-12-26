@@ -39,7 +39,7 @@
         },
         "Manual Dexterity": {
             "name": "Zdolności Manualne",
-            "description": "<p>Twoja innowacja konstruktu ma dłonie z ruchomymi stawami lub podobne, bardzo sprawne kończyny. Może używać maksymalnie dwóch kończyn, by wykonywać akcje z cechą manipulacji. Jak każdy towarzysz nadal nie może posługiwać się bronią ani przedmiotami trzymanymi w dłoni, jeśli nie mają cechy towarzysza. Nie może też aktywować przedmiotów.</p>"
+            "description": "<p>Twój konstrukt będący innowacją ma dłonie z ruchomymi stawami lub podobne, bardzo sprawne kończyny. Może wykonywać akcje z cechą Manipulacja za pomocą maksymalnie dwóch kończyn. Jak każdy towarzysz nadal nie może posługiwać się bronią ani przedmiotami trzymanymi w dłoni, jeśli nie mają cechy Towarzysz. Nie może też aktywować przedmiotów.</p>"
         },
         "Marvelous Gears": {
             "name": "Wspaniałe Przekładnie",

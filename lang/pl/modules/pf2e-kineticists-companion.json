@@ -16,11 +16,11 @@
       "damage-formula-not-found": "Nie znaleziono wzoru rzutu na obrażenia w treści przedmiotu {item}."
     },
     "armor-in-earth": {
-      "name": "Zbroja z Ziemi",
+      "name": "Pancerz z Ziemi",
       "config": {
         "unlimited-duration": {
           "name": "Nieograniczony czas trwania",
-          "hint": "Usuwa czas trwania z efektu Zbroi z Ziemi. Przydatne do okresowego korzystania z impulsu podczas eksploracji."
+          "hint": "Usuwa ograniczenie czasu działania Pancerza z Ziemi. Podczas eksploracji nie musisz co pewien czas ponawiać impulsu."
         }
       }
     },
@@ -28,9 +28,9 @@
       "immune": "{name} jest obecnie niewrażliwy na Szczyptę Ziół."
     },
     "fresh-produce": {
-      "name": "Świeże Produkty",
+      "name": "Świeże Plony",
       "target-outside-aura": "Bieżący cel nie znajduje się wewnątrz aury kinetycznej.",
-      "already-eaten": "{name} zjadł już Świeże Produkty w ciągu ostatnich dziesięciu minut."
+      "already-eaten": "{name} skorzystał już ze Świeżych Plonów w ciągu ostatnich dziesięciu minut."
     },
     "hardwood-armor": {
       "name": "Pancerz z Twardego Drewna",
@@ -40,14 +40,14 @@
         },
         "unlimited-duration": {
           "name": "Nieograniczony czas trwania",
-          "hint": "Usunięto czas trwania efektu Pancerza z Twardego Drewna. Przydatne do okresowego korzystania z impulsu podczas eksploracji."
+          "hint": "Usuwa ograniczenie czasu działania Pancerza z Twardego Drewna. Podczas eksploracji nie musisz co pewien czas ponawiać impulsu."
         }
       },
       "shield-prompt": {
         "title": "Tarcza z Twardego Drewna",
         "content": "Chcesz stworzyć drewnianą tarczę w wolnej ręce?"
       },
-      "shield-destroyed": "Drewniania tarcza w posiadaniu {name} została uszkodzona i rozpadła się."
+      "shield-destroyed": "Drewniana tarcza postaci {name} została uszkodzona i rozpadła się."
     },
     "ignite-the-sun": {
       "name": "Zapłon Słońca",
@@ -61,34 +61,34 @@
         "content": "Czy chcesz zwiększyć rozmiar słońca?"
       },
       "no-gamemaster": {
-        "create": "Nie ma podłączonego Mistrza Gry, który stworzyłby słońce.",
-        "sustain": "Nie ma podłączonego Mistrza Gry, który mógłby rozszerzyć lub przesunąć słońce.",
-        "delete": "Nie ma podłączonego Mistrza Gry, który mógłby usunąć słońce."
+        "create": "Aby utworzyć słońce, w grze musi być obecny MG.",
+        "sustain": "Aby powiększyć lub przesunąć słońce, w grze musi być obecny MG.",
+        "delete": "Aby usunąć słońce, w grze musi być obecny MG."
       },
       "no-user": {
-        "roll-damage": "Nie ma aktywnego użytkownika, który mógłby zadać obrażenia za Zapłon Słońca postaci {name}."
+        "roll-damage": "Żaden aktywny użytkownik nie może zadać postaci {name} obrażeń od Zapłonu Słońca."
       }
     },
     "metal-carapace": {
-      "name": "Metalowy Karapaks",
+      "name": "Metalowy Pancerz",
       "config": {
         "create-shield": {
           "name": "Utwórz tarczę"
         },
         "unlimited-duration": {
           "name": "Nieograniczony czas trwania",
-          "hint": "Usunięto czas trwania efektu Metalowego Karapaksu. Przydatne do okresowego używania impulsu podczas eksploracji."
+          "hint": "Usuwa ograniczenie czasu działania Metalowego Pancerza. Podczas eksploracji nie musisz co pewien czas ponawiać impulsu."
         }
       },
       "shield-prompt": {
-        "title": "Tarcza z Metalowego Karapaksu",
-        "content": "Chcesz stworzyć tarczę z Metalowego Karapaksu w wolnej ręce?"
+        "title": "Tarcza z Metalowego Pancerza",
+        "content": "Czy chcesz utworzyć w wolnej ręce tarczę z Metalowego Pancerza?"
       },
-      "shield-destroyed": "Tarcza z Metalowego Karapaksu w posiadaniu {name} została uszkodzona i rozpadła się na rdzawe fragmenty.",
-      "armor-destroyed": "Metalowy Karapaks {name} został rozbity w wyniku trafienia krytycznego."
+      "shield-destroyed": "Tarcza z Metalowego Pancerza postaci {name} pękła i rozsypała się w płatki rdzy.",
+      "armor-destroyed": "Trafienie krytyczne roztrzaskało Metalowy Pancerz postaci {name}."
     },
     "oceans-balm": {
-      "immune": "{name} ma obecnie niewrażliwość na leczenie Oceaniczny Balsamem."
+      "immune": "{name} ma obecnie niewrażliwość na leczenie Oceanicznym Balsamem."
     },
     "sustain": {
       "prompt": {
@@ -102,8 +102,8 @@
       "damage-roll-not-found": "Nie znaleziono klasy DamageRoll, więc automatyzacja Termicznej Otuliny nie będzie działać.",
       "config": {
         "auto-damage": {
-          "name": "Automatyczne nakładanie obrażeń",
-          "hint": "Obrażenia nadal będą zadawane automatycznie, ale muszą być nakładane ręcznie."
+          "name": "Automatyczne zadawanie obrażeń",
+          "hint": "Rzut na obrażenia nadal będzie wykonywany automatycznie, ale obrażenia trzeba będzie zadać ręcznie."
         }
       }
     },
@@ -115,8 +115,8 @@
         }
       },
       "no-gamemaster": {
-        "create": "Drzewo Obrońca nie mogło zostać utworzone, ponieważ nie ma w grze Mistrza Gry.",
-        "intercept": "Drzewo Obrońca nie przechwyciło ataku, ponieważ nie ma w grze Mistrza Gry."
+        "create": "Nie udało się utworzyć Drzewa Obrońcy, ponieważ w grze nie ma MG.",
+        "intercept": "Drzewo Obrońca nie przechwyciło Ataku, ponieważ w grze nie ma MG."
       },
       "take-damage": "{name} przechwytuje Atak i otrzymuje {damage} obrażeń.",
       "take-damage-destroyed": "{name} przechwytuje Atak, otrzymuje {damage} obrażeń i zostaje zniszczony."

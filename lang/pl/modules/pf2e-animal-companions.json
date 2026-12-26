@@ -13,18 +13,18 @@
       },
       "Bacallia": {
         "AdvancedManeuver": {
-          "Note": "Żywe stworzenie trafione tym Uderzeniem zyskuje również stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1} (przy trafieniu krytycznym @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2})."
+          "Note": "Żywe stworzenie trafione tym Atakiem zyskuje również stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1} (przy trafieniu krytycznym @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2})."
         },
-        "EffectNote": "Gdy twoje Uderzenie zada obrażenia stworzeniu w zasięgu twojej bakallii, cel jest @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} do końca twojej następnej tury."
+        "EffectNote": "Gdy twój Atak zada obrażenia stworzeniu w zasięgu twojej bakallii, cel jest @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony} do końca twojej następnej tury."
       },
       "Beetle": {
-        "EffectNote": "Gdy twoje Uderzenie zada obrażenia, cel jest @Compendium[pf2e.conditionitems.Off-Guard]{Odsłonięty} do końca twojej następnej tury albo oddala się o 5 stóp od chrząszcza (ruch wymuszony). Cel wybiera efekt."
+        "EffectNote": "Gdy twój Atak zada obrażenia, cel jest @Compendium[pf2e.conditionitems.Off-Guard]{Odsłonięty} do końca twojej następnej tury albo oddala się o 5 stóp od chrząszcza (ruch wymuszony). Cel wybiera efekt."
       },
       "Bird": {
         "EffectNote": "Cel jest @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczony}, dopóki nie powstrzyma krwawienia."
       },
       "Cat": {
-        "EffectNote": "Gdy twoje Uderzenie zada obrażenia stworzeniu w zasięgu twojego kota, cel jest @Compendium[pf2e.conditionitems.Off-Guard]{Odsłonięty}."
+        "EffectNote": "Gdy twój Atak zada obrażenia stworzeniu w zasięgu twojego kota, cel jest @Compendium[pf2e.conditionitems.Off-Guard]{Odsłonięty}."
       },
       "CragstoneBear": {
         "RollingCharge": {
@@ -42,7 +42,7 @@
               "D8": "1k8 obrażeń (wybierz jedną cechę – rozbrojenie, nieśmiercionośny, pchnięcie lub przewracanie)"
             },
             "Damage": "Wybierz rodzaj obrażeń.",
-            "Primary": "Wybierz szczegóły podstawowego Uderzenia. Nazwę i ikony możesz zmienić później."
+            "Primary": "Wybierz szczegóły podstawowego Ataku. Nazwę i ikony możesz zmienić później."
           }
         }
       },
@@ -53,7 +53,7 @@
         "EffectNote": "Jeśli trafisz stworzenie w zasięgu swojego jelenia wapiti i zadasz mu obrażenia, zyskuje ono stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}."
       },
       "FlyingSquirrel": {
-        "EffectNote": "Jeśli twoje Uderzenie zada obrażenia stworzeniu w zasięgu twojej olbrzymiej latającej wiewiórki, otrzymuje ono karę okolicznościową –10 stóp do wszystkich Szybkości. @UUID[Compendium.pf2e-animal-companions.AC-effects.Item.lACoOtINmUb1fTMY]{Efekt: Korzyść ze Wsparcia – Latająca Wiewiórka (kara)}"
+        "EffectNote": "Jeśli twój Atak zada obrażenia stworzeniu w zasięgu twojej olbrzymiej latającej wiewiórki, otrzymuje ono karę okolicznościową –10 stóp do wszystkich Szybkości. @UUID[Compendium.pf2e-animal-companions.AC-effects.Item.lACoOtINmUb1fTMY]{Efekt: Korzyść ze Wsparcia – Latająca Wiewiórka (kara)}"
       },
       "Follower": {
         "ExceptionalAdvancement": {
@@ -62,8 +62,8 @@
         "ExperiencedAdvancement": {
           "Label": "Awans na Doświadczonego Zwolennika",
           "Sharpshooter": {
-            "Note": "Gdy dystansowe Uderzenie strzelca wyborowego zada obrażenia stworzeniu, otrzymuje ono na 1 rundę karę okolicznościową –5 stóp do wszystkich Szybkości (–10 stóp przy trafieniu krytycznym). @UUID[Compendium.pf2e-animal-companions.AC-effects.Item.GXWxbmqTJApVu0f3]{Efekt: Doświadczony Strzelec Wyborowy}",
-            "Note-SF": "Gdy dystansowe Uderzenie strzelca wyborowego zada obrażenia stworzeniu, otrzymuje ono na 1 rundę karę okolicznościową –5 stóp do wszystkich Szybkości (–10 stóp przy trafieniu krytycznym). @UUID[Compendium.pf2e-animal-companions.sf-AC-effects.Item.GXWxbmqTJApVu0f3]{Efekt: Doświadczony Strzelec Wyborowy}"
+            "Note": "Gdy Atak dystansowy strzelca wyborowego zada obrażenia stworzeniu, otrzymuje ono na 1 rundę karę okolicznościową –5 stóp do wszystkich Szybkości (–10 stóp przy trafieniu krytycznym). @UUID[Compendium.pf2e-animal-companions.AC-effects.Item.GXWxbmqTJApVu0f3]{Efekt: Doświadczony Strzelec Wyborowy}",
+            "Note-SF": "Gdy Atak dystansowy strzelca wyborowego zada obrażenia stworzeniu, otrzymuje ono na 1 rundę karę okolicznościową –5 stóp do wszystkich Szybkości (–10 stóp przy trafieniu krytycznym). @UUID[Compendium.pf2e-animal-companions.sf-AC-effects.Item.GXWxbmqTJApVu0f3]{Efekt: Doświadczony Strzelec Wyborowy}"
           }
         },
         "FollowerAbility": {
@@ -93,7 +93,7 @@
         "EffectNote": "Jeśli trafisz stworzenie w zasięgu swojego ducha i zadasz mu obrażenia, zyskuje ono stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}."
       },
       "GiantRockTuatara": {
-        "EffectNote": "Gdy twoje Uderzenie zada obrażenia stworzeniu w zasięgu twojej olbrzymiej hatterii skalnej, cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} do końca twojej następnej tury."
+        "EffectNote": "Gdy twój Atak zada obrażenia stworzeniu w zasięgu twojej olbrzymiej hatterii skalnej, cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1} do końca twojej następnej tury."
       },
       "GiantWasp": {
         "EffectNote": "Jeśli trafisz stworzenie w zasięgu swojej olbrzymiej osy i zadasz mu obrażenia, zyskuje ono stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}."
@@ -115,7 +115,7 @@
         }
       },
       "Hyena": {
-        "EffectNote": "Gdy trafisz Uderzeniem stworzenie w zasięgu hieny, zyskuje ono stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}."
+        "EffectNote": "Gdy trafisz Atakiem stworzenie w zasięgu hieny, zyskuje ono stan @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony 1}."
       },
       "IridescentSalamander": {
         "EffectNote": {
@@ -137,11 +137,11 @@
         "EffectNote": "Jeśli trafisz stworzenie sąsiadujące z twoim kretem i zadasz mu obrażenia, zyskuje ono stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1}, dopóki nie opuści zajmowanego miejsca."
       },
       "MonitorLizard": {
-        "EffectNote": "Jeśli twoje Uderzenie zada obrażenia wrogowi, do końca twojej następnej tury musi on wykonywać płaski test o ST 5 za każdym razem, gdy podejmuje akcję z cechą manipulacja. @UUID[Compendium.pf2e-animal-companions.AC-effects.Item.eXABjTK48R1xCvOZ]{Efekt: Korzyść ze Wsparcia – Waran (kara)}",
+        "EffectNote": "Jeśli twój Atak zada obrażenia wrogowi, do końca twojej następnej tury musi on wykonywać płaski test o ST 5 za każdym razem, gdy podejmuje akcję z cechą manipulacja. @UUID[Compendium.pf2e-animal-companions.AC-effects.Item.eXABjTK48R1xCvOZ]{Efekt: Korzyść ze Wsparcia – Waran (kara)}",
         "ManipulateNote": "Wykonaj @Check[flat|dc:5|showDC:all]. W razie porażki akcja zostaje przerwana."
       },
       "Moth": {
-        "EffectNote": "Jeśli Uderzeniem zadasz obrażenia Przysłoniętemu lub Ukrytemu stworzeniu w zasięgu swojej ćmy, ST płaskiego testu na obranie go za cel wynosi tylko 3, gdy jest Przysłonięte, lub 9, gdy jest Ukryte. @UUID[Compendium.pf2e-animal-companions.AC-effects.Item.Db0Vtobv3v4Iybj5]{Efekt: Korzyść ze Wsparcia – Ćma (kara)}"
+        "EffectNote": "Jeśli Atakiem zadasz obrażenia Przysłoniętemu lub Ukrytemu stworzeniu w zasięgu swojej ćmy, ST płaskiego testu na obranie go za cel wynosi tylko 3, gdy jest Przysłonięte, lub 9, gdy jest Ukryte. @UUID[Compendium.pf2e-animal-companions.AC-effects.Item.Db0Vtobv3v4Iybj5]{Efekt: Korzyść ze Wsparcia – Ćma (kara)}"
       },
       "Pangolin": {
         "DefensiveCurl": {
@@ -159,7 +159,7 @@
         "ConcentrateNote": "Wykonaj @Check[flat|dc:5|showDC:all]. W razie porażki akcja zostaje przerwana."
       },
       "Roc": {
-        "EffectNote": "Twoje Uderzenia zadające obrażenia stworzeniu, któremu zagraża twój rok, odpychają cel o 5 stóp od roka."
+        "EffectNote": "Twoje Ataki zadające obrażenia stworzeniu, któremu zagraża twój rok, odpychają cel o 5 stóp od roka."
       },
       "SeveredHead": {
         "EffectNote": {
@@ -168,7 +168,7 @@
         }
       },
       "ShadowHound": {
-        "EffectNote": "Gdy Uderzeniem zadasz obrażenia stworzeniu w zasięgu swojego ogara cienia, ty i twój ogar stajecie się dla niego @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięci}."
+        "EffectNote": "Gdy Atakiem zadasz obrażenia stworzeniu w zasięgu swojego ogara cienia, ty i twój ogar stajecie się dla niego @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Przysłonięci}."
       },
       "SiltFrog": {
         "EffectNote": {
@@ -177,10 +177,10 @@
         }
       },
       "SkeletalBirdOfPrey": {
-        "EffectNote": "Gdy Uderzeniem zadasz obrażenia stworzeniu w zasięgu ptaka, zyskuje ono stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1}."
+        "EffectNote": "Gdy Atakiem zadasz obrażenia stworzeniu w zasięgu ptaka, zyskuje ono stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1}."
       },
       "SkeletalConstrictor": {
-        "EffectNote": "Gdy twoje Uderzenie zada obrażenia wybranemu stworzeniu, cel jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}."
+        "EffectNote": "Gdy twój Atak zada obrażenia wybranemu stworzeniu, cel jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}."
       },
       "SkeletalMount": {
         "Label": "Na grzbiecie szkieletowego wierzchowca",
@@ -190,22 +190,22 @@
         }
       },
       "SkeletalServant": {
-        "EffectNote": "Gdy twoje Uderzenie trafi stworzenie w zasięgu twojego szkieletowego sługi i zada mu obrażenia, cel jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}."
+        "EffectNote": "Gdy twój Atak trafi stworzenie w zasięgu twojego szkieletowego sługi i zada mu obrażenia, cel jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}."
       },
       "TerrorBird": {
-        "EffectNote": "Gdy twoje Uderzenie zada obrażenia wybranemu stworzeniu, cel jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}."
+        "EffectNote": "Gdy twój Atak zada obrażenia wybranemu stworzeniu, cel jest @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Odsłonięty}."
       },
       "Tyrannosaurus": {
         "EffectNote": "Jeśli trafisz stworzenie w zasięgu swojego tyranozaura i zadasz mu obrażenia, zyskuje ono stan @Compendium[pf2e.conditionitems.Frightened]{Przestraszony 1}."
       },
       "UmbrellaMushroom": {
-        "EffectNote": "Gdy twoje Uderzenie zada obrażenia stworzeniu w zasięgu twojego grzyba parasolowego, zyskuje ono stan @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1}. Ten efekt ma cechę trucizna."
+        "EffectNote": "Gdy twój Atak zada obrażenia stworzeniu w zasięgu twojego grzyba parasolowego, zyskuje ono stan @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Ogłupiony 1}. Ten efekt ma cechę trucizna."
       },
       "WarPig": {
         "EffectNote": "Jeśli trafisz stworzenie w zasięgu swojej świni bojowej i zadasz mu obrażenia, zyskuje ono stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1}."
       },
       "WaterElemental": {
-        "EffectNote": "Gdy twoje Uderzenie zada obrażenia stworzeniu w zasięgu twojego żywiołaka wody, zyskuje ono stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1}."
+        "EffectNote": "Gdy twój Atak zada obrażenia stworzeniu w zasięgu twojego żywiołaka wody, zyskuje ono stan @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{Niezdarny 1}."
       },
       "WaterWraith": {
         "EffectNote": "Stworzenie jest @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Zamroczone}."
@@ -235,7 +235,7 @@
       "Arm": "Ramię",
       "Bite": "Ugryzienie",
       "Blade": "Ostrze",
-      "Claws": "Szpony",
+      "Claws": "Pazury",
       "Slam": "Grzmotnięcie",
       "Spines": "Kolce",
       "TailSlam": "Uderzenie ogonem"

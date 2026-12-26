@@ -74,7 +74,7 @@
         },
         "agileTrait": "(Zwinny)",
         "bamShowUnusable": {
-          "hint": "Czy pokazać akcje, których nie można użyć, ponieważ postać nie jest w nich wytrenowana.",
+          "hint": "Pokazuje akcje niedostępne dla postaci z powodu braku Treningu.",
           "name": "BAM: Pokaż akcje, których nie można użyć."
         },
         "bamTabview": {
@@ -92,7 +92,7 @@
         "noActorSelected": "Nie wybrano postaci, npc ani chowańca",
         "settings": {
           "showBestBonus": {
-            "hint": "Wyświetlanie informacji o tym, czy wybrany aktor ma najlepszy wynik w oknie dialogowym Makra Akcji Podstawowych",
+            "hint": "Pokazuje w oknie makr podstawowych akcji, czy wybrana postać ma najwyższą premię.",
             "name": "BAM: Pokazuj czy to najlepszy wynik w drużynie w Makra Akcji Podstawowych"
           }
         },
@@ -101,8 +101,8 @@
       },
       "buildNpcSpellbookJournal": {
         "generatedSpellbookFor": "Wygenerowano księgę zaklęć dla {name}",
-        "noSpellcastingEntry": "Musisz mieć otwartą i wybraną kartę postaci NPC lub wybrany pojedynczy token NPC. Ponadto wspomniany NPC musi mieć wpis dotyczący rzucania zaklęć.",
-        "title": "Tworzenie księgi zaklęć NPC"
+        "noSpellcastingEntry": "Otwórz i wybierz kartę BN albo zaznacz jeden żeton BN. Karta tego BN musi zawierać wpis rzucania zaklęć.",
+        "title": "Utwórz wpis w dzienniku z księgą zaklęć BN"
       },
       "recallKnowledge": {
         "breakdown": {
@@ -114,13 +114,13 @@
         }
       },
       "refocus": {
-        "disabled": "Wyłączona z powodu braku możliwości odzyskania więcej niż 1 Punktu Skupienia.",
-        "enabled": "Odzyskaj {regain} Punktów Skupienia. <br/>Kliknij<b>TYLKO</b> jeśli masz {details} od ostatniego Ponownego Skupienia.",
-        "isPsychic": "zużywa Punkty Skupienia wyłącznie by amplifikować sztuczki psi lub zasilić psioniczne zdolności",
-        "notPsychic": "zużywa przynajmniej {regain} Punkty Skupienia",
+        "disabled": "Opcja niedostępna. Nie możesz odzyskać więcej niż 1 Punktu Skupienia.",
+        "enabled": "Odzyskaj Punkty Skupienia ({regain}).<br/>Kliknij <b>TYLKO</b> wtedy, gdy od ostatniego Ponownego Skupienia {details}.",
+        "isPsychic": "Punkty Skupienia zostały wydane wyłącznie na wzmocnienie sztuczek psi lub użycie zdolności psychicznych",
+        "notPsychic": "liczba wydanych Punktów Skupienia wynosi co najmniej {regain}",
         "one": "jeden",
         "regainOne": "Odzyskaj 1 Punkt Skupienia.",
-        "regains": "Odzyskuje {focus} Punkty Skupienia.",
+        "regains": "Odzyskane Punkty Skupienia – {focus}.",
         "selectOneActor": "Musisz wybrać jednego aktora."
       }
     },
@@ -130,9 +130,9 @@
       "pf2e-toolbox": "Moduł pf2e-toolbox nie jest już utrzymywany, większość jego funkcji jest częścią Workbencha, prosimy o jego wyłączenie."
     },
     "npcRoller": {
-      "button-label": "Tworzenie NPC",
+      "button-label": "Rzuty dla BN",
       "nav-labels": {
-        "abilityScore": "Wartość Atrybutów",
+        "abilityScore": "Wartości atrybutów",
         "ac": "Klasa Pancerza",
         "areaDamage": "Obrażenia obszarowe",
         "damage": "Obrażenia",
@@ -144,7 +144,7 @@
         "spell": "Zaklęcie",
         "strike": "Ataki"
       },
-      "title": "Tworzenie NPC"
+      "title": "Rzuty dla BN"
     },
     "SETTINGS": {
       "actionsReminderAllow": {
@@ -210,28 +210,28 @@
         "name": "Automatycznie rozszerzaj rzuty na obrażenia."
       },
       "autoGainDyingAtZeroHP": {
-        "addOne": "Dodaj jeden",
-        "addOneForCharacters": "Dodaj jeden, dla postaci + chowańców",
-        "addWoundedLevel": "Dodaj +1 poziomu Ranny, dla wszystkich",
-        "addWoundedLevelForCharacters": "Dodaj +1 poziomu Ranny dla postaci + chowańców",
-        "deliberateDeathMessage": "{name} może <b>przed uzyskaniem Umierania</b> w wyniku ataku lub zdolności innej istoty, jeśli ta istota znajduje się w zasięgu walki wręcz, wykonać Atak w walce wręcz przeciwko wywołującej go istocie.<br>Usuń efekt \"Użyto Przemyślanej Śmierci\", jeśli faktycznie nie można go użyć.",
-        "hint": "Ustaw automatycznie zwiększenie poziomu Umierania przy 0 PW.",
-        "name": "Automatycznie zwiększenie poziomu Umierania przy 0 PW.",
+        "addOne": "Zwiększ o jeden",
+        "addOneForCharacters": "Zwiększ o jeden u postaci i chowańców",
+        "addWoundedLevel": "Dodaj 1 i wartość stanu Ranny u wszystkich",
+        "addWoundedLevelForCharacters": "Dodaj 1 i wartość stanu Ranny u postaci i chowańców",
+        "deliberateDeathMessage": "Jeśli w wyniku ataku lub zdolności innego stworzenia {name} ma zyskać stan Umierający, <b>przed otrzymaniem tego stanu</b> może wykonać Atak wręcz przeciw temu stworzeniu, o ile jest ono w zasięgu.<br>Jeśli użycie zdolności jest niemożliwe, usuń efekt „Użyto Przemyślanej Śmierci”.",
+        "hint": "Automatycznie zwiększa wartość stanu Umierający przy 0 PW. Włączenie tej opcji wyświetla dodatkowe ustawienia.",
+        "name": "Automatycznie zwiększaj wartość stanu Umierający przy 0 PW",
         "no": "Nie",
         "orcFerocityMessage": "{name} właśnie użył @UUID[Compendium.pf2e.feats-srd.PlhPpdwIV0rIAJ8K] i może teraz użyć darmowej akcji: @UUID[Compendium.pf2e.actionspf2e.FkfWKq9jhhPzKAbb]"
       },
       "autoGainDyingAtZeroHPIfCriticallyHitOneMore": {
-        "add": "Dodaj umieranie",
-        "addForCharacters": "Dodaj umieranie dla postaci + chowańców",
-        "hint": "Jeśli zostanie trafiony krytycznie celnym atakiem zadającym obrażenia przez wrogą postać, dodaje jeden poziom Umierania więcej. Używa ustawień „Ranny” z menu rozwijanego powyżej. Wymaga włączenia powyższego ustawienia.",
-        "name": "... i dodać jeszcze jeden do Umierania w przypadku krytycznych obrażeń zadanych przez wroga.",
+        "add": "Dodaj stan Umierający",
+        "addForCharacters": "Dodaj stan Umierający postaciom i chowańcom",
+        "hint": "Jeśli wymierzony w postać atak wroga trafi krytycznie i zada obrażenia, zwiększ wartość stanu Umierający o dodatkowy punkt. Obowiązują wybrane powyżej ustawienia stanu Ranny. Wymaga włączenia poprzedniej opcji.",
+        "name": "Zwiększ wartość stanu Umierający o dodatkowy punkt przy krytycznym trafieniu wroga",
         "no": "Nie"
       },
       "autoGainDyingIfTakingDamageWhenAlreadyDying": {
-        "add": "Dodaj umieranie",
-        "addForCharacters": "Dodaj umieranie dla postaci + chowańców",
-        "hint": "W przypadku otrzymania obrażeń podczas Umierania, dodaje jeszcze jedno Umieranie (lub ewentualnie dwa, jeśli włączono dodatkowe Umieranie przy trafieniu krytycznym). Używa ustawień „Ranny” z menu rozwijanego powyżej. Wymaga włączenia powyższego ustawienia.",
-        "name": "... i dodać dodatkowy poziom lub poziomy Umierania, jeśli otrzymujesz obrażenia podczas Umierania.",
+        "add": "Dodaj stan Umierający",
+        "addForCharacters": "Dodaj stan Umierający postaciom i chowańcom",
+        "hint": "Gdy postać ze stanem Umierający otrzyma obrażenia, zwiększ wartość tego stanu o jeden (lub o dwa przy trafieniu krytycznym, jeśli włączono odpowiednią opcję). Obowiązują wybrane powyżej ustawienia stanu Ranny. Wymaga włączenia poprzedniej opcji.",
+        "name": "Zwiększaj wartość stanu Umierający po otrzymaniu kolejnych obrażeń",
         "no": "Nie"
       },
       "autoGainDyingIgnoresTargeting": {
@@ -269,31 +269,31 @@
         "name": "Automatyczna redukcja Ogłuszenia przy starcie tury"
       },
       "autoRemoveDyingAtGreaterThanZeroHP": {
-        "hint": "Ustawienie automatycznie usuwające Umieranie po wyleczeniu powyżej 0 PW.",
-        "name": "Automatycznie usuwa Umieranie po uzdrowieniu powyżej 0 PW.",
+        "hint": "Automatycznie usuwa stan Umierający, gdy po leczeniu postać ma więcej niż 0 PW.",
+        "name": "Usuwaj stan Umierający po wyleczeniu powyżej 0 PW",
         "no": "Nie",
-        "removeDying": "Usuń stan Umierania dla wszystkich",
-        "removeDyingForCharacters": "Usunięcie stanu Umierania dla postaci + chowańców"
+        "removeDying": "Usuń stan Umierający u wszystkich",
+        "removeDyingForCharacters": "Usuń stan Umierający u postaci i chowańców"
       },
       "autoRemoveUnconsciousAtGreaterThanZeroHP": {
-        "hint": "Ustawienie automatycznego usuwania nieprzytomności w przypadku wyleczenia do ponad 0 PW.",
-        "name": "Automatycznie usuwa nieprzytomność, jeśli zostanie wyleczona do poziomu wyższego niż 0 PW."
+        "hint": "Automatycznie usuwa stan Nieprzytomny, gdy po leczeniu postać ma więcej niż 0 PW.",
+        "name": "Usuwaj stan Nieprzytomny po wyleczeniu powyżej 0 PW"
       },
       "autoRollDamageAllow": {
         "all": "Wszyscy",
         "gm": "MG",
-        "hint": "Wybierz, kto może ustawić opcję automatycznego naliczania obrażeń przy trafieniu. Zapisz ustawienia, aby wyświetlić/ukryć dodatkowe opcje w menu ustawień automatyzacji klienta.",
-        "name": "Kto może ustawić opcję automatycznego naliczania obrażeń przy trafieniu.",
+        "hint": "Wybierz, kto może włączyć automatyczne rzuty na obrażenia po trafieniu. Po włączeniu tej funkcji pojawią się dodatkowe ustawienia.",
+        "name": "Uprawnienia do włączania automatycznych rzutów na obrażenia po trafieniu",
         "none": "Brak",
         "players": "Gracze"
       },
       "autoRollDamageForSpellAttack": {
-        "hint": "Ustawienie klienta do automatycznego rzucania obrażeń dla trafionych ataków zaklęć. Należy pamiętać, że trafienia krytyczne zawsze zadają normalne obrażenia.",
-        "name": "Automatyczne rzucanie obrażeń za trafione ataki zaklęciami."
+        "hint": "Automatycznie wykonuje rzut na obrażenia po trafieniu atakiem zaklęciem. Także przy trafieniu krytycznym wykonuje zwykły rzut na obrażenia.",
+        "name": "Automatycznie wykonuj rzuty na obrażenia po trafieniu atakiem zaklęciem"
       },
       "autoRollDamageForSpellWhenNotAnAttack": {
         "anySpell": "Dla każdego zaklęcia niebędącego atakiem",
-        "hint": "Ustawienie klienta, które powoduje automatyczne rzucanie normalnych obrażeń dla zaklęć *nieatakujących* podczas ich rzucania. Jeśli komunikat zawiera wyniki rzutu obronnego, zostanie on automatycznie rzucony, jeśli zakończy się porażką, a w przypadku podstawowego rzutu obronnego – jeśli zakończy się sukcesem. W przypadku ataków zostanie on automatycznie rzucony, jeśli zakończy się sukcesem. Jeśli jest to zarówno zaklęcie atakujące, jak i rzucające rzut obronny, nie zostanie ono automatycznie rzucone (np. Dezintegracja).",
+        "hint": "Automatycznie wykonuje zwykły rzut na obrażenia po rzuceniu zaklęcia, które *nie jest atakiem*. Jeśli wiadomość zawiera wyniki rzutów obronnych, moduł rzuca na obrażenia po porażce, a przy podstawowym rzucie obronnym także po sukcesie. W przypadku ataku rzut następuje po sukcesie. Jeśli zaklęcie wymaga i ataku, i rzutu obronnego (np. Dezintegracja), moduł nie rzuca automatycznie.",
         "name": "Obrażenia zadawane automatycznie przy rzucaniu zaklęć, które nie są atakami.",
         "no": "Nie",
         "nonSaveSpell": "Dla zaklęcia niewymagającego rzutu obronnego, niebędącego atakiem",
@@ -399,8 +399,8 @@
         "name": "Publikuje wiadomość o rzuceniu zaklęcia.",
         "noButtonSavePart": "<br><b>{basic} {dataSave} rzut obronny</b>",
         "savePart": "<br>Rzut obronny dla nieznanego zaklęcia to: @Check[type:{dataSave}|dc:{dataDC}|traits:{traits}{basic}}]",
-        "secondPartNoRk": ".<br>Możesz spróbować użyć jednej z akcji @UUID[Compendium.pf2e.feats-srd.MjQyTcV8Jiv1Jtln] lub @UUID[Compendium.pf2e.feats-srd.2rSyTfPgAmNAo01r] aby je rozpoznać. Możesz też w swojej turze wydać akcję, aby spróbować go zidentyfikować (o szczegóły zapytaj swojego MG).",
-        "secondPartRK": ".<br>Możesz spróbować użyć jednej z akcji @UUID[Compendium.pf2e.feats-srd.MjQyTcV8Jiv1Jtln] lub @UUID[Compendium.pf2e.feats-srd.2rSyTfPgAmNAo01r] aby go rozpoznać. Możesz też, w swojej turze, wydać akcję, aby spróbować go zidentyfikować za pomocą testu @Check[type:{skill}|dc:{dcRK}|traits:secret,action:recall-knowledge] @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo] (lub 10 minut z @Check[type:{skill}|dc:{dcRK}|traits:secret,action:identify-magic] @UUID[Compendium.pf2e.actionspf2e.Item.eReSHVEPCsdkSL4G])",
+        "secondPartNoRk": ".<br>Aby rozpoznać zaklęcie, możesz spróbować użyć jednego z atutów @UUID[Compendium.pf2e.feats-srd.MjQyTcV8Jiv1Jtln] lub @UUID[Compendium.pf2e.feats-srd.2rSyTfPgAmNAo01r]. Możesz też w swojej turze poświęcić akcję na próbę jego identyfikacji (szczegóły poda MG).",
+        "secondPartRK": ".<br>Aby rozpoznać zaklęcie, możesz spróbować użyć jednego z atutów @UUID[Compendium.pf2e.feats-srd.MjQyTcV8Jiv1Jtln] lub @UUID[Compendium.pf2e.feats-srd.2rSyTfPgAmNAo01r]. Możesz też w swojej turze poświęcić akcję na próbę jego identyfikacji za pomocą testu @Check[type:{skill}|dc:{dcRK}|traits:secret,action:recall-knowledge] @UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo] (lub 10 minut z @Check[type:{skill}|dc:{dcRK}|traits:secret,action:identify-magic] @UUID[Compendium.pf2e.actionspf2e.Item.eReSHVEPCsdkSL4G]).",
         "spell": "Zaklęcie",
         "they": "Oni"
       },
@@ -426,8 +426,8 @@
         "name": "Niestandardowy tekst używany jako tekst pauzy."
       },
       "decreaseFrightenedConditionEachTurn": {
-        "hint": "Ustawienie klienta automatycznie zmniejszające stan przerażenia co turę dla postaci, NPC i chowańców.",
-        "name": "Automatycznie zmniejsza stan przerażenia co turę."
+        "hint": "Automatycznie zmniejsza co turę wartość stanu Przestraszony u BG, BN i chowańców. Każdy użytkownik ustawia tę opcję osobno.",
+        "name": "Automatycznie zmniejszaj co turę wartość stanu Przestraszony"
       },
       "selectCurrentCombatantOnTurnStart": {
         "hint": "Na początku tury automatycznie zaznaczaj żeton bieżącego uczestnika walki. Ustawienie indywidualne.",
@@ -462,26 +462,26 @@
         "name": "Eksperymentalna integracja rzutów obronnych z PF2e Toolbelt"
       },
       "giveUnconsciousIfDyingRemovedAt0HP": {
-        "hint": "Ustawienie automatycznej utraty przytomności w przypadku usunięcia stanu Umierania przy 0 PW.",
-        "name": "Automatycznie ustawia stan Nieprzytomny w przypadku usunięcia stanu Śmierci przy 0 PW.",
+        "hint": "Automatycznie nadaje stan Nieprzytomny, gdy postać traci stan Umierający i nadal ma 0 PW.",
+        "name": "Nadaj stan Nieprzytomny po usunięciu stanu Umierający przy 0 PW",
         "no": "Nie"
       },
       "giveWoundedWhenDyingRemoved": {
-        "hint": "Ustawienie automatycznego zwiększenia stanu Ranny po usunięciu stanu Umierający.",
-        "name": "Automatycznie ustawia stan Ranny po usunięciu Umierania.",
+        "hint": "Automatycznie nadaje stan Ranny po usunięciu stanu Umierający.",
+        "name": "Nadaj stan Ranny po usunięciu stanu Umierający",
         "numbToDeathMessage": "{name} właśnie wyzwolił @UUID[Compendium.pf2e.feats-srd.gfMP2aMs3YGONVeB]. Zastosuj leczenie ręcznie."
       },
       "handleDyingRecoveryRoll": {
         "defeated": "{name} został pokonany",
-        "handled": "Rzut na umieranie {roll} {outcome} wykonany automatycznie. {defeated}.",
-        "hint": "Ustawienie klienta, aby automatycznie obsługiwać rzuty na stabilizację po kliknięciu przycisku rzutu na stabilizację.",
-        "name": "Automatycznie obsługuje rzut na stabilizację po kliknięciu przycisku rzutu na stabilizację."
+        "handled": "Automatycznie rozpatrzono test stabilizacji {roll} {outcome}. {defeated}.",
+        "hint": "Automatycznie rozpatruje wynik testu stabilizacji po kliknięciu przycisku testu. Każdy użytkownik ustawia tę opcję osobno.",
+        "name": "Automatycznie rozpatruj wyniki testów stabilizacji po kliknięciu przycisku"
       },
       "handleDyingRecoveryRollAllow": {
         "all": "Wszyscy",
         "gm": "MG",
-        "hint": "Wybierz, kto może ustawić opcję automatycznej obsługi rzutów stabilizacji umierających postaci po kliknięciu przez właściciela przycisku rzutu na karcie postaci. Zapisz ustawienia, aby wyświetlić/ukryć dodatkowe opcje w menu ustawień automatyzacji klienta.",
-        "name": "Kto może ustawić opcję automatycznej obsługi rzutów stabilizacji umierających postaci po kliknięciu przez właściciela przycisku rzutu na karcie postaci.",
+        "hint": "Wybierz, kto może włączyć automatyczne rozpatrywanie wyników testów stabilizacji po kliknięciu przycisku na karcie przez właściciela postaci. Po włączeniu tej funkcji pojawią się dodatkowe ustawienia.",
+        "name": "Uprawnienia do włączania automatycznego rozpatrywania testów stabilizacji",
         "none": "Brak",
         "players": "Gracze"
       },
@@ -492,70 +492,70 @@
         "addOne": "<b>Sekcja 2</b> - Dodaje punkt bohaterstwa wybranemu członkowi drużyny<br>(domyślnie losowej postaci po upływie czasu).",
         "all": "Wszyscy",
         "defaultTimeoutMinutes": 60,
-        "doWhat": "<b>Sekcja 1</b> - Co zrobić z punktami bohaterstwa <em>wszystkich</em> członków drużyny?",
-        "hint": "Opcja obsługi Punktów Bohatera z opcjonalnym powiązaniem klawiszy, aby otworzyć okno dialogowe, które może zresetować lub dodać Punkty Bohatera dla wszystkich postaci, dodać jeden Punkt Bohatera do losowej (lub wybranej) postaci i, co najważniejsze, uruchomić licznik czasu, aby okno dialogowe pojawiło się ponownie po (domyślnie) 60 minutach.",
+        "doWhat": "<b>Sekcja 1</b> – co zrobić z Punktami Bohaterstwa <em>wszystkich</em> członków drużyny?",
+        "hint": "Włącza obsługę Punktów Bohaterstwa. Możesz przypisać skrót do okna, w którym ustawisz lub zwiększysz liczbę Punktów Bohaterstwa wszystkich postaci, przyznasz jeden punkt losowej lub wybranej postaci i uruchomisz licznik. Po upływie ustawionego czasu (domyślnie 60 minut) okno otworzy się ponownie.",
         "ignore": "Nic",
-        "instructions": "Pamiętaj, że podczas wyświetlania tego okna dialogowego licznik czasu jest wstrzymany. Zamknij to okno dialogowe, aby wznowić działanie licznika czasu.",
-        "minutesLeft": "minut pozostałych na bieżącym liczniku",
-        "name": "Włącz obsługę Punktów Bohatera.",
+        "instructions": "Licznik jest wstrzymany, dopóki to okno pozostaje otwarte. Zamknij je, aby wznowić odliczanie.",
+        "minutesLeft": "Pozostały czas w minutach",
+        "name": "Włącz obsługę Punktów Bohaterstwa",
         "none": "Brak postaci",
-        "noRunningTimer": "Brak uruchomionego licznika",
-        "noTimerLabel": "Odrzuć i ZATRZYMAJ timer.",
-        "reasonLabel": "Powód przyznania Punktu Bohaterskiego (opcjonalnie)",
-        "reasonPlaceholder": "Świetne odgrywanie!, Kreatywne podejście!, itp.",
-        "resetTo": "Reset do",
-        "resetToForAll": "Zresetowano Punkty Bohaterstwa dla wszystkich do {heroPoints}",
-        "showAfter": "Pokaż okno dialogowe ponownie po tylu minutach",
-        "startTimerLabel": "Prześlij zmiany i URUCHOM licznik czasu",
+        "noRunningTimer": "Licznik nie jest uruchomiony",
+        "noTimerLabel": "Odrzuć zmiany i zatrzymaj licznik",
+        "reasonLabel": "Powód przyznania Punktu Bohaterstwa (opcjonalnie)",
+        "reasonPlaceholder": "Np. „Świetne odegranie postaci!” lub „Pomysłowe rozwiązanie!”",
+        "resetTo": "Ustaw liczbę punktów na",
+        "resetToForAll": "Każda postać ma teraz tyle Punktów Bohaterstwa – {heroPoints}.",
+        "showAfter": "Po ilu minutach ponownie wyświetlić okno?",
+        "startTimerLabel": "Zapisz zmiany i uruchom licznik",
         "stopShortLabel": "Zatrzymaj",
         "submitShortLabel": "Prześlij",
-        "thisMany": "Tak wiele",
+        "thisMany": "Liczba punktów",
         "timerStopped": "Licznik Punktów Bohaterstwa został zatrzymany.",
-        "timerValue": "Wartość licznika (zakres 0 - {maxMinutes})",
+        "timerValue": "Czas w minutach (0–{maxMinutes})",
         "title": "Punkty Bohaterstwa",
-        "willBeResetIn": "Obsługa Punktów Bohatera powraca za {remainingMinutes} minut ({time})."
+        "willBeResetIn": "Okno Punktów Bohaterstwa pojawi się za {remainingMinutes} min ({time})."
       },
       "heroPointHandlerDefaultTimeoutMinutes": {
-        "hint": "Ustaw domyślną (i maksymalną) liczbę minut do następnego otwarcia obsługi Punktów Bohaterstwa.",
-        "name": "... przez tyle minut, aż otworzy się okno dialogowe Obsługi Punktów Bohaterstwa."
+        "hint": "Ustaw domyślną i zarazem maksymalną liczbę minut do ponownego otwarcia okna Punktów Bohaterstwa.",
+        "name": "Czas do otwarcia okna Punktów Bohaterstwa w minutach"
       },
       "heroPointHandlerKey": {
-        "hint": "Naciśnięcie klawisza otwiera okno dialogowe obsługi Punktów Bohatera, które umożliwia resetowanie i dodawanie Punktów Bohaterstwa z cogodzinnym przypomnieniem.",
-        "name": "Przycisk otwiera okno dialogowe obsługi Punktów Bohaterstwa."
+        "hint": "Skrót otwiera okno, w którym możesz przyznać Punkty Bohaterstwa, zresetować ich liczbę i włączyć przypomnienie co godzinę.",
+        "name": "Otwórz okno Punktów Bohaterstwa"
       },
       "heropointHandlerNotification": {
-        "hint": "Zaznacz, aby automatycznie wysyłać powiadomienie, gdy osoba otrzyma Punkt Bohaterstwa.",
-        "name": "... i wysłać powiadomienie o przyznaniu Punktów Bohaterstwa."
+        "hint": "Automatycznie wysyła powiadomienie po przyznaniu Punktu Bohaterstwa.",
+        "name": "Powiadamiaj o przyznaniu Punktu Bohaterstwa"
       },
       "heropointHandlerNotificationChat": {
-        "hint": "Zaznacz, aby obsługa Punktów Bohaterstwa powiadamiała jako czat, w przeciwnym razie będzie to tymczasowa wiadomość informacyjna.",
-        "name": "... jako czat lub komunikat informacyjny."
+        "hint": "Wysyła powiadomienie na czat. Gdy opcja jest wyłączona, powiadomienie pojawia się na chwilę na ekranie.",
+        "name": "Powiadamiaj na czacie lub na ekranie"
       },
       "heropointHandlerRandomization": {
-        "hint": "Sposób wybrania gracza, który otrzyma losowy punkt bohatera",
-        "name": "... sposób wybrania gracza, który otrzyma losowy punkt bohatera.",
+        "hint": "Określ sposób losowania gracza, który otrzyma Punkt Bohaterstwa.",
+        "name": "Sposób losowania gracza, który otrzyma Punkt Bohaterstwa",
         "none": "Nikt",
         "random": "Losowy członek drużyny",
-        "randomPartymemberThatHasNotReceivedAHeropoint": "Członek drużyny, który jeszcze go nie otrzymał."
+        "randomPartymemberThatHasNotReceivedAHeropoint": "Członek drużyny, który jeszcze nie otrzymał punktu"
       },
       "heroPointHandlerStartTimerOnReady": {
-        "hint": "Zaznacz, aby automatycznie uruchomić licznik czasu obsługi Punktów Bohaterów, gdy gra będzie gotowa.",
-        "name": "... i automatycznie uruchomi Obsługę Punktów Bohaterstwa."
+        "hint": "Automatycznie uruchamia licznik Punktów Bohaterstwa po wczytaniu gry.",
+        "name": "Automatycznie uruchom obsługę Punktów Bohaterstwa"
       },
       "heroPointRules": {
-        "bonusTagHeroicRerolls": "Niskie powtórne rzuty ustawione na 10",
-        "bonusTagKeeleys": "Niższy przerzut +10",
-        "bonusTagUseHighestRoll": "Użyto najwyższego rzutu",
-        "heroicRerolls": "Ponowne rzuty bohaterskie (wynik poniżej 10 staje się 10).",
-        "hint": "Zasada punktów bohatera Keeleya, użycie najwyższego rzutu, ponowne rzuty bohaterskie lub, oczywiście, normalne użycie ostatniego rzutu.",
-        "keeleysHeroPointRule": "Zasada Punktów Bohaterskich Keeleya (+10, jeśli ponowny rzut jest mniejszy niż 10).",
+        "bonusTagHeroicRerolls": "Podnieś niski wynik przerzutu do 10",
+        "bonusTagKeeleys": "Dodaj 10 do niskiego wyniku przerzutu",
+        "bonusTagUseHighestRoll": "Użyj wyższego wyniku",
+        "heroicRerolls": "Bohaterski przerzut (wynik poniżej 10 zmienia się w 10).",
+        "hint": "Wybierz zasadę Keeleya, wyższy wynik, bohaterski przerzut lub standardowe użycie ostatniego wyniku.",
+        "keeleysHeroPointRule": "Zasada Keeleya dotycząca Punktów Bohaterstwa (dodaj 10, jeśli wynik przerzutu jest niższy niż 10).",
         "name": "Zasady domowe dotyczące Punktów Bohaterstwa",
         "no": "Normalne zasady (użyj ostatniego rzutu)",
         "useHighestHeroPointRoll": "Użyj najwyższego wyniku."
       },
       "housepatcher": {
         "error": "Zły plik JSON housepatchera został usunięty",
-        "hint": "(NAPRAWDĘ EKSPERYMENTALNE) Wprowadź tablicę json, aby załatać kompendia systemowe. Dokumentacja znajduje się w housepatcher.md na githubie.",
+        "hint": "(NAPRAWDĘ EKSPERYMENTALNE) Wprowadź tablicę json, aby załatać kompendia systemowe. Dokumentacja znajduje się w housepatcher.md w serwisie GitHub.",
         "name": "(NAPRAWDĘ EKSPERYMENTALNE) Housepatcher (poprawki w zasadach domowych). Wymaga odświeżenia (f5) po zmianie.",
         "notification": "Naprawiono {count} niezałatanych elementów w kompendiach systemowych."
       },
@@ -581,13 +581,13 @@
         "no": "Nie"
       },
       "legacyVariantRuleAncestryParagon": {
-        "hint": "Wymaga włączenia ustawienia systemowego \"Atuty Kampanii\". Dodaje sekcję \"Atuty Kampanii\" dla Ancestry Paragon, ale *nie* automatycznie przenosi atutów z poprzedniej sekcji lub Bonusowych Atutów.",
-        "name": "Dodaje sloty na atuty Ancestry Paragon. Wymaga odświeżenia (f5) po zmianie.",
+        "hint": "Wymaga włączenia ustawienia systemowego „Atuty kampanii”. Dodaje wśród nich sekcję dla wariantu Ancestry Paragon. Atuty z poprzedniej sekcji lub z sekcji dodatkowych atutów *nie* zostaną przeniesione automatycznie.",
+        "name": "Dodaje miejsca na atuty wariantu Ancestry Paragon. Po zmianie odśwież stronę (F5).",
         "title": "Atuty Ancestry Paragon"
       },
       "legacyVariantRuleDualClass": {
-        "hint": "Wymaga włączenia ustawienia systemowego \"Atuty Kampanii\". Dodaje sekcję Atuty Kampanii dla Dual Class, ale *nie* automatycznie przenosi atutów z poprzedniej sekcji lub Bonusowych Atutów, musisz także użyć makra Dual Class, aby utworzyć klasę dla postaci.",
-        "name": "Dodaje miejsca na atuty Dual Class. Wymaga odświeżenia (f5) po zmianie.",
+        "hint": "Wymaga włączenia ustawienia systemowego „Atuty kampanii”. Dodaje wśród nich sekcję dla wariantu Dual Class. Atuty z poprzedniej sekcji lub z sekcji dodatkowych atutów *nie* zostaną przeniesione automatycznie. Aby utworzyć klasę dla postaci, użyj też makra Dual Class.",
+        "name": "Dodaje miejsca na atuty wariantu Dual Class. Po zmianie odśwież stronę (F5).",
         "title": "Atuty Dual Class"
       },
       "logLevel": {
@@ -630,7 +630,7 @@
         "plus4": "Poz. drużyny +4"
       },
       "nonLethalIsNotLethal": {
-        "hint": "Jeśli ostatnie otrzymane obrażenia są nieśmiercionośne, gracz nie umiera. Zamiast tego gracz traci przytomność i ma 0 PW. Wymaga włączenia powyższego ustawienia.",
+        "hint": "Jeśli ostatnie obrażenia były nieśmiercionośne, postać z 0 PW zyskuje stan Nieprzytomny zamiast stanu Umierający. Wymaga włączenia poprzedniej opcji.",
         "name": "... w zależności od tego, czy ostatnie obrażenia były nieśmiercionośne.",
         "no": "Obrażenia nieśmiercionośne to po prostu obrażenia",
         "unconscious": "Nieśmiercionośne obrażenia nie zabijają",
@@ -749,7 +749,7 @@
         "name": "Użyj rozmiaru aktora"
       },
       "npcMystifierWordPrefix": {
-        "hint": "Dodaje losowe słowo z podanej tabeli rzutów jako prefiks, jeśli wybrano opcję \"Prefiks słowa\").",
+        "hint": "Jeśli wybrano opcję „Prefiks słowa”, dodaje na początku nazwy losowe słowo z podanej tabeli losowej.",
         "name": "Dodaj losowe słowo z podanej tabeli rzutów"
       },
       "npcMystifyAllPhysicalMagicalItems": {
@@ -764,8 +764,8 @@
         "name": "Ustalaj progi dla poszczególnych rzadkości względem poziomu drużyny"
       },
       "npcRoller": {
-        "hint": "Zaznacz, aby włączyć narzędzie NPC do szybkiego rzutu.",
-        "name": "Włącz narzędzie NPC do szybkiego rzutu"
+        "hint": "Włącz narzędzie do szybkiego wykonywania rzutów dla BN.",
+        "name": "Włącz rzuty dla BN"
       },
       "npcScaler": {
         "hint": "Zaznacz, aby zezwolić na skalowanie postaci niezależnych",
@@ -823,7 +823,7 @@
         "dying": "jest umierający",
         "error": "{title} anulowany przez {actorName} z powodu {reason}.",
         "hasNoHp": "nie ma PW",
-        "hint": "Zaznacz aby pokazać przypomnienie jeśli atakujesz tokenem, który nie może atakować z powodu bycia nieprzytomnym/martwym/pokonanym/brak PW/itd.",
+        "hint": "Wyświetla ostrzeżenie przy próbie ataku żetonem postaci, która nie może atakować, np. z powodu utraty przytomności, śmierci, porażki lub braku PW.",
         "info": "Czy jesteś pewien tego {title}? {actorName} {reason}, a więc raczej nie będzie w stanie zaatakować...",
         "name": "Przypomnienie, jeśli atakowanie tokenem nie jest możliwe",
         "no": "Nie przypominaj",
@@ -876,8 +876,8 @@
         "name": "Włącz, aby zmienić animację ruchu tokena."
       },
       "tokenAnimationSpeed": {
-        "hint": "Zmiana prędkości animacji ruchu tokenu (domyślna wartość to 6).",
-        "name": "Zmiana prędkości animacji ruchu tokena."
+        "hint": "Ustawia prędkość animacji ruchu żetonu (domyślnie 6).",
+        "name": "Prędkość animacji ruchu żetonu"
       },
       "workbenchVersion": {
         "hint": "Wersja, na której przeprowadzono ostatnią migrację. Może być niższa niż wersja modułu. Nie modyfikuj tego, chyba że wiesz, co robisz.",

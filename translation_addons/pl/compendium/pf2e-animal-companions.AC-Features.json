@@ -99,7 +99,7 @@
         },
         "CBJrHjIETQsh3OG6": {
             "name": "Wściekły Atak",
-            "description": "<p>Eidolon wykonuje Atak wręcz. Przy obliczaniu twojej kary za wielokrotny atak liczy się on jako dwa ataki. Jeśli trafi, eidolon dodaje jedną kość obrażeń broni i zyskuje premię okolicznościową +1 do rzutu na obrażenia.</p><p>Od poziomu 10 dodaje dwie kości i zyskuje premię okolicznościową +2, a od poziomu 18 dodaje trzy kości i zyskuje premię okolicznościową +3.</p>"
+            "description": "<p>Twój eidolon wykonuje Atak wręcz. Na potrzeby obliczania kary za wielokrotny atak liczy się on jako dwa ataki. Jeśli Atak trafi, eidolon dodaje do rzutu na obrażenia jedną kość obrażeń broni oraz premię okolicznościową +1.</p>\n<p>Od 10. poziomu są to dwie dodatkowe kości i premia okolicznościowa +2, a od 18. poziomu – trzy dodatkowe kości i premia okolicznościowa +3.</p>"
         },
         "Charisma Boost": {
             "name": "Zwiększenie Charyzmy"
@@ -175,11 +175,11 @@
         },
         "Eidolon Symbiosis": {
             "name": "Symbioza Eidolona",
-            "description": "<p>Twoja więź z eidolonem się umacnia, zapewniając mu nową zdolność zależną od jego rodzaju. Opis znajdziesz w sekcji zdolności danego eidolona.</p>"
+            "description": "<p>Twoja więź z eidolonem się zacieśnia. Eidolon zyskuje nową zdolność zależną od jego rodzaju. Znajdziesz ją w sekcji „Zdolności eidolona” w opisie danego rodzaju eidolona.</p>"
         },
         "Eidolon Transcendence": {
             "name": "Transcendencja Eidolona",
-            "description": "<p>Twoja więź z eidolonem zbliża się do szczytu swojej mocy, zapewniając mu potężną nową zdolność zależną od jego rodzaju. Opis znajdziesz w sekcji zdolności danego eidolona. Ponadto wybierz jeden z modyfikatorów atrybutów eidolona i zwiększ go o 1.</p>",
+            "description": "<p>Twoja więź z eidolonem jest już niemal doskonała. Eidolon zyskuje nową, potężną zdolność zależną od jego rodzaju. Znajdziesz ją w sekcji „Zdolności eidolona” w opisie danego rodzaju eidolona. Zwiększ też o 1 wybrany modyfikator atrybutu eidolona.</p>",
             "rules": {
                 "0": {
                     "prompt": "Wybierz Atrybut do zwiększenia"
@@ -188,7 +188,7 @@
         },
         "Eidolon Unarmed Expertise": {
             "name": "Biegłość Eidolona w Walce bez Broni",
-            "description": "<p>Twój eidolon sprawniej atakuje bez broni. Jego stopień biegłości w atakach bez broni wzrasta do eksperta.</p>"
+            "description": "<p>Twój eidolon coraz sprawniej atakuje bez broni. Jego biegłość w atakach bez broni wzrasta do stopnia eksperta.</p>"
         },
         "Eidolon Unarmed Mastery": {
             "name": "Mistrzostwo Eidolona w Walce bez Broni",
@@ -196,7 +196,7 @@
         },
         "Eidolon Weapon Specialization": {
             "name": "Specjalizacja Eidolona w Broni",
-            "description": "<p>Eidolon nauczył się zadawać poważniejsze rany atakami bez broni. Atakami bez broni, w których jest ekspertem, zadaje 2 dodatkowe obrażenia. Liczba dodatkowych obrażeń wzrasta do 3, jeśli jest mistrzem, i do 4, jeśli jest legendą.</p>"
+            "description": "<p>Twój eidolon uczy się zadawać dotkliwsze rany atakami bez broni. Atakami bez broni, w których osiągnął stopień eksperta, zadaje 2 dodatkowe obrażenia. Dodatkowe obrażenia wzrastają do 3 na stopniu mistrza i do 4 na stopniu legendy.</p>"
         },
         "Elemental Burst": {
             "name": "Wybuch Żywiołów",
@@ -221,7 +221,7 @@
         },
         "Elemental Maelstrom": {
             "name": "Wir Żywiołów",
-            "description": "<p>Eidolon na chwilę zmienia się w wir materii żywiołowej i przetacza się przez szeregi wrogów. Wykonuje Bieg. Podczas ruchu może wykonać Atak przeciwko każdemu wrogowi w swoim zasięgu. Nawet jeśli dany wróg znajdzie się w zasięgu eidolona więcej niż raz, eidolon wykonuje przeciwko niemu tylko jeden Atak. Wszystkie te ataki wliczają się do kary eidolona za wielokrotny atak, ale kara wzrasta dopiero po wykonaniu wszystkich ataków. Jeśli eidolon ma odpowiednią Szybkość, zamiast Biegu może wykonać Wspinanie, Lot lub Pływanie.</p>"
+            "description": "<p>Twój eidolon na chwilę zmienia się w wir materii żywiołów i przetacza się przez szeregi wrogów. Eidolon wykonuje Bieg. Podczas ruchu może wykonać Atak przeciwko każdemu wrogowi, który znajdzie się w jego zasięgu. Przeciwko danemu wrogowi może wykonać tylko jeden Atak, nawet jeśli wróg znajdzie się w jego zasięgu kilka razy. Wszystkie te ataki wliczają się do kary eidolona za wielokrotny atak, ale kara wzrasta dopiero po wykonaniu wszystkich ataków. Jeśli eidolon ma odpowiednią Szybkość, zamiast Biegu może wybrać Wspinanie, Latanie lub Pływanie.</p>"
         },
         "Empower Breath": {
             "name": "Wzmocnienie Zionięcia",
@@ -273,7 +273,7 @@
         },
         "Gn750G9nNM3GiI5k": {
             "name": "Pierwotny Ryk",
-            "description": "<p>Eidolon wydaje pierwotny ryk lub inny przerażający dźwięk odpowiedni do swojej postaci. Próbuje wykonać akcję [[/act demoralize]] przeciwko każdemu wrogowi, który słyszy ryk. Porównaj wynik jednego testu Zastraszania ze ST Woli każdego celu. W tym teście nie stosuje się kary za brak wspólnego języka.</p>"
+            "description": "<p>Twój eidolon wydaje pierwotny ryk lub inny przerażający dźwięk pasujący do jego postaci. Próbuje wykonać akcję [[/act demoralize]] przeciwko każdemu wrogowi, który słyszy ryk. Porównaj wynik jednego testu Zastraszania ze ST Woli każdego celu. Do testu nie stosuje się kary za brak wspólnego języka.</p>"
         },
         "Greater Eidolon Specialization": {
             "name": "Większa Specjalizacja Eidolona",
@@ -576,7 +576,7 @@
         },
         "W4VCL85CO77MYkQH": {
             "name": "Wir Ciosów",
-            "description": "<p>Twój eidolon uderza we wszystkich kierunkach. Wykonuje Atak wręcz bez broni przeciwko maksymalnie czterem wrogom w swoim zasięgu. Dla każdego z nich może wybrać inny atak bez broni. Każdy z tych ataków wlicza się do twojej kary za wielokrotny atak, ale kara wzrasta dopiero po wykonaniu wszystkich ataków przez eidolona.</p>"
+            "description": "<p>Twój eidolon uderza we wszystkich kierunkach. Wybiera do czterech wrogów w swoim zasięgu i wykonuje przeciwko każdemu z nich jeden Atak wręcz bez broni. Przeciwko każdemu wrogowi może użyć innego ataku bez broni. Każdy z tych ataków wlicza się do twojej kary za wielokrotny atak, ale zwiększasz ją dopiero po wykonaniu wszystkich ataków przez eidolona.</p>"
         },
         "Warrior Construct": {
             "name": "Konstrukt Wojownik",
@@ -615,7 +615,7 @@
         },
         "iunzITJGz0QUudUk": {
             "name": "Atak Wicią",
-            "description": "<p>Eidolon rozciąga ciało do granic możliwości, by zaatakować wroga, który zwykle znajdowałby się poza jego zasięgiem. Wykonuje Atak wręcz bez broni, zwiększając na potrzeby tego Ataku swój zasięg o 5 stóp. Jeśli atak bez broni ma cechę rozbrojenia, pchnięcia lub przewracania, eidolon może wykonać odpowiednią akcję zamiast Ataku.</p>"
+            "description": "<p>Twój eidolon rozciąga ciało do granic możliwości, by zaatakować wroga, który zwykle znajdowałby się poza jego zasięgiem. Wykonuje Atak wręcz bez broni, zwiększając swój zasięg o 5 stóp na potrzeby tego Ataku. Jeśli atak bez broni ma cechę Rozbrojenie, Pchnięcie lub Przewracanie, eidolon może zamiast Ataku użyć odpowiadającej jej akcji.</p>"
         },
         "kpcL3Iz1KJnmEKwC": {
             "name": "Pole Korzeni",
@@ -623,11 +623,11 @@
         },
         "lonj7zEZdJD2pbai": {
             "name": "Szarża Bestii",
-            "description": "<p>Eidolon rzuca się naprzód, wykorzystując impet do wzmocnienia ataku. Wykonuje dwa Biegi, a następnie Atak. Jeśli oddalił się o co najmniej 20 stóp od miejsca, z którego wyruszył, i przez cały czas poruszał się w linii prostej, zyskuje premię okolicznościową +1 do tego rzutu na atak.</p>"
+            "description": "<p>Twój eidolon rusza do szarży, wykorzystując rozpęd, by uderzyć z większą siłą. Wykonuje dwa Biegi, a następnie Atak. Jeśli pokonał całą drogę w linii prostej i oddalił się o co najmniej 20 stóp od punktu wyjścia, zyskuje premię okolicznościową +1 do tego rzutu na atak.</p>"
         },
         "oSjJ726kv8wvk1Rb": {
             "name": "Smoczy Szał",
-            "description": "<p>Eidolon wykonuje jeden Atak głównym atakiem bez broni i dwa Ataki dodatkowym atakiem bez broni (w dowolnej kolejności). Jeśli którykolwiek z nich trafi wroga krytycznie, eidolon natychmiast odzyskuje możliwość użycia Smoczego Zionięcia.</p>"
+            "description": "<p>Twój eidolon wykonuje w dowolnej kolejności jeden Atak swoim głównym atakiem bez broni i dwa Ataki swoim drugorzędnym atakiem bez broni. Jeśli choć jeden z nich trafi wroga krytycznie, eidolon natychmiast odzyskuje możliwość użycia Smoczego Zionięcia.</p>"
         },
         "oxpHUtYre2CTaE4t": {
             "name": "Wyssanie Życia",

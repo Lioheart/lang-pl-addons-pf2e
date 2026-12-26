@@ -87,18 +87,18 @@
       }
     },
     "huntPrey": {
-      "warningNoAction": "{token} nie posiada akcji Naznaczona Ofiara.",
+      "warningNoAction": "{token} nie ma akcji Naznaczona Ofiara.",
       "unknownToken": "Nieznany token",
       "maxTargetsOne": "jeden",
       "maxTargetsTwo": "dwa",
       "maxTargetsThree": "trzy",
       "shareWithTwo": "Może podzielić się efektem z dwoma sojusznikami.",
       "shareWithOne": "Może podzielić się efektem z jednym sojusznikiem.",
-      "huntThreeTargets": "{token} sprawia, że {target1}, {target2} i {target3} stają się naznaczoną ofiarą.",
-      "huntTwoTargets": "{token} sprawia, że {target1} i {target2} stają się naznaczoną ofiarą.",
-      "huntOneTarget": "{token} sprawia, że {target1} staje się naznaczoną ofiarą.",
+      "huntThreeTargets": "{token} wyznacza następujące ofiary – {target1}, {target2} i {target3}.",
+      "huntTwoTargets": "{token} wyznacza następujące ofiary – {target1} i {target2}.",
+      "huntOneTarget": "{token} naznacza ofiarę – {target1}.",
       "warningNoTarget": "Nie wybrano żadnego celu.",
-      "warningTooManyTargets": "Możesz mieć tylko {maxTargets} naznaczonych ofiar.",
+      "warningTooManyTargets": "Maksymalna liczba naznaczonych ofiar wynosi {maxTargets}.",
       "precision": {
         "attackNumber": "Atak na Naznaczoną Ofiarę",
         "first": "Pierwszy",
@@ -107,7 +107,7 @@
         "subsequent": "Kolejny"
       },
       "huntersEdge": {
-        "flurry": "Nawałnica",
+        "flurry": "Nawałnica Ataków",
         "precision": "Precyzja",
         "outwit": "Przechytrzenie"
       }
@@ -124,7 +124,7 @@
       "warningNoAmmoLeft": "Nie masz już {weapon}!"
     },
     "npcWeaponSystem": {
-      "warningNpcOnly": "Można używać tylko na postaciach niezależnych.",
+      "warningNpcOnly": "Tej opcji można użyć tylko w przypadku BN.",
       "dialog": {
         "title": "Konfiguracja broni BN",
         "hint": "W tym miejscu można skonfigurować BN, które będą używane przez moduł PF2e Ranged Combat.",
@@ -134,7 +134,7 @@
         "legendMapping": "Mapowanie broni",
         "mappingHint": "Możesz przypisać każdemu z ataków BN broń i amunicję, dzięki czemu moduł traktuje je jak broń bohatera.",
         "labelWeapon": "Broń",
-        "weaponTypeMelee": "Walka Wręcz",
+        "weaponTypeMelee": "Wręcz",
         "weaponTypeRanged": "Dystansowa",
         "labelAmmunition": "Amunicja",
         "done": "Gotowe",
@@ -153,15 +153,15 @@
         "titleWithWeapon": "Wybierz amunicję ({weapon})",
         "action": {
           "load": "Wybierz amunicję do załadowania.",
-          "switch": "Wybierz amunicję, na którą chcesz się przełączyć.",
+          "switch": "Wybierz nową amunicję.",
           "unload": "Wybierz amunicję, którą chcesz rozładować.",
           "fire": "Wybierz amunicję, którą chcesz wystrzelić."
         },
         "header": {
           "loaded": "Załadowana amunicja",
           "current": "Bieżąca",
-          "equipped": "Wyposażono",
-          "depleted": "Wyczerpany",
+          "equipped": "Wyposażona",
+          "depleted": "Wyczerpana",
           "clear": "Wyczyść"
         },
         "option": {
@@ -283,8 +283,8 @@
       "carried": {
         "held": "Zatrzymano",
         "equipped": "Wyposażono",
-        "worn": "Noszono",
-        "stowed": "Schowano"
+        "worn": "Noszony",
+        "stowed": "Schowany"
       }
     },
     "utils": {
@@ -331,21 +331,21 @@
       },
       "riskyReload": {
         "warningNotWieldingProperWeapon": "{actor} nie ma przy sobie broni palnej.",
-        "weaponJammed": "Broń {actor} zacięła się po nieudanym ataku „Ryzykowne przeładowanie”!"
+        "weaponJammed": "Po nieudanym Ataku w ramach Ryzykownego Przeładowania zacięła się broń postaci {actor}!"
       }
     },
     "feat": {
       "fakeOut": {
         "config": {
-          "description": "Określa sposób, w jaki moduł obsługuje automatyzację typu „Fake Out”.",
+          "description": "Określa, jak moduł automatyzuje Zmyłkę.",
           "dc": {
             "name": "ST Zmyłki",
-            "hint": "Podczas używania akcji Zmyłka, przeciwko której należy wykonać rzut ST. Standardowa wartość Wsparcia wynosiła 20 przed remasterem, a po remasterze wynosi 15, chociaż popularną zasadą domową jest używanie KP przeciwnika.",
+            "hint": "ST testu wykonywanego w ramach Zmyłki. Przed remasterem standardowy ST Wsparcia wynosił 20, a po remasterze wynosi 15. Popularna zasada domowa pozwala zamiast tego użyć KP wroga.",
             "enemyDC": "KP wroga"
           },
           "fireWeapon": {
-            "name": "Broń palna",
-            "hint": "Czy podczas użycia zdolności „Fake Out” należy faktycznie wystrzelić z broni. Zasady Pathfinder Society stanowią, że nie należy tego robić."
+            "name": "Oddaj strzał",
+            "hint": "Określa, czy postać oddaje strzał podczas Zmyłki. Zgodnie z zasadami Pathfinder Society strzał nie pada."
           }
         },
         "name": "Zmyłka",
@@ -354,7 +354,7 @@
         "result": {
           "success": "Przyznajesz sojusznikowi premię okolicznościową +{bonus} do jego testu.",
           "failure": "Nie udzieliłeś wsparcia sojusznikowi.",
-          "criticalFailure": "Twój sojusznik otrzymuje karę okoliczności -1 do testu."
+          "criticalFailure": "Twój sojusznik otrzymuje karę okolicznościową -1 do testu."
         }
       }
     }

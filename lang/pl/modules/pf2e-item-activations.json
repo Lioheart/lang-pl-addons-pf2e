@@ -47,9 +47,9 @@
       "activation": "Aktywacja",
       "activate": "Aktywuj",
       "frequency": "Częstotliwość",
-      "granted-by": "Przyznane przez",
+      "granted-by": "Źródło efektu",
       "activation-traits": {
-        "command": "polecenie",
+        "command": "rozkaz",
         "envision": "wizualizacja",
         "interact": "interakcja"
       },
@@ -88,85 +88,85 @@
         "items": {
           "beastmasters-sigil": "To przywołuje",
           "brightbloom-posy": {
-            "weapon": "Po rzuceniu zaklęcia z cechą rośliny poprzez aktywację bukietu, pyłek pokrywa twoją broń. Twoje następne atak powoduje, że cel dostaje @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1} przy trafieniu (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2} przy trafieniu krytycznym). Jeśli stworzenie próbuje się zregenerować, kicha zamiast wymiotować (w trakcie rzutu przeciwko ST zaklęcia @Check[fortitude|dc:resolve(@item.spellcasting.system.spelldc.dc)|traits:action:retch,disease]. Jeśli nie wykonasz ataku do końca następnej tury, pyłek staje się nieaktywny. Stworzenia roślinne są na niego niewrażliwe."
+            "weapon": "Gdy aktywujesz bukiet i rzucisz zaklęcie z cechą roślina, twoją broń pokrywa pyłek. Jeśli trafisz następnym Atakiem, cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 1} (przy trafieniu krytycznym @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Mdłości 2}). Gdy stworzenie próbuje pozbyć się Mdłości, kicha zamiast wymiotować. Wykonuje przy tym @Check[fortitude|dc:resolve(@item.spellcasting.system.spelldc.dc)|traits:action:retch,disease] przeciw ST zaklęcia Zaklęciordzenia. Jeśli do końca swojej następnej tury nie wykonasz Ataku, pyłek traci właściwości. Stworzenia roślinne są na niego niewrażliwe."
           },
           "clay-sphere": {
-            "weapon": "Po rzuceniu zaklęcia przemiany lub polimorfii poprzez aktywację glinianej kuli broń staje się plastyczna i zmienia swoją postać zgodnie z twoimi zachciankami. Twoje ataki przy użyciu tej broni mają przez 1 minutę cechy wszechstronnych obrażeń obuchowych, wszechstronnych obrażeń kłutych i wszechstronnych obrażeń ciętych. Do końca następnej tury twojej postaci kostki obrażeń przy atakach przy użyciu tej broni mają o jeden stopień większą wartość."
+            "weapon": "Gdy aktywujesz glinianą kulę i rzucisz zaklęcie z cechą przemiana lub polimorfia, broń staje się plastyczna i zmienia kształt zgodnie z twoją wolą. Przez 1 minutę Ataki tą bronią mają cechę różnorodnych obrażeń (obuchowych, kłutych i ciętych). Do końca twojej następnej tury zwiększ rozmiar kości obrażeń tych Ataków o jeden stopień."
           },
-          "compass-of-luong-phung": "Oprócz efektów sztuczki, kompas wskazuje ogólny kierunek, w którym znajduje się morski smok przez 1 minutę, a jego wskazówka świeci coraz jaśniej w miarę zbliżania się do celu. Wyrównanie kompasu z konstelacją Morskiego Smoka w nocy powoduje natomiast pojawienie się wiązki światła, która przez 1 minutę pozwala ponownie odnaleźć Luong Phunga.",
+          "compass-of-luong-phung": "Oprócz zwykłych efektów sztuczki kompas przez 1 minutę wskazuje przybliżony kierunek, w którym znajduje się morski smok. Im bliżej smoka jesteś, tym jaśniej świeci igła. Jeśli nocą ustawisz kompas w jednej linii z gwiazdozbiorem Morskiego Smoka, zamiast tego na 1 minutę pojawi się promień, który pomoże ci ponownie odnaleźć Luong Phung.",
           "desolation-locket": {
-            "weapon": "Po rzuceniu zaklęcia innego niż sztuczka poprzez aktywację medalionu, emanujesz aurą beznadziejności w odległości @Template[emanation|distance:5] do początku swojej następnej tury. Istota, która kończy swoją turę w tej aurze, musi wykonać rzut obronny @Check[will|dc:{dc}|traits:emotion,mental] przeciwko wartości ST zaklęcia medalionu lub stanie się @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolnione 1} (@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolnione 2} w przypadku krytycznej porażki) do końca swojej następnej tury."
+            "weapon": "Gdy aktywujesz medalion i rzucisz zaklęcie inne niż sztuczka, do początku twojej następnej tury otacza cię aura beznadziei (@Template[emanation|distance:5]). Stworzenie, które kończy turę w aurze, wykonuje rzut obronny @Check[will|dc:{dc}|traits:emotion,mental] przeciw ST zaklęcia medalionu. W razie porażki do końca swojej następnej tury zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 1} (przy krytycznej porażce @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Spowolniony 2})."
           },
           "enigma-mirror": {
-            "armor": "Po rzuceniu zaklęcia iluzji poprzez aktywację lustra, wybierz jednego sojusznika w promieniu 30 stóp. Sojusznik ten jest @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W], tak jakby był widziany w zamglonym lustrze, aż do końca twojej następnej tury.",
-            "weapon": "Po rzuceniu zaklęcia iluzji poprzez aktywację lustra, iluzoryczne kopie broni wirują w powietrzu wokół niej. Jesteś pod wpływem zaklęcia @UUID[Compendium.pf2e.spells-srd.Item.X56VdA98VedAfGTU] do końca swojej następnej tury. Zaklęcie kończy się, jeśli przestaniesz dzierżyć przymocowaną broń."
+            "armor": "Gdy aktywujesz lustro i rzucisz zaklęcie iluzji, wybierz jednego sojusznika w promieniu 30 stóp. Do końca twojej następnej tury ten sojusznik jest @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W], jakby oglądano go w zamglonym lustrze.",
+            "weapon": "Gdy aktywujesz lustro i rzucisz zaklęcie iluzji, wokół broni zaczynają wirować jej iluzoryczne kopie. Do końca twojej następnej tury działa na ciebie zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.X56VdA98VedAfGTU]. Zaklęcie kończy się wcześniej, jeśli przestaniesz dzierżyć tę broń."
           },
           "five-feather-wreath": {
-            "weapon": "Po rzuceniu zaklęcia powietrznego poprzez aktywację wieńca możesz wykonać lot na odległość 5 stóp jako pojedynczą akcję lub lot na odległość {speed} stóp jako akcję darmową, jeśli rzucone zaklęcie nie było sztuczką. Musi to być twoja następna akcja, a jeśli nie posiadasz zdolności latania, musisz zakończyć lot na twardym podłożu lub spaść."
+            "weapon": "Gdy rzucisz zaklęcie powietrza, aktywując wieniec, możesz w ramach jednej akcji wykonać Lot na 5 stóp. Jeśli zaklęcie nie było sztuczką, możesz zamiast tego wykonać Lot na {speed} stóp w ramach darmowej akcji. Musi to być twoja następna akcja. Jeśli nie masz Szybkości lotu, musisz zakończyć Lot na stałym podłożu, inaczej spadniesz."
           },
           "flaming-star": {
-            "weapon": "Po rzuceniu zaklęcia ognia poprzez aktywację gwiazdy, Twoje ataki bronią zadają dodatkowe obrażenia od ognia do końca Twojej następnej tury."
+            "weapon": "Gdy aktywujesz gwiazdę i rzucisz zaklęcie ognia, do końca twojej następnej tury Ataki tą bronią zadają dodatkowe obrażenia od ognia."
           },
           "foxglove-token": {
-            "weapon": "Po rzuceniu zaklęcia z cechą rośliny poprzez aktywację symbolu naparstnicy, twoje ataki bronią zadają dodatkowe obrażenia od trucizny do końca twojej następnej tury."
+            "weapon": "Gdy aktywujesz symbol naparstnicy i rzucisz zaklęcie roślinne, do końca twojej następnej tury Ataki tą bronią zadają dodatkowe obrażenia od trucizny."
           },
           "grim-sandglass": {
-            "weapon": "Po rzuceniu zaklęcia poprzez aktywację klepsydry, twoje ataki bronią zadają dodatkowe obrażenia pustki do końca następnej tury."
+            "weapon": "Gdy aktywujesz klepsydrę i rzucisz zaklęcie, do końca twojej następnej tury Ataki tą bronią zadają dodatkowe obrażenia od pustki."
           },
           "heartmoss": {
-            "weapon": "Po rzuceniu zaklęcia leczącego poprzez aktywację mchu sercowego broń wydziela kojący zapach. Twoje ataki przymocowaną bronią mają cechę nieśmiercionośną przez 1 minutę. Do końca następnej tury ataki przymocowaną bronią powodują, że cel jest @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{stupefiedLabel} przez 1 rundę, jeśli trafi (lub przez 3 rundy w przypadku trafienia krytycznego)."
+            "weapon": "Gdy aktywujesz mech sercowy i rzucisz zaklęcie leczące, z broni zaczyna się wydobywać kojąca woń. Przez 1 minutę Ataki tą bronią mają cechę nieśmiercionośny. Ponadto do końca twojej następnej tury każde trafienie tą bronią nadaje celowi stan @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{stupefiedLabel} na 1 rundę (przy trafieniu krytycznym na 3 rundy)."
           },
           "jolt-coil": {
-            "weapon": "Po rzuceniu zaklęcia elektrycznego poprzez aktywację cewki, twoje ataki bronią zadają dodatkowe obrażenia elektryczne do końca twojej następnej tury."
+            "weapon": "Gdy aktywujesz cewkę i rzucisz zaklęcie elektryczności, do końca twojej następnej tury Ataki tą bronią zadają dodatkowe obrażenia od elektryczności."
           },
           "judgment-thurible": {
             "armor": "Gdy rzucisz zaklęcie, aktywując kadzielnicę, kadzielnica rzuca na ciebie zaklęcie @UUID[Compendium.pf2e.spells-srd.Item.gMODOGamz88rgHuf]{Ochrona} 3. rangi, które trwa 1 rundę.",
-            "weapon": "Po rzuceniu zaklęcia poprzez aktywację kadzielnicy broń zyskuje runę, która utrzymuje się do końca następnej tury. Zyskuje runę @UUID[Compendium.pf2e.equipment-srd.Item.DH0kB9Wbr5pDeunX]{Świętości}, jeśli twoje bóstwo zezwala na święte uświęcenie, lub runę @UUID[Compendium.pf2e.equipment-srd.Item.gmMrJREf4JSHd2dZ]{Nieświętości}, jeśli twoje bóstwo pozwala na nieświęte uświęcenie. Jeśli twoje bóstwo pozwala na oba rodzaje uświęcenia, możesz wybrać, którą runę otrzyma broń. Jeśli twoje bóstwo nie pozwala na żadne z nich, broń nie otrzymuje runy. (Większa/Potężniejsza) Dodatkowe obrażenia z tej runy wynoszą 2k6.",
+            "weapon": "Gdy aktywujesz kadzielnicę i rzucisz zaklęcie, do końca twojej następnej tury broń zyskuje runę @UUID[Compendium.pf2e.equipment-srd.Item.DH0kB9Wbr5pDeunX]{Świętości}, jeśli twoje bóstwo zezwala na święte uświęcenie, lub runę @UUID[Compendium.pf2e.equipment-srd.Item.gmMrJREf4JSHd2dZ]{Nieświętości}, jeśli twoje bóstwo pozwala na nieświęte uświęcenie. Jeśli twoje bóstwo pozwala na oba rodzaje uświęcenia, możesz wybrać, którą runę otrzyma broń. Jeśli twoje bóstwo nie pozwala na żadne z nich, broń nie otrzymuje runy. (Większa/Potężniejsza) Dodatkowe obrażenia z tej runy wynoszą 2k6.",
             "damage-boost": "Dodatkowe obrażenia z tej runy wynoszą 2k6."
           },
           "lightweave-scarf": {
-            "weapon": "(wizualny) Po rzuceniu zaklęcia iluzji poprzez aktywację szala, broń zostaje otoczona hipnotyzującym iluzorycznym wzorem. Twój następny Atak powoduje, że cel zostaje @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany} na 1 rundę, jeśli trafi. Jeśli nie wykonasz Ataku przed końcem swojej następnej tury, iluzja kończy się bez efektu."
+            "weapon": "(wizualny) Gdy aktywujesz szal i rzucisz zaklęcie iluzji, broń spowija hipnotyzujący wzór. Jeśli trafisz następnym Atakiem, cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{Zdezorientowany} na 1 rundę. Jeśli do końca swojej następnej tury nie wykonasz Ataku, iluzja znika bez efektu."
           },
           "perfect-droplet": {
-            "armor": "Po rzuceniu zaklęcia wodnego poprzez aktywację kropli, twoje ciało staje się mgliste. Do końca tury możesz przemieszczać się przez pola przeciwników. Nie możesz przemieszczać się w ten sposób przez stworzenia posiadające cechę wody."
+            "armor": "Gdy aktywujesz kroplę i rzucisz zaklęcie wody, twoje ciało upodabnia się do mgły. Do końca tury możesz przechodzić przez pola zajmowane przez wrogów. Nie możesz w ten sposób przejść przez pola stworzeń z cechą woda."
           },
           "pickled-demon-tongue": {
-            "weapon": "Po rzuceniu zaklęcia kwasowego poprzez aktywację marynowanego języka demona, twoje Ataki bronią zadają dodatkowe obrażenia kwasowe do końca następnej tury."
+            "weapon": "Gdy aktywujesz marynowany język demona i rzucisz zaklęcie kwasu, do końca twojej następnej tury Ataki tą bronią zadają dodatkowe obrażenia od kwasu."
           },
           "polished-demon-horn": {
-            "weapon": "Gdy rzucisz zaklęcie uroku, aktywując róg, do końca twojej następnej tury Uderzenia tą bronią zadają dodatkowe obrażenia mentalne."
+            "weapon": "Gdy rzucisz zaklęcie uroku, aktywując róg, do końca twojej następnej tury Ataki tą bronią zadają dodatkowe obrażenia mentalne."
           },
-          "resonating-fork": "Po rzuceniu zaklęcia dźwiękowego poprzez aktywację widelca broń rezonuje uwięzionymi falami dźwiękowymi. Twój następny Atak powoduje, że cel zostaje @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR] na {duration}, jeśli trafi (lub na {durationCrit} w przypadku trafienia krytycznego). Jeśli nie wykonasz Ataku przed końcem swojej następnej tury, fale dźwiękowe rozpraszają się bez żadnego efektu.",
+          "resonating-fork": "Gdy aktywujesz kamerton i rzucisz zaklęcie dźwiękowe, broń zaczyna drgać od uwięzionych w niej fal dźwiękowych. Jeśli trafisz następnym Atakiem, cel zyskuje stan @UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR] na {duration} (przy trafieniu krytycznym na {durationCrit}). Jeśli do końca swojej następnej tury nie wykonasz Ataku, fale dźwiękowe rozpraszają się bez efektu.",
           "rime-crystal": {
-            "weapon": "Po rzuceniu zaklęcia zimna poprzez aktywację kryształu, twoje Ataki bronią zadają dodatkowe obrażenia od zimna do końca następnej tury."
+            "weapon": "Gdy aktywujesz kryształ i rzucisz zaklęcie zimna, do końca twojej następnej tury Ataki tą bronią zadają dodatkowe obrażenia od zimna."
           },
           "sanguine-fang": {
-            "weapon": "Po rzuceniu zaklęcia poprzez aktywację kła, twoje Ataki bronią zadają trwałe obrażenia krwawienia do końca następnej tury."
+            "weapon": "Gdy aktywujesz kieł i rzucisz zaklęcie, do końca twojej następnej tury Ataki tą bronią zadają trwałe obrażenia od krwawienia."
           },
           "saurian-spike": {
             "weapon": "Kiedy rzucasz zaklęcie polimorfii poprzez aktywację kolca, twoja postać bojowa staje się wyjątkowo przerażająca. Każdy wróg w @Template[emanation|distance:30] musi wykonać udany rzut obronny @Check[will|dc:{dc}|traits:auditory,emotion,fear,visual], aby uniknąć stanu @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony {fail}} (@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Przestraszony {critFail}} w przypadku krytycznej porażki)."
           },
           "spiny-lodestone": {
-            "weapon": "Po rzuceniu zaklęcia poprzez aktywację kolczastego magnesu, twoje Ataki bronią zadają dodatkowe obrażenia kłute do końca następnej tury."
+            "weapon": "Gdy aktywujesz kolczasty magnes i rzucisz zaklęcie, do końca twojej następnej tury Ataki tą bronią zadają dodatkowe obrażenia kłute."
           },
           "thorn-triad": {
-            "armor": "Po rzuceniu zaklęcia roślinnego poprzez aktywację triady, zyskujesz odporność na obrażenia obuchowe i kłute oraz podatność na ogień do końca następnej tury lub podwójną odporność w przypadku zaklęcia innego niż sztuczka.",
-            "weapon": "Po rzuceniu zaklęcia roślinnego poprzez aktywację triady, z broni wyrastają ciernie. Twoje Ataki tą bronią zadają dodatkowe trwałe obrażenia krwawienia do końca następnej tury."
+            "armor": "Gdy aktywujesz triadę i rzucisz zaklęcie roślinne, do końca swojej następnej tury zyskujesz odporność na obrażenia obuchowe i kłute oraz podatność na ogień. Jeśli zaklęcie nie było sztuczką, podwój wartość odporności.",
+            "weapon": "Gdy aktywujesz triadę i rzucisz zaklęcie roślinne, z broni wyrastają ciernie. Do końca twojej następnej tury Ataki tą bronią zadają dodatkowe trwałe obrażenia od krwawienia."
           },
           "trinity-geode": {
-            "armor": "Po rzuceniu zaklęcia ziemi poprzez aktywację geody zyskujesz odporność na obrażenia fizyczne (z wyjątkiem adamantyny) do końca swojej następnej tury lub podwójną odporność w przypadku zaklęcia innego niż sztuczka.",
-            "weapon": "Po rzuceniu zaklęcia ziemi poprzez aktywację geody, twoje Ataki bronią zadają dodatkowe obrażenia obuchowe do końca twojej następnej tury."
+            "armor": "Gdy aktywujesz geodę i rzucisz zaklęcie ziemi, do końca swojej następnej tury zyskujesz odporność na obrażenia fizyczne (z wyjątkiem obrażeń od adamantyny). Jeśli zaklęcie nie było sztuczką, podwój wartość odporności.",
+            "weapon": "Gdy aktywujesz geodę i rzucisz zaklęcie ziemi, do końca twojej następnej tury Ataki tą bronią zadają dodatkowe obrażenia obuchowe."
           },
           "warding-statuette": {
-            "weapon": "Kiedy wykonasz Atak bronią z przymocowanym efektem lub kiedy efekt zaklęcia, które stworzyłeś poprzez aktywację statuetki, trafi przeciwnika, możesz wybrać stworzenie znajdujące się w sąsiedztwie trafionego przeciwnika. Stworzenie to otrzymuje premię +1 do KP do początku twojej następnej tury. W każdej turze tylko jedno stworzenie może skorzystać z tego efektu."
+            "weapon": "Kiedy trafisz Atakiem bronią, do której przymocowano statuetkę, lub kiedy Atakiem trafi efekt zaklęcia wywołany aktywacją statuetki, możesz wybrać stworzenie sąsiadujące z trafionym celem. Wybrane stworzenie zyskuje premię statusową +1 do KP do początku twojej następnej tury. W każdej turze z tej korzyści może skorzystać tylko jedno stworzenie."
           }
         }
       },
       "misc": {
-        "charlatans-gloves-greater": "Jeśli nosisz również pelerynę szarlatana, za każdym razem, gdy poruszasz przedmiotem za pomocą telekinetycznej ręki, możesz zamiast tego sprawić, że zniknie on w kłębach dymu i pojawi się ponownie, unosząc się w przestrzeni sąsiadującej z twoją. Jest to efekt teleportacji. Przedmiot unosi się do końca twojej tury lub do momentu, gdy zostanie pobrany za pomocą akcji Interakcja."
+        "charlatans-gloves-greater": "Jeśli masz na sobie także Pelerynę Szarlatana, zamiast przesuwać przedmiot Telekinetyczną Dłonią, możesz sprawić, że zniknie w kłębie dymu i pojawi się w powietrzu na sąsiednim polu. Jest to efekt teleportacji. Przedmiot unosi się do końca twojej tury lub do chwili, gdy ktoś chwyci go za pomocą Interakcji."
       },
       "spells": {
-        "joined": "Następujące zaklęcia w tym wpisie są ze sobą powiązane i gdy jedno zostanie zużyte, drugie również zostanie zużyte ({spells})"
+        "joined": "Te zaklęcia są ze sobą powiązane. Wykorzystanie jednego z nich zużywa również drugie ({spells})."
       }
     },
     "traits": {
@@ -177,7 +177,7 @@
     },
     "ui": {
       "activations": "Aktywacje",
-      "granted-by": "Przyznane przez",
+      "granted-by": "Źródło efektu",
       "open-item-source": "Otwórz przedmiot źródłowy",
       "open-activation": "Otwórz aktywację",
       "frequency-status": "{value} / {max} użyć"

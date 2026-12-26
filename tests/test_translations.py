@@ -1,5 +1,6 @@
 """Kontrola tłumaczeń dodatków bez instalacji Foundry, PF2e i Babele."""
 
+import html
 import json
 import re
 import unittest
@@ -9,6 +10,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 HTML = re.compile(r"</?[a-zA-Z][\w-]*\b[^>]*>")
+HTML_LABELS = {
+    "Single Action": "Pojedyncza Akcja",
+    "Two Actions": "Dwie Akcje",
+    "Reaction": "Reakcja",
+    "Buy Me a Coffee at ko-fi.com": "Postaw mi kawę w serwisie ko-fi.com",
+}
+LABEL_ATTRIBUTE = re.compile(r'(\s(?:title|aria-label|alt)=")([^"]*)"')
 GLYPH = re.compile(r'<span\b[^>]*class="[^"]*(?:action-glyph|pf2-icon)[^"]*"[^>]*>.*?</span>', re.S)
 VARIABLE = re.compile(r"(?<!\])\{[\w][\w.:\-|]*\}")
 KEY = re.compile(r"(?:COMP|PF2E|PFPT|TRIGGERTROVE|pf2e-ranged-combat)\.[\w.-]+")
@@ -117,8 +125,12 @@ class TranslationTest(unittest.TestCase):
             if key == TROVE_MESSAGE:
                 source = source.replace("<b>[Trigger Animation Trove (PF2e)]<b>",
                                         "<b>[Trigger Animation Trove (PF2e)]</b>")
-            self.assertEqual(HTML.findall(source), HTML.findall(target), key)
-            self.assertEqual(GLYPH.findall(source), GLYPH.findall(target), key)
+            # Podpowiedzi i etykiety dla czytników ekranu muszą mieć dokładny polski odpowiednik.
+            expected = LABEL_ATTRIBUTE.sub(
+                lambda m: m[1] + HTML_LABELS.get(m[2], m[2]) + '"', source
+            )
+            self.assertEqual(HTML.findall(expected), HTML.findall(target), key)
+            self.assertEqual(GLYPH.findall(expected), GLYPH.findall(target), key)
             self.assertEqual(arguments(source), arguments(target), key)
             self.assertEqual(Counter(COMMAND.findall(source)), Counter(COMMAND.findall(target)), key)
             self.assertEqual(JSON_OBJECT.findall(source), JSON_OBJECT.findall(target), key)
@@ -147,6 +159,34 @@ class TranslationTest(unittest.TestCase):
         self.check_pair(data(ROOT / "lang/en.json"), data(ROOT / "lang/pl.json"), "lang/pl.json")
         for pl in (ROOT / "lang/pl/modules").glob("*.json"):
             self.assertTrue(data(pl), pl.name)
+
+    def test_ui_names_match_compendium_entries(self):
+        """Porównaj nazwy tego samego obiektu w menu i w powiązanym kompendium."""
+        for module, section, pack in (
+            ("pf2e-kingmaker-tools", "campingActivities", "kingmaker-tools-journals"),
+            ("pf2e-kingmaker-tools", "recipes", "kingmaker-tools-meal-effects"),
+            ("pf2e-kingmaker-tools", "structures", "kingmaker-tools-structures"),
+            ("pf2e-kineticists-companion", None, "items"),
+        ):
+            with self.subTest(module=module, section=section):
+                en = data(ROOT / f"lang/en/modules/{module}.json")[module]
+                pl = data(ROOT / f"lang/pl/modules/{module}.json")[module]
+                if section:
+                    en, pl = en[section], pl[section]
+                entries = data(ROOT / f"translation_addons/pl/compendium/{module}.{pack}.json")["entries"]
+                if section == "campingActivities":
+                    entries = entries["Camping Activities"]["pages"]
+                # W menu występują m.in. „&amp;” i inna wielkość liter niż w kluczach Babele.
+                names = {html.unescape(label).casefold(): entry["name"] for label, entry in entries.items()}
+                matched = 0
+                for key, obj in en.items():
+                    if not isinstance(obj, dict) or "name" not in obj:
+                        continue
+                    name = html.unescape(obj["name"]).casefold()
+                    if name in names:
+                        self.assertEqual(html.unescape(pl[key]["name"]), names[name], key)
+                        matched += 1
+                self.assertGreater(matched, 0)
 
     def test_mongoose_link_is_scoped(self):
         self.check_pair(MOLE_SUPPORT, MONGOOSE_SUPPORT, MONGOOSE_DESCRIPTION)

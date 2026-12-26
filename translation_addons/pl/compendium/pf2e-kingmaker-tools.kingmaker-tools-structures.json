@@ -398,9 +398,9 @@
             "blurb": "Budynek, Gmach"
         },
         "Rubble": {
-            "name": "Gruz",
-            "tokenName": "Gruz",
-            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> <br /><strong>Efekty</strong> Gruz powstaje przypadkowo, na przykład wskutek niektórych wydarzeń w królestwie lub nieudanej aktywności „Rozbiórka”. Na działce pokrytej gruzem nie można budować. Aby go usunąć, trzeba z powodzeniem przeprowadzić Rozbiórkę.</span></p>",
+            "name": "Rumowisko",
+            "tokenName": "Rumowisko",
+            "publicNotes": "<p><span id=\"ctl00_RadDrawer1_Content_MainContent_DetailedOutput\"><strong>Liczba działek</strong> 1 • <strong>Koszt</strong> <br /><strong>Efekty</strong> Rumowisko powstaje przypadkowo, na przykład wskutek niektórych wydarzeń w królestwie lub nieudanej aktywności „Rozbiórka”. Na działce pokrytej gruzem nie można budować. Aby usunąć rumowisko, trzeba z powodzeniem przeprowadzić Rozbiórkę.</span></p>",
             "blurb": "Plac"
         },
         "Sacred Grove": {

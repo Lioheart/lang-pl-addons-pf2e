@@ -125,7 +125,7 @@
       },
       "script-alt-roll-breakdown": {
         "name": "Alternatywne rozkłady rzutów",
-        "hint": "Ujawnia graczom modyfikatory okoliczności/stanu/nietypowego rzutu (np. karę za wielokrotny atak)."
+        "hint": "Pokazuje graczom modyfikatory okolicznościowe, statusowe i bez typu (np. Karę za Wielokrotny Atak)."
       },
       "script-toggle-shared-vision": {
         "name": "Przełączanie wspólnej wizji w walce",
@@ -133,7 +133,7 @@
       },
       "headings": {
         "flat": "Przyciski Płaskiego Testu",
-        "delay": "Opóźnienie",
+        "delay": "Opóźnienie akcji",
         "lifelink": "Więzy Życia",
         "emanation-automation": "Automatyzacja Emanacji",
         "misc": "Różne"
@@ -145,20 +145,20 @@
     },
     "delay": {
       "return-to-initiative": "Powrót do inicjatywy",
-      "delay": "Opóźnienie",
-      "delaying": "Opóźnienie",
+      "delay": "Opóźnienie akcji",
+      "delaying": "Opóźnianie akcji",
       "errors": {
         "combat-not-started": "Brak aktywnej walki",
-        "combatant-not-owned": "Nie jesteś właścicielem aktualnego bojownika",
-        "no-active-gm": "MG nie podłączony"
+        "combatant-not-owned": "Nie masz uprawnień właściciela do postaci, której tura właśnie trwa.",
+        "no-active-gm": "Żaden MG nie jest połączony."
       },
       "dialog": {
-        "delay-after": "Opóźnienie po:",
-        "confirm": "Opóźnienie",
+        "delay-after": "Wróć do inicjatywy po turze postaci:",
+        "confirm": "Opóźnij akcję",
         "cancel": "Anuluj"
       },
       "actions": {
-        "delay": "Opóźnienie",
+        "delay": "Opóźnienie akcji",
         "return": "Powrót"
       }
     },
@@ -190,11 +190,11 @@
         "button-close": "Zamknij",
         "button-require-flat-check": "{count} celów wymaga płaskiego testu",
         "tooltip-highest-dc": "Jeśli więcej niż jeden płaski test miałby spowodować lub zapobiec tej samej rzeczy, wystarczy rzucić raz i użyć najwyższego ST.",
-        "reroll-hero-point": "Ponowny rzut przy użyciu punktu bohaterstwa",
-        "reroll-new-result": "Przerzuć i zachowaj nowy wynik",
-        "reroll-lower-result": "Przerzuć i zachowaj niższy wynik",
-        "reroll-higher-result": "Przerzuć i zachowaj wyższy wynik",
-        "button-reroll": "Ponowny rzut",
+        "reroll-hero-point": "Przerzuć za pomocą Punktu Bohaterstwa",
+        "reroll-new-result": "Ponownie rzuć i zachowaj nowy wynik",
+        "reroll-lower-result": "Ponownie rzuć i zachowaj niższy wynik",
+        "reroll-higher-result": "Ponownie rzuć i zachowaj wyższy wynik",
+        "button-reroll": "Przerzut",
         "button-cancel": "Anuluj",
         "grabbed": "Pochwycony",
         "deafened": "Ogłuchły",

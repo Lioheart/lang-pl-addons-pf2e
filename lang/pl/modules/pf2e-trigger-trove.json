@@ -2,12 +2,12 @@
   "TRIGGERTROVE": {
     "AcidSplash": {
       "Trigger": {
-        "Description": "Krytyczny sukces ataku za pomocą zaklęcia <strong>Kwasowy Rozprysk</strong> nakłada na cel odpowiednie uporczywe obrażenia od kwasu."
+        "Description": "Krytyczny sukces ataku za pomocą zaklęcia <strong>Kwasowy Rozprysk</strong> nakłada na cel odpowiednie trwałe obrażenia od kwasu."
       }
     },
     "ActionHero": {
       "Trigger": {
-        "Description": "<p>Jeśli postać ze stylem walki <strong>Bohater Kina Akcji</strong> trafi Uderzeniem z broni automatycznej, cel pozostaje przygwożdżony do początku jej następnej tury.</p>"
+        "Description": "<p>Jeśli postać ze stylem walki <strong>Bohater Kina Akcji</strong> trafi Atakiem z broni automatycznej, cel pozostaje przygwożdżony do początku jej następnej tury.</p>"
       }
     },
     "AirAuraJunction": {
@@ -67,7 +67,7 @@
     },
     "CausticBlast": {
       "Trigger": {
-        "Description": "<p>Krytyczna porażka w rzucie obronnym przeciwko zaklęciu <strong>Żrący Wybuch</strong> powoduje uporczywe obrażenia od kwasu.</p>"
+        "Description": "<p>Krytyczna porażka w rzucie obronnym przeciwko zaklęciu <strong>Żrący Wybuch</strong> powoduje trwałe obrażenia od kwasu.</p>"
       }
     },
     "ChampionsResistance": {
@@ -154,7 +154,7 @@
     },
     "DivineImmolation": {
       "Trigger": {
-        "Description": "<p>Po rzucie obronnym przeciwko zaklęciu <strong>Boskie Spopielenie</strong> zastosuj uporczywe obrażenia od ognia zależne od stopnia sukcesu. Cel niewrażliwy na ogień otrzymuje zamiast nich uporczywe obrażenia duchowe.</p>"
+        "Description": "<p>Po rzucie obronnym przeciwko zaklęciu <strong>Boskie Spopielenie</strong> zastosuj trwałe obrażenia od ognia zależne od stopnia sukcesu. Cel niewrażliwy na ogień otrzymuje zamiast nich trwałe obrażenia duchowe.</p>"
       }
     },
     "DyingAndWounded": {
@@ -301,7 +301,7 @@
     },
     "IncendiaryAura": {
       "Trigger": {
-        "Description": "<p>Gdy cel w <strong>Zapalającej Aurze</strong> otrzyma obrażenia od ognia, dodaj mu odpowiednią ilość uporczywych obrażeń od ognia.</p><p><em>Wyzwalacz wykrywa obrażenia od ognia wyłącznie wtedy, gdy są głównym rodzajem obrażeń rzutu.</em></p>"
+        "Description": "<p>Gdy cel w <strong>Zapalającej Aurze</strong> otrzyma obrażenia od ognia, dodaj mu odpowiednią liczbę punktów trwałych obrażeń od ognia.</p><p><em>Wyzwalacz wykrywa obrażenia od ognia wyłącznie wtedy, gdy są głównym rodzajem obrażeń rzutu.</em></p>"
       }
     },
     "IncredibleScout": {
@@ -374,7 +374,7 @@
     "OneShotOneKill": {
       "Label": "Jeden Strzał, Jeden Trup",
       "Trigger": {
-        "Description": "Gdy postać z <strong>Jednym Strzałem, Jednym Trupem</strong> dołączy do walki, zapytaj, czy skorzysta z darmowej akcji. Jeśli tak, dodaj efekt zapewniający dodatkowe obrażenia precyzyjne, a następnie usuń go, gdy pierwsze udane Uderzenie zada obrażenia.",
+        "Description": "Gdy postać z <strong>Jednym Strzałem, Jednym Trupem</strong> dołączy do walki, zapytaj, czy skorzysta z darmowej akcji. Jeśli tak, dodaj efekt zapewniający dodatkowe obrażenia precyzyjne, a następnie usuń go, gdy pierwszy udany Atak zada obrażenia.",
         "Prompt": "Zbiór wyzwalaczy – czy używasz zdolności Jeden Strzał, Jeden Trup w tej walce?"
       }
     },
@@ -430,7 +430,7 @@
     },
     "ReplenishmentOfWar": {
       "Trigger": {
-        "Description": "Gdy postać z Odnową Wojenną zada obrażenia Uderzeniem ulubioną bronią swojego bóstwa, przyznaj jej tymczasowe PW zależne od wyniku Uderzenia. Wyzwalacz nie działa w przypadku postaci ze Wspólną Odnową."
+        "Description": "Gdy postać z Bitewnym Pokrzepieniem zada obrażenia Atakiem ulubioną bronią swojego bóstwa, przyznaj jej tymczasowe PW zależne od wyniku Ataku. Wyzwalacz nie działa w przypadku postaci ze Wspólną Odnową."
       }
     },
     "RevitalizingFinisher": {
@@ -456,10 +456,10 @@
     },
     "SawtoothTerrain": {
       "Trigger": {
-        "Description": "<p>Po rzucie obronnym przeciwko zaklęciu <strong>Teren Pełen Piłokształtnych Ostrzy</strong> zastosuj uporczywe obrażenia od krwawienia i efekt kary do Szybkości zależne od stopnia sukcesu. Usuń efekt po magicznym leczeniu. Szablon tego zaklęcia tworzy trudny teren.</p>",
+        "Description": "<p>Po rzucie obronnym przeciwko zaklęciu <strong>Teren Pełen Piłokształtnych Ostrzy</strong> zastosuj trwałe obrażenia od krwawienia i efekt kary do Szybkości zależne od stopnia sukcesu. Usuń efekt po magicznym leczeniu. Szablon tego zaklęcia tworzy trudny teren.</p>",
         "EffectDescription": {
-          "CriticalFailure": "Otrzymujesz karę okolicznościową –15 stóp do Szybkości aż do magicznego leczenia lub udanego testu @Check[medicine] przeciwko ST zaklęć rzucającego w ramach Udzielenia Pierwszej Pomocy.",
-          "Failure": "Otrzymujesz karę okolicznościową –10 stóp do Szybkości aż do magicznego leczenia lub udanego testu @Check[medicine] przeciwko ST zaklęć rzucającego w ramach Udzielenia Pierwszej Pomocy."
+          "CriticalFailure": "Otrzymujesz karę okolicznościową –15 stóp do Szybkości. Kara znika, gdy otrzymasz magiczne leczenie lub ktoś udzieli ci Pierwszej Pomocy, uzyskując sukces w teście @Check[medicine] przeciw ST zaklęć rzucającego.",
+          "Failure": "Otrzymujesz karę okolicznościową –10 stóp do Szybkości. Kara znika, gdy otrzymasz magiczne leczenie lub ktoś udzieli ci Pierwszej Pomocy, uzyskując sukces w teście @Check[medicine] przeciw ST zaklęć rzucającego."
         }
       }
     },
@@ -579,7 +579,7 @@
     },
     "SwordAndPistol": {
       "Trigger": {
-        "Description": "<p>Po udanym dystansowym Uderzeniu jednoręczną bronią palną lub kuszą przez postać z atutem <strong>Miecz i Pistolet</strong> sprawdź przełącznik tego atutu na jej karcie. Jeśli wróg jest w jej zasięgu, dodaj efekt pomocniczy, dzięki któremu cel będzie Odsłonięty na jej następny atak jednoręczną bronią do walki wręcz. Oznacz też cel efektem wyzwalacza.</p><p>Gdy tak odsłonięty cel otrzyma obrażenia od jednoręcznej broni do walki wręcz postaci z tym atutem, usuń efekt pomocniczy z atakującego i efekt wyzwalacza z celu.</p>"
+        "Description": "<p>Po udanym Ataku dystansowym jednoręczną bronią palną lub kuszą przez postać z atutem <strong>Miecz i Pistolet</strong> sprawdź przełącznik tego atutu na jej karcie. Jeśli wróg jest w jej zasięgu, dodaj efekt pomocniczy, dzięki któremu cel będzie Odsłonięty na jej następny atak jednoręczną bronią do walki wręcz. Oznacz też cel efektem wyzwalacza.</p><p>Gdy tak odsłonięty cel otrzyma obrażenia od jednoręcznej broni do walki wręcz postaci z tym atutem, usuń efekt pomocniczy z atakującego i efekt wyzwalacza z celu.</p>"
       }
     },
     "Taunt": {
@@ -629,7 +629,7 @@
     "UnleashPsyche": {
       "Trigger": {
         "Description": "Po usunięciu efektu Uwolnienia Psychiki nałóż na postać stan Ogłupiony na 2 rundy i zapewnij jej na ten sam czas niewrażliwość na Uwolnienie Psychiki.",
-        "ImmunityLabel": "Uwolnienie Psychiki"
+        "ImmunityLabel": "Uwolnienie Psyche"
       }
     },
     "VampiricFeast": {
@@ -680,7 +680,7 @@
     },
     "WhispersOfTheVoid": {
       "Trigger": {
-        "Description": "<p>Po rzucie obronnym przeciwko zaklęciu <strong>Szepty Pustki</strong> postać otrzymuje uporczywe obrażenia od pustki oraz stany Wysączony i Potępiony zależnie od stopnia sukcesu.</p>"
+        "Description": "<p>Po rzucie obronnym przeciwko zaklęciu <strong>Szepty Pustki</strong> postać otrzymuje trwałe obrażenia od pustki oraz stany Wysączony i Potępiony zależnie od stopnia sukcesu.</p>"
       }
     },
     "WingsOfFlame": {
